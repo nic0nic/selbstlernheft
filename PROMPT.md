@@ -20,7 +20,34 @@ Arbeite am Projekt Selbstlernheft in `/home/claude/selbstlernheft`. Lies zuerst 
 
 **Phase 3: Freigabe.** Lege mir die Konzepte kurz zusammengefasst mit den offenen Fragen vor. **Ohne meine Freigabe wird kein Heft gebaut.**
 
-**Phase 4: Bau.** Zuerst ein einzelner Abschnitt als Muster samt einfacher HTML-Auswahl. Nach meiner Rückmeldung die übrigen Abschnitte, jeweils mit Kritik durch einen zweiten Agenten: einmal fachlich mit nachgerechneten Zahlen, einmal aus Sicht eines Schülers, der allein zu Hause sitzt und nur das Heft hat.
+**Phase 4: Bau.** Erst wenn das Konzept eines Lernbereichs überarbeitet, geprüft und von mir freigegeben ist. Dann wird zuerst **ein einziger Bereich** daraus gebaut (seine Abschnitte, Zusammenfassung, Datei mit Hilfen und Lösungen). Wir schauen gemeinsam, was passt und was geändert wird. Vorher wird kein weiterer Bereich begonnen. Danach folgen die übrigen Bereiche und die HTML-Auswahl, jeweils mit Kritik durch einen zweiten Agenten: einmal fachlich mit nachgerechneten Zahlen, einmal aus Sicht eines Schülers, der allein zu Hause sitzt und nur Heft und Lösungsdatei hat.
+
+**Modell und Denkstufe** gebe ich hiermit vor. Setze beides bei jedem Agentenstart:
+
+| Aufgabe | Modell | Stufe |
+|---|---|---|
+| Konzepte, auch der gemeinsame Abgleich aller fünf | Opus | high |
+| Kritik an Konzepten | Opus | medium |
+| Erarbeitungsteile schreiben | Opus | high |
+| Übungen und Zusammenfassungen nach freigegebenem Konzept | Sonnet | medium |
+| Kritik an fertigen Heften, fachlich (Zahlen, Buchungen, AP-Verweise) | Opus | high |
+| Kritik an fertigen Heften aus Schülersicht | Sonnet | medium |
+| Umwandeln, Abgleichen, Formatprüfung | Sonnet | low |
+
+Fällt die Kritik an den Konzepten zu oberflächlich aus, schlag mir eine höhere Stufe vor.
+
+**Namen:** Jeder Agent bekommt einen Vornamen und eine Berufsbezeichnung, weibliche und männliche gemischt. Der Name steht in der Kurzbeschreibung beim Start („Clara, Konzeptentwicklerin LB 04“) und in deinen Berichten an mich. Wer an einer Sache weiterarbeitet, behält seinen Namen, neue Agenten bekommen neue Namen.
+
+| Aufgabe | Namen |
+|---|---|
+| Konzept LB 01 bis LB 05 | Jonas, Greta, Felix, Clara, Anton (Konzeptentwickler/in) |
+| Kritik an Konzepten | Ruth, Konrad (Fachkritiker/in) |
+| Abgleich aller Konzepte | Helene (Koordinatorin) |
+| Erarbeitungsteile | Mara, Simon (Heftautor/in) |
+| Übungen und Zusammenfassungen | Paula, Lukas (Aufgabenentwickler/in) |
+| Fachliche Kritik an Heften | Viktor, Ines (Fachprüfer/in) |
+| Kritik aus Schülersicht | Emma, Noah (Testschüler/in) |
+| Umwandeln, Formatprüfung | Otto, Frieda (Assistent/in) |
 
 **Aufträge an Agenten** nennen immer: `CLAUDE.md` lesen, die genauen Quelldateien, die Datei, in die geschrieben wird, was nicht angefasst werden darf, die Rechnergrenzen, keine weiteren Agenten starten, knapper Bericht.
 

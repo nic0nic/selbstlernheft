@@ -32,7 +32,7 @@ Grundlage ist `assets/unternehmen.json` im Skill `bwr-ressourcen` (Adressen, IBA
 | Aylin Kurt | Buchhaltung |
 | Ben Hierl | Auszubildender |
 
-Die übrigen fünf arbeiten in der Fertigung und bleiben namenlos („eine Gitarrenbauerin“). Jakobs Familie: Ehefrau Nora, Tochter Lotte (14).
+Die übrigen sechs arbeiten in der Fertigung und bleiben namenlos („eine Gitarrenbauerin“). Jakobs Familie: Ehefrau Nora, Tochter Lotte (14).
 
 ## Produkte
 
@@ -121,7 +121,7 @@ Diese Fälle ziehen sich durch mehrere Lernbereiche. Die Eckwerte sind fest.
 | + Fracht und Montage netto | 4.000,00 € |
 | **= Anschaffungskosten** | **80.000,00 €** |
 
-LB 02 behandelt Kauf und Abschreibung, LB 03 die Frage, wie Jakob 80.000,00 € finanziert. Ohne Umsatzsteuer gerechnet, weil Saitgig die Vorsteuer zurückbekommt. Nutzungsdauer nach AfA-Tabelle: von LB 02 zu belegen.
+LB 02 behandelt Kauf und Abschreibung, LB 03 die Frage, wie Jakob 80.000,00 € finanziert. Ohne Umsatzsteuer gerechnet, weil Saitgig die Vorsteuer zurückbekommt. Nutzungsdauer: **5 Jahre**, also 16.000,00 € Abschreibung im Jahr (vorläufig, Begründung in `LB 02/Notes/Recherche.md`).
 
 **Freies Geld anlegen (LB 04):** Saitgig hat vorübergehend 30.000,00 € übrig. Jakob überlegt, wie er sie anlegt.
 

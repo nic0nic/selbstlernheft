@@ -26,6 +26,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Lizenzen: Hefte und Inhalte **CC BY-SA 4.0**, Code **GPL-3.0-or-later**, Lehrplantexte ausgenommen (Einzelheiten in `README.md`). Jedes Heft trägt auf der Titelseite oder am Ende „CC BY-SA 4.0 · nic0nic“ mit Repo-Adresse. Fremder Code oder fremde Schriften nur mit passender Lizenz und Nennung.
 - Keine echten Firmen, keine personenbezogenen Daten.
 - Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`.
+- Die AP-Lösungen im Skill `bwr-ap-lehrplan-mapping` sind Lösungsvorschläge von Lehrkräften, **nicht amtlich**. Sie zeigen, was üblich ist, können aber falsch oder zu eng sein. Bei Zweifeln fachlich prüfen und den Widerspruch in `Notes/` festhalten.
 - Maßgeblich ist der Lehrplan. „z. B.“ leitet eine Auswahl ein: wenige Beispiele nehmen und notieren, was wegfällt.
 
 ## Inhalt
@@ -43,14 +44,27 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 
 ## Bausteine je Abschnitt
 
-Ein Abschnitt ist ein Thema (z. B. „Effektiver Zinssatz“), nicht ein ganzer Lernbereich. Er besteht aus einzeln abwählbaren Teilen:
+Ein Abschnitt ist ein Thema (z. B. „Effektiver Zinssatz“), nicht ein ganzer Lernbereich. Mehrere zusammengehörende Abschnitte bilden einen **Bereich** (z. B. „Führung“ in LB 01). Einzeln abwählbar sind:
 
 1. **Erarbeitung**
 2. **Übungen**
-3. **Lösungen** (auch zu Aufgaben der Erarbeitung), gesammelt hinten im Heft
-4. **Zusammenfassung** als Lernblatt, eine Seite, ohne Lücken
+3. **Hilfen und Lösungen** (auch zu Aufgaben der Erarbeitung) als **eigene Datei**, die digital beiliegt und nicht gedruckt werden muss. Hilfen stehen getrennt vor den Lösungen, damit sie nichts verraten. Im Heft wird über die Aufgabennummer verwiesen („Lösung 3.2“), nie über Seitenzahlen. Lösungen dürfen ausführlich sein: Rechenweg und typische Fehler erklären, sie ersetzen die Lehrkraft
+4. **Zusammenfassung** als Lernblatt, eine Seite, ohne Lücken. Es gibt sie **je Bereich, nicht je Abschnitt**, also etwa zwei bis vier im ganzen Lernbereich. Sie steht nach dem letzten Abschnitt des Bereichs
 
 Nach einem fertig erarbeiteten Thema folgt der **AP-Verweis**: nur Jahr, Termin und Aufgabe („AP 2024 HT 3.2“), sonst nichts. Nur Aufgaben nennen, die mit dem bis dahin gelernten Stoff lösbar sind. Quelle: Skill `bwr-ap-lehrplan-mapping` (2023–2025), Originalaufgabe vorher ansehen.
+
+**Umfang:** Obergrenze für die gedruckten Seiten (ohne Lösungen, ohne Zusatzplatz im „dicken Heft“):
+
+| LB | Erarbeitung | Übungen | Zusammenfassung | Obergrenze |
+|---|---:|---:|---:|---:|
+| 01 | 15 | 8 | 2 | **25** |
+| 02 | 20 | 16 | 3 | **39** |
+| 03 | 23 | 14 | 4 | **41** |
+| 04 | 22 | 13 | 4 | **39** |
+| 05 | 16 | 10 | 2 | **28** |
+| Summe | 96 | 61 | 15 | **172** |
+
+Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. Titelseite, Inhaltsverzeichnis und Arbeitsplan kommen dazu. Gekürzt wird zuerst, was die AP nicht prüft und der Lehrplan nur als Auswahl nennt.
 
 **Platz zum Schreiben:**
 - Immer im Heft: Lücken, Tabellen, T-Konten und geführte erste Beispiele, die man zum Nachvollziehen selbst rechnet (Platz wird erzwungen).
@@ -66,14 +80,16 @@ Nach einem fertig erarbeiteten Thema folgt der **AP-Verweis**: nur Jahr, Termin 
 ## HTML-Auswahl (Heft zusammenstellen)
 
 - Eine HTML-Datei, die offline per Doppelklick läuft. PDF über den Druckdialog.
-- Je Abschnitt an- und abwählbar: Erarbeitung, Übungen, Lösungen, Zusammenfassung. Dazu die Option „Platz zum Schreiben bei Übungen“.
+- An- und abwählbar: je Abschnitt Erarbeitung, Übungen und Lösungen, je Bereich die Zusammenfassung. Dazu die Option „Platz zum Schreiben bei Übungen“.
 - Reihenfolge: **empfohlen**, **Lehrplan** oder **eigene**. Die eigene warnt, wenn ein Abschnitt vor seiner Voraussetzung steht oder diese fehlt.
+- Hilfen und Lösungen werden als eigene Datei erzeugt, passend zur Auswahl. Mitdrucken ist eine Option, Standard ist aus.
+- Gewählte Teile fließen ineinander: Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite, nicht jeder Teil. Der Umbruch wird deshalb im Browser nach der Auswahl berechnet.
 - Seitenzahlen, Inhaltsverzeichnis und Verweise passen sich der Auswahl an.
 - Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
 
 ## Gestaltung und Technik
 
-- Skills `selbstlernheft-html` und `html-arbeitsblatt` (Quelle ist immer Markdown), Belege, Buchungen, T-Konten und Bilanzen mit `bwr-ressourcen`. Abweichung vom Skill: Lösungen stehen hinten im Heft, nicht als Auslegeblätter im Klassenzimmer. Formulierungen wie „hole dir das Lösungsblatt“ vermeiden.
+- Skills `selbstlernheft-html` und `html-arbeitsblatt` (Quelle ist immer Markdown), Belege, Buchungen, T-Konten und Bilanzen mit `bwr-ressourcen`. Abweichung vom Skill: Lösungen sind eine eigene digitale Datei, keine Auslegeblätter im Klassenzimmer. Formulierungen wie „hole dir das Lösungsblatt“ vermeiden.
 - A4, schwarz-weiß, Standardlayout ohne Skin. Nur Lösungen sind blau.
 - Formeln untereinander, nie mit „·“ oder Komma in einer Zeile.
 - Konten mit Nummer und Kürzel (`2800 BK`) nach `kontenplan.md`. Beträge `1.250,00 €`.
