@@ -18,7 +18,7 @@
 ## Befunde (vorläufig)
 
 ### Muss
-- **M1 Wiesgruber, LB 04 gegen LB 05 (Clara).** LB 04, 6.2, Aufgabe „zuerst tilgen?“: Die Gitarrenstube Wiesgruber hat 5.000,00 € Tagesgeld und ein überzogenes Konto. Der Fall spielt im September {{GJ}}. In LB 05 ist Wiesgruber seit 15.06. zweifelhaft und seit 01.08. im Insolvenzverfahren. Vorschlag: in LB 04 „ein Musikladen“ ohne Namen, Zahlen bleiben.
+- **M1 Wiesgruber, LB 04 gegen LB 05: ERLEDIGT am 23.12.2026** (Organisation, „Ein Musikladen“ statt des Namens). LB 04, 6.2, Aufgabe „zuerst tilgen?“: Die Gitarrenstube Wiesgruber hat 5.000,00 € Tagesgeld und ein überzogenes Konto. Der Fall spielt im September {{GJ}}. In LB 05 ist Wiesgruber seit 15.06. zweifelhaft und seit 01.08. im Insolvenzverfahren. Vorschlag: in LB 04 „ein Musikladen“ ohne Namen, Zahlen bleiben.
 
 ### Sollte
 - **S1 Prototyp, LB 03 (Helene, noch nicht geändert).** Überschrift 7.8 trägt „Vorschlag für den Prototyp“. Laut STAND.md gibt es keinen Prototyp vor einem freigegebenen Lernbereich. Zusatz streichen.

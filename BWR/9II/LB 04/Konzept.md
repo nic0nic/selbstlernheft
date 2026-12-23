@@ -227,7 +227,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   3. Angebot 2 brächte 384,00 €, aber zu spät. Der Topf entscheidet, nicht der Zinssatz.
   4. Buchen: Das Bankkonto steigt, Saitgig verdient daran → Ertrag. `2800 BK an 5710 ZE 270,00 €`.
 - **Kasten Geldentwertung:** Die Reserve von 6.000,00 € wächst in einem Jahr zu 1,5 % auf 6.090,00 €. Steigen die Preise um angenommen 2 %, kostet dieselbe Reparatur dann 6.120,00 €. Es fehlen 30,00 €: sicher angelegt, trotzdem weniger wert.
-- **Aufgaben:** Tabelle (6.000,00 €, 1,5 %, 90 Tage → 22,50; 24.000,00 €, 2,5 %, 150 Tage → 250,00; 15.000,00 €, 2 %, 10.03.–10.09. → 150,00); Kontoauszug buchen; Geschäftsfall zum Buchungssatz formulieren (Handreichung S. 57); **zuerst tilgen?** Die Gitarrenstube Wiesgruber hat 5.000,00 € Tagesgeld zu 1,5 % und zugleich ihr Konto um 5.000,00 € zu 9 % überzogen. 60 Tage: 12,50 € Ertrag gegen 75,00 € Kosten; zwei Fehler finden (Jahres- statt Tageszinsen, Soll und Haben vertauscht).
+- **Aufgaben:** Tabelle (6.000,00 €, 1,5 %, 90 Tage → 22,50; 24.000,00 €, 2,5 %, 150 Tage → 250,00; 15.000,00 €, 2 %, 10.03.–10.09. → 150,00); Kontoauszug buchen; Geschäftsfall zum Buchungssatz formulieren (Handreichung S. 57); **zuerst tilgen?** Ein Musikladen hat 5.000,00 € Tagesgeld zu 1,5 % und zugleich ihr Konto um 5.000,00 € zu 9 % überzogen. 60 Tage: 12,50 € Ertrag gegen 75,00 € Kosten; zwei Fehler finden (Jahres- statt Tageszinsen, Soll und Haben vertauscht).
 - **Erzwungener Platz:** Treppe Jahr–Tag–Laufzeit, erster Buchungssatz.
 - **Hilfen:** „Wie viel Zinsen gibt es an einem Tag? Ein Bankjahr hat 360 Tage.“ · „Wer bekommt hier Geld, wer zahlt?“
 - **AP:** 2025 HT 2.4.
