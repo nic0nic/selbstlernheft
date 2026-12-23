@@ -38,7 +38,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Keine langen Schreibaufträge.** Jede Aufgabe muss der Schüler anhand der Lösung selbst prüfen können. Kurze Begründungen sind erlaubt, wenn die Lösung zeigt, was enthalten sein muss.
 - Aufgaben mit Operatoren, auf AP-Niveau hinführend, ohne Punkte. Skills: `bwr-aufgabenstellungen-afb`, `bwr-uebungsaufgaben`.
 - **Nur Stoff des Lernbereichs.** Keine Wiederholungskapitel aus 7/8. Verknüpfungen mit anderem Stoff in Übungen und als kleiner Kasten am Rand („Verknüpfung: …“).
-- Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
+- Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
 - Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
 
 ## Bausteine je Abschnitt
@@ -55,6 +55,13 @@ Nach einem fertig erarbeiteten Thema folgt der **AP-Verweis**: nur Jahr, Termin 
 **Platz zum Schreiben:**
 - Immer im Heft: Lücken, Tabellen, T-Konten und geführte erste Beispiele, die man zum Nachvollziehen selbst rechnet (Platz wird erzwungen).
 - Echte Übungen: Standard ist nur die Angabe, bearbeitet wird im eigenen Heft. Platz gibt es als Option („dickes Heft“).
+
+## Geschäftsjahr als Variable
+
+- In allen Quellen steht statt einer Jahreszahl `{{GJ}}` (laufendes Geschäftsjahr), `{{GJ-1}}`, `{{GJ+1}}` usw., z. B. `31.12.{{GJ}}` oder Rechnungsnummer `{{GJ}}-118`. Ausnahme: echte Daten wie AP-Verweise und der Stand gesetzlicher Werte.
+- Das Geschäftsjahr ist das Kalenderjahr, in dem das Schuljahr beginnt: Schuljahr 2025/26 → GJ 2025. Die HTML-Auswahl erkennt es am Datum: **August bis Dezember = aktuelles Jahr, Januar bis Juli = Vorjahr**. Der Wert ist dort von Hand änderbar. Eingesetzt wird er im Browser, ohne Neubau.
+- Inhalte müssen in jedem Jahr stimmen: keine Wochentage, kein 29.02., keine Ergebnisse, die von der Jahreszahl abhängen. Laufzeiten mit 30/360 rechnen.
+- Gesetzliche Werte, die sich ändern (Basiszinssatz, GWG-Grenzen), nicht fest an `{{GJ}}` binden, sondern als Angabe in der Aufgabe nennen („Der Basiszinssatz beträgt …“).
 
 ## HTML-Auswahl (Heft zusammenstellen)
 
@@ -79,5 +86,6 @@ Nach einem fertig erarbeiteten Thema folgt der **AP-Verweis**: nur Jahr, Termin 
 
 ## Git
 
-- Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, nur wenn die Lehrkraft es will. Pushen macht die Lehrkraft.
+- Der Ordner gehört `nico`. Claude braucht deshalb bei jedem Git-Befehl `-c safe.directory=/home/claude/selbstlernheft`.
+- Commits: `git -c safe.directory=/home/claude/selbstlernheft -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, nur wenn die Lehrkraft es will. Pushen macht die Lehrkraft.
 - Nach dem Anlegen von Dateien: `find . -user claude -not -path './.git/*' -exec chmod g+rwX {} +`

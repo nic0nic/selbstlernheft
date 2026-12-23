@@ -6,10 +6,11 @@
 - `CLAUDE.md` und `PROMPT.md` angelegt, Grundsatzfragen geklärt (Antworten sind in `CLAUDE.md` eingearbeitet).
 - BwR-Lehrpläne als Markdown in `BWR/Lehrplan/` (7–10 II, 7–8 IIIa; in 9 und 10 gibt es kein BwR in IIIa). Hinweise zu Pflicht und Auswahl stehen dort in der `README.md`.
 - Lizenzen festgelegt: CC BY-SA 4.0 für Hefte, GPL-3.0-or-later für Code.
+- `BWR/9II/Saitgig.md` mit Stammdaten, Bilanz, Geschäftspartnern und gemeinsamen Vorhaben, von der Lehrkraft freigegeben.
+- Geschäftsjahr ist eine Variable `{{GJ}}` und wird erst in der HTML-Auswahl eingesetzt.
 
 ## Nächster Schritt
-- `BWR/9II/Saitgig.md` anlegen (Grundlage: `unternehmen.json` im Skill `bwr-ressourcen`), damit alle Agenten dieselben Stammdaten nutzen.
-- Danach Phase 1: Konzepte für LB 01 bis LB 05.
+- Phase 1 läuft: Konzepte für LB 01 bis LB 03, danach LB 04 und LB 05, dann Kritik.
 
 ## Fortschritt
 
