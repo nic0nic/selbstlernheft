@@ -33,9 +33,10 @@
 - **LB 01:** Stabliniensystem kompakt als drittes System (Organigramm, Merkmal, je ein Vor- und Nachteil, eine Aufgabe, etwa eine Drittelseite), dafür an anderer Stelle kürzen. In der AP 2023–2025 kam es nicht vor, AK9 behandelt es.
 - **LB 03:** Aufnahme eines stillen Gesellschafters = Beteiligungsfinanzierung. Der Konflikt mit AK9 steht in `BWR/9II/Abweichungen.md`.
 - **LB 03:** Beide Reihenfolgen (kurzfristige Kredite oder Alternativen zuerst) sind möglich. Die Reihenfolge im Unterricht hatte nur mit einer Ex zu tun. Es bleibt beim Konzept: Kredite zuerst.
+- **Praxisorientierte Maßnahme** (Lehrplan, z. B. Erkundung eines Kreditinstituts): kommt nicht ins Heft, auch kein „Bank-Check“ in LB 04.
 
 ## Noch zu beantworten
-- **Praxisorientierte Maßnahme:** Laut Helene verlangt der Lehrplan eine (z. B. Erkundung eines Kreditinstituts), sie kommt in keinem Konzept vor. Soll das Heft etwas anbieten? Vorher Wortlaut im Lehrplan prüfen.
+Zurzeit nichts.
 
 ## Als Nächstes, sobald ein Platz frei ist
 - Für Helenes Abgleich: `9.3-zinsrechnung` ist für LB 04 nur hilfreich, keine Voraussetzung. Prüfen, ob LB 03 das inzwischen so angibt.
