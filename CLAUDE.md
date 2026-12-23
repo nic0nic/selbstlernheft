@@ -1,0 +1,83 @@
+# Selbstlernheft: Projektregeln
+
+Arbeitshefte, mit denen Schüler der bayerischen Realschule den Stoff **ganz ohne Lehrkraft** lernen. Erstes Ziel: BwR, Jahrgangsstufe 9 komplett (LB 1–5).
+
+**Für wen:** Schüler, die nicht in die Schule kommen können und allein arbeiten. Niemand erklärt nach, niemand korrigiert. Jeder Abschnitt muss deshalb aus sich heraus verständlich und selbst kontrollierbar sein.
+
+Rolle und Ablauf einer Sitzung stehen in `PROMPT.md`, der aktuelle Stand in `STAND.md`.
+
+## Ordner
+
+```
+Fach/Jgst+Zweig/Lernbereich      z. B. BWR/9II/LB 03/
+BWR/Lehrplan/                    Lehrpläne als Markdown (7–10 II, 7–8 IIIa), README.md mitlesen
+BWR/9II/Saitgig.md               Stammdaten des Unternehmens (gilt für alle LB)
+BWR/9II/LB 0N/Konzept.md         Analyse und Bauplan des Lernbereichs
+BWR/9II/LB 0N/Notes/             Notizen für spätere Sitzungen (Recherche, Kritik, Entscheidungen)
+BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
+```
+
+- BwR ohne genannten Zweig heißt immer **Zweig II**.
+- LB-Nummern folgen dem **LehrplanPLUS**. Achtung: Bei den Verlagsblättern AK9 sind LB 2 und LB 3 vertauscht (AK9-LB2 = Finanzierung = unser LB 03, AK9-LB3 = Anlagenbereich = unser LB 02).
+
+## Rechte und Quellen
+
+- Das Repo ist **öffentlich**: nur eigene Inhalte, keine Seiten, Texte, Bilder oder Cliparts von Verlagen oder Kollegen. Verlagsmaterial nur in eigenen Worten auswerten, Kapitelnummern nennen ist erlaubt.
+- Lizenzen: Hefte und Inhalte **CC BY-SA 4.0**, Code **GPL-3.0-or-later**, Lehrplantexte ausgenommen (Einzelheiten in `README.md`). Jedes Heft trägt auf der Titelseite oder am Ende „CC BY-SA 4.0 · nic0nic“ mit Repo-Adresse. Fremder Code oder fremde Schriften nur mit passender Lizenz und Nennung.
+- Keine echten Firmen, keine personenbezogenen Daten.
+- Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`.
+- Maßgeblich ist der Lehrplan. „z. B.“ leitet eine Auswahl ein: wenige Beispiele nehmen und notieren, was wegfällt.
+
+## Inhalt
+
+- **Problemorientiert:** Am Anfang steht ein Problem bei Saitgig, der Stoff ist das Werkzeug zur Lösung.
+- **Selbst erschließen lassen**, wo es gelingt: aus Beispielen, Vergleichen und Zahlen auf Regel oder Formel kommen. Wo es zu lang oder erzwungen wäre, knapp vormachen. Im Konzept je Abschnitt begründen.
+- Beim Erschließen die Zielformel nicht vorher verraten. Danach steht das gesicherte Ergebnis da, damit niemand mit einem Irrtum weiterlernt. Für Festgefahrene gibt es Hilfen.
+- **Input knapp und am Beispiel** (z. B. Kontokorrent an einem Kontoverlauf), keine Textwände.
+- **Abwechslung** bei Erklärweise und Aufgabentypen. Nicht jeder Abschnitt nach demselben Schema.
+- **Keine langen Schreibaufträge.** Jede Aufgabe muss der Schüler anhand der Lösung selbst prüfen können. Kurze Begründungen sind erlaubt, wenn die Lösung zeigt, was enthalten sein muss.
+- Aufgaben mit Operatoren, auf AP-Niveau hinführend, ohne Punkte. Skills: `bwr-aufgabenstellungen-afb`, `bwr-uebungsaufgaben`.
+- **Nur Stoff des Lernbereichs.** Keine Wiederholungskapitel aus 7/8. Verknüpfungen mit anderem Stoff in Übungen und als kleiner Kasten am Rand („Verknüpfung: …“).
+- Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
+- Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
+
+## Bausteine je Abschnitt
+
+Ein Abschnitt ist ein Thema (z. B. „Effektiver Zinssatz“), nicht ein ganzer Lernbereich. Er besteht aus einzeln abwählbaren Teilen:
+
+1. **Erarbeitung**
+2. **Übungen**
+3. **Lösungen** (auch zu Aufgaben der Erarbeitung), gesammelt hinten im Heft
+4. **Zusammenfassung** als Lernblatt, eine Seite, ohne Lücken
+
+Nach einem fertig erarbeiteten Thema folgt der **AP-Verweis**: nur Jahr, Termin und Aufgabe („AP 2024 HT 3.2“), sonst nichts. Nur Aufgaben nennen, die mit dem bis dahin gelernten Stoff lösbar sind. Quelle: Skill `bwr-ap-lehrplan-mapping` (2023–2025), Originalaufgabe vorher ansehen.
+
+**Platz zum Schreiben:**
+- Immer im Heft: Lücken, Tabellen, T-Konten und geführte erste Beispiele, die man zum Nachvollziehen selbst rechnet (Platz wird erzwungen).
+- Echte Übungen: Standard ist nur die Angabe, bearbeitet wird im eigenen Heft. Platz gibt es als Option („dickes Heft“).
+
+## HTML-Auswahl (Heft zusammenstellen)
+
+- Eine HTML-Datei, die offline per Doppelklick läuft. PDF über den Druckdialog.
+- Je Abschnitt an- und abwählbar: Erarbeitung, Übungen, Lösungen, Zusammenfassung. Dazu die Option „Platz zum Schreiben bei Übungen“.
+- Reihenfolge: **empfohlen**, **Lehrplan** oder **eigene**. Die eigene warnt, wenn ein Abschnitt vor seiner Voraussetzung steht oder diese fehlt.
+- Seitenzahlen, Inhaltsverzeichnis und Verweise passen sich der Auswahl an.
+- Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
+
+## Gestaltung und Technik
+
+- Skills `selbstlernheft-html` und `html-arbeitsblatt` (Quelle ist immer Markdown), Belege, Buchungen, T-Konten und Bilanzen mit `bwr-ressourcen`. Abweichung vom Skill: Lösungen stehen hinten im Heft, nicht als Auslegeblätter im Klassenzimmer. Formulierungen wie „hole dir das Lösungsblatt“ vermeiden.
+- A4, schwarz-weiß, Standardlayout ohne Skin. Nur Lösungen sind blau.
+- Formeln untereinander, nie mit „·“ oder Komma in einer Zeile.
+- Konten mit Nummer und Kürzel (`2800 BK`) nach `kontenplan.md`. Beträge `1.250,00 €`.
+- Alle Zahlen per Skript nachrechnen, nach dem Bauen Überlauf und Vorschaubilder prüfen.
+
+## Rechner schonen (8 Kerne, 15 GB RAM, kein Swap)
+
+- Höchstens **3 Agenten** gleichzeitig, insgesamt höchstens **ein** Chromium, immer mit `nice -n 19`. Raster bis 150 dpi, Zwischendateien ins Scratchpad und danach löschen.
+- Vor jedem Agentenstart `free -h`: unter 4 GB verfügbar keinen neuen starten, unter 2 GB laufende eigene Agenten anhalten.
+
+## Git
+
+- Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, nur wenn die Lehrkraft es will. Pushen macht die Lehrkraft.
+- Nach dem Anlegen von Dateien: `find . -user claude -not -path './.git/*' -exec chmod g+rwX {} +`
