@@ -1,0 +1,130 @@
+{
+  "lernbereich": 5,
+  "titel": "Ausfall und Bewertung von Forderungen",
+  "lehrplan": [
+    "9.5-zweifelhaft",
+    "9.5-zahlungsverzug",
+    "9.5-ausfall",
+    "9.5-wertberichtigung",
+    "9.5-factoring",
+    "9.5-kompass"
+  ],
+  "bereiche": [
+    {
+      "name": "ausfall",
+      "titel": "Vom Verzug zum Ausfall",
+      "abschnitte": [
+        {
+          "id": "9.5-zahlungsverzug",
+          "nr": "5.1",
+          "titel": "Darf Jakob fürs Warten Geld verlangen?",
+          "thema": "Zahlungsverzug: Verzugszinsen und Mahngebühren",
+          "voraussetzungen": [
+            "9.3-zinsrechnung"
+          ],
+          "hilfreich": [],
+          "ap": [
+            "AP 2023 HT 7.1.1, 7.1.2 und 7.2"
+          ]
+        },
+        {
+          "id": "9.5-zweifelhaft",
+          "nr": "5.2",
+          "titel": "Auf welches Geld kann Jakob noch zählen?",
+          "thema": "Zweifelhafte Forderungen und Insolvenz",
+          "voraussetzungen": [],
+          "hilfreich": [
+            "9.5-zahlungsverzug"
+          ],
+          "ap": [
+            "AP 2025 HT 6.1"
+          ]
+        },
+        {
+          "id": "9.5-ausfall",
+          "nr": "5.3",
+          "titel": "Wie viel hat Jakob wirklich verloren?",
+          "thema": "Forderungen fallen aus, ganz oder teilweise",
+          "voraussetzungen": [
+            "9.5-zweifelhaft"
+          ],
+          "hilfreich": [],
+          "ap": [
+            "AP 2023 HT 7.3",
+            "AP 2025 HT 6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jahresende",
+      "titel": "Jahresende und Vorsorge",
+      "abschnitte": [
+        {
+          "id": "9.5-wertberichtigung",
+          "nr": "5.4",
+          "titel": "Was sind die Forderungen am 31.12. wert?",
+          "thema": "Einzel- und Pauschalwertberichtigung",
+          "voraussetzungen": [
+            "9.5-zweifelhaft",
+            "9.5-ausfall"
+          ],
+          "hilfreich": [],
+          "ap": [
+            "AP 2023 HT 7.5",
+            "AP 2023 NT 7.1.2",
+            "AP 2024 HT 5.2.2",
+            "AP 2024 NT 7.1.5",
+            "AP 2025 HT 6.4",
+            "AP 2025 NT 7.2"
+          ]
+        },
+        {
+          "id": "9.5-factoring",
+          "nr": "5.5",
+          "titel": "Kann man das Risiko verkaufen?",
+          "thema": "Factoring gegen das Ausfallrisiko",
+          "voraussetzungen": [],
+          "hilfreich": [
+            "9.5-ausfall",
+            "9.3-alternativen"
+          ],
+          "ap": [
+            "AP 2023 HT 7.4",
+            "AP 2025 HT 6.2"
+          ]
+        },
+        {
+          "id": "9.5-kompass",
+          "nr": "5.6",
+          "titel": "Welcher Buchungssatz ist es?",
+          "thema": "Buchungen unterscheiden, Training für die Prüfung",
+          "voraussetzungen": [
+            "9.5-zahlungsverzug",
+            "9.5-zweifelhaft",
+            "9.5-ausfall",
+            "9.5-wertberichtigung"
+          ],
+          "hilfreich": [
+            "9.5-factoring"
+          ],
+          "ap": [],
+          "ap_mit": [
+            {
+              "ap": "AP 2023 HT 7",
+              "braucht": [
+                "9.5-factoring"
+              ]
+            },
+            {
+              "ap": "AP 2025 HT 6",
+              "braucht": [
+                "9.5-factoring"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
