@@ -46,7 +46,7 @@ s+=L(X(2.5),Y(80000),X(2.5),Y(0),1.6,d='6 4')+T(X(2.5),Y(80000)-7,'halbe Zeit',1
 s+=f'<g class="nur-lsg">{L(X(0),Y(40000),X(2.5),Y(40000),2.4,BLAU,"6 4")}{pkt(X(2.5),Y(40000),BLAU)}</g>'
 svg('gebundenes-geld.svg',376,250,s)
 # 4 Balken: Anteil am Verkaufserlös
-teile=[('Strom, Werkzeug,','Handarbeit',28800,''),('Abschreibung','16.000,00 € ①',16000,'①'),('Wartung,','Versicherung',2400,''),('kalkulatorische','Zinsen',1600,'②'),('zusätzlicher','Gewinn',14400,'③')]
+teile=[('Strom, Werkzeug,','Handarbeit',28800,''),('Abschreibung','',16000,'①'),('Wartung,','Versicherung',2400,''),('kalkulatorische','Zinsen',1600,'②'),('zusätzlicher','Gewinn',14400,'③')]
 assert sum(t[2] for t in teile)==63200
 W=600; x=10; s=L(10,30,10,22,1.4)+L(610,30,610,22,1.4)+L(10,22,610,22,1.4)+'<rect x="95" y="10" width="430" height="22" fill="#fff"/>'+T(310,27,'So viel zahlen die Kunden im Jahr für das Fräsen: 63.200,00 €',13,'middle',True)
 ziel={2:372,3:482}
@@ -54,12 +54,12 @@ for i,(a,b,v,k) in enumerate(teile):
     w=W*v/63200; m=x+w/2
     s+=f'<rect x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="#fff" stroke="#000" stroke-width="1.6"/>'
     if k: s+=f'<rect class="nur-lsg" x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="{BLAU}" fill-opacity=".3" stroke="#000" stroke-width="1.6"/>'
-    betr=de(v)+',00 €' if k!='③' else '③'
+    betr=k or ('2.400,00 €' if v==2400 else '')  # berechnete Beträge nicht verraten
     if w>60:
         s+=T(m,54 if b else 62,a+('' if b else ''),12.5,'middle',True)+(T(m,70,b,12.5,'middle',True) if b else '')
-        s+=T(m,95,betr,12.5) if k!='①' else ''
+        s+=T(m,95,betr,12.5) if betr else ''
     else:
         z=ziel[i]; s+=f'<path d="M{m:.1f},78 V88 L{z},98" fill="none" stroke="#000"/>'
-        s+=T(z,111,a,12,'middle',True)+T(z,125,b,12,'middle',True)+T(z,139,betr+(' ②' if k=='②' else ''),12)
+        s+=T(z,111,a,12,'middle',True)+T(z,125,b,12,'middle',True)+T(z,139,betr,12)
     x+=w
 svg('erloes-balken.svg',620,146,s)

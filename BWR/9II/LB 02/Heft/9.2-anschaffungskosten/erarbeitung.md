@@ -20,7 +20,7 @@
 > Jakob liest die letzte Zeile: „Die Fräse kostet mich also **95.200,00 €**.“ Ben, der Auszubildende, hat alles addiert, was ihm zur Fräse einfällt: „Nein, **84.900,00 €**.“ Wer hat recht?
 
 > [!AUFGABEN|nr=2.2|zusammen] Jakobs Zahl
-> 1. In den 95.200,00 € stecken 15.200,00 € Umsatzsteuer. Kreuze an, was mit diesen 15.200,00 € geschieht.
+> 1. In den 95.200,00 € stecken 15.200,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
 >
 >    ```ankreuzen
 >    [ ] Saitgig muss sie selbst tragen. Die Fräse wird dadurch teurer.
@@ -46,6 +46,7 @@
 > **Anschaffungskosten (AK)** sind alle Kosten, die **einmal** anfallen, bis eine Anlage gekauft, geliefert und betriebsbereit aufgestellt ist. Gerechnet wird **ohne Umsatzsteuer**. Laufende Kosten gehören nicht dazu.
 
 > [!AUFGABEN|nr=2.2|zusammen|klasse=geld doppelt] Jetzt richtig gerechnet
+> Den Rabatt gibt der Verkäufer nur auf den Listenpreis, nicht auf Fracht und Montage.
 > 3. Berechne die AK mit den Zahlen aus dem Angebot. Fülle nur die Spalte „5 % Rabatt“ aus. **(Hilfe)**
 >
 >    | | € | 5 % Rabatt | 10 % Rabatt |

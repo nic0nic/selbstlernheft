@@ -43,9 +43,11 @@ Jetzt ist [[Angebot 2 um 400,00 € günstiger]]. Bei wenigen Stücken zählen d
 > | + | variable Kosten | 38.350,00 | 40.800,00 |
 > | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
 
+Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 €
+
 **b)** [[Maschine A: Sie ist leiser und hat eine Absaugung (Gesundheit), und bei B wartet man lange auf den Kundendienst.]] A ist außerdem um 250,00 € günstiger, das ist aber ein Grund aus der Rechnung.
 
-**Das muss drinstehen:** zwei Gründe aus dem Text. Wählst du B, brauchst du Gründe, die für B sprechen. Im Text gibt es keinen. Deshalb ist A die bessere Wahl.
+**Das muss drinstehen:** zwei Gründe aus dem Text.
 
 ### Lösung 2.4.12 Bandsäge
 

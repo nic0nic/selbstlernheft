@@ -28,15 +28,15 @@
 
 > [!AUFGABEN|nr=2.3|zusammen] Fünf Jahre in Zahlen und als Bild
 > 3. Verfolge den Wert der Fräse über fünf Jahre. **(Hilfe)**
->    <div class="bz"><b>a)</b> Zieh Jahr für Jahr die Abschreibung ① ab und trage den Restbuchwert ein.</div>
->    <div class="bz"><b>b)</b> Zeichne für jedes Jahr einen Punkt in das Diagramm. Verbinde die Punkte mit dem Lineal.</div>
+>    <div class="bz"><b>a)</b> Fang bei 80.000,00 € an. Zieh Jahr für Jahr die Abschreibung ① ab und trage den Restbuchwert ein.</div>
+>    <div class="bz"><b>b)</b> Zeichne für jedes Jahr einen Punkt in das Diagramm. Von einer dünnen Linie zur nächsten sind es 4.000,00 €. Verbinde die Punkte mit dem Lineal.</div>
 >
 >    <div class="tabbild"><table class="t"><tr><th>Ende von</th><th>Abschreibung<br>in €</th><th>Restbuchwert<br>in €</th></tr><tr><td>(Kauf)</td><td>–</td><td>80.000,00</td></tr><tr><td>Jahr 1</td><td><span class="a">16.000,00</span></td><td><span class="a">64.000,00</span></td></tr><tr><td>Jahr 2</td><td><span class="a">16.000,00</span></td><td><span class="a">48.000,00</span></td></tr><tr><td>Jahr 3</td><td><span class="a">16.000,00</span></td><td><span class="a">32.000,00</span></td></tr><tr><td>Jahr 4</td><td><span class="a">16.000,00</span></td><td><span class="a">16.000,00</span></td></tr><tr><td>Jahr 5</td><td><span class="a">16.000,00</span></td><td><span class="a">0,00</span></td></tr></table><img src="../../Ressources/restbuchwert-zeichnen.svg" alt="Leeres Diagramm: Restbuchwert in Euro am Ende der Jahre 0 bis 5"></div>
 
-Es entsteht eine gerade Linie. Deshalb heißt diese Methode **lineare Abschreibung**.
+Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode **lineare Abschreibung**.
 
 > [!AUFGABEN|nr=2.3|zusammen] Vom Jahr zum Prozentsatz
-> Die Abschreibung kann man auch in Prozent der AK angeben. Das ist der **Abschreibungssatz**.
+> Die Abschreibung kann man auch in Prozent der AK angeben. Das ist der **Abschreibungssatz**. Die ganzen AK sind 100 %. Jedes Jahr der Nutzungsdauer bekommt davon einen gleich großen Teil.
 > 4. Finde heraus, wie der Satz mit der Nutzungsdauer zusammenhängt. **(Hilfe)**
 >
 >    | Nutzungsdauer in Jahren | 4 | 5 | 10 | 8 |
@@ -69,6 +69,7 @@ Es entsteht eine gerade Linie. Deshalb heißt diese Methode **lineare Abschreibu
 >
 > Abschreibungssatz in % = \frac{100}{Nutzungsdauer in Jahren}
 >
+> - Kennst du den Satz, findest du genauso die Jahre: Bei 25 % sind es 100 : 25 = 4 Jahre.
 > - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** am Anfang viel, dann immer weniger. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
 > - **AfA** heißt **Absetzung für Abnutzung**. So nennt das Steuerrecht die Abschreibung.
 > - Grundstücke nutzen sich nicht ab. Sie werden **nicht** planmäßig abgeschrieben.

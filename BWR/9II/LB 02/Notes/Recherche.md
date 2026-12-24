@@ -92,6 +92,18 @@ Quelle: Skill `bwr-ap-lehrplan-mapping`, Angabe und Lösungsvorschlag gelesen. P
 
 Branchentabelle: für Güter ab 31.12.1984, Wirtschaftszweige u. a. Holzmöbel und „sonst. Holzwaren“. Musikinstrumente sind nicht genannt, die Zuordnung ist eine Annahme. Sie kennt keine CNC-Fräse, die Gleichsetzung mit der Oberfräse ebenso.
 
+### Nachprüfung an den amtlichen Seiten (Simon, 24.12.2026)
+
+Beide Seiten selbst geöffnet und den Wortlaut gelesen. Das Heft stimmt, nichts war zu ändern.
+
+| Stelle im Heft | Amtlicher Text | Quelle |
+|---|---|---|
+| 2.3, AfA-Auszug: Kopierfräsen 6, Oberfräsen 5, Tischfräsen 7 Jahre | 2.3.6 Kopierfräsen 6 (17 v. H.), 2.3.7 Oberfräsen 5 (20 v. H.), 2.3.12 Tischfräsen 7 (14 v. H.) | BMF, AfA-Tabelle „Holzverarbeitende Industrie“, Fassung vom 01.07.1995, Güter nach dem 31.12.1984 |
+| 2.3, Merkkasten: degressiv für Käufe vom 01.07.2025 bis 31.12.2027 | bewegliche Güter, „nach dem 30. Juni 2025 und vor dem 1. Januar 2028 angeschafft oder hergestellt“ | § 7 Abs. 2 Satz 1 EStG |
+| 2.3.5: 30 % vom Restbuchwert | höchstens das Dreifache des linearen Satzes und nicht über 30 %. Bei 5 Jahren: 3 · 20 % = 60 %, also gilt 30 % | § 7 Abs. 2 Satz 2 EStG |
+
+Die Adressen stehen in Abschnitt 5. Der Onlinetext des EStG war beim Lesen auf dem Stand vom 08.12.2026, spätere Änderungen fehlten dort teilweise. Deshalb auch im Bundesgesetzblatt nachgesehen: Das Jahressteuergesetz 2026 (21.12.2026, BGBl. 2026 I Nr. 408, <https://www.recht.bund.de/bgbl/1/2026/408/VO.html>) und das Gesetz vom selben Tag, BGBl. 2026 I Nr. 412 (<https://www.recht.bund.de/bgbl/1/2026/412/VO.html>), ändern § 7 EStG nicht. Damit ist auch die Verkündung geklärt, die in Abschnitt 3 noch als „nicht geprüft“ steht.
+
 ## 5. Quellen
 
 - EStG §§ 6, 7: <https://www.gesetze-im-internet.de/estg/__6.html>, <https://www.gesetze-im-internet.de/estg/__7.html>

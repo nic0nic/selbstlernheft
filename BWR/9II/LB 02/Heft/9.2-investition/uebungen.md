@@ -3,7 +3,9 @@
 > [!AUFGABEN|nr=2.1|zusammen] Eine Grafik auswerten
 > Fünf erfundene Instrumentenbauer haben ihre Investitionen zusammengezählt.
 >
-> ![Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung|74%](../../Ressources/investitionen-balken.svg)
+> ![Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung|60%](../../Ressources/investitionen-balken.svg)
+>
+> Das ist ein **Säulendiagramm**. Verbindet eine Linie die Werte, heißt es **Liniendiagramm**.
 >
 > So rechnest du mit Prozent. Beispiele mit anderen Zahlen:
 >
@@ -16,18 +18,18 @@
 >     **b)** In jedem Jahr floss das meiste Geld in die Anschaffung von [[Maschinen|34mm]].\
 >     **c)** Für Büroausstattung wurde letztes Jahr [[gleich viel|34mm]] ausgegeben wie vor zwei Jahren.\
 >     **d)** Dieses Jahr entfallen [[60|16mm]] % der Investitionen auf Maschinen.
-> 8. Berechne, um wie viel Prozent die gesamten Investitionen dieses Jahr gegenüber dem letzten Jahr gestiegen sind.
+> 8. Berechne den prozentualen Anstieg der gesamten Investitionen vom letzten auf dieses Jahr.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ohne Anlagen keine Gitarren
 > 9. **a)** Ordne jeder Sachanlage zu, was sie in der Fertigung leistet.
 >
 >    ```zuordnen
->    Trockenkammer | Sie entzieht dem Holz Feuchtigkeit, damit sich kein Hals verzieht.
->    Bandsäge | Sie schneidet die grobe Form eines Korpus aus dem Brett.
+>    Trockenkammer | Sie entzieht dem Holz Feuchtigkeit.
+>    Bandsäge | Sie schneidet die grobe Form des Korpus aus.
 >    Lackierkabine | Sie hält Staub vom frischen Lack fern.
 >    ```
 >
->    **b)** Die Trockenkammer fällt für vier Wochen aus. Beschreibe in einem Satz, was das für Saitgig bedeutet.
+>    **b)** Die Trockenkammer fällt vier Wochen aus. Beschreibe in einem Satz die Folgen für Fertigung und Umsatz.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ziel und Art
 > 10. Leite zu jedem Fall ab, welches Investitionsziel Saitgig verfolgt. Schreibe jeweils: „Saitgig verfolgt ein … Ziel, da …“

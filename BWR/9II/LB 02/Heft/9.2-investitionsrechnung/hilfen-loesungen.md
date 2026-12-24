@@ -26,7 +26,7 @@ Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungs
 1. ① und ② stehen in deiner Tabelle zu Aufgabe 2.4.3, ③ hast du in Aufgabe 2.4.6 berechnet.
 2. Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr zurückkommt. Mach es hier genauso.
 
-### Hilfe 2.4.9 Dein Rat
+### Hilfe 2.4.9 Deine Entscheidung
 
 1. Welches Angebot hat die niedrigeren Gesamtkosten? Bei welchem ist das Geld schneller wieder da?
 2. Für die weiteren Gründe schau in die letzten drei Zeilen der Übersicht. Mit ihnen hast du noch nicht gerechnet.
@@ -139,7 +139,7 @@ Nach zweieinhalb Jahren hat die Fräse ihre AK wieder hereingeholt.
 
 **Woher kommen die 9.200,00 € Gewinn?** Die Kunden zahlen für jedes Instrument gleich viel, egal welche Fräse Saitgig benutzt. Angebot 2 kostet im Jahr aber 5.200,00 € mehr (Aufgabe 2.4.4). Also bleibt weniger Gewinn: 14.400,00 – 5.200,00 = 9.200,00 €.
 
-### Lösung 2.4.9 Dein Rat an Jakob
+### Lösung 2.4.9 Deine Entscheidung
 
 [[Angebot 1. Es kostet im Jahr 5.200,00 € weniger als Angebot 2. Außerdem ist das Geld schneller wieder da, nämlich nach 2,50 statt 2,68 Jahren. Die Staubabsaugung ist eingebaut und der Kundendienst kommt aus Augsburg.]]
 
@@ -149,4 +149,4 @@ Nach zweieinhalb Jahren hat die Fräse ihre AK wieder hereingeholt.
 - die niedrigeren Gesamtkosten und die kürzere Zeit
 - zwei dieser Gründe: eingebaute Staubabsaugung (gut für die Gesundheit), Kundendienst aus der Nähe (schnell da, wenn etwas kaputt ist), niedriger Stromverbrauch (gut für die Umwelt)
 
-**Typischer Fehler:** „weil die Wartung günstiger ist“. Wartung und Versicherung kosten bei beiden gleich viel. **Vorsicht auch bei „billigerer Strom“:** Die Stromkosten stecken schon in den Gesamtkosten. Als Umweltgrund zählt der niedrige Verbrauch trotzdem.
+**Typischer Fehler:** „weil die Wartung günstiger ist“. Wartung und Versicherung kosten bei beiden gleich viel. **Vorsicht auch bei „billigerer Strom“:** Die Stromkosten stecken schon in den Gesamtkosten. Als Umweltgrund zählt der niedrige Verbrauch trotzdem. Auch der **höhere Gewinn** ist kein weiterer Grund, er steckt schon in der Amortisationszeit.

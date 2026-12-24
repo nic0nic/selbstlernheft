@@ -34,9 +34,9 @@
 | Bandsäge | [[Sie schneidet die grobe Form des Korpus aus.]] |
 | Lackierkabine | [[Sie hält Staub vom frischen Lack fern.]] |
 
-**b)** [[Ohne trockenes Holz kann Saitgig nach kurzer Zeit keine Gitarren mehr bauen und verdient weniger.]]
+**b)** [[Ohne trockenes Holz stockt die Fertigung, und Saitgig verkauft weniger Gitarren.]]
 
-**Das muss drinstehen:** Die Fertigung stockt **und** das hat Folgen, zum Beispiel weniger Gitarren, weniger Umsatz oder verspätete Lieferungen.
+**Das muss drinstehen:** Die Fertigung stockt **und** Saitgig verkauft weniger oder liefert später.
 
 ### Lösung 2.1.10 Ziele
 

@@ -16,7 +16,7 @@ Alle Beträge sind netto, also ohne Umsatzsteuer, wenn nichts anderes dasteht.
 >    | Montage | kostenlos | 150,00 € |
 
 > [!AUFGABEN|nr=2.2|zusammen] Ben rechnet noch einmal
-> 7. Für eine Hobelmaschine gilt: Listenpreis 14.000,00 €, 8 % Rabatt auf den Listenpreis, Fracht 500,00 €, Montage 700,00 €. Ben rechnet so: **14.000,00 + 500,00 + 700,00 = 15.200,00 €, davon 8 % ab: 13.984,00 €.** Erkläre Bens Fehler in einem Satz und berechne die richtigen Anschaffungskosten. **(Hilfe)**
+> 7. Für eine Hobelmaschine gilt: Listenpreis 14.000,00 €, 8 % Rabatt auf den Listenpreis, Fracht 500,00 €, Montage 700,00 €. Ben rechnet so: **14.000,00 + 500,00 + 700,00 = 15.200,00 €, davon 8 % ab: 13.984,00 €.** Erkläre Bens Fehler in einem Satz und berechne die richtigen Anschaffungskosten. **(Hilfe)**
 
 > [!AUFGABEN|nr=2.2|zusammen|stil=--summe:'Angebotspreis mit Umsatzsteuer'] Aus einem Angebot
 > 8. Berechne die Anschaffungskosten der Kantenschleifmaschine. **(Hilfe)**

@@ -9,11 +9,11 @@
 
 1. Die Abschreibung ① ist jedes Jahr gleich hoch. Schreibe sie zuerst in alle fünf Zeilen.
 2. Fang bei 80.000,00 € an und zieh ① ab. Vom Ergebnis ziehst du im nächsten Jahr wieder ① ab.
-3. Im Diagramm steht jede dünne Linie für 4.000,00 €. Der erste Punkt bei 80.000 ist schon da.
+3. Der erste Punkt bei 80.000 ist schon da. Der nächste kommt über „1“, vier dünne Linien tiefer.
 
 ### Hilfe 2.3.4 Vom Jahr zum Prozentsatz
 
-1. Die ganzen AK sind 100 %. Bei 4 Jahren verteilst du sie auf vier gleiche Teile. Wie viel Prozent ist ein Teil?
+1. Schau dir die erste Spalte an: Bei 4 Jahren verteilst du 100 % auf vier gleiche Teile. Wie viel Prozent ist ein Teil?
 2. Prüfe deine Idee mit 5 und mit 10 Jahren. Mach es dann mit 8 Jahren genauso.
 
 # Lösungen

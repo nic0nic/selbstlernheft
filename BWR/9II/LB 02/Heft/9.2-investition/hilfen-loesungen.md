@@ -6,8 +6,8 @@ Frage dich bei jedem Zettel: Wer hätte etwas davon, die Kasse, die Mitarbeiter 
 
 ### Hilfe 2.1.2 Drei Fachwörter
 
-1. **Ökologisch** kennst du aus „Ökostrom“. **Sozial** kennst du aus „sozial sein“: Man kümmert sich um andere.
-2. Trage diese beiden zuerst ein. Das dritte Wort gehört in das Feld, das noch frei ist.
+1. Worum geht es in jedem Feld der Tabelle: um Geld, um Menschen oder um die Natur? Suche das Wort, das dazu passt.
+2. Trage **ökologisch** und **sozial** zuerst ein. Das dritte Wort gehört in das Feld, das noch frei ist.
 
 ### Hilfe 2.1.5 Was ändert sich?
 
@@ -70,7 +70,7 @@ Weniger Abfall spart übrigens auch Geld für Holz. Deshalb ist auch „ökonomi
 
 **Hast du bei der Fräse „Rationalisierung“?** Gut überlegt: Eine computergesteuerte Fräse arbeitet auch schneller. Auf Zettel A steht als Grund aber nur, dass die alte Fräse verschlissen ist. In der Prüfung zählt, was im Text steht.
 
-### Lösung 2.1.6 Dein Rat an Jakob
+### Lösung 2.1.6 Dein Vorschlag
 
 Hier ist jeder Zettel erlaubt. Wichtig ist dein Grund. So könnte er lauten:
 
