@@ -4,7 +4,7 @@
 > 7. Angenommen, Jakobs Haus ist abbezahlt. Dann braucht die Familie im Monat nur noch 5.900,00 € statt 6.800,00 €. Nora arbeitet mehr und verdient jetzt netto 2.400,00 € im Monat. Berechne die neue Existenzsicherung für einen Monat. Entscheide, ob damit auch Jakobs Arbeit weniger wert ist, und begründe kurz. **(Hilfe)**
 
 > [!AUFGABEN|nr=1.5|zusammen|klasse=liste zahlen] Deckt der Gewinn alles?
-> 8. Vergleiche zwei Einzelunternehmen. Berechne für jedes, was der Gewinn mindestens decken muss, und wie viel fehlt oder übrig bleibt. **(Hilfe)**
+> 8. Vergleiche zwei Einzelunternehmen. Berechne wie in Aufgabe 1.5.4 für jedes, was der Gewinn mindestens decken muss, und wie viel fehlt oder übrig bleibt. **(Hilfe)**
 >
 >    | für ein Jahr | Musikladen | Tonstudio |
 >    |---|---|---|

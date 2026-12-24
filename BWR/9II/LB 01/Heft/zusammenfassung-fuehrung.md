@@ -15,7 +15,7 @@
 > | **–** lange Dienstwege<br>**–** Leitung überlastet | **–** widersprüchliche Weisungen<br>**–** unklare Zuständigkeit | **–** zusätzliche Kosten<br>**–** Streit um den Rat |
 >
 > **Hierarchieebenen** zählst du von oben: Leitung 1, Abteilungsleiter 2, Mitarbeiter 3.\
-> **Prüffrage:** Wie viele Linien führen von den Mitarbeitern nach oben, und steht ein Kasten neben der Leitung?\
+> **Prüffrage:** Wie viele Linien führen von den Mitarbeitern nach oben, und zweigt unter der Leitung seitlich ein Kasten ab (Stab)?\
 > „Es handelt sich um ein Mehrliniensystem, **da** ein Mitarbeiter mehrere direkte (unmittelbare) Vorgesetzte hat.“
 
 > [!MERKE|zusammen|klasse=zf] 1.3 Führungsstile

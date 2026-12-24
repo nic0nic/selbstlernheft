@@ -3,7 +3,6 @@
 ### Hilfe 1.2.2 Der Weg der Frage
 
 - Die Gitarrenbauerin darf nur ihren eigenen Vorgesetzten fragen. Er darf auch nur seinen eigenen Vorgesetzten fragen.
-- Folge den Linien im Organigramm. Abkürzungen von Kasten zu Kasten gibt es nicht.
 - Theresa bekommt die Frage erst von dem, der direkt über ihr steht.
 
 ### Hilfe 1.2.5 Nur durchgezogene Linien
@@ -80,10 +79,14 @@ Er befolgt den Zettel von [[Goran]]: zuerst die E-Gitarren. Goran ist der einzig
 
 ### Lösung 1.2.7 Die Beraterin
 
-Die Qualitätsberaterin sagt zu einem Gitarrenbauer: „Sprühen Sie ab sofort dicker!“ Muss er das tun?
+Die Qualitätsberaterin sagt zu einem Gitarrenbauer: „Sprühen Sie ab sofort dicker!“ Muss er das tun, und wie wird aus dem Rat eine Weisung?
 
-[[Nein, da von der Beraterin keine Linie zum Gitarrenbauer führt. Weisungen gibt ihm nur Goran.]]
+**a)** [[Nein]], da [[ihm nur Goran Weisungen geben darf]].
 
-**Das muss drinstehen:** „Nein“ und dass keine Linie von ihr zu ihm führt. Auch richtig: Sie ist nur mit Jakob verbunden.
+**Das muss drinstehen:** „Nein“ und ein Grund aus dem Organigramm. Auch richtig: da die Linie der Beraterin nur zur Seite abzweigt, da von ihr keine Linie nach unten führt oder da sie nur Jakob berät.
 
-Die Beraterin sagt Jakob, was ihr auffällt. Findet er ihren Rat gut, gibt er Goran die Weisung, und Goran gibt sie weiter. So eine beratende Stelle heißt **Stabsstelle**.
+**Typischer Fehler:** von der Beraterin über die senkrechte Linie zu Goran weitergegangen. Die waagrechte Linie zeigt nur, wen sie berät: die Leitung, also Jakob.
+
+**b)** Beraterin → [[Jakob]] → [[Goran]] → Gitarrenbauer
+
+Die Beraterin sagt Jakob, was ihr auffällt. Er entscheidet und gibt Goran die Weisung, Goran gibt sie weiter. So eine beratende Stelle heißt **Stabsstelle**.

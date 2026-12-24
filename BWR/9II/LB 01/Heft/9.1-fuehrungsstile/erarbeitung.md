@@ -1,7 +1,7 @@
 ## 1.3 Allein entscheiden oder gemeinsam?
 
 > [!DAS IST DER FALL]
-> Im Lager stehen 30 neue E-Bässe, alle mit Flecken im Lack. Sie müssen neu lackiert werden, für 45,00 € je Bass. Jakob seufzt: „Die neuen Transportkoffer sind dagegen ein voller Erfolg. Was haben wir da anders gemacht?“ Er gibt dir zwei Protokolle.
+> Im Lager stehen 30 neue E-Bässe, alle mit Flecken im Lack. Sie müssen neu lackiert werden, für 45,00 € je Bass. Jakob seufzt: „Die neuen Transportkoffer sind dagegen ein voller Erfolg. Was haben wir da anders gemacht?“ Er gibt dir zwei Protokolle, die du für ihn vergleichen sollst.
 
 > [!MATERIAL|zusammen] Zwei Entscheidungen
 > <div class="karten k2"><div><b>Protokoll A: Farbe für den E-Bass</b><p>Jakob wählt allein „Nachtblau matt“. Das dauert 10 Minuten. Am nächsten Morgen ordnet er an, 30 Bässe so zu lackieren.</p><p>Eine Gitarrenbauerin sagt danach: „Auf diesem Holz wird matter Lack fleckig. Das hätte ich euch vorher sagen können. Mich hat keiner gefragt.“</p><p>In der Werkstatt ärgern sich alle.</p></div><div><b>Protokoll B: neue Transportkoffer</b><p>Jakob holt fünf Beschäftigte aus Fertigung, Lager und Verkauf dazu. Sie testen drei Koffer, reden darüber und entscheiden zusammen mit Jakob.</p><p>Das dauert drei Wochen mit drei Besprechungen.</p><p>Beim Versand geht jetzt weniger kaputt. Alle sagen: „Das ist unser Koffer.“</p></div></div>

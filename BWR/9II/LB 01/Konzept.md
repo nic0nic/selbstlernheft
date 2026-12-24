@@ -97,7 +97,7 @@ Obergrenze 25 gedruckte Seiten (15 + 8 + 2) eingehalten. „Lösungen“ meint d
 | Begriffe verschwimmen | Eine **Prüffrage** je Thema |
 
 **Prüffragen**
-- Leitungssystem: Wie viele Linien führen von einer Person nach **oben**? Bei jedem Mitarbeiter genau eine → Einliniensystem. Bei einigen mehrere → Mehrliniensystem. Bei jedem genau eine **und** neben der Leitung ein Kasten ohne Linie nach unten → Stabliniensystem.
+- Leitungssystem: Wie viele Linien führen von einer Person nach **oben**? Bei jedem Mitarbeiter genau eine → Einliniensystem. Bei einigen mehrere → Mehrliniensystem. Bei jedem genau eine **und** unter der Leitung zweigt seitlich ein Kasten ohne Linie nach unten ab → Stabliniensystem. Manche Zeichnungen hängen ihn direkt an den Kasten der Leitung, das bedeutet dasselbe.
 - Führungsstil: Entscheidet der Chef **allein**, oder **bezieht** er die Mitarbeiter **ein**?
 - Führungstechnik: Was bekommt der Mitarbeiter: eine **Grenze** (Exception), einen **Bereich** (Delegation) oder ein **Ziel** (Objectives)?
 
@@ -178,7 +178,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
      - „Bauweise A oder B?“ → **entscheiden**
      - „Goran beauftragen, Material und Leute bereitstellen.“ → **realisieren**
      - „Nach sechs Monaten: Wie viele sind verkauft?“ → **kontrollieren**
-  2. Kontrolle rechnen: Soll 50, Ist 35, Abweichung –15 Stück = –30 %. Ziel oder Maßnahme ändern → es geht von vorn los.
+  2. Kontrolle rechnen: Soll 50, Ist 35, es fehlen 15 Stück = 30 %. Ziel oder Maßnahme ändern → es geht von vorn los.
   3. Emil hat für das Modell noch nicht geworben, ihm hat niemand etwas gesagt → bei jedem Schritt **informieren und koordinieren**.
   4. Mahagoni-Fall: Ein Lieferer bietet Holz ohne Herkunftsnachweis 18 % billiger an. Jakob liest sein Leitbild (drei kurze Sätze: an Mitarbeiter, an Kunden, zur Umwelt) und lehnt ab. Welcher Satz war ausschlaggebend?
 - **Hilfe:** „Kann man über Bauweise A oder B entscheiden, bevor man die Kosten kennt?“

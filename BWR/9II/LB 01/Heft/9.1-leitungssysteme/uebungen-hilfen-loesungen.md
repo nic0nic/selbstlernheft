@@ -2,13 +2,13 @@
 
 ### Hilfe 1.2.8 Organigramme auswerten
 
-Schau zuerst bei den Personen ganz unten: Wie viele Linien führen von ihnen nach **oben**? Prüfe dann, ob neben der Leitung noch ein Kasten steht. Die Hierarchieebenen zählst du von oben, ein Kasten neben der Leitung bildet keine eigene Ebene.
+Schau zuerst bei den Personen ganz unten: Wie viele Linien führen von ihnen nach **oben**? Prüfe dann, ob von der Linie unter der Leitung ein Kasten zur Seite abzweigt. Die Hierarchieebenen zählst du von oben, der Kasten an der Seite wird übersprungen.
 
 ### Hilfe 1.2.11 Organigramm zeichnen
 
 1. Beginne oben mit der Leitung.
 2. Zeichne darunter die beiden, die direkt unter ihr arbeiten, dann die nächste Reihe.
-3. Wer nur berät, kommt **neben** die Leitung und bekommt keine Linie nach unten.
+3. Wer nur berät, kommt an die Seite: Die Linie zweigt von der senkrechten Linie unter der Leitung ab. Nach unten führt von dort nichts.
 
 # Lösungen
 
@@ -18,15 +18,15 @@ Schau zuerst bei den Personen ganz unten: Wie viele Linien führen von ihnen nac
 
 **a)** [[Betrieb 1 hat ein Mehrliniensystem, da Ali, Mia und Tom jeweils zwei direkte Vorgesetzte haben.]]
 
-[[Betrieb 2 hat ein Stabliniensystem, da jeder nur einen direkten Vorgesetzten hat und neben der Leitung eine Stabsstelle steht.]]
+[[Betrieb 2 hat ein Stabliniensystem, da jeder nur einen direkten Vorgesetzten hat und unter der Leitung seitlich eine Stabsstelle abzweigt.]]
 
 **b)** [[Niemandem.]] Die Rechtsberatung ist eine Stabsstelle und berät nur.
 
-**c)** Die Montage steht auf der [[3.]] Hierarchieebene: Geschäftsführer, Herstellung, Montage.
+**c)** Die Montage steht auf der [[3.]] Hierarchieebene: Geschäftsführer, Herstellung, Montage. Die Rechtsberatung zählt nicht mit, auch wenn sie im Bild dazwischen steht.
 
-**Typischer Fehler:** bei Betrieb 2 den Kasten neben der Leitung übersehen. Mit Stabsstelle heißt es Stabliniensystem.
+**Typischer Fehler:** bei Betrieb 2 den Kasten an der Seite übersehen. Mit Stabsstelle heißt es Stabliniensystem.
 
-**Das muss drinstehen:** der Name des Systems und nach dem „da“ das, was man im Bild sieht (die Zahl der Linien nach oben, bei Betrieb 2 auch der Kasten neben der Leitung).
+**Das muss drinstehen:** der Name des Systems und nach dem „da“ das, was man im Bild sieht (die Zahl der Linien nach oben, bei Betrieb 2 auch der Kasten, der zur Seite abzweigt).
 
 ### Lösung 1.2.9 Vorteil Betrieb 1
 
@@ -59,6 +59,8 @@ Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparature
 
 - Stehen auf Ebene 1 eine (ohne die Beraterin), auf Ebene 2 zwei und auf Ebene 3 drei Personen?
 - Führt von jedem unterhalb der Leitung genau eine Linie nach oben?
-- Steht die Marketingberaterin neben Lea Roth, ohne Linie nach unten?
+- Zweigt die Linie der Marketingberaterin unter Lea Roth zur Seite ab, und führt von der Beraterin nichts nach unten?
+
+Hast du die Beraterin direkt an den Kasten von Lea Roth gehängt, ist das auch richtig. Üblich ist die Linie darunter.
 
 Die Kästen dürfen auch anders angeordnet oder benannt sein.

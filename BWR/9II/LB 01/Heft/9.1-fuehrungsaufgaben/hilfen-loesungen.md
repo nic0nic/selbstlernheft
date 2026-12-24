@@ -2,21 +2,21 @@
 
 ### Hilfe 1.1.1 Fünf Zettel
 
+- Lies in der Übersicht die Frage, die unter jedem Schritt steht. Welche Frage beantwortet der Zettel?
 - Suche zuerst den Zettel, ohne den alle anderen keinen Sinn haben. Was will Jakob überhaupt erreichen?
-- Kann er sich für eine Bauweise entscheiden, bevor er ihre Kosten kennt?
-- Wann kann man nachzählen, ob etwas geklappt hat?
 
 ### Hilfe 1.1.2 Sechs Monate später
 
-- a) Abweichung heißt: Ist minus Soll. Ein Minus zeigt, dass weniger erreicht wurde als geplant.
-- b) Der Grundwert (100 %) ist das Soll, denn damit wird verglichen.
+- a) Ziehe das Ist vom Soll ab.
+- b) Dreisatz: 50 Stück sind 100 %. Wie viel Prozent sind dann die fehlenden Gitarren?
+- c) Emil wusste von nichts. Welche Aufgabe steht in der Übersicht unter allen fünf Schritten?
 
 # Lösungen
 
 ### Lösung 1.1.1 Fünf Zettel
 
 > [!LÖSUNG|zusammen]
-> | Nr. | Zettel | So heißt der Schritt |
+> | Nr. | Zettel | Schritt |
 > |---|---|---|
 > | [[1]] | „… wollen wir 100 Linkshänder-Gitarren verkaufen.“ | Ziele setzen |
 > | [[2]] | „Es gibt zwei Bauweisen, A und B. Was kosten sie …?“ | planen |
@@ -30,13 +30,21 @@
 
 ### Lösung 1.1.2 Sechs Monate später
 
-**a)** Ist minus Soll: 35 – 50 = [[–15]] Stück. Es wurden 15 Gitarren weniger verkauft als geplant.
+Das Soll nach sechs Monaten sind 50 Gitarren, das Ist sind 35.
 
-**b)** 15 · 100 : 50 = [[30]] %. Der Verkauf liegt 30 % unter dem Soll. Auch –30 % ist richtig.
+**a)** Soll minus Ist: 50 – 35 = [[15]] Stück fehlen.
+
+**b)** 15 · 100 : 50 = [[30]] %. Der Verkauf liegt 30 % unter dem Soll.
 
 **Typischer Fehler:** durch 35 geteilt, dann kommen rund 43 % heraus. Verglichen wird immer mit dem **Soll**, das ist der Grundwert.
 
-**Was Jakob jetzt tun kann:** mehr werben, damit das Ziel doch noch erreicht wird. Oder ein neues Ziel setzen, das besser passt. So beginnen die Schritte wieder von vorn.
+**c)** [[informieren und koordinieren]]
+
+Emil leitet den Verkauf. Ihm hätte Jakob schon früh sagen müssen, dass eine neue Gitarre kommt. Dann hätte Emil rechtzeitig dafür geworben.
+
+**Typischer Fehler:** „kontrollieren“. Das hat Jakob gemacht, sonst wüsste er nichts von den 15 fehlenden Gitarren.
+
+**Was Jakob jetzt tun kann:** mit Emil die Werbung planen, damit das Ziel doch noch erreicht wird. Oder ein neues Ziel setzen, das besser passt. So beginnen die Schritte wieder von vorn.
 
 ### Lösung 1.1.3 Billiges Holz
 

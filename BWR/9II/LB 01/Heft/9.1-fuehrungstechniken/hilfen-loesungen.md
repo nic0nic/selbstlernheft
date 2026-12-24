@@ -1,12 +1,5 @@
 # Hilfen
 
-### Hilfe 1.4.1 Fünf Anfragen
-
-- Unterstreiche in jeder Abmachung, was Jakob festlegt oder sich selbst vorbehält.
-- Theresa: Vergleiche den Preis mit dem Betrag in der Abmachung.
-- Emil: Geht es um den Shop oder um etwas anderes?
-- Goran: Wer darf entscheiden, wie die Reklamationen weniger werden?
-
 # Lösungen
 
 ### Lösung 1.4.1 Fünf Anfragen
@@ -16,9 +9,9 @@
 > |---|---|---|
 > | Lack für 1.850,00 € | [[nein]] | Theresa bestellt bis einschließlich 2.000,00 € selbst. |
 > | Mahagoni für 6.400,00 € | [[ja]] | Der Betrag liegt über 2.000,00 €. |
-> | neues Foto im Shop | [[nein]] | Emil führt den Shop selbstständig. |
-> | Lieferwagen kaufen | [[ja]] | Das gehört nicht zum Onlineshop. |
-> | fertige Gitarren noch einmal prüfen | [[nein]] | Wie Goran sein Ziel erreicht, ist seine Sache. |
+> | neues Foto im Shop | [[nein]] | Das gehört zum Onlineshop, dort entscheidet Emil selbst. |
+> | Lieferwagen kaufen | [[ja]] | Das gehört nicht zum Onlineshop, also entscheidet Jakob. |
+> | fertige Gitarren noch einmal prüfen | [[nein]] | Den Weg zu weniger Reklamationen wählt Goran selbst. |
 
 Jakob muss nur zwei Anfragen beantworten. Er schafft es zum Konzert.
 

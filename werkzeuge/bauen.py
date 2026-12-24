@@ -10,7 +10,8 @@
   python3 bauen.py --lb 2 --ohne-qr                 ohne QR-Codes zu den Online-Lösungen
   python3 bauen.py --lb 2 --ohne-vorspann           ohne Vorstellung von Saitgig und „So arbeitest du“
 
-Für alle Lernbereiche gelten vorspann.md (steht einmal je Datei, nach der ersten Überschrift) und heft.css.
+Für alle Lernbereiche gelten vorspann.md (steht einmal je Datei, nach der ersten Überschrift), heft.css und
+umbruch-regel.js (Überschrift und Fall eines Abschnitts bleiben beim ersten Kasten).
 „Beta“ in der Fußzeile und die Adresse der Online-Lösungen stehen in einstellungen.py.
 
 Bausteine in LB 0N/Heft/, je Abschnitt im Ordner <ID>/: erarbeitung.md, uebungen.md, dazu hilfen-loesungen.md
@@ -153,7 +154,7 @@ def main():
         for datei, (text, fassung) in dateien.items():
             md = tmp / f'{datei}.md'
             md.write_text(text + '\n', encoding='utf-8')
-            code |= subprocess.run(['nice', '-n', '19', 'node', finde_blatt(), str(md), '--nur', fassung, '--nacheinander',
+            code |= subprocess.run(['nice', '-n', '19', 'node', '-r', str(HIER / 'umbruch.js'), finde_blatt(), str(md), '--nur', fassung, '--nacheinander',
                                     '--skin', str(HIER / 'heft.css'), '-o', str(aus), *(['--vorschau'] if o.vorschau else [])]).returncode
             # blatt.js hängt an die Lösungsfassung „_Loesung“ an
             for alt in aus.glob(f'*/{datei}_Loesung*'):

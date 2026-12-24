@@ -1,7 +1,7 @@
 ## 1.7 Hat sich Miriam verrechnet?
 
 > [!DAS IST DER FALL]
-> Es ist der 31.12.{{GJ}}. Miriam macht den Jahresabschluss. Jakob wundert sich: „Am 1. Januar hatte ich 312.000,00 € Eigenkapital. Dazu kommen 100.000,00 € Gewinn. Miriam schreibt aber nur 377.000,00 € in die Bilanz. Hat sie sich verrechnet?“
+> Es ist der 31.12.{{GJ}}. Miriam macht den Jahresabschluss. Jakob wundert sich: „Am 1. Januar hatte ich 312.000,00 € Eigenkapital. Dazu kommen 100.000,00 € Gewinn. Miriam schreibt aber nur 377.000,00 € in die Bilanz. Hat sie sich verrechnet?“ Er bittet dich, das zu prüfen.
 
 > [!AUFGABEN|nr=1.7|zusammen|klasse=geld] Teil 1: Das Privatkonto
 > 1. Berechne, wie viel Eigenkapital Jakob erwartet und wie viel ihm fehlt.
@@ -30,7 +30,7 @@
 > Rechne nur mit diesen sieben Posten, nicht mit anderen Beispielen aus dem Heft.
 
 > [!AUFGABEN|nr=1.7|klasse=geld] Konto füllen und Saldo bilden
-> 2. Übertrage die sieben Beträge in das Konto `3001 P`. Schreibe das Gegenkonto davor. Die erste Zeile ist schon fertig. Lass **rechts die dritte Zeile** und ganz unten **die Summen** noch frei. **(Hilfe)**
+> 2. Übertrage die sieben Beträge in das Konto `3001 P`. Schreibe das Gegenkonto davor, du erkennst es an der Spalte „Weg“. Die erste Zeile ist schon fertig. Lass **rechts die dritte Zeile** und ganz unten **die Summen** noch frei. **(Hilfe)**
 >
 >    ```tkonto
 >    titel: 3001 P

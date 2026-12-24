@@ -4,10 +4,10 @@
 > 17:30 Uhr. In einer halben Stunde singt Lotte beim Schulkonzert. Jakob hat ihr versprochen, dass er kommt. Auf seinem Handy warten aber noch fünf Anfragen. Zum Glück hat er letzte Woche drei Abmachungen getroffen.
 
 > [!MATERIAL|zusammen] Drei Abmachungen
-> <div class="karten k3"><div><b>Theresa, Einkauf</b><p>Bestellungen bis einschließlich 2.000,00 € macht Theresa selbst. Nur wenn es teurer wird, fragt sie Jakob.</p></div><div><b>Emil, Verkauf</b><p>Emil führt den Onlineshop selbstständig. Alles rund um den Shop entscheidet er und trägt dafür die Verantwortung.</p></div><div><b>Goran, Fertigung</b><p>Jakob und Goran haben vereinbart: Bis zum 31.12.{{GJ}} sinkt die Zahl der Reklamationen von 96 auf 48. Wie er das schafft, ist Gorans Sache.</p></div></div>
+> <div class="karten k3"><div><b>Theresa, Einkauf</b><p>Theresa bestellt bis einschließlich 2.000,00 € selbst. Alles, was teurer ist, entscheidet Jakob.</p></div><div><b>Emil, Verkauf</b><p>Emil ist für den Onlineshop verantwortlich. Alles rund um den Shop entscheidet er selbst. Alles andere entscheidet weiterhin Jakob.</p></div><div><b>Goran, Fertigung</b><p>Jakob und Goran haben vereinbart: Bis zum 31.12.{{GJ}} sinkt die Zahl der Reklamationen von 96 auf 48. Auf welchem Weg er das schafft, entscheidet Goran selbst.</p></div></div>
 
-> [!AUFGABEN|nr=1.4|zusammen] Schafft es Jakob zum Konzert?
-> 1. Entscheide mit den Abmachungen für jede Anfrage: Muss Jakob sie selbst beantworten? **(Hilfe)**
+> [!AUFGABEN|nr=1.4|zusammen|stil=--spalte:'Anfrage'] Schafft es Jakob zum Konzert?
+> 1. Vergleiche jede Anfrage mit der Abmachung dieser Person. Kreuze **ja** an, wenn Jakob sie beantworten muss, und **nein**, wenn die Person selbst entscheiden darf.
 >
 >    ```richtigfalsch werte=ja/nein
 >    [ ] Theresa: „Wir brauchen Lack für 1.850,00 €. Soll ich bestellen?“
@@ -16,7 +16,7 @@
 >    [x] Emil: „Wir brauchen einen neuen Lieferwagen. Soll ich einen kaufen?“
 >    [ ] Goran: „Ich will jede fertige Gitarre noch einmal prüfen lassen. Dann gibt es weniger Reklamationen. Ist das in Ordnung?“
 >    ```
-> 2. Jakob gibt auf drei Arten Arbeit ab. Gib an, was jeder von ihm bekommen hat: eine **Grenze**, einen **Bereich** oder ein **Ziel**.
+> 2. Jakob gibt auf drei Arten Arbeit ab. Gib an, was jeder von ihm bekommen hat: eine **Grenze**, einen **Bereich** oder ein **Ziel**. Jedes kommt einmal vor.
 >
 >    Theresa bekommt [[eine Grenze|32mm]], Emil [[einen Bereich|32mm]], Goran [[ein Ziel|32mm]].
 
