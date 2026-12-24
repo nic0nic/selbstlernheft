@@ -1,0 +1,7 @@
+/* Ergänzung zu heft.css für LB 03 */
+/* Tabellen mit mehreren Betragsspalten: werte = Text, Beträge …; rechne = Vorzeichen, Text, Beträge … */
+.werte .t td:nth-child(n+2),.werte .t th:nth-child(n+2),.rechne .t td:nth-child(n+3),.rechne .t th:nth-child(n+3){text-align:right;white-space:nowrap}
+.rechne .t td:first-child{width:11mm;text-align:center;font-weight:bold}
+.werte .t td:has(.a),.rechne .t td:has(.a){height:7.2mm}
+/* Bruch: <span class="bruch"><span>oben</span><span>unten</span></span> */
+.bruch{display:inline-block;vertical-align:middle;text-align:center;line-height:1.3;margin:0 1mm}.bruch>span{display:block;padding:.4mm 1.5mm}.bruch>span:first-child{border-bottom:1pt solid currentColor}

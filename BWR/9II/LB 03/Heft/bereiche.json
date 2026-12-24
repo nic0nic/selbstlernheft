@@ -1,0 +1,40 @@
+{
+  "lernbereich": 3,
+  "titel": "Möglichkeiten der Finanzierung",
+  "bereiche": [
+    {
+      "name": "kapital",
+      "titel": "Kapital und Eigenfinanzierung",
+      "abschnitte": [
+        {
+          "id": "9.3-finanzierungsregel",
+          "nr": "3.1",
+          "titel": "Warum nicht einfach das Konto überziehen?",
+          "thema": "Goldene Finanzierungsregel",
+          "voraussetzungen": [],
+          "hilfreich": ["9.2-anschaffungskosten"],
+          "ap": ["AP 2023 NT 3.2.2"]
+        },
+        {
+          "id": "9.3-eigenkapitalquote",
+          "nr": "3.2",
+          "titel": "Wem gibt die Bank eher Geld?",
+          "thema": "Eigenkapitalquote",
+          "voraussetzungen": [],
+          "hilfreich": ["9.3-finanzierungsregel"],
+          "ap": ["AP 2023 NT 7.2.2 und 7.2.3", "AP 2025 HT 5.3.1", "AP 2025 NT 7.3.3 bis 7.3.5"]
+        },
+        {
+          "id": "9.3-eigenfinanzierung",
+          "nr": "3.3",
+          "titel": "Was kostet Geld ohne Zinsen?",
+          "thema": "Eigenfinanzierung",
+          "voraussetzungen": [],
+          "hilfreich": ["9.3-eigenkapitalquote", "9.1-privatkonto"],
+          "ap": ["AP 2023 HT 4.2", "AP 2023 NT 7.3", "AP 2024 HT 4.2"],
+          "ap_mit": [{"ap": "AP 2023 NT 3.1", "braucht": ["9.3-eigenkapitalquote"]}]
+        }
+      ]
+    }
+  ]
+}
