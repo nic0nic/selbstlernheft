@@ -2,6 +2,14 @@
 
 Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (`Notes/Kritik Konzept.md`, Antwort in `Notes/Antwort auf Kritik.md`). AP-Einzelauswertung, Handreichung, Werte und Quellen: `Notes/Recherche.md`.
 
+## Entscheidung der Lehrkraft zu WR-Inhalten (24.12.2026, geht dem Rest des Konzepts vor)
+
+- **Fonds und ETF:** nur ein kurzer Kasten in 4.4 mit dem Hinweis „mehr dazu in WR“, keine eigenen Aufgaben. Er muss für AP 2024 NT 2.2.3 und 2025 HT 2.5 reichen. Entsprechend knapp in 4.5, 4.7 und in der Zusammenfassung.
+- **Kursbildung mit Orderbuch:** entfällt hier, steht auf der Liste `WR/Inhalte aus BwR.md`.
+- **Inflation:** nur ein Satz bei den Zinserträgen (4.2), kein Kasten.
+- **Magisches Dreieck, Börse, DAX:** bleiben.
+- LB 04 wird dadurch kürzer als 37 Seiten, frei gewordenen Platz nicht auffüllen.
+
 ## Auf einen Blick
 
 | Nr. | ID | Leitproblem | Erarb. | Übung | Zeit | *Lösung digital* |

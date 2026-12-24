@@ -1,8 +1,10 @@
 # WR-Inhalte, die in den BwR-Heften auffallen
 
-Sammelliste (Stand 24.12.2026), noch **kein** Heft und keine Verschiebung. WR = Wirtschaft und Recht. Verglichen mit dem [Fachlehrplan WR 9 (II)](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/wirtschaft-und-recht/wpfg2), Lernbereich 2 „Geld- und Kapitalmarkt“. WR 10 (II) ist noch nicht verglichen, die Adresse lieferte nur die Startseite.
+Sammelliste (Stand 24.12.2026), noch **kein** Heft. WR = Wirtschaft und Recht. Verglichen mit dem [Fachlehrplan WR 9 (II)](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/wirtschaft-und-recht/wpfg2), Lernbereich 2 „Geld- und Kapitalmarkt“. WR 10 (II) ist noch nicht verglichen, die Adresse lieferte nur die Startseite.
 
-## Könnte ganz nach WR wandern
+## Wandert nach WR (Entscheidung der Lehrkraft vom 24.12.2026)
+
+In BwR LB 04 bleiben nur ein kurzer Kasten zu Fonds und ETF und ein Satz zur Inflation, das Orderbuch entfällt dort.
 
 | Inhalt | Wo jetzt | Lehrplan | AP BwR | Bemerkung |
 |---|---|---|---|---|
