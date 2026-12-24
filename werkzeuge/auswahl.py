@@ -14,6 +14,7 @@ Fehlt sie, gilt die empfohlene Reihenfolge auch als Lehrplan-Reihenfolge.
 Merkkästen lassen sich im Browser ans Ende des Abschnitts oder Bereichs verschieben. Braucht eine Aufgabe den Merkkasten,
 steht in seiner Kopfzeile braucht= mit den Nummern dieser Aufgaben: > [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel
 Er bleibt dann bei der Gesamteinstellung stehen. Wer ihn einzeln verschiebt, bekommt eine Warnung. bauen.py ignoriert braucht=.
+Ein Bereich mit "optional": true (Prüfung am Ende des Lernbereichs) ist zuerst nicht gewählt und bekommt keine QR-Codes.
 Schreibplatz bei Übungen: Die Zahl der Zeilen wird aus dem Umfang der Lösung geschätzt (platz).
 """
 import json, re, subprocess, sys

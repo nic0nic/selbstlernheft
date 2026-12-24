@@ -66,8 +66,11 @@ def main():
     for heft in sorted(QUELLE.glob('LB */Heft')):
         lb = int(re.search(r'LB (\d+)', str(heft))[1])
         abschnitte = []
-        for d in sorted(p.parent for p in heft.glob('*/erarbeitung.md')):
+        plan = {x['id']: x for b in json.loads(lies(heft / 'bereiche.json'))['bereiche'] for x in b['abschnitte']} if (heft / 'bereiche.json').exists() else {}
+        for d in sorted({p.parent for t in ('erarbeitung', 'uebungen') for p in heft.glob(f'*/{t}.md')}):
             quelle = lies(d / 'erarbeitung.md') + '\n\n' + lies(d / 'uebungen.md')
+            if not (d / 'erarbeitung.md').exists() and d.name in plan:      # Prüfung: Überschrift steht nur in bereiche.json
+                quelle = f"## {plan[d.name]['nr']} {plan[d.name]['titel']}\n\n{quelle}"
             kap = re.search(r'^## (\d+\.\d+) (.*)', quelle, flags=re.M)
             if not kap:
                 sys.exit(f'{d}: Überschrift „## 1.5 Titel“ fehlt.')

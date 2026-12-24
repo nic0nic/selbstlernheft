@@ -7,6 +7,7 @@
   python3 bauen.py --lb 1 --nur 9.1-privatkonto     nur diese Abschnitte (Komma trennt)
   python3 bauen.py --lb 2 --ohne uebungen           Teile weglassen: erarbeitung, uebungen, zusammenfassung
   python3 bauen.py --lb 2 --lehrkraft               zusätzlich das Heft mit ausgefüllten Lücken
+  python3 bauen.py --lb 2 --pruefung                mit der Prüfung am Ende (Bereich mit "optional": true)
   python3 bauen.py --lb 2 --ohne-qr                 ohne QR-Codes zu den Online-Lösungen
   python3 bauen.py --lb 2 --ohne-vorspann           ohne Vorstellung von Saitgig und „So arbeitest du“
 
@@ -78,6 +79,7 @@ def main():
     a.add_argument('--nur', default='')
     a.add_argument('--ohne', default='')
     a.add_argument('--lehrkraft', action='store_true')
+    a.add_argument('--pruefung', action='store_true')
     a.add_argument('--ohne-qr', action='store_true')
     a.add_argument('--vorschau', action='store_true')
     a.add_argument('-o', default='')
@@ -100,7 +102,8 @@ def main():
         sys.exit(f'Unbekannt: {nur - set(alle) or ohne}')
 
     # Mitgedruckt wird, was gewählt ist und schon Bausteine hat
-    dabei = {i for i in alle if (not nur or i in nur) and any((lb / i / f'{t}.md').exists() for t in {'erarbeitung', 'uebungen'} - ohne)}
+    wahlfrei = {x['id'] for b in bereiche if b.get('optional') for x in b['abschnitte']}
+    dabei = {i for i in alle if (i in nur if nur else o.pruefung or i not in wahlfrei) and any((lb / i / f'{t}.md').exists() for t in {'erarbeitung', 'uebungen'} - ohne)}
     heft, hilfen, loesungen = [], [], []
     luecke = False
     for bereich in bereiche:
@@ -144,8 +147,9 @@ def main():
         heft[0] = '\n\n'.join(x for x in (titel, vorspann, rest.strip()) if x)
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
     fehler = pruefen(heft, hilfen, loesungen)
-    if not o.ohne_qr:
-        heft = qr.einsetzen(heft, o.gj)
+    if not o.ohne_qr:                       # nicht bei Prüfungen, sonst liegt die Lösung daneben
+        teile = re.split(r'(?=^# Prüfung zu Lernbereich)', heft, maxsplit=1, flags=re.M)
+        heft = qr.einsetzen(teile[0], o.gj) + ''.join(teile[1:])
 
     vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),
