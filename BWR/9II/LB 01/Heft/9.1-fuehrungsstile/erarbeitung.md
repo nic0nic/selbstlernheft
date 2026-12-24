@@ -15,7 +15,7 @@
 >    | | Protokoll A | Protokoll B |
 >    |---|---|---|
 >    | Wie lange dauert es? | 10 Minuten | drei Wochen |
->    | Wer entscheidet? | [[Jakob allein|56mm]] | [[Jakob mit fünf Beschäftigten|56mm]] |
+>    | Wer ist an der Entscheidung beteiligt? | [[nur Jakob|56mm]] | [[Jakob und fünf Beschäftigte|56mm]] |
 >    | Wessen Wissen wird genutzt? | [[nur Jakobs Wissen|56mm]] | [[Fertigung, Lager, Verkauf|56mm]] |
 >    | Wie ist die Stimmung danach? | [[Ärger|56mm]] | [[gut, alle stehen dahinter|56mm]] |
 
@@ -50,11 +50,11 @@
 > [!MERKE|zusammen] Führungsstile
 > | | autoritativ | kooperativ |
 > |---|---|---|
-> | **Merkmal** | Der Chef entscheidet **allein**, ordnet an und kontrolliert. | Der Chef entscheidet **mit** den Mitarbeitern und bezieht ihre Meinung ein. |
+> | **Merkmal** | Der Chef entscheidet **allein**, ordnet an und kontrolliert. | Der Chef **bezieht** die Mitarbeiter **ein** und geht partnerschaftlich mit ihnen um. Entschieden wird gemeinsam, oder der Chef entscheidet mit ihrer Meinung. |
 > | **Vorteile** | **+** schnelle Entscheidung<br>**+** klare Anweisungen, wichtig bei Gefahr | **+** mehr Fachwissen, bessere Ideen<br>**+** Mitarbeiter sind motiviert und stehen dahinter |
 > | **Nachteile** | **–** Wissen der Mitarbeiter bleibt ungenutzt<br>**–** Mitarbeiter sind unzufrieden | **–** Entscheidung dauert länger<br>**–** Diskussionen kosten Arbeitszeit |
 >
-> **Prüffrage:** Wer entscheidet, der Chef allein oder der Chef mit den Mitarbeitern?
+> **Prüffrage:** Entscheidet der Chef allein, oder bezieht er die Mitarbeiter ein?
 >
 > **Kein Stil ist immer der beste.** Bei Gefahr oder Zeitdruck hilft der autoritative, bei neuen Ideen der kooperative.
 >

@@ -2,7 +2,7 @@
 
 ### Hilfe 1.3.2 Zwei Protokolle
 
-- Suche in jedem Protokoll die Stelle, an der entschieden wird. Wer ist dabei?
+- Suche in jedem Protokoll die Stelle, an der entschieden wird. Bezieht Jakob andere ein?
 - Wessen Wissen wurde genutzt? Achte in Protokoll A auf den Satz der Gitarrenbauerin.
 - Die Stimmung steht jeweils am Ende.
 
@@ -25,7 +25,7 @@
 > | | A: Farbe für den E-Bass | B: Transportkoffer |
 > |---|---|---|
 > | Wie lange dauert es? | 10 Minuten | drei Wochen |
-> | Wer entscheidet? | [[Jakob allein]] | [[Jakob mit fünf Beschäftigten]] |
+> | Wer ist an der Entscheidung beteiligt? | [[nur Jakob]] | [[Jakob und fünf Beschäftigte]] |
 > | Wessen Wissen wird genutzt? | [[nur Jakobs Wissen]] | [[Fertigung, Lager, Verkauf]] |
 > | Wie ist die Stimmung danach? | [[Ärger]] | [[gut, alle stehen dahinter]] |
 
@@ -37,9 +37,9 @@ Andere Wörter sind auch richtig, wenn sie dasselbe sagen.
 
 [[In Protokoll B liegt ein kooperativer Führungsstil vor, da Jakob zusammen mit fünf Beschäftigten entscheidet.]]
 
-**Das muss drinstehen:** „kooperativ“ und nach dem „da“ eine Stelle aus dem Protokoll, die zeigt, dass die Mitarbeiter mitentscheiden.
+**Das muss drinstehen:** „kooperativ“ und nach dem „da“ eine Stelle aus dem Protokoll, die zeigt, dass die Mitarbeiter mitentscheiden oder einbezogen werden.
 
-**Reicht nicht:** „da alle zufrieden sind“. Das ist die Folge, nicht das Merkmal. Entscheidend ist, **wer entscheidet**.
+**Reicht nicht:** „da alle zufrieden sind“. Das ist die Folge, nicht das Merkmal. Entscheidend ist, ob der Chef die Mitarbeiter **einbezieht**.
 
 ### Lösung 1.3.4 Protokoll C
 

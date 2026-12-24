@@ -4,7 +4,7 @@
 
 - Unterstreiche in jeder Abmachung, was Jakob festlegt oder sich selbst vorbehält.
 - Theresa: Vergleiche den Preis mit dem Betrag in der Abmachung.
-- Emil: Geht es darum, **wie** der Shop läuft, oder darum, **ob** es ihn gibt?
+- Emil: Geht es um den Shop oder um etwas anderes?
 - Goran: Wer darf entscheiden, wie die Reklamationen weniger werden?
 
 # Lösungen
@@ -17,7 +17,7 @@
 > | Lack für 1.850,00 € | [[nein]] | Theresa bestellt bis einschließlich 2.000,00 € selbst. |
 > | Mahagoni für 6.400,00 € | [[ja]] | Der Betrag liegt über 2.000,00 €. |
 > | neues Foto im Shop | [[nein]] | Emil führt den Shop selbstständig. |
-> | Shop schließen | [[ja]] | Ob es den Shop gibt, entscheidet Jakob. |
+> | Lieferwagen kaufen | [[ja]] | Das gehört nicht zum Onlineshop. |
 > | fertige Gitarren noch einmal prüfen | [[nein]] | Wie Goran sein Ziel erreicht, ist seine Sache. |
 
 Jakob muss nur zwei Anfragen beantworten. Er schafft es zum Konzert.

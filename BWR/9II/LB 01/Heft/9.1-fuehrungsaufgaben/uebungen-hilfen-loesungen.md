@@ -11,7 +11,7 @@ Schreibe dir zuerst die sechs Aufgaben auf: die fünf Schritte und das, was bei 
 > [!LÖSUNG|zusammen|klasse=liste]
 > | Tätigkeit | Aufgabe |
 > |---|---|
-> | A Emil baut den Messestand auf. | [[realisieren]] |
+> | A Jakob beauftragt Emil mit dem Aufbau des Messestands. | [[realisieren]] |
 > | B Miriam rechnet die Kosten beider Stände aus. | [[planen]] |
 > | C Jakob vergleicht die Bestellungen mit der gewünschten Zahl. | [[kontrollieren]] |
 > | D Jakob nimmt den kleinen Stand. | [[entscheiden]] |
@@ -29,6 +29,6 @@ Beispiel für zwei Aufgaben: [[Eine Aufgabe ist, Ziele zu setzen. Beim Waffelsta
 Auch richtig sind zum Beispiel:
 
 - **entscheiden:** Die Klasse legt fest, ob eine Waffel 1,50 € oder 2,00 € kostet.
-- **realisieren:** Teig anrühren, backen, verkaufen.
+- **realisieren:** Aufgaben verteilen: Wer rührt den Teig an, wer bäckt, wer verkauft?
 - **kontrollieren:** Am Ende die Einnahmen mit dem Ziel vergleichen.
-- **informieren und koordinieren:** Allen sagen, wann sie Dienst haben.
+- **informieren und koordinieren:** Backteam und Verkaufsteam absprechen, damit immer genug Waffeln fertig sind.

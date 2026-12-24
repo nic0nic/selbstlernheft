@@ -230,9 +230,9 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Weg: Abmachungen zeigen, Unterschied selbst finden.** Die englischen Namen kann man nicht herleiten, den Unterschied schon.
   1. Drei Zettel nebeneinander:
      - **Theresa** bestellt bis einschließlich 2.000,00 € selbst, nur darüber fragt sie.
-     - **Emil** führt den Onlineshop mit eigenem Budget und eigener Verantwortung. Ob es den Shop gibt, entscheidet weiter Jakob.
+     - **Emil** führt den Onlineshop selbstständig. Alles rund um den Shop entscheidet er und trägt dafür die Verantwortung.
      - **Goran** und Jakob vereinbaren: Reklamationen bis 31.12.{{GJ}} von 96 auf 48 senken. Das Wie ist Gorans Sache.
-  2. Fünf Anfragen: Muss Jakob ran? Lack 1.850,00 € (nein), Mahagoni 6.400,00 € (ja), neues Foto im Shop (nein), Shop schließen (ja), neue Prüfstation für fertige Gitarren zum Senken der Reklamationen (nein).
+  2. Fünf Anfragen: Muss Jakob ran? Lack 1.850,00 € (nein), Mahagoni 6.400,00 € (ja), neues Foto im Shop (nein), neuer Lieferwagen (ja, gehört nicht zum Shop), neue Prüfstation für fertige Gitarren zum Senken der Reklamationen (nein).
   3. Was hat jeder bekommen? **Grenze, Bereich, Ziel.** Dann die Namen.
 - **Hilfe:** „Unterstreiche auf jedem Zettel, was Jakob festlegt.“
 - **Gesichertes Ergebnis:** Tabelle Technik – Prüffrage – ein Vorteil – ein Haken. Exception: Chef entlastet / nur Routine für Mitarbeiter. Delegation: motiviert / kann überfordern. Objectives: eigene Wege möglich / Leistungsdruck.

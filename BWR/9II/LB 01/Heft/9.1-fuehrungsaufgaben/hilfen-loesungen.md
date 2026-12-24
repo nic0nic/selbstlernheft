@@ -6,6 +6,11 @@
 - Kann er sich für eine Bauweise entscheiden, bevor er ihre Kosten kennt?
 - Wann kann man nachzählen, ob etwas geklappt hat?
 
+### Hilfe 1.1.2 Sechs Monate später
+
+- a) Abweichung heißt: Ist minus Soll. Ein Minus zeigt, dass weniger erreicht wurde als geplant.
+- b) Der Grundwert (100 %) ist das Soll, denn damit wird verglichen.
+
 # Lösungen
 
 ### Lösung 1.1.1 Fünf Zettel
@@ -40,3 +45,5 @@ Satz [[③]], da [[niemand weiß, ob für dieses Holz ein Wald zerstört wurde.]
 **Das muss drinstehen:** Satz ③ und dass die Herkunft des Holzes unbekannt ist.
 
 **Warum nicht Satz ②?** Er spricht von Beratung und Reparatur. Um das Holz geht es dort nicht.
+
+Hast du ② gewählt, weil Jakob seinen Kunden die Herkunft nicht nennen könnte? Gut gedacht, aber ③ passt genauer.

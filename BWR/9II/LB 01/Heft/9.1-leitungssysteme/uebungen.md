@@ -20,9 +20,9 @@
 >     **E** Zusätzliche Kosten entstehen, weil eine Fachkraft angestellt ist, die nur Rat gibt.
 
 > [!AUFGABEN|nr=1.2|zusammen] Selbst zeichnen
-> 11. Saitgig plant einen Laden. Zeichne das Organigramm und nummeriere die Hierarchieebenen. Jeder bekommt Weisungen nur von der Person direkt über ihm. **(Hilfe)**
+> 11. Saitgig plant einen Laden. Zeichne nur das Organigramm des Ladens, ohne Jakob, und nummeriere die Hierarchieebenen. Jeder bekommt Weisungen nur von der Person direkt über ihm. **(Hilfe)**
 >
 >     - Lea Roth leitet den Laden.
 >     - Unter ihr leiten Paul die Werkstatt und Sina den Verkauf.
 >     - In der Werkstatt arbeiten zwei Leute für Reparaturen, im Verkauf eine Aushilfe.
->     - Eine Steuerberaterin berät nur Lea Roth und darf niemandem Weisungen geben.
+>     - Eine angestellte Marketingberaterin berät nur Lea Roth und darf niemandem Weisungen geben.

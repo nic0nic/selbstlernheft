@@ -45,7 +45,7 @@ Der Pfeil gehört schon zur nächsten Aufgabe.
 
 **a)** Die neuen Linien führen von Theresa und von Emil zum Gitarrenbau.
 
-**b)** [[1]] Pfeil hin + [[1]] Pfeil zurück = [[2]] Pfeile. Vorher waren es sechs. Jakob hat mit der Frage nichts mehr zu tun.
+**b)** hin: [[1]] + zurück: [[1]] = [[2]] Pfeile. Vorher waren es sechs. Jakob hat mit der Frage nichts mehr zu tun.
 
 ### Lösung 1.2.4 Zwei Zettel
 
@@ -57,7 +57,11 @@ Goran will zuerst die E-Gitarren, Emil zuerst die Akustikgitarren.
 
 ### Lösung 1.2.5 Nur durchgezogene Linien
 
-Es entscheidet [[Goran]], was zuerst gebaut wird. Er ist dann der einzige direkte Vorgesetzte der Gitarrenbauer. Er prüft auch, ob die Arbeit gut gemacht ist.
+Er befolgt den Zettel von [[Goran]]: zuerst die E-Gitarren. Goran ist der einzige direkte Vorgesetzte der Gitarrenbauer.
+
+**Und Emils Wunsch?** Emils Zettel ist jetzt keine Weisung mehr. Will Emil zuerst die Akustikgitarren, muss er sich an seinen Vorgesetzten Jakob wenden. Jakob entscheidet und sagt es Goran, Goran sagt es den Gitarrenbauern.
+
+**Typischer Fehler:** „Jakob“. Er steht zwar über allen, dem Gitarrenbauer gibt er aber nicht direkt Weisungen.
 
 ### Lösung 1.2.6 Vorteile und Nachteile
 

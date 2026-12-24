@@ -14,24 +14,20 @@
 >    „Nach sechs Monaten zählen wir nach: Wie viele sind verkauft?“
 >    ```
 
-> [!AUFGABEN|nr=1.1|zusammen|klasse=geld] Sechs Monate später
-> 2. Zur Halbzeit sollten 50 Gitarren verkauft sein (**Soll**). Verkauft sind aber nur 35 (**Ist**).
->    <div class="bz"><b>a)</b> Berechne die Abweichung.</div>
+> [!AUFGABEN|nr=1.1|zusammen] Sechs Monate später
+> 2. Zur Halbzeit sollten 50 Gitarren verkauft sein (**Soll**). Verkauft sind aber nur 35 (**Ist**). **(Hilfe)**
+>    <div class="bz"><b>a)</b> Berechne, um wie viele Stück der Verkauf vom Soll abweicht.</div>
 >
->    | | zur Halbzeit | Stück |
->    |---|---|---|
->    | | verkauft (Ist) | 35 |
->    | – | geplant (Soll) | 50 |
->    | **=** | **Abweichung** | [[–15]] |
+>    [[35 – 50|50mm]] = [[–15|20mm]] Stück
 >
->    <div class="bz"><b>b)</b> Berechne, um wie viel Prozent der Verkauf unter dem Soll liegt.</div>
+>    <div class="bz"><b>b)</b> Berechne diese Abweichung in Prozent.</div>
 >
->    15 · 100 : 50 = [[30|24mm]] %
+>    [[15 · 100 : 50|50mm]] = [[30|20mm]] %
 
 Jakob fragt nach. Emil leitet den Verkauf und hat für die neue Gitarre noch gar nicht geworben. Ihm hat niemand etwas von ihr gesagt. Jakob muss also bei **jedem** Schritt alle informieren und ihre Arbeit aufeinander abstimmen. Das heißt **koordinieren**.
 
 > [!MERKE|zusammen] Aufgaben der Unternehmensführung
-> **Jakob baut keine Gitarren. Er sorgt dafür, dass der Betrieb ein Ziel hat und es erreicht.**
+> **Jakob baut keine Gitarren. Er sorgt dafür, dass der Betrieb ein Ziel hat und es erreicht.** Dazu hat er **sechs** Aufgaben: fünf Schritte nacheinander und bei jedem Schritt als sechste das Informieren und Koordinieren.
 >
 > ![Fünf Schritte: Ziele setzen, planen, entscheiden, realisieren, kontrollieren, dann von vorn. Bei jedem Schritt informieren und koordinieren.|100%](../../Ressources/fuehrungsaufgaben.svg)
 

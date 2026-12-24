@@ -8,13 +8,17 @@ Frage bei jeder Abmachung: Was bekommt die Person? Eine Grenze, bis zu der sie s
 
 ### Lösung 1.4.3 Vier Abmachungen
 
-**a)** Miriam und das Personal: [[Management by Delegation]]. Sie bekommt einen Bereich.
+**a)** Miriam und das Personal: [[Management by Delegation]].\
+[[Es handelt sich um Management by Delegation, da Miriam den ganzen Bereich Personal mit eigener Verantwortung bekommt.]]
 
 **b)** Emil und der Rabatt: [[Management by Exception]]. Er hat eine Grenze von 10 %.
 
-**c)** Theresa und die Lagerkosten: [[Management by Objectives]]. Ein Ziel wurde vereinbart.
+**c)** Theresa und die Lagerkosten: [[Management by Objectives]].\
+[[Es handelt sich um Management by Objectives, da mit Theresa ein Ziel vereinbart ist: 5.000,00 € weniger Lagerkosten.]]
 
 **d)** Goran und die Reparaturen: [[Management by Exception]]. Die Grenze ist 800,00 €.
+
+**Das muss drinstehen:** bei a) der Bereich, bei c) das vereinbarte Ziel.
 
 **Typischer Fehler:** b) oder d) als Delegation. Sobald es eine Grenze gibt, ab der der Chef entscheidet, ist es Exception.
 

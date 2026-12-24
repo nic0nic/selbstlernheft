@@ -16,7 +16,7 @@
 > [!AUFGABEN|nr=1.2|zusammen] Der Weg der Frage
 > Bei Saitgig gilt: Weisungen bekommt man nur vom **direkten Vorgesetzten**, und nur ihn darf man fragen. Für den Klarlack ist Theresa zuständig.
 > 2. Finde heraus, warum es so lange dauert. **(Hilfe)**
->    <div class="bz"><b>a)</b> Zeichne in das Organigramm Pfeile ein: den Weg der Frage von der Gitarrenbauerin bis zu Theresa. Der erste Pfeil ist schon da.</div>
+>    <div class="bz"><b>a)</b> Zeichne in das Organigramm aus Aufgabe 1.2.1 Pfeile ein: den Weg der Frage von der Gitarrenbauerin bis zu Theresa. Der erste Pfeil ist schon da.</div>
 >    <div class="bz"><b>b)</b> Die Antwort nimmt denselben Weg zurück. Berechne, wie viele Pfeile es insgesamt sind.</div>
 >
 >    [[3|14mm]] Pfeile hin + [[3|14mm]] Pfeile zurück = [[6|14mm]] Pfeile
@@ -28,10 +28,10 @@
 > [!AUFGABEN|nr=1.2|zusammen] Emils Vorschlag
 > Emil schlägt vor: „Theresa und ich dürfen den Gitarrenbauern auch direkt Weisungen geben. Dann dürfen sie uns auch direkt fragen.“
 > 3. Prüfe, was sich dadurch ändert.
->    <div class="bz"><b>a)</b> Zeichne die beiden neuen Linien <b>gestrichelt</b> in das Organigramm ein: von Theresa und von Emil zum Gitarrenbau.</div>
+>    <div class="bz"><b>a)</b> Zeichne die beiden neuen Linien <b>gestrichelt</b> in das Organigramm aus Aufgabe 1.2.1 ein: von Theresa und von Emil zum Gitarrenbau.</div>
 >    <div class="bz"><b>b)</b> Zähle neu: Wie viele Pfeile braucht die Frage nach dem Klarlack jetzt?</div>
 >
->    [[1|14mm]] Pfeil hin + [[1|14mm]] Pfeil zurück = [[2|14mm]] Pfeile
+>    hin: [[1|14mm]] + zurück: [[1|14mm]] = [[2|14mm]] Pfeile
 
 > [!AUFGABEN|nr=1.2|zusammen] Eine Woche später
 > Emils Vorschlag wird ausprobiert. Bei einem Gitarrenbauer liegen zwei Zettel:
@@ -42,9 +42,9 @@
 >
 >    [[linien 2]]
 >    Lösung: Zwei Vorgesetzte verlangen Verschiedenes, und er weiß nicht, wem er folgen soll.
-> 5. Angenommen, es gelten wieder nur die durchgezogenen Linien. Gib an, wer dann allein entscheidet, was zuerst gebaut wird. **(Hilfe)**
+> 5. Angenommen, es gelten wieder nur die durchgezogenen Linien. Gib an, wessen Zettel der Gitarrenbauer dann befolgt, weil diese Person ihm als einzige direkt Weisungen geben darf. **(Hilfe)**
 >
->    Es entscheidet [[Goran|40mm]].
+>    Er befolgt den Zettel von [[Goran|40mm]].
 
 > [!NEUES WORT|zusammen] Einliniensystem und Mehrliniensystem
 > **Einliniensystem** (nur durchgezogene Linien): Jeder hat genau **einen** direkten Vorgesetzten.\
@@ -76,9 +76,13 @@
 > | **+** klare Zuständigkeit<br>**+** gute Kontrolle | **+** kurze Dienstwege<br>**+** Leitung wird entlastet | **+** Leitung entscheidet mit Fachwissen |
 > | **–** lange Dienstwege<br>**–** Leitung ist überlastet | **–** widersprüchliche Weisungen<br>**–** unklare Zuständigkeit | **–** zusätzliche Kosten<br>**–** Streit, wenn der Rat nicht befolgt wird |
 >
+> **Hierarchieebenen** zählst du von oben: Leitung 1, Abteilungsleiter 2, Mitarbeiter 3.
+>
 > **So erkennst du das System:** Zähle bei den Mitarbeitern ganz unten, wie viele Linien nach **oben** führen.\
 > Eine Linie: Einliniensystem\
 > Mehrere Linien: Mehrliniensystem\
 > Eine Linie und ein Kasten **neben** der Leitung: Stabliniensystem
 >
-> **So antwortest du in der Prüfung:** „Es handelt sich um ein Mehrliniensystem, **da** ein Mitarbeiter mehrere direkte Vorgesetzte hat.“
+> **So antwortest du in der Prüfung:** „Es handelt sich um ein Mehrliniensystem, **da** ein Mitarbeiter mehrere direkte (unmittelbare) Vorgesetzte hat.“
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 1.2 ist geschafft. Die Übungen kannst du auch später machen.</div>

@@ -24,6 +24,8 @@ Schau zuerst bei den Personen ganz unten: Wie viele Linien führen von ihnen nac
 
 **c)** Die Montage steht auf der [[3.]] Hierarchieebene: Geschäftsführer, Herstellung, Montage.
 
+**Typischer Fehler:** bei Betrieb 2 den Kasten neben der Leitung übersehen. Mit Stabsstelle heißt es Stabliniensystem.
+
 **Das muss drinstehen:** der Name des Systems und nach dem „da“ das, was man im Bild sieht (die Zahl der Linien nach oben, bei Betrieb 2 auch der Kasten neben der Leitung).
 
 ### Lösung 1.2.9 Vorteil Betrieb 1
@@ -49,7 +51,7 @@ Auch richtig: Die Leitung wird entlastet, weil Fragen nicht über sie laufen. Di
 
 ### Lösung 1.2.11 Organigramm eines Ladens
 
-Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparaturen) und Sina (Verkauf, eine Aushilfe). Eine Steuerberaterin berät nur Lea Roth.
+Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparaturen) und Sina (Verkauf, eine Aushilfe). Eine angestellte Marketingberaterin berät nur Lea Roth.
 
 ![Organigramm des Ladens|88%](../../Ressources/uebung-organigramm-laden.svg)
 
@@ -57,6 +59,6 @@ Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparature
 
 - Stehen auf Ebene 1 eine (ohne die Beraterin), auf Ebene 2 zwei und auf Ebene 3 drei Personen?
 - Führt von jedem unterhalb der Leitung genau eine Linie nach oben?
-- Steht die Steuerberaterin neben Lea Roth, ohne Linie nach unten?
+- Steht die Marketingberaterin neben Lea Roth, ohne Linie nach unten?
 
 Die Kästen dürfen auch anders angeordnet oder benannt sein.
