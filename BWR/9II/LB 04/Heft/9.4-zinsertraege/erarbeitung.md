@@ -23,7 +23,7 @@
 >    [[linien 2]]
 >    Lösung: Angebot 1. Bei Angebot 2 kommt das Geld erst im September zurück, die Rechnung ist aber am 15. Juni fällig.
 
-> [!MERKE|zusammen] Werkzeugkarte: Zinsen für einzelne Tage
+> [!MERKE|zusammen|braucht=4.2.3] Werkzeugkarte: Zinsen für einzelne Tage
 > Die drei Schritte (Jahr, Tag, Laufzeit) passen in eine Formel:
 >
 > <p class="formel">Zinsen = <span class="bruch"><span>Kapital · Zinssatz · Tage</span><span>100 · 360</span></span></p>

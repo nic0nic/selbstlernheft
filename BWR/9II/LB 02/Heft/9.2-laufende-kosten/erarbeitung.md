@@ -16,9 +16,9 @@
 >    [x] Saitgig kauft einen gebrauchten Gabelstapler.
 >    [x] Eine Spedition liefert den gekauften Gabelstapler und stellt Fracht in Rechnung.
 >    ```
-> 2. Auf einem der drei Belege fehlt eine Zeile, die auf den beiden anderen steht. Nenne den Beleg und die Zeile. Gib an, welches Konto du dort deshalb nicht brauchst.
+> 2. Vergleiche die Beträge auf den drei Belegen. Auf einem ist keine Umsatzsteuer ausgewiesen. Nenne den Beleg und das Konto, das du dort deshalb nicht brauchst.
 >
->    Beleg [[C|12mm]] &emsp; Zeile: [[19 % USt|36mm]] &emsp; Konto: [[2600 VORST|36mm]]
+>    Beleg [[C|12mm]] &emsp; Konto: [[2600 VORST|36mm]]
 
 > [!AUFGABEN|nr=2.11|zusammen] Die Belege buchen
 > Die drei Aufwandskonten heißen `6160 FRI` (Fremdinstandhaltung), `6700 AWMP` (Mieten, Pachten) und `6900 VBEI` (Versicherungsbeiträge). „Fremd“ bedeutet: Eine andere Firma repariert.
@@ -50,3 +50,5 @@
 > **Was eine Anlage nur erhält, mietet oder versichert, ist Aufwand.** Es wird sofort in voller Höhe gebucht und nicht abgeschrieben.
 >
 > Vorsteuer buchst du nur, wenn auf dem Beleg Umsatzsteuer steht.
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.11 ist geschafft. Die Übungen kannst du auch später machen.</div>

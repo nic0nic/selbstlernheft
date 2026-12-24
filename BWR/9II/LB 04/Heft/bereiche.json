@@ -1,6 +1,7 @@
 {
   "lernbereich": 4,
   "titel": "Kapitalanlage",
+  "lehrplan": ["9.4-magisches-dreieck", "9.4-sachwerte", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf", "9.4-entscheidung"],
   "bereiche": [
     {
       "name": "anlegen",
@@ -38,12 +39,50 @@
     {
       "name": "boerse",
       "titel": "Börse und Streuung",
-      "abschnitte": []
+      "abschnitte": [
+        {
+          "id": "9.4-boerse",
+          "nr": "4.4",
+          "titel": "Die Börse ist im Plus, die Aktie im Minus. Geht das?",
+          "thema": "Börse, Index und Streuung",
+          "voraussetzungen": [],
+          "hilfreich": ["9.4-magisches-dreieck", "9.3-eigenfinanzierung"],
+          "ap": ["AP 2024 NT 2.2.3"]
+        }
+      ]
     },
     {
       "name": "aktien",
       "titel": "Aktien rechnen und buchen",
-      "abschnitte": []
+      "abschnitte": [
+        {
+          "id": "9.4-aktienkauf",
+          "nr": "4.5",
+          "titel": "3.600,00 € bestellt, 3.636,00 € abgebucht",
+          "thema": "Aktien kaufen, Dividende, Depotgebühr",
+          "voraussetzungen": [],
+          "hilfreich": ["9.4-boerse", "9.2-kauf-buchen"],
+          "ap": ["AP 2023 HT 2.2.2 und 2.3", "AP 2024 NT 2.3.1, 2.3.2 und 2.4"]
+        },
+        {
+          "id": "9.4-aktienverkauf",
+          "nr": "4.6",
+          "titel": "200 · 7,00 € = 1.400,00 € Gewinn?",
+          "thema": "Aktien mit Gewinn und Verlust verkaufen",
+          "voraussetzungen": ["9.4-aktienkauf"],
+          "hilfreich": [],
+          "ap": ["AP 2023 HT 2.4", "AP 2024 NT 2.5"]
+        },
+        {
+          "id": "9.4-entscheidung",
+          "nr": "4.7",
+          "titel": "Hat sich das gelohnt?",
+          "thema": "Geldanlagen vergleichen und beraten",
+          "voraussetzungen": ["9.4-magisches-dreieck", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf"],
+          "hilfreich": ["9.4-sachwerte"],
+          "ap": ["AP 2025 HT 2"]
+        }
+      ]
     }
   ]
 }

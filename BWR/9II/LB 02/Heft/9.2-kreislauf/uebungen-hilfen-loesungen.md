@@ -11,10 +11,10 @@ Verfolge jedes Mal den Weg des Geldes: Wer bezahlt es, wohin kommt es und wer ka
 | Satz | Antwort | Grund |
 |---|---|---|
 | A | [[falsch]] | Das Geld kommt mit den Verkaufserlösen herein. Zurücklegen muss man es selbst. |
-| B | [[richtig]] | Mit jeder verkauften Gitarre kommt nur ihr Anteil zurück. |
+| B | [[richtig]] | Abschreibung ist nur Aufwand. Das gilt mit und ohne Gewinn. |
 | C | [[falsch]] | Für die Abschreibung fließt kein Geld ab. Bezahlt wurde die Fräse beim Kauf. |
 | D | [[falsch]] | [[Was ausgegeben ist, ist nicht mehr da.]] |
-| E | [[richtig]] | Sie ist Aufwand und macht den Gewinn kleiner. |
+| E | [[richtig]] | Ohne Abschreibung entsteht dafür kein Aufwand mehr. |
 
 **Das muss bei D drinstehen:** Das Geld ist ausgegeben und fehlt dann für die neue Fräse.
 

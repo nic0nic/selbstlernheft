@@ -97,7 +97,7 @@
 > [!GUT ZU WISSEN]
 > Die Finanzaufsicht BaFin warnt vor solchen Angeboten. Typische Warnzeichen für **Betrug** sind ein hoher Gewinn, der „garantiert“ sein soll, und Zeitdruck wie „nur noch heute“.
 
-> [!MERKE|zusammen] Eine Geldanlage beurteilen
+> [!MERKE|zusammen|braucht=4.1.9] Eine Geldanlage beurteilen
 > **Liquidität, Sicherheit und Rendite** bilden das **magische Dreieck der Geldanlage**. Alle drei Ziele zugleich erreicht man nie ganz, dafür müsste man zaubern können. Welches Ziel vorgeht, hängt davon ab, **wann man das Geld braucht**. Wer nachhaltig anlegt, prüft auch **ökologische, soziale und ethische** Kriterien.
 >
 > | Art der Anlage | Beispiel |

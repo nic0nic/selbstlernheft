@@ -1,6 +1,7 @@
 {
   "lernbereich": 2,
   "titel": "Anlagenbereich",
+  "lehrplan": ["9.2-abschreibung-linear", "9.2-kreislauf", "9.2-investition", "9.2-investitionsrechnung", "9.2-anschaffungskosten", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen", "9.2-immobilie", "9.2-gwg", "9.2-laufende-kosten", "9.2-gemischt"],
   "bereiche": [
     {
       "name": "kauf",
@@ -73,8 +74,8 @@
           "thema": "Abschreibung buchen",
           "voraussetzungen": [],
           "hilfreich": ["9.2-kauf-buchen", "9.2-zeitanteilig"],
-          "ap": ["AP 2025 HT 4.5.2"],
-          "ap_mit": [{"ap": "AP 2025 NT 2.2.2", "braucht": ["9.2-abschreibung-linear", "9.2-kauf-buchen"]}]
+          "ap": [],
+          "ap_mit": [{"ap": "AP 2025 HT 4.5.2", "braucht": ["9.2-zeitanteilig"]}, {"ap": "AP 2025 NT 2.2.2", "braucht": ["9.2-abschreibung-linear", "9.2-kauf-buchen"]}]
         },
         {
           "id": "9.2-gwg",

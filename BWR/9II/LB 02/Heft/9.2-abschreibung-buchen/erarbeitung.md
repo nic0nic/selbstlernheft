@@ -87,3 +87,5 @@
 > - Gebucht wird am 31.12., immer mit dem Betrag, der in dieses Jahr gehört.
 > - Fahrzeuge, Computer und Möbel buchst du genauso. Statt `0700 MA` nimmst du ihr Konto.
 > - Grundstücke werden nicht planmäßig abgeschrieben.
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.7 ist geschafft. Die Übungen kannst du auch später machen.</div>

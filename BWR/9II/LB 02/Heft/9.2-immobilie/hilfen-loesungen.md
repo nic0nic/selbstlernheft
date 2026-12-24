@@ -11,7 +11,7 @@ Aylin hat viermal so viel bestellt wie Ben. Teile die 5,00 € in fünf gleiche 
 
 ### Hilfe 2.9.5 Buchungssätze
 
-1. Was Saitgig dem Verkäufer schuldet, steht auf demselben Konto wie beim Kauf einer Maschine auf Ziel: `4400 VE`.
+1. Der Betrag im Haben ist die Summe der beiden Beträge im Soll.
 2. Für b) brauchst du dieselben zwei Konten im Soll wie bei a).
 
 # Lösungen

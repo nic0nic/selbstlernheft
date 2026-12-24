@@ -108,7 +108,7 @@
 >    [[linien 3]]
 >    Lösung: Angebot 1. Es kostet im Jahr 5.200,00 € weniger und das Geld ist schneller wieder da (2,50 statt 2,68 Jahre). Außerdem ist die Staubabsaugung eingebaut und der Kundendienst kommt aus Augsburg.
 
-> [!MERKE|zusammen] Zwei Rechnungen vor dem Kauf
+> [!MERKE|zusammen|braucht=2.4.12] Zwei Rechnungen vor dem Kauf
 > **Der Kaufpreis allein entscheidet nicht.** Auch Gründe zählen, die man nicht ausrechnen kann.
 >
 > kalkulatorische Zinsen = \frac{Anschaffungskosten · Zinssatz}{2 · 100}

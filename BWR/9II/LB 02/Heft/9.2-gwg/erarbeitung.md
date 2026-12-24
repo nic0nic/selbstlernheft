@@ -60,16 +60,15 @@
 >    6540 ABGWG | 1.591,00
 >    an 0890 GWG | 1.591,00
 >    ```
-> 5. Lampe und Regal stehen auf `6800 BMK`. Begründe in einem Satz, warum Aylin sie am 31.12. nicht abschreibt.
->
->    [[linien 1]]
->    Lösung: Sie sind schon seit dem Kauf Aufwand.
+> 5. Im Dezember kauft Saitgig noch zwei Geräte. Berechne, wie viel Aufwand jedes im Jahr {{GJ}} bringt. Bei normalen Anlagen gilt: Preis geteilt durch Nutzungsdauer, und es zählen nur die Monate ab dem Kauf. **(Hilfe)**
+>    <div class="bz"><b>A</b> Schwingschleifer, 780,00 € netto: <span class="a" style="min-width:30mm">780,00</span> €</div>
+>    <div class="bz"><b>B</b> Poliermaschine, 960,00 € netto, Nutzungsdauer 8 Jahre: <span class="a" style="min-width:30mm">10,00</span> €</div>
 
-> [!MERKE|zusammen] Kleine Anschaffungen
+> [!MERKE|zusammen|braucht=2.8.6, 2.8.8, 2.8.9] Kleine Anschaffungen
 > **Für einen Akkuschrauber rechnet niemand fünf Jahre.** Was wenig kostet, wird im Jahr des Kaufs ganz zu Aufwand.
 >
-> - **bis 250,00 €:** Kleingüter, `6800 BMK`
-> - **über 250,00 € bis 800,00 €:** GWG, `0890 GWG`
-> - **über 800,00 €:** normales Konto der Anlage
+> - **bis 250,00 €:** Kleingüter, `6800 BMK`. Sie sind schon beim Kauf Aufwand, am 31.12. ist nichts zu tun.
+> - **über 250,00 € bis 800,00 €:** GWG, `0890 GWG`. Am 31.12. werden sie ganz abgeschrieben.
+> - **über 800,00 €:** normales Konto der Anlage, Abschreibung über die Nutzungsdauer
 > - Prüfe immer: ohne Umsatzsteuer? Rabatt abgezogen? Preis für **ein** Stück?
 > - Die Grenzen folgen aus dem Einkommensteuergesetz (Stand 12/2026). Der Staat kann sie ändern.

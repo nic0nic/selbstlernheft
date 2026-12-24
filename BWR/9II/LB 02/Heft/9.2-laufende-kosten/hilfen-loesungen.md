@@ -21,7 +21,7 @@
 
 ### Lösung 2.11.2 Der Beleg ohne Steuer
 
-Beleg [[C]], Zeile [[19 % USt]], Konto [[2600 VORST]]
+Beleg [[C]], Konto [[2600 VORST]]
 
 Beiträge für Versicherungen sind von der Umsatzsteuer befreit. Darin steckt zwar eine Versicherungsteuer, aber die bekommt Saitgig nicht vom Finanzamt zurück. Deshalb sind die ganzen 1.200,00 € Aufwand.
 

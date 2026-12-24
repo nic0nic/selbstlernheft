@@ -18,10 +18,10 @@
 > ```
 
 > [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf (auf dem Block)
-> Hier läuft alles so ab wie in der Abschlussprüfung.
+> Hier läuft alles so ab wie in der Abschlussprüfung. Plane bis zum Selbsttest ungefähr 45 Minuten ein, am besten an einem neuen Tag.
 > 1. Leite aus dem Fall ein **soziales** und ein **ökonomisches** Investitionsziel ab. Schreibe zu jedem einen Satz mit „da“. **(Hilfe)**
 > 2. Berechne die Anschaffungskosten der Absauganlage. Zur Kontrolle: Es müssen 24.000,00 € herauskommen. **(Hilfe)**
-> 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. **(Hilfe)**
+> 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. Zum Rückfluss gehören die Abschreibung, die kalkulatorischen Zinsen und der zusätzliche Gewinn. Die Formeln stehen im Merkkasten von Abschnitt 2.4. **(Hilfe)**
 > 4. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Übersicht, trotzdem die Anlage von Kolbinger zu nehmen.
 >
 >    | | Lautstärke | Lieferzeit | saugt ab | Stromverbrauch |

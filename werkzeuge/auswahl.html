@@ -72,7 +72,7 @@ input[type=number]{width:92px}
 <label class="wahl"><input type="radio" name="merke" value="abschnitt">ans Ende des Abschnitts</label>
 <label class="wahl"><input type="radio" name="merke" value="bereich">ans Ende des Bereichs</label>
 </div>
-<p class="leise">An der alten Stelle steht dann ein Verweis mit Seitenzahl. Merkkästen, die eine Aufgabe braucht, bleiben stehen. Einzeln entscheidest du in der Vorschau, rechts oben am Merkkasten.</p>
+<p class="leise">An der alten Stelle steht dann ein Verweis mit Seitenzahl. Merkkästen, die eine Aufgabe braucht, bleiben stehen. Einzeln entscheidest du in der Vorschau, rechts oben am Merkkasten oder am Verweis.</p>
 <div class="knoepfe"><button type="button" id="merkweg">Zurücksetzen</button> <span id="merkzahl" class="leise" style="align-self:center"></span></div>
 <h2>Seitenumbrüche</h2>
 <p class="leise">Zeige in der Vorschau links neben einen Kasten: „Umbruch“ beginnt dort eine neue Seite. Oben auf jeder Seite kannst du den Umbruch entfernen.</p>
@@ -371,14 +371,16 @@ input[type=number]{width:92px}
         const k = c.dataset.kasten;
         if (!k || schon.has(k)) return;                   // Fortsetzung eines geteilten Textes
         schon.add(k);
-        if (c.matches('.ueb') && /\/[eu]:/.test(k)) {
-          const m = doc.createElement('select'), einzeln = A.merkkasten[k];
-          m.className = 'griff merkort' + (einzeln ? ' hand' : ''); m.dataset.merk = k;
-          m.setAttribute('aria-label', `Ort des Merkkastens „${c.querySelector('.uebt').textContent}“`);
-          const vor = brauchen(c).length ? 'platz' : A.merke;
+        const verweis = c.matches('.verweis');
+        if ((c.matches('.ueb') || verweis) && /\/[eu]:/.test(k)) {   // am Kasten und am Verweis, der an seiner alten Stelle steht
+          const id = verweis ? k.replace(/\/verweis$/, '') : k, kasten = verweis ? merkkastenVon(doc, id) : c;
+          const m = doc.createElement('select'), einzeln = A.merkkasten[id];
+          m.className = 'griff merkort' + (einzeln ? ' hand' : ''); m.dataset.merk = id;
+          m.setAttribute('aria-label', `Ort des Merkkastens „${kasten.querySelector('.uebt').textContent}“` + (verweis ? ', am Verweis' : ''));
+          const vor = brauchen(kasten).length ? 'platz' : A.merke;
           [['', `wie eingestellt: ${ORTE[vor]}`], ...Object.entries(ORTE)].forEach(([w, t]) => { const o = doc.createElement('option'); o.value = w; o.textContent = t; m.append(o); });
           m.value = einzeln || '';
-          m.style.top = Math.round(c.getBoundingClientRect().top - y0 - 10) + 'px';
+          m.style.top = Math.round(c.getBoundingClientRect().top - y0 - (verweis ? 3 : 10)) + 'px';
           p.append(m);
         }
         if (!s && !i) return;
@@ -394,12 +396,15 @@ input[type=number]{width:92px}
     });
   }
 
+  const merkkastenVon = (doc, k) => [...doc.querySelectorAll('.pc>.ueb')].find(e => e.dataset.kasten === k);
+
+  /** Danach bleibt die Ansicht an der alten Stelle: beim Verweis oder, wenn der Kasten dort steht, beim Kasten. */
   function merkortAendern(k, w) {
     if (w) A.merkkasten[k] = w; else delete A.merkkasten[k];
     baue();
-    const doc = fenster.document, m = [...doc.querySelectorAll('.merkort')].find(x => x.dataset.merk === k);
-    const zu = w && w !== 'platz' ? brauchen([...doc.querySelectorAll('.pc>.ueb')].find(e => e.dataset.kasten === k)) : [];
-    nachher(`Der Merkkasten steht jetzt auf Seite ${seitenListe().findIndex(p => p.contains(m)) + 1}.` + (zu.length ? ` Achtung: ${zu.length > 1 ? 'Aufgaben' : 'Aufgabe'} ${aufzaehlung(zu)} ${zu.length > 1 ? 'brauchen' : 'braucht'} diesen Merkkasten.` : ''));
+    const doc = fenster.document, kasten = merkkastenVon(doc, k), m = [...doc.querySelectorAll('.merkort')].find(x => x.dataset.merk === k);   // der Verweis steht immer vor dem Kasten
+    const zu = w && w !== 'platz' ? brauchen(kasten) : [];
+    nachher(`Der Merkkasten steht jetzt auf Seite ${seitenListe().findIndex(p => p.contains(kasten)) + 1}.` + (zu.length ? ` Achtung: ${zu.length > 1 ? 'Aufgaben' : 'Aufgabe'} ${aufzaehlung(zu)} ${zu.length > 1 ? 'brauchen' : 'braucht'} diesen Merkkasten.` : ''));
     m.focus({preventScroll: true}); m.scrollIntoView({block: 'center'});
   }
 

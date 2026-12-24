@@ -9,6 +9,10 @@
 
 Was muss vorher passiert sein? Bezahlen kann der Kunde erst, wenn der Preis feststeht.
 
+### Hilfe 2.10.4 Reicht das Geld?
+
+Mit jeder Gitarre, die nicht verkauft wird, fehlt ihr Anteil. Drei Viertel verkauft heißt: Drei Viertel des Geldes kommen zurück.
+
 ### Hilfe 2.10.5 Steuer
 
 Wie oft stecken 100,00 € in 16.000,00 €? So oft spart Jakob 30,00 €.
@@ -47,15 +51,17 @@ Schuld ist die Zeile [[Abschreibungen]]. In allen anderen Zeilen stehen links un
 
 In den Karten von oben links nach unten rechts stehen also: 3, 1, 4, 2.
 
-### Lösung 2.10.4 Antwort für Jakob
+### Lösung 2.10.4 Reicht das Geld?
 
 **a)** 88.000,00 – 80.000,00 = [[8.000,00]] €
 
-**b)** [[Das meiste Geld ist schon im Betrieb, nur für die fehlenden 8.000,00 € braucht Jakob Gewinn oder einen kleinen Kredit.]]
+**b)** Zurück kommen 80.000,00 · 3 : 4 = [[60.000,00]] €
 
-**Das muss drinstehen:** Der größte Teil ist schon da, und 8.000,00 € fehlen noch.
+Es fehlen 88.000,00 – 60.000,00 = [[28.000,00]] €
 
-**Aufgepasst:** Das gilt nur, wenn Jakob das Geld auch zurückgelegt hat. Hat er es für etwas anderes ausgegeben, muss er doch zur Bank.
+**Typischer Fehler:** 20.000,00 €. Das fehlt nur gegenüber dem alten Preis. Die neue Fräse kostet aber 88.000,00 €.
+
+**Antwort für Jakob:** Das meiste Geld ist schon im Betrieb, wenn er es zurückgelegt hat. Nur für den fehlenden Teil braucht er Gewinn oder einen Kredit.
 
 ### Lösung 2.10.5 Steuer
 

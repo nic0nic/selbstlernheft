@@ -14,7 +14,7 @@ Bei Weg 1 fehlt die Fracht auf dem Konto der Maschine. Ziehe sie von ① ab.
 ### Lösung 2.5.1 Anschaffungskosten
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | CNC-Fräse | € |
+> | | a) CNC-Fräse | € |
 > |---|---|---|
 > | | Listenpreis | 80.000,00 |
 > | – | Rabatt (80.000,00 · 5 : 100) | 4.000,00 |
@@ -22,9 +22,11 @@ Bei Weg 1 fehlt die Fracht auf dem Konto der Maschine. Ziehe sie von ① ab.
 > | + | Montage | 2.500,00 |
 > | **=** | **Anschaffungskosten** ① | [[80.000,00]] |
 
-Dass Listenpreis und AK gleich sind, ist Zufall. Der Rabatt ist genauso hoch wie Fracht und Montage zusammen.
-
 **Typischer Fehler:** 95.200,00 €. Das ist der Betrag mit Umsatzsteuer. Die Umsatzsteuer gehört nicht zu den AK.
+
+**b)** [[Beide sind gleich, denn der Rabatt ist so hoch wie Fracht und Montage zusammen (4.000,00 €).]]
+
+Das ist Zufall. Meistens kommt ein anderer Betrag heraus als der Listenpreis.
 
 ### Lösung 2.5.2 Zwei Wege
 
@@ -37,11 +39,11 @@ Dass Listenpreis und AK gleich sind, ist Zufall. Der Rabatt ist genauso hoch wie
 
 Ohne die Lieferung könnte Saitgig mit der Fräse nichts anfangen. Deshalb gehört die Fracht zu ihrem Wert.
 
-### Lösung 2.5.3 Zahlen auf der Rechnung
+### Lösung 2.5.3 Der Entwurf
 
-② Umsatzsteuer: [[15.200,00 €]]
+[[Die Umsatzsteuer gehört nicht zu den AK, denn Saitgig bekommt sie als Vorsteuer zurück.]]
 
-③ Rechnungsbetrag: [[95.200,00 €]]
+**Das muss drinstehen:** Auf `0700 MA` steht zu viel, nämlich auch die Umsatzsteuer von 15.200,00 €. Oder: Die Zeile `2600 VORST` fehlt.
 
 ### Lösung 2.5.4 Buchungssatz
 
@@ -57,11 +59,7 @@ an 4400 VE | 95.200,00
 
 ### Lösung 2.5.5 Anlagenkarte
 
-| Anlagenkarte | Inventar-Nr. 57 | | |
-|---|---|---|---|
-| Bezeichnung | [[CNC-Fräse]] | Nutzungsdauer | 5 Jahre |
-| Konto | [[0700 MA]] | Abschreibungssatz | 20 % |
-| Lieferer | [[Maschinenbau Kolbinger]] | Verfahren | linear |
-| Anschaffungsdatum | [[10.04.{{GJ}}]] | AK ① | [[80.000,00]] € |
+- Konto: nicht `0870 BGA`, sondern [[0700 MA]]. Eine Fräse ist eine Maschine und kein Möbelstück.
+- Anschaffungskosten: nicht 95.200,00 €, sondern [[80.000,00 €]]. Auf der Karte steht derselbe Betrag wie auf `0700 MA`, also ohne Umsatzsteuer.
 
-**Typischer Fehler:** 95.200,00 € bei den AK. Auf der Karte steht derselbe Betrag wie auf `0700 MA`, also ohne Umsatzsteuer.
+Alle anderen Einträge stimmen.

@@ -62,7 +62,7 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >    [ ] Nach fünf Jahren ist der Restbuchwert bei beiden Methoden 0,00 €.
 >    ```
 
-> [!MERKE|zusammen] Lineare Abschreibung
+> [!MERKE|zusammen|braucht=2.3.7, 2.3.10] Lineare Abschreibung
 > **Gerecht ist: Jedes Jahr, in dem die Fräse arbeitet, trägt den gleichen Teil der AK.**
 >
 > Abschreibung im Jahr = \frac{Anschaffungskosten}{Nutzungsdauer in Jahren}
@@ -73,3 +73,5 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 > - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** jedes Jahr der gleiche Prozentsatz vom Restbuchwert. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
 > - **AfA** heißt **Absetzung für Abnutzung**. So nennt das Steuerrecht die Abschreibung.
 > - Grundstücke nutzen sich nicht ab. Sie werden **nicht** planmäßig abgeschrieben.
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.3 ist geschafft. Die Übungen kannst du auch später machen.</div>

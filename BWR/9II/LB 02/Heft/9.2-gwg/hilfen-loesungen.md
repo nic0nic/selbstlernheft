@@ -18,6 +18,10 @@ Suche in deiner Reihe zwei Nachbarn, die fast gleich viel kosten, aber auf versc
 
 Alles, was im Soll steht, wird abgeschrieben. Danach ist das Konto leer. Der Buchungssatz ist gebaut wie bei der CNC-Fräse: Aufwandskonto an Anlagekonto.
 
+### Hilfe 2.8.5 Zwei Geräte im Dezember
+
+Schau zuerst, welches Gerät unter der Grenze von 800,00 € liegt. Beim anderen zählt nur ein Monat von zwölf.
+
 # Lösungen
 
 ### Lösung 2.8.1 Geordnete Preise
@@ -69,8 +73,16 @@ an 0890 GWG | 1.591,00
 
 **Typischer Fehler:** `6520 ABSA` statt `6540 ABGWG`. Für GWG gibt es ein eigenes Konto. In der Prüfung zeigt dir oft nur das Konto `0890 GWG` in der Aufgabe, dass du `6540 ABGWG` brauchst.
 
-### Lösung 2.8.5 Lampe und Regal
+### Lösung 2.8.5 Zwei Geräte im Dezember
 
-[[Sie sind schon seit dem Kauf Aufwand.]]
+**A** Der Schwingschleifer ist ein GWG. Er wird im Jahr des Kaufs ganz abgeschrieben: [[780,00]] €
 
-**Das muss drinstehen:** `6800 BMK` ist ein Aufwandskonto, oder: Die Kosten sind schon beim Kauf als Aufwand gebucht. Ein zweites Mal darf man sie nicht als Aufwand buchen.
+**B** Die Poliermaschine kostet mehr als 800,00 €. Sie kommt auf `0700 MA`.
+
+Volles Jahr: 960,00 : 8 = 120,00 €
+
+Nur der Dezember zählt: 120,00 · 1 : 12 = [[10,00]] €
+
+Das billigere Gerät bringt in diesem Jahr also viel mehr Aufwand. Die übrigen 950,00 € der Poliermaschine folgen in den nächsten Jahren.
+
+**Typischer Fehler:** 65,00 € bei A. Für GWG zählst du keine Monate.

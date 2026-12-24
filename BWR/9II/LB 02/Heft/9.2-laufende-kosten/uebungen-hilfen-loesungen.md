@@ -6,9 +6,9 @@ Prüfe bei jedem Beleg zwei Dinge: Steht Umsatzsteuer darauf? Wie wird bezahlt?
 
 # Lösungen
 
-### Lösung 2.11.4 Drei neue Belege
+### Lösung 2.11.4 Entwürfe
 
-**A** Reparatur, bar
+**A** [[falsch]]. Bezahlt wurde bar, also aus der Kasse:
 
 ```buchung
 6160 FRI | 240,00
@@ -16,7 +16,7 @@ Prüfe bei jedem Beleg zwei Dinge: Steht Umsatzsteuer darauf? Wie wird bezahlt?
 an 2880 KA | 285,60
 ```
 
-**B** Lagercontainer, noch offen
+**B** [[falsch]]. Die Vorsteuer fehlt. Aufwand ist nur der Betrag ohne Umsatzsteuer:
 
 ```buchung
 6700 AWMP | 900,00
@@ -24,29 +24,15 @@ an 2880 KA | 285,60
 an 4400 VE | 1.071,00
 ```
 
-**C** Versicherung, ohne Vorsteuer
+**C** [[richtig]]. Auf dem Beleg steht keine Umsatzsteuer, also gibt es auch keine Vorsteuer.
 
-```buchung
-6900 VBEI | 720,00
-an 2800 BK | 720,00
-```
+### Lösung 2.11.5 Konto im Soll
 
-### Lösung 2.11.5 Anlagekonto oder Aufwand
-
-| Vorgang | Antwort | Grund |
+| Vorgang | Konto | Grund |
 |---|---|---|
-| A | [[Anlagekonto]] | einmalig beim Kauf, gehört zu den AK |
-| B | [[Aufwand]] | erhält den Lieferwagen nur |
-| C | [[Aufwand]] | Die Hebebühne gehört weiter dem Vermieter. |
-| D | [[Anlagekonto]] | gehört zu den AK der neuen Kabine |
-| E | [[Aufwand]] | Reparatur, der Kombi war schon da |
-| F | [[Aufwand]] | wiederkehrende Kosten, keine neue Anlage |
-
-### Lösung 2.11.6 Welches Konto
-
-| Vorgang | Konto |
-|---|---|
-| Feuerversicherung | [[6900 VBEI]] |
-| Reifen wechseln lassen | [[6160 FRI]] |
-| Kauf einer Kreissäge | [[0700 MA]] |
-| Lieferwagen mieten | [[6700 AWMP]] |
+| A | [[0700 MA]] | einmalig beim Kauf, gehört zu den AK der Maschine |
+| B | [[6160 FRI]] | Aufwand, erhält den Lieferwagen nur |
+| C | [[6700 AWMP]] | Aufwand, die Hebebühne gehört weiter dem Vermieter |
+| D | [[0700 MA]] | gehört zu den AK der neuen Kabine |
+| E | [[6900 VBEI]] | Aufwand, es kommt keine Anlage dazu |
+| F | [[0840 FP]] | einmalig beim Kauf, gehört zu den AK des Fahrzeugs |

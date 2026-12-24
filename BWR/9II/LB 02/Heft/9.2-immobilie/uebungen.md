@@ -23,5 +23,5 @@
 >
 >    **A** Der Notar schickt seine Rechnung an den Verkäufer, denn der bekommt ja das Geld.\
 >    **B** Durch die Grundbuchgebühr steigt der Wert auf den Anlagekonten von Saitgig.\
->    **C** Von der Grundbuchgebühr kann sich Saitgig 19 % als Vorsteuer zurückholen.\
+>    **C** Die Umsatzsteuer auf der Rechnung des Notars erhöht die Anschaffungskosten.\
 >    **D** Die Grunderwerbsteuer für das Grundstück wird nie planmäßig abgeschrieben.

@@ -61,5 +61,5 @@ an 0530 BVG | 3.307,50
 |---|---|---|
 | A | [[falsch]] | Den Notar bezahlt der Käufer, also Saitgig. |
 | B | [[richtig]] | Die Gebühr ist kein Aufwand. Sie gehört zu den AK und wird aktiviert. |
-| C | [[falsch]] | Die Grundbuchgebühr enthält keine Umsatzsteuer. Vorsteuer gibt es nur beim Notar. |
+| C | [[falsch]] | Saitgig bekommt sie als Vorsteuer zurück. Sie steht auf `2600 VORST`. |
 | D | [[richtig]] | Sie steckt in den AK des Grundstücks, und das nutzt sich nicht ab. |

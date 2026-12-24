@@ -54,7 +54,7 @@
 >
 >    16.000,00 · [[3|16mm]] : 12 = [[4.000,00|36mm]] €
 
-> [!MERKE|zusammen] Zeitanteilige Abschreibung
+> [!MERKE|zusammen|braucht=2.6.7, 2.6.8, 2.6.9, 2.6.10] Zeitanteilige Abschreibung
 > **Im ersten Jahr zählen nur die Monate, in denen die Anlage da ist. Der Monat des Kaufs zählt ganz, egal an welchem Tag gekauft wurde.** So schreibt es das Steuerrecht vor.
 >
 > Abschreibung im ersten Jahr = \frac{Abschreibung im vollen Jahr · Monate}{12}

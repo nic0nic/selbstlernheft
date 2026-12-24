@@ -40,7 +40,7 @@
 >    | **=** | **Anschaffungskosten** | [[210.000,00|28mm]] | [[42.000,00|28mm]] | ⑤ [[168.000,00|28mm]] |
 
 > [!AUFGABEN|nr=2.9|zusammen] Das Gebäude abschreiben
-> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor: **3 % der AK im Jahr**.
+> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor, **hier 3 % der AK im Jahr**.
 > 4. Berechne die Abschreibung des Gebäudes.
 >    <div class="bz"><b>a)</b> in einem vollen Jahr:</div>
 >
@@ -51,7 +51,7 @@
 >    [[5.040,00|34mm]] · [[4|14mm]] : 12 = [[1.680,00|34mm]] €
 
 > [!AUFGABEN|nr=2.9|zusammen] Den Kauf buchen
-> Grundstücke stehen auf `0500 GR`, Betriebsgebäude auf `0530 BVG` (Betriebs- und Verwaltungsgebäude). Beim Kauf einer Immobilie fällt in der Regel keine Umsatzsteuer an, dafür die Grunderwerbsteuer. Du buchst also keine Vorsteuer.
+> Grundstücke stehen auf `0500 GR`, Betriebsgebäude auf `0530 BVG` (Betriebs- und Verwaltungsgebäude). Beim Kauf einer Immobilie fällt in der Regel keine Umsatzsteuer an, dafür die Grunderwerbsteuer. Du buchst also keine Vorsteuer. Was Saitgig dem Verkäufer schuldet, steht wie beim Kauf einer Maschine auf Ziel auf `4400 VE`.
 > 5. Bilde die Buchungssätze. Bezahlt wird beides später. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Kaufvertrag: Im Soll stehen ① und ②. Im Haben steht, was Saitgig dem Verkäufer schuldet.</div>
 >
@@ -76,3 +76,5 @@
 >
 > - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar, denn nur seine Rechnung enthält Umsatzsteuer.
 > - Abgeschrieben wird nur das Gebäude, und zwar von den AK **mit** Nebenkosten.
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.9 ist geschafft. Die Übungen kannst du auch später machen.</div>
