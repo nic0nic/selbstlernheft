@@ -10,6 +10,7 @@ Rolle und Ablauf einer Sitzung stehen in `PROMPT.md`, der aktuelle Stand in `STA
 
 ```
 Fach/Jgst+Zweig/Lernbereich      z. B. BWR/9II/LB 03/
+WR/                              Sammelstelle für Inhalte aus Wirtschaft und Recht, die in BwR auffallen
 BWR/Lehrplan/                    Lehrpläne als Markdown (7–10 II, 7–8 IIIa), README.md mitlesen
 BWR/9II/Saitgig.md               Stammdaten des Unternehmens (gilt für alle LB)
 BWR/9II/LB 0N/Konzept.md         Analyse und Bauplan des Lernbereichs
