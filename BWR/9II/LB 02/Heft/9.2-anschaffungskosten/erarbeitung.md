@@ -1,6 +1,6 @@
 ## 2.2 Was kostet die Fräse wirklich?
 
-> [!DAS IST DER FALL|zusammen]
+> [!DAS IST DER FALL|zusammen|stil=--summe:'Angebotspreis mit Umsatzsteuer']
 > Jakob hat ein Angebot für eine computergesteuerte Oberfräse (CNC-Fräse) bekommen:
 >
 > ```beleg rechnung
@@ -28,7 +28,7 @@
 >    [ ] Saitgig darf sie vom Rabatt abziehen.
 >    ```
 
-> [!AUFGABEN|nr=2.2|zusammen] Bens Zahl
+> [!AUFGABEN|nr=2.2|zusammen|stil=--spalte:'Kosten'] Bens Zahl
 > 2. Auf Bens Zettel stehen fünf Beträge, alle ohne Umsatzsteuer.
 >    <div class="bz"><b>a)</b> Entscheide für jeden Betrag: Fällt er nur <b>einmal</b> an, bis die Fräse fertig aufgestellt ist? Oder fällt er im Betrieb <b>laufend</b> an, also immer wieder? <b>(Hilfe)</b></div>
 >

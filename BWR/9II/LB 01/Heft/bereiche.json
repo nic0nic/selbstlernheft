@@ -1,0 +1,81 @@
+{
+  "lernbereich": 1,
+  "titel": "Unternehmensführung und Einkommen des Unternehmers",
+  "bereiche": [
+    {
+      "name": "fuehrung",
+      "titel": "Führung",
+      "abschnitte": [
+        {
+          "id": "9.1-fuehrungsaufgaben",
+          "nr": "1.1",
+          "titel": "Was macht eigentlich ein Chef?",
+          "thema": "Aufgaben der Unternehmensführung",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": []
+        },
+        {
+          "id": "9.1-leitungssysteme",
+          "nr": "1.2",
+          "titel": "Wer sagt wem, was zu tun ist?",
+          "thema": "Leitungssysteme",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": ["AP 2023 NT 2.2", "AP 2024 NT 6.1.1 bis 6.1.3"]
+        },
+        {
+          "id": "9.1-fuehrungsstile",
+          "nr": "1.3",
+          "titel": "Allein entscheiden oder gemeinsam?",
+          "thema": "Führungsstile",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": ["AP 2023 HT 3.4.3", "AP 2023 NT 2.1", "AP 2024 HT 2.1.3", "AP 2024 NT 6.2", "AP 2025 HT 3.3.1"]
+        },
+        {
+          "id": "9.1-fuehrungstechniken",
+          "nr": "1.4",
+          "titel": "Wie gibt man Arbeit richtig ab?",
+          "thema": "Führungstechniken",
+          "voraussetzungen": [],
+          "hilfreich": ["9.1-fuehrungsstile"],
+          "ap": []
+        }
+      ]
+    },
+    {
+      "name": "geld",
+      "titel": "Geld des Unternehmers",
+      "abschnitte": [
+        {
+          "id": "9.1-unternehmerlohn",
+          "nr": "1.5",
+          "titel": "Ist Jakob mit 100.000,00 € Gewinn reich?",
+          "thema": "Unternehmerlohn",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": []
+        },
+        {
+          "id": "9.1-privatkonto",
+          "nr": "1.6",
+          "titel": "Darf der Urlaub vom Geschäftskonto bezahlt werden?",
+          "thema": "Privatkonto",
+          "voraussetzungen": [],
+          "hilfreich": ["9.1-unternehmerlohn"],
+          "ap": ["AP 2024 NT 6.3.1 und 6.3.2"]
+        },
+        {
+          "id": "9.1-privatabschluss",
+          "nr": "1.7",
+          "titel": "Hat sich Miriam verrechnet?",
+          "thema": "Privatkonto abschließen und Eigenkapitalvergleich",
+          "voraussetzungen": ["9.1-privatkonto"],
+          "hilfreich": [],
+          "ap": ["AP 2023 HT 5.2.1", "AP 2024 NT 6.3.3", "AP 2025 HT 5.2.1"]
+        }
+      ]
+    }
+  ]
+}

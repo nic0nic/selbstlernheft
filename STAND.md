@@ -43,7 +43,7 @@ Zurzeit nichts.
 - Bausteine liegen unter `LB 0N/Heft/<ID>/` als `erarbeitung.md`, `uebungen.md` und Hilfen/Lösungen. Bauskript in `LB 0N/Heft/`.
 
 ## Als Nächstes
-1. Erarbeitungen für „Geld des Unternehmers“ (Mara): fertig, 8 Seiten. Bauen: `python3 "BWR/9II/LB 01/Heft/bauen.py"`.
+1. Erarbeitungen für „Geld des Unternehmers“ (Mara): fertig, 8 Seiten. Bauen: `python3 werkzeuge/bauen.py --lb 1`.
 2. Bereich „Geld des Unternehmers“ komplett: Heft 13 Seiten, Hilfen und Lösungen 12, 35 Aufgaben. Kritik von Viktor und Emma eingearbeitet (`LB 01/Notes/`). Erste Rückmeldung der Lehrkraft steht als Regel in `CLAUDE.md`, **Mara arbeitet sie ein**. Vorher keinen weiteren Bereich beginnen. Ihre Rückmeldung als Regel in `CLAUDE.md` übernehmen.
 3. LB 02 bis 05 der Lehrkraft zur Freigabe vorlegen. Der Abgleich ist fertig (`BWR/9II/Abgleich.md`), ohne offene Muss-Punkte.
 4. Offen aus dem Abgleich: neun Kann-Punkte und eine Regel, was in der Zusammenfassung entfällt, wenn ein Abschnitt abgewählt ist. Vor der HTML-Auswahl klären.
@@ -53,5 +53,5 @@ Zurzeit nichts.
 8. **Bereich „Führung“ (LB 01):** von der Lehrkraft am 24.12.2026 zum Bau freigegeben, nach den neuen Regeln in `CLAUDE.md`. Erarbeitungen fertig (Mara, 8 Seiten mit Vorspann). Übungen und Zusammenfassung fertig (Paula), Heft LB 01 komplett mit 25 Seiten, kein Puffer. Viktor: 1 Muss, 6 Sollte (`LB 01/Notes/Kritik Heft Führung fachlich.md`). Emma: allein gut zu schaffen, fünf Stellen. Von Paula eingearbeitet, weiter 25 Seiten (`LB 01/Notes/Antwort auf Kritik Heft Führung.md`). **Läuft:** kurze Nachprüfung durch Viktor. Danach 1.1 bis 1.4 in `ONLINE` eintragen und übertragen.
 9. **LB 02 bis 05:** Die Lehrkraft ist am 24.12.2026 mit den geänderten Reihenfolgen einverstanden, solange sie im Heft Sinn ergeben (Vorlage `BWR/9II/Freigabe LB 02-05.md`). Erarbeitungen zu LB 02, Bereich „Vor dem Kauf“ (Simon): fertig, 9 statt 8,5 Seiten. **Läuft:** Lukas schreibt Übungen und Zusammenfassung, spart eine halbe Seite ein.
 10. **WR-Inhalte:** Fonds und ETF gehören laut Lehrkraft zu WR. Sammelliste in `WR/Inhalte aus BwR.md`, bisher nur eine Liste. Vor dem Bau von LB 04, 4.4 entscheiden, was dorthin wandert.
-11. **LB 03, Bereich „Kapital und Eigenfinanzierung“** (3.1 bis 3.3): Erarbeitungen fertig (Mara), 6 Seiten wie geplant. Danach Übungen (0,5 + 0,5 + 1 Seite) und Zusammenfassung (1 Seite), dann Kritik.
-12. **Gemeinsames Bauskript** `werkzeuge/bauen.py` für alle Lernbereiche. **Läuft:** Simon. Danach `LB 01/Heft/bauen.py` ersetzen und Verweise anpassen.
+11. **LB 03, Bereich „Kapital und Eigenfinanzierung“** (3.1 bis 3.3): Erarbeitungen fertig (Mara), 6 Seiten wie geplant. **Läuft:** Paula schreibt Übungen (0,5 + 0,5 + 1 Seite) und Zusammenfassung (1 Seite). Dann Kritik, auch: Merkkasten direkt unter 3.1.4.
+12. **Gemeinsames Bauskript** fertig (Simon): `python3 werkzeuge/bauen.py --lb N`, dazu `werkzeuge/heft.css` und `werkzeuge/vorspann.md`. Inhalt je Lernbereich steht in `LB 0N/Heft/bereiche.json`. Offen: Bei `--nur` steht „Es fehlt nichts“ auch dann im Vorspann, wenn eine Voraussetzung fehlt.

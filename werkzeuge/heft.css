@@ -40,3 +40,20 @@ code{font-family:inherit;font-size:inherit;font-weight:bold;white-space:nowrap}
 /* Lösungstexte in Schaubildern (class="lsg"): im Heft für Schüler unsichtbar */
 .s svg .lsg{visibility:hidden}
 .drittel .t{table-layout:fixed;width:100%}.drittel .t td{vertical-align:top}
+/* Rechenschema mit zwei Betragsspalten: klasse=geld doppelt (vor der Lücke darf eine Kreiszahl stehen). Der Name „zwei“ ist im Standardlayout schon vergeben */
+.geld.doppelt .t{width:160mm}.geld.doppelt .t td:nth-last-child(2),.geld.doppelt .t th:nth-last-child(2){width:36mm;text-align:right;white-space:nowrap}.geld.doppelt .t td:last-child,.geld.doppelt .t th:last-child{width:36mm}
+/* Tabelle links, Diagramm rechts */
+.tabbild{display:grid;grid-template-columns:80mm 1fr;gap:6mm;align-items:center;margin:1mm 0 2mm}.tabbild svg,.tabbild img{display:block;width:100%}.tabbild .t td{height:7mm;padding:.6mm 2mm;vertical-align:middle;text-align:right}.tabbild .t td:first-child{text-align:left;white-space:nowrap}
+/* Text links, Bild oder kleine Tabelle rechts (halb: rechts breiter) */
+.textbild{display:grid;grid-template-columns:1fr 68mm;gap:6mm;align-items:center;margin:0 0 1.5mm}.textbild.halb{grid-template-columns:1fr 88mm}.textbild svg,.textbild img{display:block;width:100%}.textbild .t{width:auto;margin:0}.textbild .t td,.textbild .t th{padding:.5mm 2mm}
+/* Schema mit einer Spalte für Beispiele */
+.sch td:nth-child(3){padding-left:8mm}.sch:has(td:nth-child(3)){margin-bottom:1.5mm}
+/* Feste Wörter der Bausteine ersetzen, je Kasten: stil=--spalte:'Kosten' (statt „Aussage“ bei richtigfalsch), stil=--summe:'Angebotspreis' (statt „Rechnungsbetrag“) */
+[style*="--spalte"] .rf tr>th:first-child,[style*="--summe"] .end>td:first-child{font-size:0}
+[style*="--spalte"] .rf tr>th:first-child::before{content:var(--spalte);font-size:10.5pt}[style*="--summe"] .end>td:first-child::before{content:var(--summe);font-size:9.5pt}
+/* Tabellen mit mehreren Betragsspalten: werte = Text, Beträge …; rechne = Vorzeichen, Text, Beträge … */
+.werte .t td:nth-child(n+2),.werte .t th:nth-child(n+2),.rechne .t td:nth-child(n+3),.rechne .t th:nth-child(n+3){text-align:right;white-space:nowrap}
+.rechne .t td:first-child{width:11mm;text-align:center;font-weight:bold}
+.werte .t td:has(.a),.rechne .t td:has(.a){height:7.2mm}
+/* Bruch: <span class="bruch"><span>oben</span><span>unten</span></span> */
+.bruch{display:inline-block;vertical-align:middle;text-align:center;line-height:1.3;margin:0 1mm}.bruch>span{display:block;padding:.4mm 1.5mm}.bruch>span:first-child{border-bottom:1pt solid currentColor}

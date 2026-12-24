@@ -13,7 +13,7 @@
 >
 > Für beide gilt: Nutzungsdauer 5 Jahre, Wartung und Versicherung 2.400,00 € im Jahr. Saitgig baut 2.400 Instrumente im Jahr. Jedes kommt einmal auf die Fräse.
 
-> [!AUFGABEN|nr=2.4|zusammen] Teil A: Was kostet jede Fräse im Jahr?
+> [!AUFGABEN|nr=2.4|zusammen|stil=--spalte:'Kosten'] Teil A: Was kostet jede Fräse im Jahr?
 > 1. <b>a)</b> Rate zuerst, welche Fräse auf Dauer günstiger ist. Mein Tipp: ☐ Angebot 1 &nbsp;&nbsp; ☐ Angebot 2
 >    <div class="bz"><b>b)</b> Angenommen, Saitgig baut nächstes Jahr nur halb so viele Instrumente. Entscheide, welche Kosten der Fräse gleich bleiben und welche sinken. <b>(Hilfe)</b></div>
 >
