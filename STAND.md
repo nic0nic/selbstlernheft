@@ -67,4 +67,4 @@ Zurzeit nichts.
 
 **LB 03, 3.1 bis 3.7:** Viktor: 0 Muss, 4 Sollte, 5 Kann, alle Zahlen richtig (`LB 03/Notes/Kritik Heft 3.1 bis 3.7 fachlich.md`). Umbrüche in der Lösungsdatei macht Nils, den Rest arbeitet Paula ein (neue Übung 3.7.9 zum Festdarlehen), sobald ein Platz frei ist. Danach Emma.
 
-**LB 03, Bereich „Kurzfristige Kredite und Alternativen“** (3.8 bis 3.11): Erarbeitungen fertig (Mara), Heft LB 03 jetzt 31 Seiten. Ein Bereich mit einer Zusammenfassung statt zwei wie im Konzept. **Läuft:** Paula arbeitet Viktors Kritik zu 3.1 bis 3.7 ein und schreibt Übungen und Zusammenfassung zu 3.8 bis 3.11.
+**LB 03, Bereich „Kurzfristige Kredite und Alternativen“** (3.8 bis 3.11): Erarbeitungen fertig (Mara), Heft LB 03 jetzt 31 Seiten. Ein Bereich mit einer Zusammenfassung statt zwei wie im Konzept. Paula hat Viktors Kritik zu 3.1 bis 3.7 eingearbeitet und Übungen und Zusammenfassung geschrieben: **LB 03 ist komplett, 34 Seiten, 96 Aufgaben.** **Läuft:** Viktor prüft 3.8 bis 3.11. Danach Emma für ganz LB 03. Für die HTML-Auswahl: 3.11.5 bis 3.11.7 brauchen teils 3.6, 3.7, 3.9.

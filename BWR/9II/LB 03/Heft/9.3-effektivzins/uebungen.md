@@ -14,3 +14,8 @@
 >     **B:** <span class="bruch"><span>15.600,00 · 100 · 360</span><span>77.600,00 · 1.800</span></span> = 4,02 %
 >
 >     **C:** <span class="bruch"><span>18.000,00 · 100 · 360</span><span>80.000,00 · 1.800</span></span> = 4,50 %
+> 11. Beurteile die Aussagen und berichtige die falschen.
+>
+>     **A** Bei einem Disagio ist der effektive Zinssatz höher als der Zinssatz im Angebot.\
+>     **B** Das Disagio muss Saitgig nicht zurückzahlen, weil es das Geld nie bekommen hat.\
+>     **C** Das Angebot mit dem niedrigsten Zinssatz ist immer das günstigste.

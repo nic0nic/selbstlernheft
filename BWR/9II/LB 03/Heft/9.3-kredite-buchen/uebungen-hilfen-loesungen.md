@@ -77,3 +77,31 @@ an 2800 BK | 12.972,55
 [[Bei Bens Buchung wäre der Gewinn um 11.532,55 € zu niedrig, weil die Tilgung kein Aufwand ist.]]
 
 **Das muss drinstehen:** „Gewinn zu niedrig“ und der Grund.
+
+### Lösung 3.7.9 Festdarlehen
+
+**a)** Disagio: 60.000,00 · 1,5 : 100 = 900,00 €
+
+```buchung luecke
+2800 BK | 59.100,00
+7510 ZAW | 900,00
+an 4250 LBKV | 60.000,00
+```
+
+**b)** Zinsen: 60.000,00 · 4,4 : 100 = [[2.640,00]] €
+
+```buchung luecke
+7510 ZAW | 2.640,00
+an 2800 BK | 2.640,00
+```
+
+**c)** [[Beim Festdarlehen wird der ganze Kredit am Ende der Laufzeit in einer Summe getilgt.]]
+
+**d)**
+
+```buchung luecke
+4250 LBKV | 60.000,00
+an 2800 BK | 60.000,00
+```
+
+**Typischer Fehler:** am Ende nur 59.100,00 € zurückgezahlt. Geschuldet ist der ganze Kreditbetrag.

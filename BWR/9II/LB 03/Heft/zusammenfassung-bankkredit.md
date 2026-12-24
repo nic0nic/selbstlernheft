@@ -12,6 +12,7 @@
 > | | Abzahlungsdarlehen | Annuitätendarlehen | Festdarlehen |
 > |---|---|---|---|
 > | **gleich bleibt** | Tilgung | Rate | Zinsen |
+> | **Tilgung** | jedes Jahr gleich | steigt | am Ende in einer Summe |
 > | **Vorteil** | am wenigsten Zinsen | gut planbar | anfangs wenig zu zahlen |
 >
 > Zinsen zahlt man immer für die **Restschuld**.

@@ -115,7 +115,7 @@
           "titel": "Wie finanziert Saitgig die Fräse?",
           "thema": "Finanzierung empfehlen",
           "voraussetzungen": ["9.3-alternativen"],
-          "hilfreich": ["9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-eigenkapitalquote", "9.3-kontokorrent"],
+          "hilfreich": ["9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-eigenkapitalquote", "9.3-kontokorrent", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-lieferantenkredit"],
           "ap": [],
           "ap_mit": [{"ap": "AP 2025 NT 4.1", "braucht": ["9.3-eigenfinanzierung", "9.3-darlehensarten"]}, {"ap": "AP 2023 NT 3.1 bis 3.2.4", "braucht": ["9.3-finanzierungsregel", "9.3-eigenkapitalquote", "9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-darlehensarten", "9.3-effektivzins", "9.3-kredite-buchen"]}, {"ap": "AP 2024 HT 4.2 bis 4.4", "braucht": ["9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen"]}]
         }

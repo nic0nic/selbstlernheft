@@ -47,3 +47,11 @@ Auszahlungsbetrag: [[35.460,00]] €
 **B:** [[Das Disagio fehlt bei den Kreditkosten.]]
 
 **C:** [[Im Nenner steht der Kredit statt der Auszahlungsbetrag.]]
+
+### Lösung 3.6.11 Aussagen
+
+**A:** [[richtig]]. Die Kosten sind höher und das ausgezahlte Geld ist weniger.
+
+**B:** [[falsch]]. [[Saitgig muss den ganzen Kredit zurückzahlen, auch den Teil, den die Bank einbehalten hat.]]
+
+**C:** [[falsch]]. [[Es zählt der effektive Zinssatz.]] Flussperle hat mit 3,9 % den niedrigsten Zinssatz, effektiv sind es aber 4,64 %.

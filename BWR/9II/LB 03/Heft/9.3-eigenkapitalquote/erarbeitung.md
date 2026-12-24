@@ -64,10 +64,10 @@
 >
 > Sie sagt, wie viel Euro von je 100 € Kapital dem Unternehmen selbst gehören. Saitgig: 30 %
 >
-> | hohe Quote | gesunkene Quote |
+> | hohe Quote | niedrige Quote |
 > |---|---|
 > | **+** **kreditwürdig:** Banken leihen leichter Geld, oft zu niedrigeren Zinsen.<br>**+** **krisenfest:** Verluste gefährden das Unternehmen nicht so schnell.<br>**+** **unabhängig:** weniger Einfluss von Geldgebern | **–** weniger kreditwürdig: Kredite sind schwerer zu bekommen oder teurer.<br>**–** Eine Krise wird schneller gefährlich. |
 >
-> **Ist 30 % viel?** Das zeigt erst der Vergleich, zum Beispiel mit dem Durchschnitt der **Branche** oder mit dem Vorjahr.
+> **Ist 30 % viel?** Das zeigt erst der Vergleich, zum Beispiel mit dem Durchschnitt der **Branche** (externer Vergleich) oder mit dem Vorjahr (interner Vergleich).
 >
 > <p class="klein">In der 10. Klasse berechnest du die Eigenkapitalquote zusammen mit anderen Kennzahlen aus der Bilanz.</p>
