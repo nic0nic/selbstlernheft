@@ -43,7 +43,7 @@
 > [!AUFGABEN|nr=3.8|zusammen] Der Kredit, den man nicht bucht
 > Das Konto `2800 BK` heißt im Kontenplan „Bank (Kontokorrentkonto)“. Der Kredit entsteht von selbst, wenn es ins Minus geht. Deshalb braucht man dafür **kein eigenes Kreditkonto**. Zinsen bucht man auf `7510 ZAW` (Zinsaufwendungen), Gebühren der Bank auf `6750 KGV` (Kosten des Geldverkehrs).
 > 4. Buche drei Vorgänge vom April. **(Hilfe)**
->    <div class="bz"><b>a)</b> 15.04.: Der Kunde bezahlt eine offene Rechnung über 16.000,00 €.</div>
+>    <div class="bz"><b>a)</b> 15.04.: Der Kunde bezahlt eine offene Rechnung (`2400 FO`) über 16.000,00 €.</div>
 >
 >    ```buchung luecke
 >    2800 BK | 16.000,00

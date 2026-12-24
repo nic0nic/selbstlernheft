@@ -105,7 +105,7 @@
 >
 >    <span class="bruch"><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">18.100,00 · 100 · 360</span></span><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">79.200,00 · 1.800</span></span></span> = [[4,57|24mm]] % Vorn liegt [[die Donau-Kreditbank|46mm]].
 
-> [!MERKE|zusammen] Effektiver Zinssatz
+> [!MERKE|zusammen|neue-seite|braucht=3.6.7, 3.6.8, 3.6.9, 3.11.5] Effektiver Zinssatz
 > <p class="formel">effektiver Zinssatz = <span class="bruch"><span>Kreditkosten · 100 · 360</span><span>Auszahlungsbetrag · Tage</span></span></p>
 >
 > 1. **Kreditkosten** = Zinsen für die ganze Laufzeit + Disagio
@@ -114,3 +114,5 @@
 > **Günstiger ist das Angebot mit dem niedrigeren effektiven Zinssatz.** Die Zahl ist aber nur so gut wie die Kosten, die man einrechnet. Unsere Formel kennt nur Zinsen und Disagio.
 >
 > <p class="klein">Die Formel gilt nur, wenn der ganze Kredit erst am Ende getilgt wird, also beim Festdarlehen.</p>
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.6 ist geschafft. Die Übungen kannst du auch später machen.</div>

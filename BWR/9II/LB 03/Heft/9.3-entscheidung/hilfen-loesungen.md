@@ -19,6 +19,8 @@
 
 **Das muss drinstehen:** 5 Jahre Nutzung und „jederzeit zurück“.
 
+**Leasing?** Die Regel gilt für Geld, mit dem etwas gekauft wird. Beim Leasing kauft Saitgig nichts. Dass die CNC-Fräse im 5. Jahr fehlt, ist ein guter Grund gegen das Leasing bei der Empfehlung, aber kein Verstoß gegen die Regel.
+
 **Die anderen:** Das Darlehen läuft 5 Jahre, Helgas Geld bleibt mindestens 10 Jahre. Beides reicht. Gegen das Überziehen spricht noch etwas: 70.000,00 € sind weniger als der Preis der CNC-Fräse.
 
 ### Lösung 3.11.2 Die Kosten

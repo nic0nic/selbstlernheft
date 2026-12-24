@@ -11,7 +11,7 @@
 > | **Besonderes** | sofort möglich | 1. Rate 19.600,00 € | trägt auch 8 % vom Verlust | Tausch gegen neues Modell nach 36 Monaten möglich |
 
 > [!AUFGABEN|nr=3.11|zusammen] Schritt 1: Was scheidet aus?
-> Geld muss mindestens so lange bleiben, wie die Maschine genutzt wird. Das verlangt die **Goldene Finanzierungsregel**. Beim Leasing wird nichts gekauft, dort spielt sie keine Rolle.
+> Geld muss mindestens so lange bleiben, wie die Maschine genutzt wird. Das verlangt die **Goldene Finanzierungsregel**. Beim Leasing wird nichts gekauft, für das Leasing gilt die Regel deshalb nicht.
 > 1. Prüfe die Zeile „Dauer“. Gib an, welche Möglichkeit gegen die Regel verstößt, und begründe es.
 >
 >    [[linien 2]]
@@ -32,7 +32,7 @@
 >    | bei 100.000,00 € Gewinn im Jahr | [[10.800,00]] | [[40.000,00]] | [[16.000,00]] |
 >    | bei 20.000,00 € Gewinn im Jahr | [[10.800,00]] | [[8.000,00]] | [[16.000,00]] |
 >
->    <p class="klein">Ganz gerecht ist der Vergleich nicht: Das Darlehen ist nach 5 Jahren getilgt. Helga bekommt danach weiter ihren Anteil. Die geleaste CNC-Fräse ist schon nach 4 Jahren weg.</p>
+>    <p class="klein">Ganz gerecht ist der Vergleich nicht: Das Darlehen ist nach 5 Jahren getilgt. Helga bekommt danach weiter ihren Anteil. Die geleaste CNC-Fräse ist schon nach 4 Jahren weg. Vergleichen darfst du trotzdem.</p>
 
 > [!AUFGABEN|nr=3.11|zusammen] Schritt 3: Deine Empfehlung
 > Mehrere Antworten sind richtig. Es zählt, ob deine Gründe passen. So kann es klingen: „Ich empfehle …, weil … Außerdem …“

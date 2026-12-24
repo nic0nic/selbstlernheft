@@ -11,4 +11,4 @@ ADRESSE = 'https://vl.nimals.de/heft/bwr9/'
 ONLINE = ['1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7']
 
 # Diese Lernbereiche stehen in der HTML-Auswahl „Heft zusammenstellen“.
-AUSWAHL = [1]
+AUSWAHL = [1, 3]

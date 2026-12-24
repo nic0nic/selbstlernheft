@@ -79,11 +79,8 @@ Die letzte Rate bei Y ist einen Cent höher. Das gleicht die Rundungen aus.
 
 X ist das Abzahlungsdarlehen, Z das Festdarlehen.
 
-> [!RECHNUNG|zusammen|klasse=geld doppelt]
-> | | in € | Rate im 1. Jahr | Zinsen in 5 Jahren |
-> |---|---|---|---|
-> | | die teurere Variante | X: 19.600,00 | Z: [[18.000,00]] |
-> | – | die billigere Variante | Z: [[3.600,00]] | X: 10.800,00 |
-> | **=** | **Unterschied** | [[16.000,00]] | [[7.200,00]] |
+**a)** Rate im 1. Jahr: 19.600,00 – [[3.600,00]] = [[16.000,00]] €
+
+**b)** Zinsen in 5 Jahren: [[18.000,00]] – 10.800,00 = [[7.200,00]] €
 
 **Was das bedeutet:** Im 1. Jahr zahlt Saitgig bei Z 16.000,00 € weniger. Gespart ist das nicht: Es ist die Tilgung, und die wird am Ende trotzdem fällig. Dafür kostet Z insgesamt 7.200,00 € mehr Zinsen.

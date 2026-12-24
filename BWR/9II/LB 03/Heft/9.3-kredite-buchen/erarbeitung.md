@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL|zusammen]
 > Saitgig hat für eine computergesteuerte Oberfräse (CNC-Fräse) ein Darlehen aufgenommen. Heute ist das Geld da. Du hilfst Aylin in der Buchhaltung. Im Vertrag und auf dem Kontoauszug stehen verschiedene Zahlen:
 >
-> <div class="karten k1"><div><b>Darlehensvertrag</b><p>Darlehen: 80.000,00 € ③, Disagio: 1 % ②, Zinsen: 4,5 % im Jahr<br>Laufzeit: 5 Jahre, Tilgung: 16.000,00 € am Ende jedes Jahres</p></div></div>
+> <div class="karten k1"><div><b>Darlehensvertrag</b><p>Disagio: 1 % ②, Darlehen: 80.000,00 € ③, Zinsen: 4,5 % im Jahr<br>Laufzeit: 5 Jahre, Tilgung: 16.000,00 € am Ende jedes Jahres</p></div></div>
 >
 > ```beleg kontoauszug
 > inhaber: saitgig
@@ -24,9 +24,9 @@
 >    haben: Auszahlung ① | 79.200,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Nach der letzten Tilgung ist der Kredit ganz zurückgezahlt. Beide Seiten müssen dann gleich sein. Gib an, welcher Betrag deshalb von Anfang an im Haben stehen muss.</div>
+>    <div class="bz"><b>b)</b> Berechne, wie viel Saitgig damit mehr getilgt hätte, als im Haben steht. Gib dann an, welcher Betrag von Anfang an im Haben stehen muss.</div>
 >
->    [[80.000,00|36mm]] €
+>    [[80.000,00 – 79.200,00|44mm]] = [[800,00|22mm]] € zu viel, ins Haben gehören [[80.000,00|28mm]] €
 
 > [!AUFGABEN|nr=3.7|zusammen] Die Auszahlung buchen
 > Das **Disagio** ist der Teil, den die Bank gleich einbehält. Es zählt wie Zinsen, die Saitgig im Voraus zahlt. Zinsen sind Aufwand, dafür gibt es das Konto `7510 ZAW` (Zinsaufwendungen).
@@ -35,7 +35,7 @@
 >
 >    [[80.000,00 · 1 : 100|52mm]] = [[800,00|28mm]] € ②
 >
->    <div class="bz"><b>b)</b> Bilde den Buchungssatz. Im Soll stehen zwei Konten: Bank ① und Zinsaufwendungen ②. Im Haben steht das Darlehen ③.</div>
+>    <div class="bz"><b>b)</b> Bilde den Buchungssatz. Überlege bei ①, ② und ③, auf welches Konto und auf welche Seite der Betrag gehört.</div>
 >
 >    ```buchung luecke
 >    2800 BK | 79.200,00

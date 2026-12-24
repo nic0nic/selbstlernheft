@@ -44,14 +44,16 @@
 >
 >    X: [[Abzahlungsdarlehen|45mm]] Y: [[Annuitätendarlehen|45mm]] Z: [[Festdarlehen|34mm]]
 
-> [!AUFGABEN|nr=3.5|zusammen|klasse=geld doppelt] Bequem am Anfang, teuer am Ende
+> [!AUFGABEN|nr=3.5|zusammen] Bequem am Anfang, teuer am Ende
 > 4. In der Besprechung sagt Emil: „Nehmen wir Z, da zahlen wir im 1. Jahr am wenigsten.“ Vergleiche Z mit X.
 >
->    | | in € | Rate im 1. Jahr | Zinsen in 5 Jahren |
->    |---|---|---|---|
->    | | die teurere Variante | X: 19.600,00 | Z: [[18.000,00]] |
->    | – | die billigere Variante | Z: [[3.600,00]] | X: 10.800,00 |
->    | **=** | **Unterschied** | [[16.000,00]] | [[7.200,00]] |
+>    <div class="bz"><b>a)</b> Berechne, um wie viel die Rate im 1. Jahr bei Z niedriger ist als bei X.</div>
+>
+>    19.600,00 – [[3.600,00|32mm]] = [[16.000,00|32mm]] €
+>
+>    <div class="bz"><b>b)</b> Berechne, um wie viel die Zinsen in 5 Jahren bei Z höher sind als bei X.</div>
+>
+>    [[18.000,00|32mm]] – 10.800,00 = [[7.200,00|32mm]] €
 
 > [!MERKE|zusammen] Darlehensarten
 > **Zinsen zahlt man immer für die Restschuld.** Je schneller sie sinkt, desto weniger Zinsen kostet das Darlehen.
@@ -67,3 +69,5 @@
 > **So antwortest du in der Prüfung (abgrenzen):** „Beim Abzahlungsdarlehen wird jedes Jahr gleich viel getilgt, beim Festdarlehen **dagegen** alles am Ende in einer Summe.“
 >
 > <p class="klein">Häuser werden meist mit einem Annuitätendarlehen bezahlt. So bleibt die Rate für die Familie immer gleich.</p>
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.5 ist geschafft. Die Übungen kannst du auch später machen.</div>

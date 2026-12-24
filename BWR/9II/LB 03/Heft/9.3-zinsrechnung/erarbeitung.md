@@ -53,7 +53,7 @@
 >
 >    t = <span class="bruch"><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">300,00 · 100 · 360</span></span><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">24.000,00 · 6</span></span></span> = [[75|20mm]] Tage
 
-> [!MERKE|zusammen] Tageszinsen
+> [!MERKE|zusammen|braucht=3.4.10] Tageszinsen
 > <p class="formel">Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span></p>
 >
 > **Z** Zinsen in €, **K** Kapital in €, **p** Zinssatz im Jahr in %, **t** Zinstage

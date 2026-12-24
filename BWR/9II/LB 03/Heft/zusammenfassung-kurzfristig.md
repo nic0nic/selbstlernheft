@@ -3,6 +3,8 @@
 > [!MERKE|zusammen|klasse=zf] 3.8 Kontokorrentkredit
 > ![Treppenbild des Kontos im April mit Kreditlinie, Inanspruchnahme und Tilgung|48%](../../Ressources/konto-april-beschriftet.svg)
 >
+> ① **Kreditlinie** ② **Inanspruchnahme:** so viel ist geliehen ③ **Tilgung** durch einen Zahlungseingang
+>
 > Konto bis zur **Kreditlinie** überziehen: **einfach** nutzbar, Zinsen nur für Betrag und Tage im Minus, **von selbst getilgt**, aber **teuer**. Privat: **Dispositionskredit**.\
 > Zinsen **7510 ZAW** an **2800 BK**, Gebühr **6750 KGV** an **2800 BK**
 

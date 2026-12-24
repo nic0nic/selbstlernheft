@@ -86,3 +86,5 @@
 > Bleibt etwas übrig, lohnt es sich, das Konto zu überziehen und Skonto zu nutzen.
 >
 > **So antwortest du in der Prüfung:** „Es lohnt sich, da das Nettoskonto um … € höher ist als die Zinsen.“
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.9 ist geschafft. Die Übungen kannst du auch später machen.</div>

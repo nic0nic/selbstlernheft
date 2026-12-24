@@ -83,3 +83,5 @@
 > **Grund für Eigenfinanzierung in der Prüfung:** „Das Unternehmen muss keine Zinsen zahlen.“
 >
 > <p class="klein">Eine Privateinlage bucht man auf dem Privatkonto (Lernbereich 1). Aktien als Geldanlage gehören zu Lernbereich 4.</p>
+
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.3 ist geschafft. Die Übungen kannst du auch später machen.</div>

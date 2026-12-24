@@ -32,7 +32,7 @@
 >
 >    ![Sechs Zeilen mit Zeitachse von 0 bis 10 Jahren: Gebäude, CNC-Fräse, Holz, Eigenkapital, Darlehen, überzogenes Konto|96%](../../Ressources/zeitstrahl-fristen.svg)
 >
->    <div class="bz"><b>b)</b> Gib an, was genau so lange bleibt, wie die CNC-Fräse genutzt wird: <span class="a" style="min-width:36mm">das Darlehen</span></div>
+>    <div class="bz"><b>b)</b> Gib an, welches Geld <b>genau</b> so lange bleibt, nicht länger, wie die CNC-Fräse genutzt wird: <span class="a" style="min-width:36mm">das Darlehen</span></div>
 
 > [!AUFGABEN|nr=3.1|zusammen|klasse=werte] Was ändert sich in der Bilanz?
 > Die Bilanz trennt nach Zeit:
@@ -56,7 +56,7 @@
 >    [[linien 2]]
 >    Lösung: … muss mit Geld bezahlt werden, das auch lange bleibt.
 
-> [!MERKE|zusammen] Goldene Finanzierungsregel
+> [!MERKE|zusammen|braucht=3.1.5, 3.1.6] Goldene Finanzierungsregel
 > **Geld muss mindestens so lange bleiben, wie es gebunden ist.** Die CNC-Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.
 >
 > <div style="display:flex;gap:3mm;align-items:center;margin-bottom:3mm"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>

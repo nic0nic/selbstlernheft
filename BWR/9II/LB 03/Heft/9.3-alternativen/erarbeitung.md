@@ -12,7 +12,7 @@
 >    | | Leasing | Kauf mit Darlehen |
 >    |---|---|---|
 >    | So viel zahlt Saitgig insgesamt. | [[96.000,00|30mm]] € | [[90.800,00|30mm]] € |
->    | So viele Jahre hat Saitgig die CNC-Fräse. | [[4|30mm]] | [[5|30mm]] |
+>    | So viele Jahre nutzt Saitgig die CNC-Fräse. | [[4|30mm]] | [[5|30mm]] |
 >    | Eigentümer der CNC-Fräse ist … | [[Eulenried Leasing|38mm]] | [[Saitgig|38mm]] |
 >
 >    <p class="klein">Die Umsatzsteuer lassen wir in diesem Abschnitt weg.</p>
@@ -33,7 +33,7 @@
 > - **Förderkredit:** Man zahlt ihn zurück, aber mit weniger Zinsen.
 > - **Zuschuss:** Man bekommt Geld und muss es nicht zurückzahlen.
 >
-> Der Staat will Vorhaben anstoßen, die es ohne ihn nicht gäbe. Was schon bestellt ist, fördert er deshalb nicht mehr. Den Antrag stellt man in der Regel über die Hausbank.
+> Der Staat will Vorhaben anstoßen, die es ohne ihn nicht gäbe. Was schon bestellt ist, fördert er deshalb nicht mehr. Den Antrag stellt man in der Regel über die Hausbank. Sicher ist die Förderung erst mit der Zusage.
 > 3. Für die CNC-Fräse gibt es einen Förderkredit. Er kostet in 5 Jahren 7.680,00 € Zinsen, das normale Darlehen 10.800,00 €. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel Saitgig mit dem Förderkredit spart: <span class="a" style="min-width:32mm">3.120,00</span> €</div>
 >    <div class="bz"><b>b)</b> Goran, der Leiter der Fertigung, will Zeit sparen: „Ich bestelle die Fräse heute, den Antrag stellen wir nächste Woche.“ Begründe, warum Saitgig dann keinen Förderkredit bekommt.</div>

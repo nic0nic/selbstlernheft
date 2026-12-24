@@ -1,6 +1,7 @@
 {
   "lernbereich": 3,
   "titel": "Möglichkeiten der Finanzierung",
+  "lehrplan": ["9.3-eigenkapitalquote", "9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-zinsrechnung", "9.3-alternativen", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-entscheidung"],
   "bereiche": [
     {
       "name": "kapital",

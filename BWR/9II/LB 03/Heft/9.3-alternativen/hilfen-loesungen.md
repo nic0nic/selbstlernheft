@@ -47,7 +47,7 @@ Das Leasing kostet 5.200,00 € mehr. Dazu ist die CNC-Fräse nach vier Jahren w
 
 **a)** 10.800,00 – 7.680,00 = [[3.120,00]] €
 
-**b)** [[Was schon bestellt ist, wird nicht mehr gefördert. Saitgig muss zuerst den Antrag stellen und die Zusage abwarten.]]
+**b)** [[Was schon bestellt ist, wird nicht mehr gefördert. Saitgig muss zuerst den Antrag stellen und sollte die Zusage abwarten.]]
 
 **Das muss drinstehen:** Die Bestellung kommt zu früh, deshalb gibt es keine Förderung.
 

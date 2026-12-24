@@ -24,7 +24,9 @@ haben: Auszahlung ① | 79.200,00
 
 5 · 16.000,00 = [[80.000,00]] €
 
-**b)** Im Haben müssen [[80.000,00]] € stehen.
+**b)** [[80.000,00 – 79.200,00]] = [[800,00]] €
+
+Im Haben müssen [[80.000,00]] € stehen.
 
 Mit 79.200,00 € hätte Saitgig 800,00 € mehr getilgt, als es Schulden hatte. Das geht nicht. Auf das Schuldenkonto kommt also die Zahl aus dem **Vertrag**, nicht die vom Kontoauszug.
 
