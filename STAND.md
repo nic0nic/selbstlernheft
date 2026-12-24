@@ -55,3 +55,4 @@ Zurzeit nichts.
 10. **WR-Inhalte:** Fonds und ETF gehören laut Lehrkraft zu WR. Sammelliste in `WR/Inhalte aus BwR.md`, bisher nur eine Liste. Vor dem Bau von LB 04, 4.4 entscheiden, was dorthin wandert.
 11. **LB 03, Bereich „Kapital und Eigenfinanzierung“** (3.1 bis 3.3): Erarbeitungen fertig (Mara), 6 Seiten wie geplant. **Läuft:** Paula schreibt Übungen (0,5 + 0,5 + 1 Seite) und Zusammenfassung (1 Seite). Dann Kritik, auch: Merkkasten direkt unter 3.1.4.
 12. **Gemeinsames Bauskript** fertig (Simon): `python3 werkzeuge/bauen.py --lb N`, dazu `werkzeuge/heft.css` und `werkzeuge/vorspann.md`. Inhalt je Lernbereich steht in `LB 0N/Heft/bereiche.json`. Offen: Bei `--nur` steht „Es fehlt nichts“ auch dann im Vorspann, wenn eine Voraussetzung fehlt.
+13. **LB 03, Bereich 2**: **Läuft:** Mara schreibt die Erarbeitungen.
