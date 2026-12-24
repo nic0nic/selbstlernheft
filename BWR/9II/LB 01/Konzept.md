@@ -317,7 +317,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
      - Sie hat 40.000,00 € entnommen. Warum dazurechnen? Entnahmen verkleinern das Eigenkapital, sind aber kein Aufwand. → 55.000,00 €.
      - In den Unterlagen taucht eine Einlage von 30.000,00 € auf. Warum abziehen? Sie hat das EK erhöht, ist aber nicht erwirtschaftet. → **25.000,00 € Gewinn**. Begriff: Eigenkapitalvergleich.
 - **Hilfen:** Fall 2: „Welche Seite ist größer? Der Saldo steht auf der **kleineren**.“ Umkehrung: Schema mit einem leeren Feld, „rechne von unten nach oben, Vorzeichen umdrehen“.
-- **Gesichertes Ergebnis:** beide Fälle nebeneinander (T-Konto und Buchungssatz), Schema vorwärts und rückwärts.
+- **Gesichertes Ergebnis:** beide Fälle nebeneinander (T-Konto und Buchungssatz), dazu **ein** Schema (01.01. + Gewinn – Entnahmen + Einlagen = 31.12.). Fehlt ein anderer Wert, wird im selben Schema zurückgerechnet.
 - **Übungen:**
   - Abschluss `3001 P` nur aus zwei Summen (AP-Form): Entnahmen 46.300,00, Einlagen 12.000,00 → `3000 EK an 3001 P 34.300,00 €`; Entnahmen 8.200,00, Einlagen 30.000,00 → `3001 P an 3000 EK 21.800,00 €`.
   - Konto `3000 EK` lesen und abschließen (AP-Form): AB 250.000,00, GUV 62.000,00, P 27.500,00 im Soll → `3000 EK an 8010 SBK 284.500,00 €`. Was überwog, Entnahmen oder Einlagen?
@@ -332,7 +332,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - Balken: Was der Gewinn decken muss. „Unternehmerlohn: Rechengröße, wird nicht gebucht.“
 - T-Konto `3001 P` mit Seiten, je ein Buchungssatz für Entnahme, Einlage und Sacheinlage.
 - Beide Abschlüsse nebeneinander, danach `3000 EK an 8010 SBK`.
-- Schema zum Eigenkapital vorwärts, Pfeil „rückwärts: Vorzeichen umdrehen“.
+- Ein Schema zum Eigenkapital, dazu der Satz: „Fehlt ein anderer Wert? Rechne rückwärts oder in der Mitte.“ Kein zweites Schema.
 
 ## 7 Entscheidungen der Lehrkraft
 

@@ -148,8 +148,8 @@ Der Schlussbestand steht im Konto `3000 EK` im Soll. Deshalb steht `3000 EK` auc
 > |---|---|---|
 > | | Eigenkapital am 01.01. | 312.000,00 |
 > | [[+]] | Gewinn | 100.000,00 |
-> | [[–]] | Entnahmen ② | [[59.500,00]] |
-> | [[+]] | Einlagen ③ | [[24.500,00]] |
+> | [[–]] | Entnahmen ② aus Aufgabe 1.7.3 | [[59.500,00]] |
+> | [[+]] | Einlagen ③ aus Aufgabe 1.7.3 | [[24.500,00]] |
 > | **=** | **Eigenkapital am 31.12.** ⑤ | [[377.000,00]] |
 
 > [!RECHNUNG|zusammen|klasse=geld]

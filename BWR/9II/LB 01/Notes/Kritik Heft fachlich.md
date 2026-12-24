@@ -97,3 +97,39 @@ Vorschlag: Weil Jakobs Eigenkapital festliegt, sind andere Betriebe beim Eigenka
 - **Lehrplan:** Bis auf S1 ist alles aus 9.1 zum Unternehmerlohn und Privatkonto da. Unternehmerlohn und Risikoprämie sind getrennt, wie von der Lehrkraft entschieden.
 - **Saitgig-Fakten:** Personen, Preise, Stückzahlen und Eigenkapital stimmen mit `Saitgig.md`.
 - **Jahreszahl:** Kein festes Jahr und kein Wochentag in den Quellen, kein Ergebnis hängt am Jahr.
+
+## Nachprüfung
+
+Viktor, 24.12.2026. Geprüft: Quellen und PDFs vom 24.12., 09:26 Uhr (13 Seiten Heft, 14 Seiten Hilfen und Lösungen). Die Nummern sind die neuen. Meine Änderungen sind noch nicht gebaut.
+
+**Urteil:** Fachlich richtig. Druckreif, sobald N1 erledigt und neu gebaut ist.
+
+**Selbst berichtigt**
+
+| Datei | Stelle | Änderung |
+|---|---|---|
+| `9.1-unternehmerlohn/hilfen-loesungen.md` | Lösung 1.5.3, 1.5.4, 1.5.5 | bei ① und ② die Aufgabe ergänzt, aus der die Zahl stammt |
+| `9.1-privatabschluss/hilfen-loesungen.md` | Lösung 1.7.8 | bei ② und ③ „aus Aufgabe 1.7.3“ ergänzt |
+| `9.1-unternehmerlohn/erarbeitung.md` | 1.5.5 | ② fehlte am Rechenfeld |
+| `9.1-privatabschluss/uebungen-hilfen-loesungen.md` | Hilfe und Lösung 1.7.14 | Kurztitel „Gestiegen und trotzdem schlecht?“ verriet den Verlust, jetzt „Bens Aussage prüfen“ |
+| `bereich-geld.md` | erster Punkt | „Alle Aufgaben“ stimmte nicht (Musikladen, Tonstudio, Laden der Schwester), jetzt „Fast alle“ |
+| `Konzept.md` | 6.7 und Zusammenfassung „Geld“ | ein Schema statt „vorwärts und rückwärts“ |
+
+**Noch offen**
+
+- **N1 (sollte) · Lösung 1.7.2 verrät 1.7.3 bis 1.7.5.** Sie zeigt das fertig abgeschlossene Konto mit Saldo, Gegenkonto `3000 EK` und Summen. Wer online nur das Füllen prüft, sieht die Antworten der nächsten drei Aufgaben. Vorschlag: In Lösung 1.7.2 nur die sieben Beträge zeigen (Zeile `saldo: 3000 EK` und den Einleitungssatz weg), das fertige Konto in Lösung 1.7.5 setzen, dort statt „Im Konto steht der Saldo …“. Nach dem Bauen ansehen, ob das Konto ohne Saldozeile richtig aussieht.
+- **N2 (kann) · 1.7.5:** „Schreibe unter beide Seiten die Summe“. Rechts liegt nach 1.7.3 der Betrag 24.500,00 € nahe. Klarer: „Zähle dann jede Seite zusammen. Beide Summen müssen gleich sein.“
+- **N3 (kann) · 1.7.6:** Unter dem Konto stehen zwei Summenfelder, der Auftrag nennt sie nicht. Ergänzen: „Schreibe unter beide Seiten die Summe.“
+
+**Meine Punkte aus der ersten Prüfung**
+
+- M1, M2 und S1 bis S9 sind behoben. „Anfang gesucht“ aus S9 entfällt zu Recht: Das eine Schema mit dem Satz „Fehlt ein anderer Wert?“ deckt es ab, 1.7.13 übt es.
+- Fremde Betriebe gibt es nur noch in 1.5.8, 1.5.9 und 1.7.10, alle stehen im Konzept.
+
+**Ohne Befund**
+
+- **Zahlen:** Alle Rechnungen, Tabellen, T-Konten, Buchungssätze und typischen Fehler neu nachgerechnet. Jede Kreiszahl trägt überall denselben Betrag.
+- **Frühere Jahre:** Die Reihe geht auf, von 150.000,00 € am 01.01.{{GJ-6}} bis 312.000,00 € am 01.01.{{GJ}}. Nur {{GJ-3}} (240.000,00 → 250.000,00 €) ist nicht mit Zahlen belegt und kommt im Heft nicht vor.
+- **Hilfen und Lösungen:** Jede Aufgabe hat ihre Lösung, jedes „(Hilfe)“ seine Hilfe, alle Querverweise stimmen.
+- **Regeln der Lehrkraft:** Alle Lücken sind mit dem Heft bis dahin füllbar. T-Konten sind symmetrisch, gerechnet wird untereinander, es gibt nur ein Schema.
+- **Kurztitel:** Außer dem zu 1.7.14 verrät keiner etwas.

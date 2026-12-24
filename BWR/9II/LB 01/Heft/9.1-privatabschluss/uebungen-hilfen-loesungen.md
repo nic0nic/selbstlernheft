@@ -4,7 +4,7 @@
 
 Im Schema bleibt die **oberste** Zeile leer. Fang unten beim 31.12. an und mach nach oben jede Zeile rückgängig: Was das Eigenkapital erhöht hat, ziehst du wieder ab. Was es gesenkt hat, zählst du wieder dazu.
 
-### Hilfe 1.7.14 Gestiegen und trotzdem schlecht?
+### Hilfe 1.7.14 Bens Aussage prüfen
 
 Im Schema bleibt die Zeile „Gewinn“ leer. Rechne wie in Aufgabe 1.7.10 von unten nach oben. Ist das Ergebnis negativ, ist es ein Verlust. Dann steht `3000 EK` auf der anderen Seite als bei einem Gewinn.
 
@@ -56,7 +56,7 @@ Von unten nach oben: 240.000,00 – 15.000,00 + 38.000,00 – 52.000,00 = 211.00
 
 **Typischer Fehler:** nach oben gerechnet, aber die Vorzeichen nicht umgedreht. Dann kommen 269.000,00 € heraus.
 
-### Lösung 1.7.14 Gestiegen und trotzdem schlecht?
+### Lösung 1.7.14 Bens Aussage prüfen
 
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | Jahr {{GJ-6}} | € |

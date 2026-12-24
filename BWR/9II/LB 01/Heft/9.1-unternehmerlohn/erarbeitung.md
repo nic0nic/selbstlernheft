@@ -69,7 +69,7 @@
 >
 > 5. Saitgig verkauft im Jahr 2.400 Instrumente. Verteile den Unternehmerlohn ② auf alle Instrumente: Berechne, wie viel davon im Durchschnitt in jedem Preis steckt.
 >
->    [[66.000,00|36mm]] : 2.400 = [[27,50|28mm]] € je Instrument
+>    [[66.000,00|36mm]] ② : 2.400 = [[27,50|28mm]] € je Instrument
 
 > [!AUFGABEN|nr=1.5|zusammen|klasse=geld] Zurück zu Lottes Idee
 > 6. Angenommen, die Riff One kostet netto nur noch 600,00 € statt 640,00 € und Saitgig verkauft trotzdem nicht mehr als bisher, nämlich 1.100 Stück im Jahr. **(Hilfe)**

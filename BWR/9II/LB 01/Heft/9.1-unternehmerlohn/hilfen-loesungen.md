@@ -48,7 +48,7 @@ Gehalt bekommen nur Angestellte. Jakob ist der Inhaber. Er kann sich nicht selbs
 > | | a) im Monat | € |
 > |---|---|---|
 > | | Kosten für die Betriebsleitung | 5.500,00 |
-> | – | Existenzsicherung ① | [[4.900,00]] |
+> | – | Existenzsicherung ① aus Aufgabe 1.5.2 | [[4.900,00]] |
 > | **=** | **Unterschied** | [[600,00]] |
 
 **b)** im Jahr: 12 · 5.500,00 = [[66.000,00]] € ②
@@ -65,7 +65,7 @@ Die Betriebsleitung kostet im Monat 600,00 € mehr, als Jakob zur Existenzsiche
 > | | b) im Jahr | € |
 > |---|---|---|
 > | | Gewinn | 100.000,00 |
-> | – | Unternehmerlohn ② | [[66.000,00]] |
+> | – | Unternehmerlohn ② aus Aufgabe 1.5.3 | [[66.000,00]] |
 > | – | Verzinsung ③ | [[12.480,00]] |
 > | – | Risikoprämie | 12.000,00 |
 > | **=** | **Rest für neue Vorhaben** | [[9.520,00]] |
@@ -76,7 +76,9 @@ Die Betriebsleitung kostet im Monat 600,00 € mehr, als Jakob zur Existenzsiche
 
 ### Lösung 1.5.5 Unternehmerlohn im Preis
 
-② : 2.400, also [[66.000,00]] : 2.400 = [[27,50]] € je Instrument
+Du teilst den Unternehmerlohn ② aus Aufgabe 1.5.3 durch die Zahl der Instrumente:
+
+[[66.000,00]] : 2.400 = [[27,50]] € je Instrument
 
 Das ist ein Durchschnitt über alle Gitarren und Bässe. Die 27,50 € stecken **schon im Preis**, nämlich im Gewinnzuschlag. Sie kommen nicht noch einmal dazu.
 
