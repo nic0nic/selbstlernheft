@@ -82,6 +82,7 @@ Obergrenze 25 gedruckte Seiten (15 + 8 + 2) eingehalten. „Lösungen“ meint d
 **Taugt die AK9-Reihenfolge?** Im Groben ja, C behält sie bei. Geändert wird die Machart: Philosophie wird Teil von Abschnitt 1, Privatabschluss zeigt beide Fälle, Kontenabschluss und Eigenkapitalvergleich werden **ein** Abschnitt.
 
 **Reihenfolge frei wählbar:**
+- Reihenfolge „Lehrplan“ für die HTML-Auswahl: 1 bis 7, gleich der empfohlenen. Sie löst keine Warnung aus.
 - Jede Einstiegsszene ist aus sich heraus verständlich. Kein Abschnitt verweist im Text auf einen anderen.
 - Ein Überleitungssatz am Ende erscheint nur, wenn der vorgesehene nächste Abschnitt direkt folgt.
 - Echte Voraussetzung gibt es nur eine: `9.1-privatkonto` vor `9.1-privatabschluss`. „Empfohlen“ löst keine Warnung aus.
@@ -313,7 +314,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
   5. Dasselbe untereinander, Vorzeichen selbst einsetzen: EK 01.01. (+) Gewinn (+) Einlagen (–) Entnahmen = EK 31.12.
   6. Fall 2 selbst: „Angenommen, die Erbschaft wäre 71.000,00 € gewesen.“ Einlagen 75.500,00 €, Saldo 16.000,00 € im Soll → `3001 P an 3000 EK 16.000,00 €`, EK 31.12. 428.000,00 €.
   7. Umkehrung: Emils Schwester hat einen Laden und kennt ihren Gewinn nicht. EK 180.000,00 → 195.000,00, also +15.000,00.
-     - Sie hat 40.000,00 € entnommen. Warum dazurechnen? Das Geld war verdient, es ist nur schon weg. → 55.000,00 €.
+     - Sie hat 40.000,00 € entnommen. Warum dazurechnen? Entnahmen verkleinern das Eigenkapital, sind aber kein Aufwand. → 55.000,00 €.
      - In den Unterlagen taucht eine Einlage von 30.000,00 € auf. Warum abziehen? Sie hat das EK erhöht, ist aber nicht erwirtschaftet. → **25.000,00 € Gewinn**. Begriff: Eigenkapitalvergleich.
 - **Hilfen:** Fall 2: „Welche Seite ist größer? Der Saldo steht auf der **kleineren**.“ Umkehrung: Schema mit einem leeren Feld, „rechne von unten nach oben, Vorzeichen umdrehen“.
 - **Gesichertes Ergebnis:** beide Fälle nebeneinander (T-Konto und Buchungssatz), Schema vorwärts und rückwärts.

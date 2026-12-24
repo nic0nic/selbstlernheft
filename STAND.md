@@ -16,7 +16,7 @@
 
 | LB | Thema | Konzept | Kritik | Freigabe | Heft |
 |---|---|---|---|---|---|
-| 01 | Unternehmensführung und Einkommen des Unternehmers | fertig (Jonas), 25 S. | eingearbeitet | Konzept am 23.12.2026 | – |
+| 01 | Unternehmensführung und Einkommen des Unternehmers | fertig (Jonas), 25 S. | eingearbeitet | Konzept am 23.12.2026 | „Geld des Unternehmers“ gebaut, wartet auf Durchsicht |
 | 02 | Anlagenbereich | fertig (Greta), 39 S. | eingearbeitet | – | – |
 | 03 | Möglichkeiten der Finanzierung | überarbeitet (Felix), 41 S. | eingearbeitet | – | – |
 | 04 | Kapitalanlage | fertig (Clara), 37 S. | eingearbeitet | – | – |
@@ -38,14 +38,14 @@
 ## Noch zu beantworten
 Zurzeit nichts.
 
-## Als Nächstes, sobald ein Platz frei ist
-- Für Helenes Abgleich: `9.3-zinsrechnung` ist für LB 04 nur hilfreich, keine Voraussetzung. Prüfen, ob LB 03 das inzwischen so angibt.
-- Vor dem Bau von LB 04: Beleg „Wertpapierabrechnung“ anlegen (fehlt in `bwr-ressourcen`), Kursdiagramm zu AP 2024 NT 2.4 und 2.5 im Original prüfen.
-- Vor dem Bau von LB 03 prüfen: AP 2023 NT 3.2.5 schreibt 77.610,00 € ab, das ist zugleich der Auszahlungsbetrag des Darlehens. Der Kaufpreis der Fräse steht vermutlich in der Grafik, die im Textauszug fehlt. Original ansehen. Nur wenn der Kaufpreis ein anderer ist, in der Lösungsdatei erklären, dass ein Disagio die Anschaffungskosten nicht mindert.
-- Helene: Abgleich aller fünf Konzepte (Zwischenstand gesichert), Ergebnis in `BWR/9II/Abgleich.md`. Danach Vorlage zur Freigabe.
+## Festlegungen der Organisation (24.12.2026)
+- Aufgabennummern: Lernbereich.Abschnitt.Aufgabe (z. B. 1.5.1), fest vergeben, ändern sich beim Abwählen nicht.
+- Bausteine liegen unter `LB 0N/Heft/<ID>/` als `erarbeitung.md`, `uebungen.md` und Hilfen/Lösungen. Bauskript in `LB 0N/Heft/`.
 
-## Hier weitermachen (Pause seit 23.12.2026, Token-Kontingent aufgebraucht)
-1. `BWR/9II/Abgleich.md` lesen. Steht oben „ZWISCHENSTAND“, setzt Helene (Opus, high) den Abgleich von dort fort. Fehlt die Datei, beginnt der Abgleich neu.
-2. Befunde zu LB 01 zuerst einarbeiten.
-3. Ab 24.12.2026: Mara (Bau) baut **nur** den Bereich „Geld des Unternehmers“ aus LB 01 (`9.1-unternehmerlohn`, `9.1-privatkonto`, `9.1-privatabschluss`, Zusammenfassung). Von der Lehrkraft freigegeben. Danach gemeinsam ansehen, bevor mehr gebaut wird.
-4. LB 02 bis 05 nach dem Abgleich zur Freigabe vorlegen.
+## Als Nächstes
+1. Erarbeitungen für „Geld des Unternehmers“ (Mara): fertig, 8 Seiten. Bauen: `python3 "BWR/9II/LB 01/Heft/bauen.py"`.
+2. Bereich „Geld des Unternehmers“ komplett: Heft 13 Seiten, Hilfen und Lösungen 12, 35 Aufgaben. Kritik von Viktor und Emma eingearbeitet (`LB 01/Notes/`). **Wartet auf Durchsicht der Lehrkraft.** Vorher keinen weiteren Bereich beginnen. Ihre Rückmeldung als Regel in `CLAUDE.md` übernehmen.
+3. LB 02 bis 05 der Lehrkraft zur Freigabe vorlegen. Der Abgleich ist fertig (`BWR/9II/Abgleich.md`), ohne offene Muss-Punkte.
+4. Offen aus dem Abgleich: neun Kann-Punkte und eine Regel, was in der Zusammenfassung entfällt, wenn ein Abschnitt abgewählt ist. Vor der HTML-Auswahl klären.
+5. Vor dem Bau von LB 03: Kaufpreis der Fräse in AP 2023 NT 3.2.5 im Original ansehen (77.610,00 € ist auch der Auszahlungsbetrag des Darlehens).
+6. Vor dem Bau von LB 04: Beleg „Wertpapierabrechnung“ anlegen, Kursdiagramm zu AP 2024 NT 2.4 und 2.5 im Original prüfen.

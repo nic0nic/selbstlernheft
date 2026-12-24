@@ -131,7 +131,7 @@ LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3-zins
 
 **Vorschlag:** LB 04 bringt nur eine **Werkzeugkarte** mit (halbe Seite): Dreisatz Jahr → Tag, die fertige Formel, ein Zinstage-Beispiel. Wer LB 03 hatte, überspringt sie („Kennst du die Tageszinsformel? Weiter bei Schritt 3“). Die Zahlen gehen im Kopf auf: 12.000,00 € zu 3 % = 360,00 € im Jahr = **1,00 € am Tag**.
 
-**Folge:** `9.3-zinsrechnung` ist hilfreich, nicht nötig. Der Entwurf LB 03 trägt es als Voraussetzung ein, der gemeinsame Abgleich sollte das anpassen. Verworfen: ein zweiter Abschnitt „Zinsformel“ (Doppelung) und eine Oder-Bedingung in der HTML-Auswahl (mehr Technik, kein Gewinn).
+**Folge:** `9.3-zinsrechnung` ist hilfreich, nicht nötig. LB 03 gibt das ebenso an. Verworfen: ein zweiter Abschnitt „Zinsformel“ (Doppelung) und eine Oder-Bedingung in der HTML-Auswahl (mehr Technik, kein Gewinn).
 
 ## 5 Der Fall und seine Zahlen
 
@@ -352,7 +352,6 @@ Die Bilanz bleibt unverändert, Wertpapiere stehen am 01.01.{{GJ}} nicht darin.
 
 **An die Organisation**
 - **Abgleich mit LB 03:** Freies Geld im September (LB 04) und Engpass im April (LB 03) nicht zusammenlegen. Isarwerk kostet hier 25,00 €, dazu passen die jungen Aktien zu 24,00 € in `9.3-eigenfinanzierung`. `9.3-zinsrechnung` ist für LB 04 nur hilfreich.
-- **`STAND.md`:** Dort steht „19 % Umsatzsteuer wie AP 2024 NT 7.1.2“. Die AP nennt nur die Nettomiete eines Parkplatzes, keinen Steuersatz. An der Entscheidung ändert das nichts.
 - **Vor dem Bau prüfen:** Ist das Kursdiagramm zu 2024 NT 2.4 in der veröffentlichten Prüfung abgedruckt? Wenn nicht, entfallen 2.4 und 2.5. Dann bekommt 6 den Verweis 2025 HT 2.1 zurück.
 - **Fehlender Baustein:** `bwr-ressourcen` hat keinen Beleg „Wertpapierabrechnung“ (Kauf und Verkauf). Er sollte vor dem Bau von 5 bis 7 entstehen und ein Datum nur mit Monat zulassen.
 - **Diagramme** (Kurslinie, Säulen, Kreis, Balken) als eigene SVG.

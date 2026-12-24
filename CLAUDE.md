@@ -103,5 +103,6 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 ## Git
 
 - Der Ordner gehört `nico`. Claude braucht deshalb bei jedem Git-Befehl `-c safe.directory=/home/claude/selbstlernheft`.
-- Commits: `git -c safe.directory=/home/claude/selbstlernheft -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, nur wenn die Lehrkraft es will. Pushen macht die Lehrkraft.
+- Commits: `git -c safe.directory=/home/claude/selbstlernheft -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, selbstständig nach jedem sinnvollen Arbeitsschritt, **ohne nachzufragen**. Pushen macht die Lehrkraft.
+- Gebaute Dateien (`Heft/Ausgabe/`, PDF und HTML) stehen in `.gitignore` und werden mit `bauen.py` erzeugt. Ins Repo kommen sie erst, wenn ein Heft fertig ist.
 - Nach dem Anlegen von Dateien: `find . -user claude -not -path './.git/*' -exec chmod g+rwX {} +`

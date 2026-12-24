@@ -70,7 +70,7 @@ Stand 23.12.2026, zweite Fassung nach der Kritik. Nur Konzept, noch kein Heft. A
 - Wichtigster Grund: Die Investitionsrechnung braucht AK und Jahresabschreibung. Ein Schüler ohne Lehrkraft kann einen Vorgriff nicht auffangen.
 - **Taugt AK9?** Nur in Teilen. Gut: Kauf vor zeitanteiliger Abschreibung, direkt danach die Buchung. Ungeeignet: Investitionsrechnung am Ende, Immobilien vor der Abschreibung. Veraltet: „degressiv steuerrechtlich nicht erlaubt“.
 
-**HTML-Auswahl „Lehrplan“:** abschreibung-linear → kreislauf → investition → investitionsrechnung → anschaffungskosten → kauf-buchen → immobilie → zeitanteilig → abschreibung-buchen → gwg → laufende-kosten → gemischt. Hier erscheinen Warnungen bei immobilie. Die Zusammenfassungen stehen dann nach dem jeweils letzten Abschnitt ihres Bereichs.
+**HTML-Auswahl „Lehrplan“:** abschreibung-linear → kreislauf → investition → investitionsrechnung → anschaffungskosten → kauf-buchen → zeitanteilig → abschreibung-buchen → immobilie → gwg → laufende-kosten → gemischt. Sie löst keine Warnung aus. Die Zusammenfassungen stehen dann nach dem jeweils letzten Abschnitt ihres Bereichs.
 
 ## 5. Selbst erschließen oder zeigen
 
@@ -325,7 +325,7 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 #### 7.9 `9.2-immobilie` · Ein Holzlager in Musterau
 
 - **Voraussetzungen:** 9.2-anschaffungskosten, 9.2-kauf-buchen, 9.2-zeitanteilig, 9.2-abschreibung-buchen
-- **Problem:** Saitgig kauft im September ein Grundstück mit Holzlager. Zum Kaufpreis kommen 10.000,00 € Nebenkosten. Ben: „Alles aufs Gebäude, dann schreiben wir mehr ab.“ Darf er das?
+- **Problem:** „Angenommen, Saitgig kauft im September ein Grundstück mit Holzlager.“ Zum Kaufpreis kommen 10.000,00 € Nebenkosten. Ben: „Alles aufs Gebäude, dann schreiben wir mehr ab.“ Darf er das?
 - **Weg:** Aufteilung selbst erschließen, sie folgt aus dem fairen Anteil.
   1. Was nutzt sich ab? Nur das Gebäude. Deshalb zählt die Aufteilung.
   2. Zwei Freunde bestellen zusammen (20,00 und 80,00 €), die Lieferung kostet 5,00 €. Wer zahlt wie viel? 1,00 und 4,00 €.
@@ -349,7 +349,7 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 - **Weg:** Kern selbst über einen Geldvergleich, Kreislauf an einer einzelnen Gitarre zeigen.
   1. Zwei Spalten für ein normales Jahr: links Aufwand, rechts „Geld geht dafür vom Konto“. Umsatz 1.334.000,00; Werkstoffe 470.000,00, Personal 480.000,00, Zinsen 28.000,00, Übrige 166.000,00, Abschreibungen 90.000,00. Gedruckt: „Vereinfacht: Alles wird sofort bezahlt. Entnahmen und Tilgung lassen wir weg.“
   2. Gewinn 100.000,00, Geldüberschuss 190.000,00. Welcher Aufwand macht die 90.000,00 € aus?
-  3. Weg von 37,50 € (90.000,00 : 2.400) durch eine Gitarre zeichnen: Wert geht aus der Maschine in die Gitarre, steckt im Verkaufspreis, kommt mit der Zahlung des Kunden zurück, wird für den Ersatz zurückgelegt. Begriffe Substanzerhaltung und Selbstfinanzierung.
+  3. Weg von 37,50 € (90.000,00 : 2.400) durch eine Gitarre zeichnen: Wert geht aus der Maschine in die Gitarre, steckt im Verkaufspreis, kommt mit der Zahlung des Kunden zurück, wird für den Ersatz zurückgelegt. Begriffe Substanzerhaltung und Selbstfinanzierung. Ein Satz dazu: „Selbstfinanzierung heißt hier: Das Geld für den Ersatz kommt aus dem eigenen Verkauf. Bei der Eigenfinanzierung meint dasselbe Wort den Gewinn, der im Unternehmen bleibt.“
   4. Grenze: Die nächste Fräse kostet 88.000,00 €. Es fehlen 8.000,00 €.
   5. Steuerwirkung, ohne Jakobs Steuer auszurechnen: „**Angenommen**, Jakob zahlt für je 100,00 € weniger Gewinn 30,00 € weniger Einkommensteuer.“ 16.000,00 € Abschreibung sparen dann 4.800,00 €. Gedruckt: „Wie viel Steuer jemand wirklich zahlt, hängt von vielen anderen Dingen ab.“
 - **Hilfe:** Schritt 2: „An wen überweist Jakob die Abschreibung?“
@@ -369,7 +369,7 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
   3. 6700 AWMP 400,00 und 2600 VORST 76,00 an 2800 BK 476,00.
   4. 6900 VBEI an 2800 BK 1.200,00 (`Isarschild`, 01.01. bis 31.12.{{GJ}}): Versicherungen sind umsatzsteuerfrei.
 - **Hilfe:** „Vergleiche die letzten drei Zeilen der Belege.“
-- **Übungen (1 S.):** drei neue Belege buchen; sechs eindeutige Vorgänge „aktivieren oder Aufwand“ (z. B. Fracht beim Kauf, Ölwechsel, Stellplatzmiete, neue Maschine), die Lösung nennt je den Grund; Zuordnung Vorgang und Konto.
+- **Übungen (1 S.):** drei neue Belege buchen; sechs eindeutige Vorgänge „aktivieren oder Aufwand“ (z. B. Fracht beim Kauf, Ölwechsel, Standmiete auf einer Messe, neue Maschine), die Lösung nennt je den Grund; Zuordnung Vorgang und Konto.
 - **Schreibplatz erzwungen:** drei Buchungssätze.
 - **AP:** 2023 HT 6.4 (Beleg vor dem Bau im Original-PDF ansehen)
 - **Verknüpfung:** 10.1 (Zahlung im Voraus)
@@ -424,7 +424,7 @@ Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig 
 | 4.000,00 € Nebenkosten geteilt in Fracht 1.500,00 und Montage 2.500,00 | macht die Zuordnung sichtbar, Summe unverändert |
 | „computergesteuerte Oberfräse (CNC-Fräse)“ bei der ersten Nennung | im AfA-Auszug auffindbar. Gleiche Maschine wie in LB 03 |
 | Zweites Angebot 60.000,00 € | nötig für den Vergleich |
-| Holzlager in Musterau (200.000,00 €) | Aufteilung der Nebenkosten. Nur in diesem Abschnitt, Ausgangsbilanz unberührt |
+| Holzlager in Musterau (200.000,00 €) | Aufteilung der Nebenkosten. Nur in diesem Abschnitt und als Annahme („Angenommen, …“), Ausgangsbilanz unberührt. Sonst Widerspruch zu LB 04, wo im September 30.000,00 € frei sind |
 | Miete für einen Gabelstapler | Lehrplan verlangt Miete, das Gebäude gehört Saitgig |
 
 Die Eckwerte der CNC-Fräse bleiben. Jakobs tatsächliche Einkommensteuer nennt nur LB 01.

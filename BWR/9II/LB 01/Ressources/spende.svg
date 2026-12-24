@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" font-family="Liberation Sans, Arial, sans-serif" fill="#000">
+<rect x="1" y="1" width="458" height="148" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="16" y="26" font-size="15" font-weight="bold">Jugendmusikschule Klangwiese e. V.</text>
+<line x1="16" y1="36" x2="444" y2="36" stroke="#000"/>
+<text x="16" y="58" font-size="14" font-weight="bold">Spendenbestätigung</text>
+<text x="16" y="82" font-size="13">Wir danken Herrn Jakob Seite für seine Spende.</text>
+<text x="16" y="102" font-size="13">Betrag: <tspan font-weight="bold">500,00 €</tspan></text>
+<text x="16" y="122" font-size="13">bezahlt per Überweisung vom Geschäftskonto der Firma Saitgig</text>
+<text x="16" y="141" font-size="12">Eine Gegenleistung wurde nicht erbracht.</text>
+</svg>

@@ -33,7 +33,7 @@ E = Erarbeitung, Ü = Übungen, Z = Zusammenfassung (gedruckte Seiten). L = Hilf
 - **Kurzfristige Kredite vor den Alternativen**, sonst wäre Bereich D zerrissen (Abschnitt 4).
 - **Zinsrechnung:** für LB 05 (`9.5-zahlungsverzug`) Voraussetzung, für LB 04 nur hilfreich. LB 04 bringt eine eigene Werkzeugkarte mit.
 - **Factoring:** hier nur die Liquidität, das Ausfallrisiko steht in LB 05 (entschieden).
-- **Stiller Gesellschafter:** Beteiligungsfinanzierung (vorläufig festgelegt, die Lehrkraft kann das noch ändern).
+- **Stiller Gesellschafter:** Beteiligungsfinanzierung (Entscheidung der Lehrkraft, 23.12.2026). Der Konflikt mit AK9 steht in `BWR/9II/Abweichungen.md`.
 - **Tilgungspläne** sind meist fertig, gerechnet werden nur aussagekräftige Zeilen.
 - **Effektiver Zinssatz** nach der Näherungsformel der AP, von den Schülern selbst entwickelt.
 
@@ -186,7 +186,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
      - Privateinlage des Inhabers = **Einlagenfinanzierung**
      - stiller Gesellschafter kommt dazu = **Beteiligungsfinanzierung**. Helgas Vertrag: beteiligt an Gewinn **und Verlust** mit 8 %, frühestens nach 10 Jahren kündbar. Damit trägt sie Risiko und das Geld bleibt lange, anders als beim Darlehen.
 
-     Darunter ein Satz: „Einlage und Beteiligung bringen Geld von außen, der einbehaltene Gewinn kommt von innen.“ **Kasten:** „Viele Bücher verwenden Einlagen- und Beteiligungsfinanzierung gleichbedeutend. Hier heißt es Einlage, wenn der Inhaber selbst zahlt, und Beteiligung, wenn jemand dazukommt.“
+     Darunter ein Satz: „Einlage und Beteiligung bringen Geld von außen, der einbehaltene Gewinn kommt von innen.“ Noch ein Satz: „Bei Abschreibungen heißt auch das Geld Selbstfinanzierung, das über die Verkaufspreise für den Ersatz einer Maschine zurückkommt.“ **Kasten:** „Viele Bücher verwenden Einlagen- und Beteiligungsfinanzierung gleichbedeutend. Hier heißt es Einlage, wenn der Inhaber selbst zahlt, und Beteiligung, wenn jemand dazukommt.“
   2. Rechnen und vergleichen:
 
      | Ergebnis vor diesen Kosten | Helga (8 %) | Bankzinsen im 1. Jahr (4,5 %) |
@@ -307,7 +307,7 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
 Tageszinsformel mit Zinstagen; drei Säulenbilder mit Merkmalen; Effektivzins in drei Schritten an einem Beispiel; Buchung von Auszahlung, Zinsen, Tilgung. Die Tabelle K, p, t und die Fehlerlisten stehen digital, weil die Seite sonst zu eng wird.
 
 ### Bereich C: Kurzfristige Kredite
-#### 7.8 `9.3-kontokorrent` · 2 + 1 (L 2,5) · 65 min · **Vorschlag für den Prototyp**
+#### 7.8 `9.3-kontokorrent` · 2 + 1 (L 2,5) · 65 min
 - **Problem:** Am 05.04. sind 40.000,00 € Löhne, Gehälter und Abgaben fällig, auf dem Konto liegen 12.000,00 €. Zwei Kunden zahlen erst später.
 - **Weg: alles an einem Kontoverlauf.** Merkmale erst, nachdem man sie am Bild gesehen hat.
   1. **Treppenbild zeichnen.** Skala von +20.000 bis –70.000 (10.000 € = 0,8 cm, 1 Tag = 0,5 cm, also 7,2 × 15 cm). Vorgedruckt: Linie bei –70.000,00 €, Verlauf 01. bis 05.04. und erster Sprung. „Der Kontostand bleibt gleich, bis wieder etwas gebucht wird.“
@@ -393,9 +393,9 @@ Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewert
 - **Übungen (AP-Training, zwei Seiten):** ein neuer Fall mit gemischten Teilaufgaben: Form der Eigenfinanzierung angeben, Darlehensarten abgrenzen, effektiven Zinssatz berechnen, Auszahlung buchen, Skontovergleich, Leasing.
 - **Schreibplatz:** Tabelle zu 2, Empfehlung (drei Zeilen).
 - **AP:** 2025 NT 4.1. Ganze Aufgaben:
-  - 2023 NT 3 (3.2.5 braucht die zeitanteilige Abschreibung aus LB 02, Grundlage ist dort der Auszahlungsbetrag)
-  - 2024 HT 4 (mit LB 02 und Werbung aus Jgst. 8)
-  - 2025 NT 4 (4.2 bucht eine Steuerberaterrechnung auf 6770 RBK, Jgst. 8)
+  - 2023 NT 3: zusätzlich nötig `9.3-eigenkapitalquote` (3.1 B), `9.3-effektivzins` (3.2.3), `9.3-kredite-buchen` (3.2.4), `9.2-zeitanteilig` (3.2.5, Grundlage ist dort der Auszahlungsbetrag)
+  - 2024 HT 4: zusätzlich nötig `9.2-investition` (4.1), `9.3-effektivzins` (4.3.1), `9.3-kredite-buchen` (4.3.2), `9.2-kauf-buchen` (4.5, Werbefolie auf 6870 WER, Jgst. 8)
+  - 2025 NT 4: zusätzlich nötig `9.3-effektivzins` (4.3.1), `9.3-kredite-buchen` (4.3.2). 4.2 bucht eine Steuerberaterrechnung auf 6770 RBK, Jgst. 8
 - **Verknüpfung:** Investitionsentscheidung (LB 02).
 
 #### Zusammenfassung D (1 Seite)
@@ -410,9 +410,11 @@ Stammdaten und Fräse bleiben unverändert. Ergänzt oder abweichend:
 - **Leasing:** 48 Monate, kürzer als die Nutzungsdauer. Sonst wäre die Fräse wirtschaftlich eher Saitgig zuzurechnen und die Quote bliebe nicht bei 30 %.
 - **Isarwerk Automation AG:** 500.000 Aktien, junge Aktien zu 24,00 €. Passt zum Kurs von 25,00 € in LB 04.
 
-## 9. Offene Fragen und Prüfpunkte
-1. **Reihenfolge:** Kurzfristige Kredite stehen jetzt vor den Alternativen, bisher war es bei dir umgekehrt. Einverstanden?
+## 9. Entscheidungen der Lehrkraft (23.12.2026) und Prüfpunkte
+**Reihenfolge:** Kurzfristige Kredite stehen vor den Alternativen. Beide Reihenfolgen sind möglich, die im Unterricht hatte nur mit einer Ex zu tun.
 
-**Vorläufig geklärt, noch änderbar:** Einlagenfinanzierung = der Inhaber zahlt selbst, Beteiligungsfinanzierung = ein Gesellschafter oder Aktionär kommt dazu. Das passt zu 2023 NT 3.1 C (dort „falsch“). Die vorliegenden AP-Lösungen sind laut Lehrkraft nicht amtlich. AK9 nennt auch den stillen Gesellschafter Einlagenfinanzierung, deshalb der Kasten in 7.3.
+**Stiller Gesellschafter:** Einlagenfinanzierung = der Inhaber zahlt selbst, Beteiligungsfinanzierung = ein Gesellschafter oder Aktionär kommt dazu. Das passt zu 2023 NT 3.1 C (dort „falsch“). Die vorliegenden AP-Lösungen sind laut Lehrkraft nicht amtlich. AK9 nennt auch den stillen Gesellschafter Einlagenfinanzierung, deshalb der Kasten in 7.3 und der Eintrag in `BWR/9II/Abweichungen.md`.
+
+**Offene Fragen:** keine.
 
 **Vor dem Druck prüfen:** Ist die Angebotsgrafik zu 2023 NT 3.2 im Original-PDF lesbar? Im Textauszug fehlt sie.
