@@ -103,6 +103,7 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 - Hilfen und Lösungen werden als eigene Datei erzeugt, passend zur Auswahl. Mitdrucken ist eine Option, Standard ist aus.
 - Gewählte Teile fließen ineinander: Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite, nicht jeder Teil. Der Umbruch wird deshalb im Browser nach der Auswahl berechnet.
 - **Seitenumbrüche von Hand (Lehrkraft, 24.12.2026):** Beim Zusammenstellen kann man in der Vorschau vor jedem Kasten einen Seitenumbruch einfügen oder einen vorhandenen entfernen. Danach wird neu umbrochen. Ohne Eingriff gilt die Regel aus `werkzeuge/umbruch-regel.js`. Ein entfernter Umbruch kann nur wirken, wenn der Inhalt noch auf die Seite passt, sonst sagt die Seite das. Die Einstellungen gehören zur Auswahl und lassen sich zurücksetzen.
+- **Merkkästen ans Kapitelende (Lehrkraft, 24.12.2026):** Option, Standard aus. Die Merkkästen eines Abschnitts stehen dann hinter seinen Übungen, an der alten Stelle steht ein Verweis mit Seitenzahl. Merkkästen, die man für die nächste Aufgabe braucht, bleiben und werden dafür in der Quelle gekennzeichnet.
 - Seitenzahlen, Inhaltsverzeichnis und Verweise passen sich der Auswahl an.
 - Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
 
