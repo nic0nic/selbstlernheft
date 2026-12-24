@@ -18,7 +18,7 @@ Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (
 | 7 | `9.4-entscheidung` | Hat sich das gelohnt? Beraten und AP-Training | 1,5 | 1,5 | 90 min | *1,5* |
 | | **Summe** | | **22,5** | **11,5** | **660 min** | *13,5* |
 
-**Gedruckt: 37 Seiten** = 22,5 Erarbeitung + 11,5 Übungen + 3 Zusammenfassung (je Bereich eine). Obergrenze 39, die zwei Seiten Luft bleiben als Reserve für den Bau. Hilfen und Lösungen liegen digital bei. 660 min sind knapp 15 der 19 Stunden, der Rest ist Puffer. Seiten und Zeiten sind geschätzt, ohne „dickes Heft“.
+**Gedruckt: 37 Seiten** = 22,5 Erarbeitung + 11,5 Übungen + 3 Zusammenfassung (je Bereich eine). Obergrenze 39, die zwei Seiten Luft bleiben als Reserve für den Bau. Hilfen und Lösungen liegen digital bei. 660 min für die Abschnitte und 30 min für die drei Zusammenfassungen, zusammen 690 min, sind gut 15 der 19 Stunden. Der Rest ist Puffer. Seiten und Zeiten sind geschätzt, ohne „dickes Heft“.
 
 **Roter Faden:** Jakob teilt die 30.000,00 € in **drei Töpfe**, je nachdem, wann er das Geld braucht. Jeder Topf führt zu einer Anlageform.
 
@@ -90,6 +90,7 @@ Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (
 
 - Kauf: Spesen gehören zum Wert der Aktien. `1500 WP` nimmt die ganze Banklastschrift auf.
 - Verkauf: Spesen werden nur abgezogen, **nicht gebucht**. `1500 WP` wird mit dem alten Wert (Banklastschrift beim Kauf) ausgebucht.
+- **Ein Schema für beides:** Nur das Vorzeichen der Spesen wechselt. Auch rückwärts (von der Lastschrift zum Stückkurs) rechnen die Schüler damit, ein eigenes Schema gibt es nicht.
 - Erfolg = Bankgutschrift – Banklastschrift. Mehr: `5650 EAWP`. Weniger: `7460 VAWP`.
 - Einheitliche Wörter: Stückkurs, Kurswert, Spesen, Banklastschrift, Bankgutschrift, Kursgewinn, Kursverlust. Einmal erklärt: „stehen mit … zu Buche“.
 
@@ -123,7 +124,7 @@ Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (
 | `9.4-boerse` | – | `9.4-magisches-dreieck`, `9.3-eigenfinanzierung` |
 | `9.4-aktienkauf` | – | `9.4-boerse`, `9.2-kauf-buchen` |
 | `9.4-aktienverkauf` | `9.4-aktienkauf` | – |
-| `9.4-entscheidung` | 1–6 | – |
+| `9.4-entscheidung` | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | `9.4-sachwerte` |
 
 ## 4 Zinsrechnung: ohne Doppelung, aber auch ohne LB 03
 
@@ -170,6 +171,10 @@ LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3-zins
 - **Gold:** Gedankenspiel mit 3.000,00 €, Jakob kauft keines. Ein Konto dafür gibt es im Kontenplan nicht.
 
 **Regeln**
+- **Saitgig, Jakob und die Mitarbeiter** werden nicht erneut vorgestellt, das steht einmal vorn im Heft.
+- **Aufgabennummern:** Lernbereich.Abschnitt.Aufgabe, z. B. 4.5.2 ist Aufgabe 2 in Abschnitt Nr. 5. Nach der Veröffentlichung wird keine Nummer neu vergeben, auch nicht bei anderer Reihenfolge oder Auswahl.
+- **Zahlen im Kreis:** Wandert ein Wert zwischen Text, Tabelle, Rechnung und Buchung, trägt er überall dieselbe Kreiszahl. Wo das nötig ist, steht im Bauplan „Kreiszahlen“.
+- **Lücken** nur, wo die Antwort aus dem Heft bis dahin folgt. Sonst steht dort eine Aufgabe mit Operator, ein Infotext oder ein Wortspeicher.
 - Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen Zahlen, die er braucht. In 1 steht dort auch: „Die Darlehen haben feste Laufzeiten, vorzeitig zurückzahlen ist nicht vereinbart.“ Sonst fragt man sich, warum Jakob nicht tilgt.
 - Zinssätze und Kurse sind „angenommen“ und stehen in der Aufgabe. Kein echter Kurs, Indexstand oder Goldpreis.
 - Nicht immer irrt Ben: Vermutungen kommen reihum von Jakob, Ben, Emil und Lotte. Ben liegt höchstens zweimal falsch.
@@ -211,8 +216,8 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   6. Einordnen: Sichteinlage (täglich verfügbar: Girokonto, Tagesgeld), Termineinlage (feste Zeit: Festgeld), Wertpapiere, Edelmetalle, Immobilien. Ein Satz: Spareinlage = ohne feste Laufzeit, aber mit Kündigungsfrist.
   7. **Vierte Frage: Was macht mein Geld dort?** Drei Porträts zu je zwei Zeilen, passende Stelle markieren: Alpenquell (Ökostrom, extern geprüft), Donautal (faire Löhne, Arbeitsschutz), eine AG ohne Namen (stellt Waffen her, Jakob schließt sie aus). Namen: **ökologisch** (Umwelt), **sozial** (Umgang mit Beschäftigten), **ethisch** (keine Waffen, kein Glücksspiel). Eine Zeile: „Wir lieben die Natur“ ist Werbung, ein Prüfbericht ist ein Beleg.
 - **Alltag:** App-Werbung „15 % garantiert, jederzeit auszahlbar, null Risiko“. Welche Ecke kann nicht stimmen? Warnzeichen für Betrug: Garantie und Zeitdruck.
-- **Aufgaben:** Aussagen den Kriterien zuordnen (Dreieck und Nachhaltigkeit, nur eindeutige); aus einem Kreisdiagramm das bevorzugte Kriterium ableiten und einen Betrag berechnen (AP-Form, eigene Zahlen); richtig/falsch mit Berichtigung; Lottes 800,00 € für eine Gitarre in sechs Monaten: Tagesgeld und Festgeld sind richtig, die Begründung entscheidet.
-- **Erzwungener Platz:** Bewertungstabelle, Dreieck beschriften, Topfwahl, Porträts.
+- **Übungen:** Aussagen den Kriterien zuordnen (Dreieck und Nachhaltigkeit, nur eindeutige); aus einem Kreisdiagramm das bevorzugte Kriterium ableiten und einen Betrag berechnen (AP-Form, eigene Zahlen); richtig/falsch mit Berichtigung; Lottes 800,00 € für eine Gitarre in sechs Monaten: Tagesgeld und Festgeld sind richtig, die Begründung entscheidet.
+- **Schreibplatz:** Bewertungstabelle, Dreieck beschriften (die drei Namen stehen direkt darüber), Topfwahl, Porträts.
 - **Hilfen:** Schritt 2: „Lies nur den Fakt zur Frage und suche ihn im Maßstab.“ Schritt 5: „Schau zuerst, wann Jakob das Geld braucht.“
 - **AP:** 2023 HT 2.2.1 · 2024 NT 2.1.
 - **Verknüpfung:** Leitbild (LB 01), Investitionsziele (LB 02), Liquidität (LB 03).
@@ -220,15 +225,15 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 ### 6.2 `9.4-zinsertraege` – Was bringen neun Monate Festgeld?
 
 - **Umfang:** E 2 · Ü 1,5 · L 1,5. **Zeit:** 75 min (mit LB 03 etwa 55).
-- **Problem:** Topf B, 12.000,00 €, wird in neun Monaten gebraucht. Angebot 1: neun Monate zu 3 % p. a. Angebot 2: zwölf Monate zu 3,2 % p. a. Jakob überschlägt: „3 % von 12.000,00 € sind 360,00 €. Das bekomme ich also.“ Stimmt das?
+- **Problem:** Topf B, 12.000,00 €, wird in neun Monaten gebraucht. Angebot 1: neun Monate zu 3 % p. a. Angebot 2: zwölf Monate zu 3,2 % p. a. Welches passt, und wie viel Zinsen kommen dann aufs Konto?
 - **Weg: selbst rechnen**, der Dreisatz reicht.
   1. Jahr: 360,00 €. Tag (Bankjahr 360 Tage): **1,00 €**. Neun Monate = 270 Tage: **270,00 €**. „p. a.“ heißt pro Jahr.
-  2. **Werkzeugkarte:** derselbe Weg in einer Zeile = Tageszinsformel. Zinstage 10.03. bis 10.09. = 20 + 150 + 10 = 180.
+  2. **Werkzeugkarte:** derselbe Weg in einer Zeile = Tageszinsformel. Gesichert wird nur sie, es ist dieselbe wie in LB 03. Zinstage 10.03. bis 10.09. = 20 + 150 + 10 = 180.
   3. Angebot 2 brächte 384,00 €, aber zu spät. Der Topf entscheidet, nicht der Zinssatz.
   4. Buchen: Das Bankkonto steigt, Saitgig verdient daran → Ertrag. `2800 BK an 5710 ZE 270,00 €`.
 - **Kasten Geldentwertung:** Die Reserve von 6.000,00 € wächst in einem Jahr zu 1,5 % auf 6.090,00 €. Steigen die Preise um angenommen 2 %, kostet dieselbe Reparatur dann 6.120,00 €. Es fehlen 30,00 €: sicher angelegt, trotzdem weniger wert.
-- **Aufgaben:** Tabelle (6.000,00 €, 1,5 %, 90 Tage → 22,50; 24.000,00 €, 2,5 %, 150 Tage → 250,00; 15.000,00 €, 2 %, 10.03.–10.09. → 150,00); Kontoauszug buchen; Geschäftsfall zum Buchungssatz formulieren (Handreichung S. 57); **zuerst tilgen?** Ein Musikladen hat 5.000,00 € Tagesgeld zu 1,5 % und zugleich ihr Konto um 5.000,00 € zu 9 % überzogen. 60 Tage: 12,50 € Ertrag gegen 75,00 € Kosten; zwei Fehler finden (Jahres- statt Tageszinsen, Soll und Haben vertauscht).
-- **Erzwungener Platz:** Treppe Jahr–Tag–Laufzeit, erster Buchungssatz.
+- **Übungen:** Tabelle (6.000,00 €, 1,5 %, 90 Tage → 22,50; 24.000,00 €, 2,5 %, 150 Tage → 250,00; 15.000,00 €, 2 %, 10.03.–10.09. → 150,00); Kontoauszug buchen; Geschäftsfall zum Buchungssatz formulieren (Handreichung S. 57); **zuerst tilgen?** Ein Musikladen hat 5.000,00 € Tagesgeld zu 1,5 % und zugleich ihr Konto um 5.000,00 € zu 9 % überzogen. 60 Tage: 12,50 € Ertrag gegen 75,00 € Kosten; zwei Fehler finden (Jahres- statt Tageszinsen, Soll und Haben vertauscht).
+- **Schreibplatz:** Treppe Jahr–Tag–Laufzeit, erster Buchungssatz.
 - **Hilfen:** „Wie viel Zinsen gibt es an einem Tag? Ein Bankjahr hat 360 Tage.“ · „Wer bekommt hier Geld, wer zahlt?“
 - **AP:** 2025 HT 2.4.
 - **Verknüpfung:** Zinsen als Aufwand (LB 03), Verzugszinsen auf demselben Konto (LB 05).
@@ -243,8 +248,8 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   3. **Wohnung:** Preis 200.000,00 € + 10 % Nebenkosten = 220.000,00 €. Miete 9.000,00 € – 2.400,00 € Kosten = 6.600,00 € Überschuss im Jahr, geteilt durch 220.000,00 € = **3 %**. Reichen 30.000,00 €? Nein.
   4. **Vorhandenes vermieten:** `klecks-klammer` mietet den Stellplatz im Hof, 100,00 € netto + 19 % USt im Monat. Geld kommt, Saitgig verdient daran, die Umsatzsteuer gehört dem Finanzamt: `2800 BK 119,00 € an 5400 EMP 100,00 €, 4800 UST 19,00 €`.
 - **Kasten:** „Viele Vermietungen, vor allem Wohnungen, sind steuerfrei. In diesem Heft wird mit 19 % gebucht, wenn nichts anderes dabeisteht.“
-- **Aufgaben:** Merkmale der richtigen Anlage zuordnen, je mit Grund (nur eindeutige: Schließfach, Leerstand, Notar, keine laufenden Erträge); Kontoauszug „zwei Stellplätze, 142,80 €“: auf 120,00 € netto schließen und buchen; Miete für drei Monate, 300,00 € netto → 357,00 €; Leerstand: drei Monate ohne Miete, Kosten bleiben gleich, 4.350,00 € = 1,98 %; Aussage berichtigen: „Gold kann nicht an Wert verlieren.“
-- **Erzwungener Platz:** Goldrechnung, Buchungssatz.
+- **Übungen:** Merkmale der richtigen Anlage zuordnen, je mit Grund (nur eindeutige: Schließfach, Leerstand, Notar, keine laufenden Erträge); Kontoauszug „zwei Stellplätze, 142,80 €“: auf 120,00 € netto schließen und buchen; Miete für drei Monate, 300,00 € netto → 357,00 €; Leerstand: drei Monate ohne Miete, Kosten bleiben gleich, 4.350,00 € = 1,98 %; Aussage berichtigen: „Gold kann nicht an Wert verlieren.“
+- **Schreibplatz:** Goldrechnung, Buchungssatz.
 - **Hilfen:** „Welchen Preis bekommt man beim Verkauf: den des Händlers oder den eigenen?“ · „142,80 € sind 119 %.“
 - **AP:** 2023 HT 2.1.
 - **Verknüpfung:** Kauf eines Gebäudes, Miete als Aufwand (LB 02), Kredit (LB 03), Miete im Voraus (LB 10, AP 2024 NT 7.1.2).
@@ -272,30 +277,30 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   6. Gezeigt: **Fonds** = viele Anleger zahlen ein, der Fonds kauft viele Wertpapiere. **ETF** = Fonds, der einen Index nachbildet. Niemand muss auswählen, deshalb sind die Gebühren niedrig.
   7. Grenze: Fällt der ganze Markt um 20 %, fällt der ETF mit, von 12.000,00 auf 9.600,00 €. Zurück braucht es **+25 %**.
 - **Alltag:** „Ab 25,00 € im Monat“ in einer App. Drei Prüffragen: Brauche ich das Geld bald? Habe ich eine Reserve? Verstehe ich das Produkt? Unter 18 geht es nur mit den Eltern.
-- **Aufgaben:** Zuwachs in Prozent aus einem Säulendiagramm (AP-Form, eigene Daten); Kurs aus einem Liniendiagramm ablesen, Kurswert berechnen; Text zu ETF auswerten, zwei Vorteile beschreiben (AP-Form, eigener Text); Aussagen berichtigen („Steigt der DAX, steigt jede Aktie“, „Ein ETF kann keinen Verlust machen“, „Fünf Autoaktien sind gut gestreut“).
-- **Erzwungener Platz:** dritte Orderbuch-Zeile, Index-Tabelle, Streuungsrechnung.
+- **Übungen:** Zuwachs in Prozent aus einem Säulendiagramm (AP-Form, eigene Daten); Kurs aus einem Liniendiagramm ablesen, Kurswert berechnen; Text zu ETF auswerten, zwei Vorteile beschreiben (AP-Form, eigener Text); Aussagen berichtigen („Steigt der DAX, steigt jede Aktie“, „Ein ETF kann keinen Verlust machen“, „Fünf Autoaktien sind gut gestreut“).
+- **Schreibplatz:** dritte Orderbuch-Zeile, Index-Tabelle, Streuungsrechnung.
 - **Hilfen:** „Wer höchstens 19,00 € zahlt, kauft auch zu 18,00 €.“ · „Teile immer durch den alten Wert.“ · „Wie viel fehlt bis 12.000,00 €? Vergleiche mit 9.600,00 €.“
 - **AP:** 2024 NT 2.2.3.
 - **Verknüpfung:** Angebot und Nachfrage (8.3), junge Aktien (LB 03).
 
 **Zusammenfassung Bereich B (1 Seite):** Aktie, Börse, Kurs, Index je ein Satz; Prozentformel für Zuwachs; Streuung als Balken; Fonds und ETF mit Vorteilen und Grenze.
 
-### 6.5 `9.4-aktienkauf` – Hat sich die Bank verrechnet?
+### 6.5 `9.4-aktienkauf` – Woher kommen die 36,00 €?
 
 - **Umfang:** E 4,5 · Ü 2 · L 2,5. **Zeit:** 115 min.
 - **Fallkasten:** Was eine Aktie und eine AG ist, in zwei Sätzen, damit der Abschnitt ohne 4 läuft. „Jakob möchte Unternehmen auswählen, die er kennt. Ein ETF (Fonds, der einen Index nachbildet) wäre breiter gestreut.“
-- **Problem:** Jakob bestellt 200 Alpenquell-Aktien zu 18,00 €. Er erwartet 3.600,00 €, abgebucht werden 3.636,00 €. Er will schon bei der Bank anrufen.
+- **Problem:** Jakob bestellt 200 Alpenquell-Aktien zu 18,00 €. 200 × 18,00 € sind 3.600,00 €, auf dem Kontoauszug stehen 3.636,00 €. Wofür sind die 36,00 €?
 - **Weg: Rechnung und Buchung selbst erschließen.** Zwei Belege genügen, um die Regel zu sehen. Chancen und Risiken werden sortiert.
   1. **Vor dem Kauf: Was spricht dafür, was dagegen?** Sechs Kärtchen sortieren. Dafür: Kurs kann steigen, Dividende (Anteil am Gewinn), schnell verkäuflich. Dagegen: Kurs kann fallen, Dividende ist nicht sicher, bei Insolvenz der AG wertlos. Danach steht die Tabelle fertig da.
   2. Zweite Abrechnung daneben: Isarwerk 5.000,00 → 5.050,00 €. Aufschlag 36,00 und 50,00 €. Welcher Prozentsatz? Beide Male 1 %.
-  3. Name: **Spesen** (Bank und Makler). Schema 100 % – 1 % – 101 % zusammensetzen.
+  3. Name: **Spesen** (Bank und Makler). Das Schema steht gedruckt da, die Schüler tragen die Beträge beider Abrechnungen ein. Kreiszahlen: ① Kurswert, ② Spesen, ③ Banklastschrift, in Abrechnung, Schema und Buchungssatz.
   4. Donautal selbst rechnen: 3.232,00 €. Reichen 12.000,00 € für alle drei? 11.918,00 €, **82,00 € übrig**.
   5. Konto zeigen: Jakob will die Aktien jahrelang behalten → Anlagevermögen → `1500 WP`.
   6. **Zwei Vorschläge.** A: `1500 WP 3.600,00 €` und `6750 KGV 36,00 €` (Kosten des Geldverkehrs, z. B. Kontogebühren). B: `1500 WP 3.636,00 €`. Prüffrage: „Hätte Jakob die Aktien auch ohne die 36,00 € bekommen?“ Nein, also gehören sie zum Wert der Aktien: B. `1500 WP an 2800 BK 3.636,00 €`.
   7. **Aktien behalten.** Kontoauszug im Mai {{GJ+1}}: „Alpenquell 90,00 +“. Alpenquell macht 3.000.000,00 € Gewinn, 1.800.000,00 € gehen an 4.000.000 Aktien. Je Aktie **0,45 €**, für 200 Aktien **90,00 €**. Name: Dividende. `2800 BK an 5780 DDE 90,00 €`. Kein Zins: Isarwerk zahlt ein Jahr später nichts.
   8. „Depotgebühr 36,00 –“ = Aufbewahrung im Depot. `6750 KGV an 2800 BK 36,00 €`. **Kippfrage:** Warum nicht auf `1500 WP` wie die Spesen? Einmalig für den Kauf gegen jedes Jahr für die Verwahrung.
-- **Aufgaben:** Kaufbeleg buchen; Abrechnung und Buchung (150 Stück zu 62,40 € → 9.453,60 €); **rückwärts** (Handreichung S. 73): Lastschrift 6.060,00 €, 240 Stück → Stückkurs 25,00 €; Kontoauszug mit drei Zeilen; Stückdividende aus der Gutschrift (48,00 € für 40 Stück); Dividende in einem Satz definieren; Fehler finden (Spesen abgezogen, Spesen auf `6750 KGV`, Depotgebühr auf `1500 WP`).
-- **Erzwungener Platz:** Tabelle dafür/dagegen, drei Abrechnungen, drei Buchungssätze.
+- **Übungen:** Kaufbeleg buchen; Abrechnung und Buchung (150 Stück zu 62,40 € → 9.453,60 €); **rückwärts** (Handreichung S. 73): Lastschrift 6.060,00 €, 240 Stück → Stückkurs 25,00 €; Kontoauszug mit drei Zeilen; Stückdividende aus der Gutschrift (48,00 € für 40 Stück); Dividende in einem Satz definieren; Fehler finden (Spesen abgezogen, Spesen auf `6750 KGV`, Depotgebühr auf `1500 WP`).
+- **Schreibplatz:** Tabelle dafür/dagegen, drei Abrechnungen, drei Buchungssätze.
 - **Hilfen:** „Teile den Aufschlag durch den Kurswert.“ · rückwärts: „Die Lastschrift sind 101 %, nicht 100 %.“ · „Einmal für den Kauf oder jedes Jahr?“
 - **AP:** 2023 HT 2.2.2, 2.3 · 2024 NT 2.3.1, 2.3.2, 2.4 (*vor dem Bau prüfen:* Kursdiagramm).
 - **Verknüpfung:** Fracht als Teil der Anschaffungskosten (LB 02), Kosten des Geldverkehrs (LB 03).
@@ -309,15 +314,15 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   2. Angabe: „Banklastschrift beim Kauf 3.636,00 €“. Gewinn 4.950,00 – 3.636,00 = **1.314,00 €**.
   3. Unterschied zu Lottes Rechnung: 86,00 €. Woher? 36,00 € Spesen beim Kauf + 50,00 € beim Verkauf.
   4. **Buchen über die T-Konten** (`1500 WP` als „Auszug, nur Alpenquell“). `2800 BK` Soll 4.950,00. Auf `1500 WP` stehen 3.636,00 im Soll, die Aktien sind weg, also Haben 3.636,00. Es fehlen 1.314,00 im **Haben**. Dort stehen Erträge → `5650 EAWP`.
-  5. `2800 BK 4.950,00 € an 1500 WP 3.636,00 €, 5650 EAWP 1.314,00 €`. Die Verkaufsspesen tauchen nicht auf, sie sind schon abgezogen.
+  5. `2800 BK 4.950,00 € an 1500 WP 3.636,00 €, 5650 EAWP 1.314,00 €`. Die Verkaufsspesen tauchen nicht auf, sie sind schon abgezogen. Kreiszahlen: ① Bankgutschrift, ② Banklastschrift beim Kauf, ③ Kurserfolg, in Abrechnung, T-Konten und Buchungssatz, ebenso in Etappe 2.
 - **Etappe 2, Kursverlust: fast allein**
   6. Isarwerk 25,00 → 18,00 €. **Zuerst schätzen:** Verlust 1.400,00 €, mehr oder weniger? Dann rechnen: 3.564,00 – 5.050,00 = **–1.486,00 €**.
   7. Jetzt fehlt der Betrag im **Soll**. Dort stehen Aufwendungen → `2800 BK 3.564,00 €, 7460 VAWP 1.486,00 € an 1500 WP 5.050,00 €`.
   8. Vergleich: Spesen verkleinern den Gewinn und vergrößern den Verlust.
-- **Aufgaben:** Beleg buchen; Gewinn 941,40 € (150 Stück, stehen mit 9.453,60 € zu Buche, Kurs 70,00 €); Verlust 1.038,00 € (300 Stück, 7.423,50 €, Kurs 21,50 €); **Kette wie in der AP, mit Kursverlust:** 100 Stück zu 34,00 € kaufen (3.434,00 €), Dividende 0,80 € je Stück (80,00 €), Verkauf zu 31,00 € (3.069,00 €, Verlust 365,00 €), der alte Wert muss gesucht werden; Geschäftsfall formulieren (`2800 BK 5.940,00 € an 1500 WP 5.454,00 €, 5650 EAWP 486,00 €`, Handreichung S. 56); zwei Schülerlösungen prüfen (Kurswert statt Gutschrift, `1500 WP` mit Gutschrift).
+- **Übungen:** Beleg buchen; Gewinn 941,40 € (150 Stück, stehen mit 9.453,60 € zu Buche, Kurs 70,00 €); Verlust 1.038,00 € (300 Stück, 7.423,50 €, Kurs 21,50 €); **Kette wie in der AP, mit Kursverlust:** 100 Stück zu 34,00 € kaufen (3.434,00 €), Dividende 0,80 € je Stück (80,00 €), Verkauf zu 31,00 € (3.069,00 €, Verlust 365,00 €), der alte Wert muss gesucht werden; Geschäftsfall formulieren (`2800 BK 5.940,00 € an 1500 WP 5.454,00 €, 5650 EAWP 486,00 €`, Handreichung S. 56); zwei Schülerlösungen prüfen (Kurswert statt Gutschrift, `1500 WP` mit Gutschrift).
 - **Prüfliste in der Lösung zum Geschäftsfall:** „Bankgutschrift“ mit Betrag, „stehen mit … zu Buche“ mit Betrag, Verkauf von Aktien.
 - **Zum Knobeln:** 40 Donautal-Aktien stehen mit 3.232,00 € zu Buche (Kurs beim Kauf 80,00 €). Verkauf zu 81,00 €? Gutschrift 3.207,60 €, also **24,40 € Verlust trotz gestiegenem Kurs**.
-- **Erzwungener Platz:** zwei Abrechnungen, zwei Sätze T-Konten, beide Buchungssätze.
+- **Schreibplatz:** zwei Abrechnungen, zwei Sätze T-Konten, beide Buchungssätze.
 - **Hilfen:** „Was kommt aufs Konto?“ · „Womit standen die Aktien zu Buche?“ · „Auf welcher Seite fehlt etwas?“ · Kette: „Suche die Banklastschrift beim Kauf.“
 - **AP:** 2023 HT 2.4 · 2024 NT 2.5 (*vor dem Bau prüfen:* braucht den Wert aus 2.4).
 - **Verknüpfung:** Erträge und Aufwendungen im GUV (7.5).
@@ -330,13 +335,13 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   1. 1.314,00 – 1.486,00 + Dividenden 396,00 – Depotgebühren 72,00 = **+152,00 €** in zwei Jahren (Dividenden: 258,00 im ersten, 138,00 im zweiten Jahr). Satz dazu: „Donautal ist noch nicht verkauft. Ob hier Gewinn oder Verlust entsteht, zeigt sich erst beim Verkauf.“
   2. Festgeld auf 11.918,00 € zu angenommen 3 %, zweimal Jahreszinsen: **715,08 €**. Diesmal gewinnt das Festgeld.
   3. „Was wäre, wenn …?“ Isarwerk noch bei 25,00 €: Verlust 100,00 statt 1.486,00 €, Ergebnis **+1.538,00 €**. Eine einzige Aktie dreht das Urteil. Genau dagegen hilft Streuung, etwa mit einem ETF. Ein Rückblick beweist nichts für die Zukunft.
-- **Aufgaben:** drei Beratungen (Miriam: 3.000,00 € Notgroschen; Goran: 10.000,00 € für 15 Jahre, verträgt Schwankungen; Großeltern: 5.000,00 € für Lottes Führerschein in vier Jahren). Zwei Wörter aus Liquidität, Sicherheit, Rendite, Streuung müssen vorkommen. Die Lösung nennt je Fall passende Anlagen und **eine unpassende mit Grund**; gemischtes Journal mit acht Vorgängen.
-- **Erzwungener Platz:** Rückblickrechnung.
+- **Übungen:** drei Beratungen (Miriam: 3.000,00 € Notgroschen; Goran: 10.000,00 € für 15 Jahre, verträgt Schwankungen; Großeltern: 5.000,00 € für Lottes Führerschein in vier Jahren). Zwei Wörter aus Liquidität, Sicherheit, Rendite, Streuung müssen vorkommen. Die Lösung nennt je Fall passende Anlagen und **eine unpassende mit Grund**; gemischtes Journal mit acht Vorgängen. Teile zu Miete, Gold oder Immobilien erscheinen nur, wenn `9.4-sachwerte` gewählt ist.
+- **Schreibplatz:** Rückblickrechnung.
 - **Hilfen:** „Welche Beträge kamen dazu, welche gingen weg?“ · Beratung: „Wann wird das Geld gebraucht?“
 - **AP, Generalprobe:** 2025 HT 2 (ganze Aufgabe).
 - **Verknüpfung:** Finanzierungsentscheidung (LB 03), Eigenkapitalrentabilität und Marktzins (LB 10).
 
-**Zusammenfassung Bereich C (1 Seite):** Kauf 101 % und Verkauf 99 % nebeneinander; Gewinn und Verlust mit T-Konten und Buchungssatz; Dividende und Depotgebühr; kleine Tabelle Chancen und Risiken; Prüffragen.
+**Zusammenfassung Bereich C (1 Seite):** ein Schema für Kauf und Verkauf (Spesen dazu oder ab); Gewinn und Verlust mit T-Konten und Buchungssatz; Dividende und Depotgebühr; kleine Tabelle Chancen und Risiken; Prüffragen.
 
 ## 7 Abweichungen von Saitgig.md
 

@@ -21,7 +21,7 @@ BwR 9 II, ca. 14 Std. Stand 23.12.2026, nur Konzept, nach der ersten Kritik übe
 | A „Vom Verzug zum Ausfall“ (während des Jahres) | 1–3 | 1 |
 | B „Jahresende und Vorsorge“ | 4–6 | 1 |
 
-**Gedruckt: 28 Seiten** (Obergrenze 28). Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite. Bereich A ist auf genau 16 und Bereich B auf genau 10 Seiten geplant, damit kein Leerraum eine weitere Seite kostet. Titelseite und Arbeitsplan kommen dazu. 530 von 630 Minuten, der Rest ist Puffer. Seiten und Zeiten bleiben Schätzungen, bis gesetzt wird.
+**Gedruckt: 28 Seiten** (Obergrenze 28). Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite. Bereich A ist auf genau 16 und Bereich B auf genau 10 Seiten geplant, damit kein Leerraum eine weitere Seite kostet. Titelseite und Arbeitsplan kommen dazu. 530 Minuten für die Abschnitte und 20 für die beiden Zusammenfassungen, zusammen 550 von 630. Der Rest ist Puffer. Seiten und Zeiten bleiben Schätzungen, bis gesetzt wird.
 
 **Seiten der Erarbeitung im Einzelnen** (mit Fallkasten, Buchungskarte und AP-Verweis)
 
@@ -219,18 +219,23 @@ Kommt Geld?
 
 ## 7. Bauplan
 
-Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötigen Zahlen. Verweise laufen über Aufgabennummern („Hilfe 3.2“, „Lösung 3.2“). Fehlersuche gibt es nur in Abschnitt 6.
+Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötigen Zahlen. Verweise laufen über Aufgabennummern („Hilfe 5.3.2“, „Lösung 5.3.2“). Fehlersuche gibt es nur in Abschnitt 6.
+
+- **Saitgig, Jakob und die Mitarbeiter** werden nicht erneut vorgestellt, das steht einmal vorn im Heft.
+- **Aufgabennummern:** Lernbereich.Abschnitt.Aufgabe, z. B. 5.3.2 ist Aufgabe 2 in Abschnitt Nr. 3. Nach der Veröffentlichung wird keine Nummer neu vergeben, auch nicht bei anderer Reihenfolge oder Auswahl.
+- **Zahlen im Kreis:** Wandert ein Wert zwischen Text, Tabelle, Rechnung und Buchung, trägt er überall dieselbe Kreiszahl. Wo das nötig ist, steht im Bauplan „Kreiszahlen“.
+- **Lücken** nur, wo die Antwort aus dem Heft bis dahin folgt. Sonst steht dort eine Aufgabe mit Operator, ein Infotext oder ein Wortspeicher.
 
 ### 7.1 `9.5-zahlungsverzug` · 2,5 + 1
 
 - **Problem:** 10.06.{{GJ}}. Dreiklinger schuldet 14.280,00 € seit dem 25.04. Jakob überzieht deshalb sein Geschäftskonto zu 9 %. Er will fürs Warten nicht auch noch draufzahlen.
 - **Weg: Schaden selbst berechnen, Zinssatz-Regel aus vier Zahlen ablesen, Pauschale zeigen.** Gesetzliche Werte kann niemand herleiten, das Muster schon.
   1. Was kostet das Warten? 14.280 · 9 · 45 : (100 · 360) = **160,65 €**. Erinnerungskasten: Tageszinsformel und Zinstage (5 + 30 + 10 = 45).
-  2. Tabelle: Basiszinssatz 3,00 % → Unternehmen 12,00 %, Verbraucher 8,00 %. Basiszinssatz –0,50 % → 8,50 % und 4,50 %. Regel notieren: **+ 9** und **+ 5 Prozentpunkte**. Danach steht sie gesichert da, mit Quelle: Deutsche Bundesbank, veröffentlicht im Bundesanzeiger, neu zum 1. Januar und 1. Juli.
+  2. Tabelle: Basiszinssatz 3,00 % → Unternehmen 12,00 %, Verbraucher 8,00 %. Basiszinssatz –0,50 % → 8,50 % und 4,50 %. Auftrag: „Wie viele Prozentpunkte kommen bei Unternehmen dazu, wie viele bei Verbrauchern?“ **+ 9** und **+ 5 Prozentpunkte**. Danach steht sie gesichert da, mit Quelle: Deutsche Bundesbank, veröffentlicht im Bundesanzeiger, neu zum 1. Januar und 1. Juli.
   3. „Der Basiszinssatz beträgt 2,00 % (angenommen).“ Verzugszinssatz 11 %, Verzugszinsen **196,35 €**.
   4. Zeigen: Kostenpauschale 40,00 €, nur bei Unternehmen („Steht in einer Aufgabe ein anderer Betrag, gilt dieser“). Bei einem festen Zahlungstermin beginnt der Verzug am Tag danach.
   5. Umsatzsteuer? Frage: „Was hat Jakob mit der Mahnung geliefert?“ Nichts, es ist Schadensersatz. **Keine Lieferung, keine Umsatzsteuer.**
-  6. Buchen: `2400 FO 236,35 €` an `5710 ZE 196,35 €`, `5430 ASBE 40,00 €`. Offen sind jetzt **14.516,35 €**. Karten: Verzugszinsen und normale Zahlung.
+  6. Buchen: `2400 FO 236,35 €` an `5710 ZE 196,35 €`, `5430 ASBE 40,00 €`. Kreiszahlen: ① Verzugszinsen, ② Pauschale. Offen sind jetzt **14.516,35 €**. Karten: Verzugszinsen und normale Zahlung.
 - **Schreibplatz:** zwei Zinsrechnungen, Regel, Buchungssatz.
 - **Übungen:** (1) Belegauszug „Mahnung“ prüfen und buchen: Basiszinssatz –0,50 %, 5.355,00 €, 40 Tage → 50,58 € und 40,00 €. (2) Privatkundin, Riff One, 761,60 €, 72 Tage, Basiszinssatz 2,00 % → 7 %, 10,66 €, keine Pauschale. (3) Rückwärts: 130,90 € Zinsen auf 11.900,00 € für 36 Tage. Sind die erlaubten 11 % eingehalten? (ja, genau 11 %)
 - **Hilfe:** negativer Basiszinssatz (–0,50 + 9) am Zahlenstrahl; „Prozentpunkte werden addiert“.
@@ -257,9 +262,9 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **Teil b, Insolvenz (2,5 S.). Quote erschließen, Ablauf zeigen.**
   1. Wiesgruber besitzt noch **110.000,00 €**. Er schuldet dem Großhandel 110.000,00, der Vermieterin 55.000,00, dem Finanzamt 45.100,00, den Stadtwerken 18.000,00 und Saitgig 11.900,00, zusammen **240.000,00 €**.
   2. „Wer zuerst kommt …“: Der Großhandel ist am schnellsten und holt sich 110.000,00 €. Für alle anderen bleiben 0,00 €. Gerechter: Alle bekommen den gleichen Anteil. Das regelt das Insolvenzverfahren. Es kostet 14.000,00 €, zu verteilen sind **96.000,00 €**. 96.000 : 240.000 = **40 %**, Saitgig bekommt 4.760,00 €. Begriff: **Insolvenzquote**. (Vereinfacht: ohne Gläubiger mit Sicherheiten.)
-  3. Schaubild (SVG) mit sechs Lücken: Antrag durch Schuldner oder Gläubiger → Amtsgericht prüft, ob das Vermögen für die Kosten reicht → nein: Abweisung **mangels Masse**, keine Quote → ja: Eröffnung, Insolvenzverwalter, Gläubiger melden Forderungen an → Gläubigerversammlung: **Sanierung** (Betrieb geht weiter) oder **Liquidation** (Vermögen wird verkauft) → unter beiden: „Gläubiger bekommen die Quote“. Satz daneben, nicht kürzen: Auch ein eröffnetes Verfahren kann mangels Masse **eingestellt** werden (so in 2025 HT 6.3).
+  3. Schaubild (SVG), fertig beschriftet: Antrag durch Schuldner oder Gläubiger → Amtsgericht prüft, ob das Vermögen für die Kosten reicht → nein: Abweisung **mangels Masse**, keine Quote → ja: Eröffnung, Insolvenzverwalter, Gläubiger melden Forderungen an → Gläubigerversammlung: **Sanierung** (Betrieb geht weiter) oder **Liquidation** (Vermögen wird verkauft) → unter beiden: „Gläubiger bekommen die Quote“. Satz daneben, nicht kürzen: Auch ein eröffnetes Verfahren kann mangels Masse **eingestellt** werden (so in 2025 HT 6.3). Auftrag statt Lücken: „Zeichne die Wege von drei Betrieben ein: A hat zu wenig Vermögen für die Verfahrenskosten, B wird saniert, C wird aufgelöst. Gib je Betrieb an, ob die Gläubiger eine Quote bekommen.“ (A nein, B ja, C ja)
   4. Folgen, sechs Aussagen ohne Verbform drei Gruppen zuordnen. *Unternehmer:* keine Verfügung mehr über das Vermögen; Haftung auch mit dem Privatvermögen (nur Einzelunternehmer). *Lieferer als Gläubiger:* für gelieferte Ware nur die Quote; keine Pfändung auf eigene Faust. *Mitarbeiter:* Arbeitsplatz in Gefahr; Insolvenzgeld für offenen Lohn der letzten drei Monate.
-- **Schreibplatz:** Aktentabelle, zwei T-Konten, Quotenrechnung, Schaubild.
+- **Schreibplatz:** Aktentabelle, zwei T-Konten, Quotenrechnung, drei Wege im Schaubild.
 - **Übungen:** (1) Sechs Kurzmeldungen: umbuchen oder nicht? Nur klare Fälle, darunter ausdrücklich „eine Mahnung“ (nein) und „dritte Mahnung ohne Antwort“ (ja). Die Lösung nennt je das Signalwort. (2) Zeitungsmeldung: Grund angeben, Umbuchung buchen (AP-Form). (3) Quote: 27.000,00 € nach Abzug der Verfahrenskosten, 180.000,00 € Schulden → 15 %; Anteil an 5.236,00 € → 785,40 €. (4) Drei Aussagen richtig oder falsch mit Berichtigung, dazu „Nenne für jede Gruppe eine Folge“.
 - **Hilfe:** Quote als „Von 100 € Schulden bezahlt er … €“.
 - **AP:** 2025 HT 6.1.1, 6.1.2, 6.1.3
@@ -291,7 +296,9 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 | Nettoausfall (: 1,19) | 6.000,00 € | | 6950 ABFO |
 | Umsatzsteuer (Rest) | 1.140,00 € | | 4800 UST |
 
-  Prüfstelle: Ben rechnet 19 % von 7.140,00 € = 1.356,60 €. Warum falsch? 7.140,00 € sind 119 %, nicht 100 %.
+  **Ein Schema für alle Ausfälle:** Beim vollständigen Ausfall ist der Zahlungseingang 0,00 €. Kreiszahlen: ① Zahlungseingang, ② Nettoausfall, ③ Umsatzsteuer, ④ Forderung, in Schema und Buchungssatz.
+
+  Prüfstelle: Emil rechnet 19 % von 7.140,00 € = 1.356,60 €. Warum falsch? 7.140,00 € sind 119 %, nicht 100 %.
 - **Teil c, spätere Zahlung (0,9 S.). Selbst ableiten.** 20.12.{{GJ}}: Der Inhaber, der für Ottenhofer privat haftet, hat geerbt und überweist 3.570,00 €. Ein Satz: Abschreiben heißt nicht verzichten, er schuldet das Geld weiter. Welches Konto kommt ins Haben? `2470 ZWFO` ist leer, also ein Ertrag, `5495 EFO`. Und die Umsatzsteuer? Regel, Zeile 2. `2800 BK 3.570,00 €` an `5495 EFO 3.000,00 €`, `4800 UST 570,00 €`. Von den 8.000,00 € fehlen noch 5.000,00 €.
 - **Schreibplatz:** Tabelle, Schema, drei Buchungssätze.
 - **Übungen:** (1) Einwandfreie Forderung fällt ganz aus: 4.284,00 € → 3.600,00 / 684,00. (2) 16.660,00 €, Quote 35 % → 5.831,00 / 9.100,00 / 1.729,00. (3) Mit Runden wie in der AP: 7.350,00 €, Quote 25 % → 1.837,50 / 4.632,35 / 880,15. (4) Falle „85 % sind verloren“: 5.236,00 € → 785,40 / 3.740,00 / 710,60. (5) Kontoauszug: 1.500,00 € auf eine abgeschriebene Forderung → 1.260,50 / 239,50.
@@ -341,10 +348,10 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 ### 7.6 `9.5-kompass` · 1,5 + 1,5
 
 - **Problem:** Zum Jahresende liegen acht Vorgänge auf Bens Tisch. Wie in der Prüfung steht nicht dabei, zu welchem Kapitel sie gehören.
-- **Weg: Baum aus Bekanntem ergänzen** wie in Kapitel 6: Karten lesen, Begründung zuordnen, vier Enden füllen. Der fertige Baum steht in der Lösung und in Zusammenfassung B.
+- **Weg: Baum aus Bekanntem ergänzen** wie in Kapitel 6: Karten lesen, Begründung zuordnen, vier Enden füllen. Die Antworten stehen in der Tabelle mit den acht Karten direkt darüber, vier davon sind im Baum schon vergeben. Der fertige Baum steht in der Lösung und in Zusammenfassung B.
 - **Schreibplatz:** Zuordnung, vier Enden.
-- **Übungen:** (1) Zehn gemischte Geschäftsfälle, nur Konten und Seiten, darunter eine Teilzahlung mit offenem Rest. (2) Lebenslauf einer Forderung über 21.420,00 €: Verkauf, Umbuchung, Quote 12,5 % → 2.677,50 / 15.750,00 / 2.992,50. (3) Fehlersuche: vier Buchungen, drei sind falsch (UST auf Mahngebühren, UST bei der EWB, PWB vom Bruttobetrag). (4) AP-Training: zwei Aufgaben „noch einmal am Stück, je etwa 15 Minuten, ohne Hilfen“. Das Heft sagt offen, dass die Teile aus den Abschnitten 1 bis 5 bekannt sind.
-- **Hilfe:** Kurzfassung des Baums mit nur zwei Fragen (Kommt Geld? Steht ein Verlust fest?).
+- **Übungen:** (1) Zehn gemischte Geschäftsfälle, nur Konten und Seiten, darunter eine Teilzahlung mit offenem Rest. (2) Lebenslauf einer Forderung über 21.420,00 €: Verkauf, Umbuchung, Quote 12,5 % → 2.677,50 / 15.750,00 / 2.992,50. (3) Fehlersuche: vier Buchungen, drei sind falsch (UST auf Mahngebühren, UST bei der EWB, PWB vom Bruttobetrag). (4) AP-Training: zwei Aufgaben „noch einmal am Stück, je etwa 15 Minuten, ohne Hilfen“. Das Heft sagt offen, dass die Teile aus den Abschnitten zu Verzug, Ausfall, Wertberichtigung und Factoring bekannt sind.
+- **Hilfe:** „Beantworte zuerst nur die oberste Frage: Kommt Geld? Dann gehst du eine Zeile weiter.“ Kein zweiter Baum.
 - **AP (ganze Aufgaben):** 2023 HT 7; 2025 HT 6. Nur anbieten, wenn auch Abschnitt 5 gewählt ist.
 - **Verknüpfung:** vorbereitende Abschlussbuchungen (10 II, LB 1).
 

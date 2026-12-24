@@ -2,7 +2,9 @@
 
 Stand 24.12.2026, abgeschlossen. Geprüft: CLAUDE, PROMPT, STAND, Saitgig, Lehrplan und alle fünf Konzepte. Summen, Reihenfolgen, IDs und Konten liefen per Skript, dazu über 100 Fallzahlen aus allen LB. AP-Aufgaben wurden im Skill nachgelesen: für LB 01 alle, für LB 02 bis 05 die ganzen Aufgaben und eine Auswahl der Teilaufgaben.
 
-**Ergebnis:** Kein offener Befund „muss“, 1 „sollte“, 9 „kann“. Alle 43 IDs existieren, es gibt keine Zirkel.
+**Nachtrag 24.12.2026:** LB 02 bis 05 sind an die erste Rückmeldung der Lehrkraft angepasst, die Kann-Punkte sind dabei erledigt.
+
+**Ergebnis:** Kein offener Befund „muss“, 1 „sollte“, 0 „kann“. Alle 43 IDs existieren, es gibt keine Zirkel.
 
 ## 1. Gesamttabelle der Abschnitte
 
@@ -30,7 +32,7 @@ E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht�
 | `9.2-immobilie` | Rund um die Anlagen | 2,5 | 1,5 | 4 | 85 | `9.2-anschaffungskosten`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
 | `9.2-kreislauf` | Rund um die Anlagen | 1,5 | 0,5 | 2 | 45 | `9.2-abschreibung-linear` | – |
 | `9.2-laufende-kosten` | Rund um die Anlagen | 1 | 1 | 2 | 40 | `9.2-kauf-buchen` | – |
-| `9.2-gemischt` | (Abschluss, ohne Bereich) | 0 | 2 | 2 | 60 | `9.2-investition`, `9.2-anschaffungskosten`, `9.2-investitionsrechnung`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
+| `9.2-gemischt` | Rund um die Anlagen | 0 | 2 | 2 | 60 | `9.2-investition`, `9.2-anschaffungskosten`, `9.2-investitionsrechnung`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
 | **LB 03** | | | | | | | |
 | `9.3-finanzierungsregel` | A Kapital und Eigenfinanzierung | 2,5 | 0,5 | 3 | 70 | – | `9.2-anschaffungskosten` |
 | `9.3-eigenkapitalquote` | A Kapital und Eigenfinanzierung | 1,5 | 0,5 | 2 | 40 | – | `9.3-finanzierungsregel` |
@@ -50,7 +52,7 @@ E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht�
 | `9.4-boerse` | B Börse und Streuung | 4 | 2 | 6 | 105 | – | `9.4-magisches-dreieck`, `9.3-eigenfinanzierung` |
 | `9.4-aktienkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 115 | – | `9.4-boerse`, `9.2-kauf-buchen` |
 | `9.4-aktienverkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 125 | `9.4-aktienkauf` | – |
-| `9.4-entscheidung` | C Aktien rechnen und buchen | 1,5 | 1,5 | 3 | 90 | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-sachwerte`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | – |
+| `9.4-entscheidung` | C Aktien rechnen und buchen | 1,5 | 1,5 | 3 | 90 | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | `9.4-sachwerte` |
 | **LB 05** | | | | | | | |
 | `9.5-zahlungsverzug` | A Vom Verzug zum Ausfall | 2,5 | 1 | 3,5 | 80 | `9.3-zinsrechnung` | – |
 | `9.5-zweifelhaft` | A Vom Verzug zum Ausfall | 4,5 | 1,5 | 6 | 115 | – | `9.5-zahlungsverzug` |
@@ -66,9 +68,9 @@ E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht�
 | 01 | 15 | 8 | 2 | 25 | 25 | 470 | 20 | 490 |
 | 02 | 20 | 16 | 3 | 39 | 39 | 775 | 45 | 820 |
 | 03 | 23 | 14 | 4 | 41 | 41 | 795 | 40 | 835 |
-| 04 | 22,5 | 11,5 | 3 | 37 | 39 | 660 | nicht ausgewiesen | 660 |
-| 05 | 17,5 | 8,5 | 2 | 28 | 28 | 530 | nicht ausgewiesen | 530 |
-| **Summe** | **98** | **58** | **14** | **170** | **172** | **3.230** | **105** | **3.335** |
+| 04 | 22,5 | 11,5 | 3 | 37 | 39 | 660 | 30 | 690 |
+| 05 | 17,5 | 8,5 | 2 | 28 | 28 | 530 | 20 | 550 |
+| **Summe** | **98** | **58** | **14** | **170** | **172** | **3.230** | **155** | **3.385** |
 
 **Reihenfolgen, per Skript geprüft (beide ohne Warnung)**
 - Empfohlen: LB 01 bis 05, in jedem LB wie in der Tabelle.
@@ -119,15 +121,16 @@ Keiner. (M1 Wiesgruber wurde am 23.12. von der Organisation behoben.)
 - **S8 Zusammenfassungen bei abgewählten Abschnitten (Organisation).** Nur LB 01 regelt, dass ein Block entfällt, wenn sein Abschnitt fehlt. Vorschlag: Regel für alle LB in CLAUDE.md, jeder Block der Zusammenfassung trägt die ID seines Abschnitts.
 
 ### Kann
-- **K1 Lernzeit (Clara, Anton):** LB 04 und LB 05 weisen keine Zeit für die Zusammenfassungen aus. LB 01 und LB 03 rechnen je 10 Minuten, LB 02 je 15. Vorschlag: überall 10, dann werden es 3.370 Minuten.
-- **K4 Bandsäge (Greta):** AK 9.800,00 € in 7.2, aber 36.000,00 € in 7.4. Vorschlag: in 7.2 „Schleifmaschine“.
-- **K5 Bezeichnung (Felix):** Nach der ersten Nennung sagt LB 02 „CNC-Fräse“, LB 03 „Fräse“. Vorschlag: überall „CNC-Fräse“, außer in Überschriften.
-- **K6 Wörter und Aufbau (Organisation):** „empfohlen“ (LB 01, 02) gegen „hilfreich“; „Erzwungener Platz“ gegen „Schreibplatz“; „Aufgaben“ (LB 04) gegen „Übungen“. Der Kasten „Das ist der Fall“ steht nur in LB 03 bis 05. Vorschlag: im Heft einheitlich „hilfreich“, „Übungen“ und den Fallkasten verwenden, auch in LB 01 und 02.
-- **K7 Nummern (Organisation):** „Lösung 3.2“ ist mehrdeutig, sobald mehrere LB in einem Heft stehen. Auch „Abschnitte 1 bis 5“ (LB 05, 7.6) hängt an der Reihenfolge. Vorschlag: in den Quellen ID plus Aufgabe schreiben, die Nummer vergibt der Browser.
-- **K8 `9.2-gemischt` gehört zu keinem Bereich (Organisation).** Vorschlag: in der HTML-Auswahl als eigener Bereich „Abschluss“ ohne Zusammenfassung.
-- **K9 Einstieg (alle):** In 18 von 43 Abschnitten behauptet jemand etwas Falsches oder zweifelt: LB 01 3, LB 02 5, LB 03 4, LB 04 5, LB 05 1. „Hat sich … verrechnet/vertan?“ steht dreimal (LB 01 6.7, LB 03 7.7, LB 04 6.5). Vorschlag: beim Bau von LB 03 und LB 04 je einen der Einstiege anders fassen, LB 01 bleibt.
-- **K10 Ben (alle):** Er irrt neunmal (LB 01 2, LB 02 3, LB 03 1, LB 04 1, LB 05 2). Nur LB 02 und LB 04 begrenzen das. Vorschlag: in LB 05 einen Irrtum an Emil oder Jakob geben.
-- **K11 `9.4-entscheidung` verlangt alle sechs Abschnitte (Clara).** Die Generalprobe 2025 HT 2 braucht `9.4-sachwerte` nicht. Vorschlag: nur hilfreich, Aufgaben mit Miete oder Gold dann ausblenden.
+Keiner mehr offen. Erledigt am 24.12.2026:
+- **K1** LB 04 und LB 05 rechnen 10 Minuten je Zusammenfassung. LB 02 bleibt bei 15.
+- **K4** In LB 02, 7.2 heißt das zweite Beispiel jetzt „Schleifmaschine“ statt „Bandsäge“.
+- **K5** LB 03 sagt überall „CNC-Fräse“, außer in Überschriften.
+- **K6** LB 02 bis 05 verwenden dieselben Wörter: hilfreich, Übungen, Schreibplatz, Kasten „Das ist der Fall“. Das Konzept LB 01 ist freigegeben und bleibt, wie es ist.
+- **K7** Aufgabennummern sind Lernbereich.Abschnitt.Aufgabe und werden nie neu vergeben.
+- **K8** `9.2-gemischt` gehört zum Bereich „Rund um die Anlagen“ und steht vor dessen Zusammenfassung.
+- **K9** Sechs Einstiege sind ausgetauscht. Mit Irrtum oder Zweifel beginnen noch 12 von 43 Abschnitten (LB 01 3, LB 02 3, LB 03 2, LB 04 3, LB 05 1).
+- **K10** Ben irrt noch sechsmal statt neunmal.
+- **K11** `9.4-sachwerte` ist für `9.4-entscheidung` nur noch hilfreich.
 
 ## 5. Geprüft, stimmt überein
 
@@ -156,6 +159,28 @@ Keiner. (M1 Wiesgruber wurde am 23.12. von der Organisation behoben.)
 | LB 03 | Kapitel 9 | Reihenfolge als offene Frage, Gesellschafter „noch änderbar“ | beides als entschieden, „Offene Fragen: keine“ |
 | LB 04 | Kapitel 4 | „Der Entwurf LB 03 trägt es als Voraussetzung ein …“ | „LB 03 gibt das ebenso an.“ (K3) |
 | LB 04 | Kapitel 7 | Hinweis zu veraltetem Wortlaut in STAND.md | gestrichen, erledigt (K3) |
+
+**Nach der Rückmeldung der Lehrkraft (24.12.2026)**
+
+| LB | Art | Änderung |
+|---|---|---|
+| 02 bis 05 | Regeln | je ein Satz zu Aufgabennummern, Lücken, Kreiszahlen und „Saitgig nicht erneut vorstellen“; Wörter vereinheitlicht |
+| 02 | Lücken | Lückensatz zum Abschreibungssatz → Auftrag; Weg der 37,50 € → Stationen nummerieren; Textlücken nach AP-Form 2025 bleiben, die Antworten stehen in der Grafik |
+| 02 | Kreiszahlen | 7.4, 7.5, 7.7, 7.9 |
+| 02 | Einstiege | 7.5 und 7.9 ohne Irrtum von Ben |
+| 02 | Aufbau | 7.12 vor Zusammenfassung 3, Bereich 3 jetzt 5 + 5 + 1 Seiten, Schleifmaschine |
+| 03 | Lücken | Tilgungspläne: Jahr 1 vorgerechnet, Jahr 2 als Rechenauftrag; Wortspeicher zur Merkmalstabelle und zum Formelgerüst |
+| 03 | Ein Schema | Goldene Finanzierungsregel mit einer Ungleichung statt zwei; Effektivzins nur als Formel mit Tagen. Die drei Zinsformeln K, p, t bleiben |
+| 03 | Kreiszahlen | 7.6, 7.7, 7.9 |
+| 03 | Einstiege | 7.7 und 7.9 ohne Irrtum, „CNC-Fräse“ überall |
+| 04 | Ein Schema | Aktienkauf, Aktienverkauf und Rückwärtsrechnung mit demselben Schema; gesichert wird nur die Tageszinsformel |
+| 04 | Kreiszahlen | 6.5, 6.6 |
+| 04 | Einstiege | 6.2 und 6.5 ohne Irrtum, neue Überschrift „Woher kommen die 36,00 €?“ |
+| 04 | Auswahl, Zeit | `9.4-sachwerte` nur hilfreich, 30 min für Zusammenfassungen |
+| 05 | Lücken | Schaubild zur Insolvenz fertig beschriftet, dazu drei Wege einzeichnen; Entscheidungsbaum bleibt, die Antworten stehen direkt darüber |
+| 05 | Ein Schema | vollständiger und teilweiser Ausfall mit demselben Schema; Kurzfassung des Baums gestrichen |
+| 05 | Kreiszahlen | 7.1, 7.3 |
+| 05 | Figuren, Zeit | Emil statt Ben in 7.3 b, 20 min für Zusammenfassungen |
 
 ## 7. Fragen an die Lehrkraft
 

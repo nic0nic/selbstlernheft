@@ -133,7 +133,7 @@ Was nur „hilfreich“ ist, erklärt ein Satz im Fallkasten (z. B. „Disagio: 
 
 ## 5. Leitfrage und Einzelnutzung
 - Jeder Abschnitt beginnt mit einem Kasten **„Das ist der Fall“** (höchstens vier Zeilen) mit allen Zahlen. Kein „wie in Abschnitt 3 berechnet“. Braucht Nr. 11 die Zinskosten aus Nr. 5, stehen sie dort auf einer Karte.
-- **Fräse:** Die erste Nennung in jedem Abschnitt lautet „computergesteuerte Oberfräse (CNC-Fräse)“, danach „Fräse“. 80.000,00 € ohne USt, Nutzungsdauer **5 Jahre** (LB 02).
+- **Fräse:** Die erste Nennung in jedem Abschnitt lautet „computergesteuerte Oberfräse (CNC-Fräse)“, danach „CNC-Fräse“, nur in Überschriften kurz „Fräse“. 80.000,00 € ohne USt, Nutzungsdauer **5 Jahre** (LB 02).
 - **Angenommene Zinssätze:** Darlehen 4,5 % p. a., Kontokorrent 9 % p. a. Sie stehen immer in der Aufgabe.
 
 ## 6. Beispielheft
@@ -141,8 +141,12 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 
 ## 7. Bauplan
 **Gilt überall**
-- Lücken, Tabellen, T-Konten und das erste geführte Beispiel haben erzwungenen Platz. Übungen sind Standard nur Angabe.
-- Zwischenkontrollen stehen im Heft („Du müsstest 300,00 € haben“). Hilfen (eine je Denkschritt) und Lösungen (Rechenweg, typische Fehler) stehen in der digitalen Datei, verwiesen wird über die Aufgabennummer („Hilfe 3.2“).
+- Tabellen, Rechenfelder, T-Konten und das erste geführte Beispiel haben immer Schreibplatz. Übungen sind Standard nur Angabe.
+- **Lücken** nur, wo die Antwort aus dem Heft bis dahin folgt. Sonst steht dort eine Aufgabe mit Operator, ein Infotext oder ein Wortspeicher.
+- **Zahlen im Kreis:** Wandert ein Wert zwischen Text, Tabelle, Rechnung und Buchung, trägt er überall dieselbe Kreiszahl. Wo das nötig ist, steht im Bauplan „Kreiszahlen“.
+- **Saitgig, Jakob und die Mitarbeiter** werden nicht erneut vorgestellt, das steht einmal vorn im Heft.
+- **Aufgabennummern:** Lernbereich.Abschnitt.Aufgabe, z. B. 3.6.2 ist Aufgabe 2 in Abschnitt Nr. 6. Nach der Veröffentlichung wird keine Nummer neu vergeben, auch nicht bei anderer Reihenfolge oder Auswahl.
+- Zwischenkontrollen stehen im Heft („Du müsstest 300,00 € haben“). Hilfen (eine je Denkschritt) und Lösungen (Rechenweg, typische Fehler) stehen in der digitalen Datei, verwiesen wird über die Aufgabennummer („Hilfe 3.6.2“).
 - Seitenangabe je Abschnitt: E + Ü (L).
 
 ### Bereich A: Kapital und Eigenfinanzierung
@@ -150,7 +154,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - **Problem:** Die computergesteuerte Oberfräse (CNC-Fräse) kostet 80.000,00 €. Auf dem Bankkonto liegen 39.000,00 €, bis 70.000,00 € darf Jakob überziehen. „Dann bezahle ich sie doch einfach vom Konto!“ Im Kasten: „Die Umsatzsteuer lassen wir weg. Sie würde die Lücke vorübergehend noch vergrößern.“
 - **Weg: selbst erschließen.** Die Regel ist aus einer Bilanz gut ablesbar.
   1. Verfügbar 39.000 + 70.000 = 109.000,00 €, nach dem Kauf 29.000,00 €. In zehn Tagen sind 40.000,00 € Löhne, Gehälter und Abgaben fällig, Kunden zahlen später: Es fehlen **11.000,00 €**. Begriff **Liquidität** sichern.
-  2. Kärtchen an einen Zeitstrahl ordnen: Wie lange ist Geld gebunden (Fräse, Gebäude, Holz), wie lange darf es bleiben (Eigenkapital, Darlehen, Überziehung)? Dabei die Begriffe Investierung und Finanzierung.
+  2. Kärtchen an einen Zeitstrahl ordnen: Wie lange ist Geld gebunden (CNC-Fräse, Gebäude, Holz), wie lange darf es bleiben (Eigenkapital, Darlehen, Überziehung)? Dabei die Begriffe Investierung und Finanzierung.
   3. Bilanzzahlen nach dem Kauf ergänzen, „vorher“ ist gegeben:
 
      | | vorher | Konto überzogen | Darlehen 5 Jahre |
@@ -160,8 +164,8 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
      | UV | 260.000 | 221.000 | 260.000 |
      | kurzfr. FK | 208.000 | 249.000 | 208.000 |
 
-  4. „Vergleiche je Spalte die ersten beiden und die letzten beiden Zahlen. Formuliere eine Regel, die Jakob warnt.“
-  5. Ergebniskasten, zuerst der Fristensatz: „Geld muss so lange bleiben, wie es gebunden ist. Die Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.“ Danach die beiden Ungleichungen.
+  4. „Vergleiche je Spalte die beiden oberen Zahlen, dann die beiden unteren. Welche ist jeweils größer? In welcher Spalte ist es umgekehrt?“ Danach die Regel als Satz, der Anfang ist gegeben: „Was Saitgig lange nutzt, …“
+  5. Ergebniskasten, zuerst der Fristensatz: „Geld muss so lange bleiben, wie es gebunden ist. Die CNC-Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.“ Danach **eine** Ungleichung: Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital. Ein Satz dazu: „Dann reicht auch das Umlaufvermögen für die kurzfristigen Schulden, weil beide Seiten der Bilanz gleich groß sind.“
 - **Schreibplatz:** Rechnung zu 1, Zeitstrahl, Bilanztabelle, Regelsatz.
 - **Übungen:** vier Bilanzzahlen eines anderen Betriebs prüfen; Laufzeit zu einem Anlagegut wählen und am Beispiel erläutern (AP-Form); „Saitgig macht Gewinn, also ist es liquide“ berichtigen.
 - **AP:** 2023 NT 3.2.2
@@ -172,14 +176,14 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - **Weg: selbst erschließen**, die Formel ist eine Prozentrechnung.
   1. Zwei Bilanzbalken: Saitgig 312.000 von 1.040.000 €, Moosrain 240.000 von 600.000 €. „Von 100 € Kapital sind … eigenes Geld“: **30 €** gegen **40 €**. Daraus die Formel in Worten.
   2. Belastungsprobe, Beträge gegeben: Beide verlieren 35 % ihres Vermögens. Moosrain bleiben 390.000 € bei 360.000 € Schulden, Saitgig 676.000 € bei 728.000 €. Wer kann seine Schulden noch decken? Begriff krisenfest.
-  3. Was macht die Fräse mit der Quote? Darlehen: 312.000 von 1.120.000 = **27,86 %**. Private Einlage: 392.000 von 1.120.000 = **35,00 %**. Ein Kredit senkt die Quote, obwohl das Eigenkapital gleich bleibt.
+  3. Was macht die CNC-Fräse mit der Quote? Darlehen: 312.000 von 1.120.000 = **27,86 %**. Private Einlage: 392.000 von 1.120.000 = **35,00 %**. Ein Kredit senkt die Quote, obwohl das Eigenkapital gleich bleibt.
 - **Schreibplatz:** Balken beschriften, Tabelle zu 3.
 - **Übungen:** Saitgig mit der Branche vergleichen (38 %, erfunden) und rückwärts rechnen: Bei gleichem Gesamtkapital bräuchte Saitgig **395.200,00 €** Eigenkapital, es fehlen **83.200,00 €**. Drei Jahreswerte eines anderen Betriebs deuten (eine Frage). Einen Vor- und einen Nachteil nennen.
 - **AP:** 2023 NT 7.2.2, 7.2.3; 2025 HT 5.3.1; 2025 NT 7.3.3, 7.3.4, 7.3.5
 - **Verknüpfung:** Kennzahlen im Jahresabschluss (10 II, LB 2).
 
 #### 7.3 `9.3-eigenfinanzierung` · 2 + 1 (L 2) · 60 min
-- **Problem:** Jakob will für die Fräse keine Zinsen zahlen. Nora schlägt Ersparnisse vor, Helga Brandner möchte sich mit 80.000,00 € beteiligen: „Zinsen will ich keine, sondern 8 % vom Gewinn. Läuft es schlecht, trage ich 8 % vom Verlust.“
+- **Problem:** Jakob will für die CNC-Fräse keine Zinsen zahlen. Nora schlägt Ersparnisse vor, Helga Brandner möchte sich mit 80.000,00 € beteiligen: „Zinsen will ich keine, sondern 8 % vom Gewinn. Läuft es schlecht, trage ich 8 % vom Verlust.“
 - **Weg: gemischt.** Kosten selbst berechnen, Formen kurz auf Karten zeigen. Rechtliche Merkmale kann man nicht entdecken.
   1. Drei Karten:
      - Gewinn im Unternehmen lassen = **Selbstfinanzierung (Thesaurierung)**
@@ -204,7 +208,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - **Verknüpfung:** Privateinlage buchen (LB 01), Aktien aus Sicht des Anlegers (LB 04).
 
 #### Zusammenfassung A (1 Seite)
-Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vorteile und Branchenvergleich der Quote; Formen der Eigenfinanzierung mit AP-Wörtern; Eigen- gegen Fremdfinanzierung.
+Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Branchenvergleich der Quote; Formen der Eigenfinanzierung mit AP-Wörtern; Eigen- gegen Fremdfinanzierung.
 
 ### Bereich B: Bankkredit
 #### 7.4 `9.3-zinsrechnung` · 2 + 1,5 (L 3) · 90 min
@@ -232,10 +236,10 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
 - **Verknüpfung:** dieselbe Formel bei Geldanlagen (LB 04) und Verzugszinsen (LB 05).
 
 #### 7.5 `9.3-darlehensarten` · 2,5 + 1 (L 3,5) · 75 min
-- **Problem:** Die Donau-Kreditbank bietet Jakob für die Fräse 80.000,00 € für 5 Jahre zu 4,5 % p. a. in drei Varianten. Gleicher Betrag, gleicher Zinssatz, trotzdem zwischen 10.800,00 € und 18.000,00 € Zinsen. Woran liegt das?
+- **Problem:** Die Donau-Kreditbank bietet Jakob für die CNC-Fräse 80.000,00 € für 5 Jahre zu 4,5 % p. a. in drei Varianten. Gleicher Betrag, gleicher Zinssatz, trotzdem zwischen 10.800,00 € und 18.000,00 € Zinsen. Woran liegt das?
 - **Weg: selbst erschließen** an drei unbenannten Plänen (X, Y, Z) mit Säulenbild.
   1. Ankreuzen: Was bleibt gleich, was steigt, was sinkt (Zinsen, Tilgung, Rate)?
-  2. X und Y mit Lücken in Jahr 1 und 2, Z als eine Zeile („jedes Jahr 3.600,00 € Zinsen, am Ende 80.000,00 € zurück“). Wovon werden die Zinsen berechnet? (Restschuld)
+  2. Jahr 1 ist bei X und Y vorgerechnet. Auftrag: „Berechne für Jahr 2 Restschuld, Zinsen und den fehlenden Betrag.“ Gegeben ist bei X die Tilgung, bei Y die Rate. Z als eine Zeile („jedes Jahr 3.600,00 € Zinsen, am Ende 80.000,00 € zurück“). Wovon werden die Zinsen berechnet? (Restschuld)
 
      | | X Abzahlung | Y Annuität | Z Fest |
      |---|---:|---:|---:|
@@ -246,17 +250,17 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
      | Rate Jahr 5 | 16.720,00 | 18.223,34 | 83.600,00 |
      | Zinsen gesamt | **10.800,00** | **11.116,66** | **18.000,00** |
 
-  3. Erst jetzt die Namen: anhand kurzer Steckbriefe zuordnen, Merkmalstabelle ausfüllen.
+  3. Erst jetzt die Namen: anhand kurzer Steckbriefe zuordnen, Merkmalstabelle ausfüllen (Wortspeicher: steigt, sinkt, bleibt gleich).
   4. Warum ist Z am teuersten? Die Restschuld sinkt nie.
-- **Schreibplatz:** Ankreuztabelle, Lücken in den Plänen, Merkmalstabelle.
-- **Übungen:** ein kurzer Plan über 36.000,00 €, 4 %, 3 Jahre: Abzahlung selbst rechnen (Zinsen 1.440 + 960 + 480 = **2.880,00 €**), Annuität mit Lücken (Rate 12.972,55 €, letzte 12.972,54 €, Zinsen **2.917,64 €**). Säulenbild ergänzen. Drei Situationen mit je einem Merkmal zuordnen: „jedes Jahr derselbe Betrag“, „anfangs wenig zahlen, in fünf Jahren wird eine Lebensversicherung frei“, „insgesamt möglichst wenig Zinsen“. Zwei Darlehensarten voneinander abgrenzen (AP-Form).
+- **Schreibplatz:** Ankreuztabelle, Rechenfelder für Jahr 2, Merkmalstabelle.
+- **Übungen:** ein kurzer Plan über 36.000,00 €, 4 %, 3 Jahre: Abzahlung selbst rechnen (Zinsen 1.440 + 960 + 480 = **2.880,00 €**), Annuität mit gegebener Rate Jahr für Jahr rechnen (Rate 12.972,55 €, letzte 12.972,54 €, Zinsen **2.917,64 €**). Säulenbild ergänzen. Drei Situationen mit je einem Merkmal zuordnen: „jedes Jahr derselbe Betrag“, „anfangs wenig zahlen, in fünf Jahren wird eine Lebensversicherung frei“, „insgesamt möglichst wenig Zinsen“. Zwei Darlehensarten voneinander abgrenzen (AP-Form).
 - **Digital:** alle Tilgungspläne vollständig, auch das Festdarlehen über drei Jahre (4.320,00 €).
 - **AP:** 2023 NT 3.2.1; 2025 NT 4.3.3
 - **Verknüpfung:** Die Tilgung von 16.000,00 € ist so hoch wie die Abschreibung im Jahr (LB 02). Hauskredit im Alltag.
 
 #### 7.6 `9.3-effektivzins` · 3 + 2 (L 4) · 110 min
 - **Titel im Heft und im Inhaltsverzeichnis:** „Welcher Kredit ist wirklich günstig?“. Der Name „effektiver Zinssatz“ und die Zielformel kommen erst nach Schritt 5.
-- **Problem:** Drei Banken bieten für die Fräse 80.000,00 € für 5 Jahre (1.800 Tage), Tilgung am Ende. „Ich nehme die mit 3,9 %“, sagt Jakob. Im Heft stehen nur Zinssatz, Disagio in Prozent und Laufzeit:
+- **Problem:** Drei Banken bieten für die CNC-Fräse 80.000,00 € für 5 Jahre (1.800 Tage), Tilgung am Ende. „Ich nehme die mit 3,9 %“, sagt Jakob. Im Heft stehen nur Zinssatz, Disagio in Prozent und Laufzeit:
 
   | | Donau-Kreditbank | Flussperle Direktbank | Brückenstein Bank |
   |---|---:|---:|---:|
@@ -271,10 +275,10 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
   2. Rückzahlung minus Auszahlung ergibt bei Donau und Flussperle **18.000,00 €**. Daraus: Kosten = Zinsen + Disagio.
   3. „Gleich teuer. Auch gleich gut?“ Bei Flussperle fehlen 2.400,00 €, die muss Jakob selbst drauflegen.
   4. „Für welches Geld zahlst du diese Kosten eigentlich? Berechne sie für je 100 €.“ 22,50 € gegen 23,20 €, je Jahr 4,50 € gegen 4,64 €. Kontrolle: „Kommt zweimal 22,50 € heraus? Sieh dir Schritt 3 noch einmal an.“
-  5. Den eigenen Weg als Formel schreiben, zuerst mit Jahren, dann mit Tagen. Probe an Donau: Ohne Disagio muss der Zinssatz herauskommen. Vergleich mit der Formel für p: Was wurde ersetzt?
+  5. Den eigenen Weg als Formel schreiben, gleich mit Tagen wie in der AP (5 Jahre = 1.800 Tage). Gesichert wird nur diese eine Formel. Kreiszahlen: ① Zinsen, ② Disagio, ③ Auszahlungsbetrag, in Angebot, Rechnung und Formel. Probe an Donau: Ohne Disagio muss der Zinssatz herauskommen. Vergleich mit der Formel für p: Was wurde ersetzt?
   6. Brückenstein geführt nach dem AP-Schema. Flussperle rutscht von Platz 1 auf Platz 3.
   7. **Aussagekraft:** Brückenstein verlangt ein Konto für 15,00 € im Monat, in 60 Monaten 900,00 €. Damit wären es **4,57 %** und Donau läge vorn. Die Zahl ist nur so gut wie die Kosten, die man einrechnet.
-- **Hilfen (digital):** zu 4 „Kosten je 100 € ausgezahltem Geld“ und der Grundpreis im Supermarkt, zu 5 ein Formelgerüst mit leeren Kästchen.
+- **Hilfen (digital):** zu 4 „Kosten je 100 € ausgezahltem Geld“ und der Grundpreis im Supermarkt, zu 5 ein Formelgerüst mit Wortspeicher (Kreditkosten, Auszahlungsbetrag, Tage).
 - **Kasten „Gilt nur, wenn …“:** voller Kredit bis zum Ende, also Festdarlehen. Banken rechnen für Privatkunden genauer.
 - **Schreibplatz:** Geldfluss, Tabelle, Formelentwicklung, Brückenstein-Rechnung.
 - **Übungen** (drei AP-Formen und eine Fehlersuche):
@@ -287,7 +291,7 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
 - **Verknüpfung:** Handy „für 1 €“ mit teurem Vertrag.
 
 #### 7.7 `9.3-kredite-buchen` · 1,5 + 1,5 (L 2,5) · 70 min
-- **Problem:** Kontoauszug: Gutschrift Darlehen für die Fräse 79.200,00 €. Aylin bucht 80.000,00 € Schulden. Hat sie sich vertan? Im ganzen Abschnitt derselbe Kredit: Abzahlungsdarlehen 80.000,00 €, 4,5 %, 5 Jahre, 1 % Disagio.
+- **Problem:** Kontoauszug: Gutschrift Darlehen für die CNC-Fräse 79.200,00 €. Kreditvertrag: 80.000,00 €. Zwei Zahlen für denselben Kredit. Welche gehört auf das Schuldenkonto? Im ganzen Abschnitt derselbe Kredit: Abzahlungsdarlehen 80.000,00 €, 4,5 %, 5 Jahre, 1 % Disagio.
 - **Weg: selbst erschließen über das T-Konto**, danach zügig üben. Neu sind nur die Konten.
   1. T-Konto 4250 LBKV mit 79.200,00 € im Haben, dagegen fünf Tilgungen zu 16.000,00 €: Es geht nicht auf, 800,00 € zu viel getilgt. Also muss der volle Betrag ins Haben.
   2. Woher kommen die 800,00 € im Soll? Zinsen vorab, also 7510 ZAW:
@@ -295,6 +299,7 @@ Bilanzbild mit Fristensatz und beiden Ungleichungen; Liquidität; Formel, Vortei
      2800 BK    79.200,00 €
      7510 ZAW      800,00 €   an   4250 LBKV   80.000,00 €
      ```
+     Kreiszahlen: ① Auszahlung, ② Disagio, ③ Kreditbetrag, in Vertrag, Kontoauszug und Buchungssatz.
   3. Wirkungstabelle (Bank, Schulden, Gewinn) für Auszahlung, Zinsen, Tilgung. Tilgung mindert den Gewinn nicht.
   4. Erste Rate aus dem Kontoauszug: 19.600,00 €, davon 3.600,00 € Zinsen und 16.000,00 € Tilgung.
   5. Laufzeit bis ein Jahr: 4200 KBKV statt 4250 LBKV.
@@ -331,19 +336,19 @@ Tageszinsformel mit Zinstagen; drei Säulenbilder mit Merkmalen; Effektivzins in
   - Linie überschritten: –75.000,00 € für 6 Tage. 70.000,00 € zu 9 % = 17,50 € am Tag, 5.000,00 € zu 14,4 % = 2,00 € am Tag. 105,00 + 12,00 = **117,00 €**.
   - Kontoauszug mit drei Positionen buchen.
   - Aussage beurteilen (AP-Form), Muster: „Die Aussage ist richtig, da …“.
-  - Drei Verwendungen entscheiden: Löhne bis zum Zahlungseingang in 8 Tagen (ja); Holz, die Kunden zahlen in drei Wochen (ja); Fräse für 80.000,00 € (nein: über der Linie, und 9 % über Jahre sind doppelt so teuer wie 4,5 %).
+  - Drei Verwendungen entscheiden: Löhne bis zum Zahlungseingang in 8 Tagen (ja); Holz, die Kunden zahlen in drei Wochen (ja); CNC-Fräse für 80.000,00 € (nein: über der Linie, und 9 % über Jahre sind doppelt so teuer wie 4,5 %).
 - **AP:** 2024 NT 1.5.1
 - **Verknüpfung:** Goldene Finanzierungsregel; Girokonto im Alltag.
 
 #### 7.9 `9.3-lieferantenkredit` · 2 + 2 (L 3) · 80 min
-- **Problem:** Rechnung von `tonholz`: 8.000,00 € netto, 9.520,00 € brutto. 3 % Skonto bei Zahlung in 10 Tagen, sonst 30 Tage Ziel. Das Konto ist leer. Jakob: „30 Tage umsonst, wunderbar.“
+- **Problem:** Rechnung von `tonholz`: 8.000,00 € netto, 9.520,00 € brutto. 3 % Skonto bei Zahlung in 10 Tagen, sonst 30 Tage Ziel. Das Konto ist leer. Ein Blatt, zwei Zahlungstermine: Lohnt es sich, für den früheren Geld zu leihen?
 - **Weg: selbst erschließen**, danach geführtes Schema, weil die AP genau dieses verlangt.
   1. Zeitstrahl Tag 0, 10, 30: Wann zahlt Jakob welchen Betrag? Der Unterschied ist der Preis für 20 Tage.
   2. Erinnerung Skonto: brutto 285,60 €, davon Nettoskonto **240,00 €**, Steuer 45,60 €. Warum zählt nur netto? Die Vorsteuer muss Jakob korrigieren.
   3. Alternative: am 10. Tag 9.234,40 € mit dem Kontokorrentkredit zahlen (9 %, 20 Tage): **46,17 €** Zinsen.
-  4. Vergleich: Vorteil **193,83 €**.
+  4. Vergleich: Vorteil **193,83 €**. Kreiszahlen: ① Nettoskonto, ② Betrag, den Jakob leiht, ③ Zinsen. Dieses eine Schema gilt auch für alle Übungen.
   5. Überschlag: 3 % für 20 Tage, 18-mal im Jahr, das sind **etwa 50 %** im Jahr gegen 9 %. Die genauen Werte (netto rund 47 %, brutto rund 56 %) erklärt die Lösung.
-  6. **Gilt das immer?** 1 % Skonto, 10 Tage, 60 Tage Ziel: Nettoskonto 80,00 € gegen 117,81 € Zinsen (50 Tage). Hier lohnt es sich nicht. Die Schüler formulieren die Bedingung selbst.
+  6. **Gilt das immer?** 1 % Skonto, 10 Tage, 60 Tage Ziel: Nettoskonto 80,00 € gegen 117,81 € Zinsen (50 Tage). Hier lohnt es sich nicht. Auftrag: „Schreibe in einem Satz auf, wann sich Skonto mit geliehenem Geld lohnt. Verwende die Wörter Nettoskonto und Zinsen.“
 - **Schreibplatz:** Zeitstrahl, geführtes Skontoschema.
 - **Übungen:** AP-Form mit 7 und 30 Tagen (2 %, 9.520,00 €: Nettoskonto 160,00 €, Zinsen 53,65 €, Vorteil **106,35 €**); zweite AP-Form ohne Hilfen (4.760,00 €, 3 %, 7 und 30 Tage: 120,00 – 26,55 = **93,45 €**); beide Zahlungen buchen; Fehlersuche (30 statt 23 Tage, Bruttoskonto verwendet).
 - **Buchung zum Fall:** 4400 VE 9.520,00 € an 2800 BK 9.234,40 €, 6002 NR 240,00 €, 2600 VORST 45,60 €.
@@ -356,8 +361,8 @@ Beschriftetes Treppenbild mit vier Merkmalen; Zinsen und Kontoführung buchen; K
 ### Bereich D: Alternativen und Entscheidung
 #### 7.10 `9.3-alternativen` · 2 + 1 (L 2) · 55 min
 Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewertung erschließen:** Was Leasing ist, muss man sagen. Ob es sich lohnt, kann man rechnen.
-- **a) Leasing: rechnen, dann abwägen.** Die Eulenried Leasing GmbH bietet die Fräse **48 Monate zu 2.000,00 €**. „Danach geht die Fräse zurück.“ „Tausch gegen ein neues Modell nach 36 Monaten möglich.“
-  - Leasing **96.000,00 €** gegen Abzahlungsdarlehen 80.000,00 + 10.800,00 = **90.800,00 €**, Unterschied **5.200,00 €**. Die gekaufte Fräse gehört Saitgig und läuft ein fünftes Jahr.
+- **a) Leasing: rechnen, dann abwägen.** Die Eulenried Leasing GmbH bietet die CNC-Fräse **48 Monate zu 2.000,00 €**. „Danach geht die CNC-Fräse zurück.“ „Tausch gegen ein neues Modell nach 36 Monaten möglich.“
+  - Leasing **96.000,00 €** gegen Abzahlungsdarlehen 80.000,00 + 10.800,00 = **90.800,00 €**, Unterschied **5.200,00 €**. Die gekaufte CNC-Fräse gehört Saitgig und läuft ein fünftes Jahr.
   - „Warum least trotzdem jemand?“ Aussagen in Vor- und Nachteile sortieren.
 - **b) Förderprogramm: ordnen, dann Fehler finden.** Ein Förderkredit zu 3,2 % spart gegenüber 4,5 % insgesamt **3.120,00 €** Zinsen (gegeben). Schritte ordnen: planen, Antrag in der Regel über die Hausbank, Zusage, bestellen. Goran hat schon bestellt: Warum gibt es kein Geld mehr? Zweite Form: Zuschuss, den man nicht zurückzahlt.
 - **c) Factoring: Zeitstrahl** (Drittelseite, nur Liquidität). Der Musikversand Zupfinger schuldet 47.600,00 € und zahlt in 90 Tagen. Der Factor behält 3 % (1.428,00 €) und zahlt **46.172,00 €** sofort. „Wann hat Jakob das Geld, wie viel kostet das?“ Lösungssatz: „Oft übernimmt der Factor auch das Ausfallrisiko.“
@@ -368,7 +373,7 @@ Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewert
 - **Grenze:** keine Buchungen, Umsatzsteuer auf Raten und Gebühr bleibt weg (Hinweis im Heft).
 
 #### 7.11 `9.3-entscheidung` · 2 + 2 (L 4) · 80 min
-- **Problem:** Vier Karten zur Fräse liegen auf Jakobs Tisch. Welche empfiehlst du?
+- **Problem:** Vier Karten zur CNC-Fräse liegen auf Jakobs Tisch. Welche empfiehlst du?
 
   | | Konto überziehen | Abzahlungsdarlehen | Helga Brandner, still | Leasing |
   |---|---|---|---|---|
@@ -385,11 +390,11 @@ Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewert
      |---|---:|---:|---:|
      | Was kostet es über den Kaufpreis hinaus? | 10.800,00 € | 40.000,00 € (5 Jahre, Gewinn 100.000,00 €) | 16.000,00 € (nur 4 Jahre) |
      | Und wenn der Gewinn in allen fünf Jahren nur 20.000,00 € beträgt? | 10.800,00 € | 8.000,00 € | 16.000,00 € |
-     | Wem gehört die Fräse? | Saitgig | Saitgig | Leasinggesellschaft |
+     | Wem gehört die CNC-Fräse? | Saitgig | Saitgig | Leasinggesellschaft |
 
-     Hinweis im Heft: „Die Beträge sind nicht ganz vergleichbar.“ Das Darlehen ist nach fünf Jahren getilgt, Helgas Anteil läuft weiter, die geleaste Fräse ist nach vier Jahren weg.
+     Hinweis im Heft: „Die Beträge sind nicht ganz vergleichbar.“ Das Darlehen ist nach fünf Jahren getilgt, Helgas Anteil läuft weiter, die geleaste CNC-Fräse ist nach vier Jahren weg.
   3. **Entscheiden:** ein Satz Empfehlung, zwei Gründe mit Zahl. Die Lösung enthält zu Darlehen, Helga und Leasing je eine Prüfliste.
-  4. **Was wäre, wenn …?** Zwei Karten: In drei Jahren kommt eine bessere Fräse. Ein Förderkredit zu 3,2 % wird zugesagt. Bleibt die Empfehlung?
+  4. **Was wäre, wenn …?** Zwei Karten: In drei Jahren kommt eine bessere CNC-Fräse. Ein Förderkredit zu 3,2 % wird zugesagt. Bleibt die Empfehlung?
 - **Übungen (AP-Training, zwei Seiten):** ein neuer Fall mit gemischten Teilaufgaben: Form der Eigenfinanzierung angeben, Darlehensarten abgrenzen, effektiven Zinssatz berechnen, Auszahlung buchen, Skontovergleich, Leasing.
 - **Schreibplatz:** Tabelle zu 2, Empfehlung (drei Zeilen).
 - **AP:** 2025 NT 4.1. Ganze Aufgaben:

@@ -87,8 +87,13 @@ Grund: Links reichen Alltagslogik oder Muster in Zahlen. Rechts stehen Festlegun
 
 **Für alle Abschnitte**
 - Nach jeder Entdeckung steht das **gesicherte Ergebnis gedruckt** im Heft, nie auf derselben Seite *vor* der Frage.
-- Hilfen und Lösungen liegen in der eigenen Datei. Verweis nur über die Aufgabennummer („Hilfe 4.3“, „Lösung 4.3“). Hilfen stehen vor den Lösungen.
+- Hilfen und Lösungen liegen in der eigenen Datei. Verweis nur über die Aufgabennummer („Hilfe 2.4.3“, „Lösung 2.4.3“). Hilfen stehen vor den Lösungen.
 - Alle Teile fließen ineinander. Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite. Die halben Seiten unten ergeben je Bereich ganze Seiten.
+- Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen Zahlen, die er braucht.
+- **Saitgig, Jakob und die Mitarbeiter** werden nicht erneut vorgestellt, das steht einmal vorn im Heft.
+- **Aufgabennummern:** Lernbereich.Abschnitt.Aufgabe, z. B. 2.4.3 ist Aufgabe 3 in Abschnitt Nr. 4. Nach der Veröffentlichung wird keine Nummer neu vergeben, auch nicht bei anderer Reihenfolge oder Auswahl.
+- **Zahlen im Kreis:** Wandert ein Wert zwischen Text, Tabelle, Rechnung und Buchung, trägt er überall dieselbe Kreiszahl. Wo das nötig ist, steht im Bauplan „Kreiszahlen“.
+- **Lücken** nur, wo die Antwort aus dem Heft bis dahin folgt. Sonst steht dort eine Aufgabe mit Operator, ein Infotext oder ein Wortspeicher.
 - Bezüge auf andere Abschnitte („Das lernst du in …“) werden ausgeblendet, wenn der Abschnitt abgewählt ist.
 
 ## 6. Zentrale Fälle
@@ -138,11 +143,11 @@ Beide Rechnungen empfehlen Angebot 1. Der Gewinn passt dazu: Angebot 2 kostet 5.
 
 3 % von 168.000,00 € = 5.040,00 € im Jahr. Kauf im September: 4 Monate = 1.680,00 €, Restbuchwert Gebäude 166.320,00 €.
 
-**Figuren:** Ben irrt nur in 7.2, 7.5 und 7.9, in 7.6 hat er recht.
+**Figuren:** Ben irrt nur in 7.2, in 7.6 hat er recht.
 
 ## 7. Bauplan
 
-Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digital). Grundwissen aus 7/8 wird vorausgesetzt und nicht wiederholt. „Empfohlen“ löst keine Warnung aus.
+Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digital). Grundwissen aus 7/8 wird vorausgesetzt und nicht wiederholt. „Hilfreich“ löst keine Warnung aus.
 
 ### Bereich 1: Vor dem Kauf
 
@@ -159,8 +164,8 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
   2. Fachbegriffe ökonomisch, sozial, ökologisch zuordnen.
   3. Nur Fräse, Lager und Automat: Wird ersetzt, erweitert oder rationalisiert? Daraus die drei Arten.
 - **Hilfe:** „Wer hätte etwas davon: die Kasse, die Mitarbeiter oder die Natur?“
-- **Übungen (1 S.):** Anlage und Aufgabe in der Fertigung zuordnen (Bedeutung von Sachanlagen); Ziel ableiten in drei Fällen, Muster „verfolgt ein … Ziel, da …“; Lückentext mit Prozentrechnung zu eigener Grafik (AP-Form 2025).
-- **Schreibplatz erzwungen:** Notizen, Tabelle.
+- **Übungen (1 S.):** Anlage und Aufgabe in der Fertigung zuordnen (Bedeutung von Sachanlagen); Ziel ableiten in drei Fällen, Muster „verfolgt ein … Ziel, da …“; Textlücken mit Prozentrechnung zu eigener Grafik (AP-Form 2025, höchstens vier, jede Antwort steht in der Grafik).
+- **Schreibplatz:** Notizen, Tabelle.
 - **AP:** 2023 HT 4.1; 2024 HT 4.1; 2024 NT 5.1; 2025 HT 4.1.1, 4.1.2, 4.2
 - **Verknüpfung:** 9.3 (Womit bezahlen?)
 - **Umfang:** 2 + 1 Seiten, digital 2, 50 min
@@ -178,35 +183,35 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 - **Hilfe:** Schritt 2: „Müsste Jakob den Betrag nächsten Monat oder nächstes Jahr noch einmal zahlen?“
 - **Übungen (1,5 S.):**
   - Kombi (`Autohaus Reginger`): 38.000,00 – 10 % + Überführung 900,00 + Regaleinbau 900,00 = 36.000,00. Ablenker: Kfz-Versicherung im Jahr, Tanken jede Woche.
-  - Bandsäge: 10.000,00 – 5 % Rabatt + Fracht 300,00 = 9.800,00.
+  - Schleifmaschine: 10.000,00 – 5 % Rabatt + Fracht 300,00 = 9.800,00.
   - Fehler finden: Rabatt von Listenpreis plus Fracht berechnet.
   - Angebotsauszug in AP-Form.
-- **Schreibplatz erzwungen:** Entscheidungstabelle, Schema.
+- **Schreibplatz:** Entscheidungstabelle, Schema.
 - **AP:** 2025 NT 2.2.1
 - **Verknüpfung:** 8.2 (Bezugskalkulation)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 2,5, 60 min
 
 #### 7.3 `9.2-abschreibung-linear` · Die Fräse verliert Wert
 
-- **Voraussetzungen:** keine. Empfohlen: 9.2-anschaffungskosten
+- **Voraussetzungen:** keine. Hilfreich: 9.2-anschaffungskosten
 - **Problem:** Aylin Kurt: „Buchen wir 80.000,00 € in einem Jahr als Aufwand, sieht dieses Jahr schrecklich aus und die nächsten viel zu gut.“ Wie verteilt man gerecht?
 - **Weg:** Betrag und Satz selbst, Tabelle und Methodenvergleich zeigen.
   1. Drei Ursachen mit je einem Beispielsatz verbinden: natürlicher Verschleiß, technischer Fortschritt, außergewöhnliche Umstände.
   2. AfA-Auszug lesen: Oberfräsen 5 Jahre. Gedruckt: „Das Finanzamt richtet sich nach diesen Tabellen.“
   3. Sichtbar über der Tabelle: **„Angenommen, die Fräse kommt am 2. Januar.“** Verteilung rechnen: 16.000,00 € je Jahr. Restbuchwerte eintragen und zeichnen: 64.000 / 48.000 / 32.000 / 16.000 / 0. Gerade, daher „linear“.
-  4. Muster: 5 Jahre → 20 %, 10 → 10 %, 4 → 25 %, 8 → ? Lückensatz „100 geteilt durch …“, dann Formel.
+  4. Muster: 5 Jahre → 20 %, 10 → 10 %, 4 → 25 %, 8 → ? Auftrag: „Berechne den Satz für 8 Jahre. Erkläre in einem Satz, wie du von den Jahren zum Satz kommst.“ Danach steht die Formel gedruckt.
   5. Zweite Kurve, degressiv mit 30 % vom Restbuchwert: Abschreibung 24.000,00 / 16.800,00 / 11.760,00. Drei Ankreuzfragen zum Unterschied. Nicht rechnen. Ein Satz mit Stand: „Steuerlich ist diese Methode nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).“ Vor jedem Neubau prüfen.
   6. Begriffe: Abschreibung (Handelsrecht), Absetzung für Abnutzung (Steuerrecht). Grundstücke nutzen sich nicht ab.
 - **Hilfe:** Schritt 3: „Fünf gleiche Teile.“ Schritt 4: „100 % sind die ganzen AK. Wie viel davon ist nach einem Jahr weg?“ Lösung enthält auch: Die degressive Kurve erreicht nie ganz null.
-- **Übungen (1 S.):** Kompressor 8.400,00 €, 14 Jahre → 600,00 €, 7,14 %; vom Satz zur Nutzungsdauer (12,5 % → 8 Jahre); Diagramm lesen; Anlagegüter sortieren (abnutzbar, nicht abnutzbar).
-- **Schreibplatz erzwungen:** Tabelle, Achsenkreuz, Mustertabelle.
+- **Übungen (1 S.):** Kompressor 8.400,00 €, 14 Jahre → 600,00 €, 7,14 %; vom Satz zur Nutzungsdauer (12,5 % → 8 Jahre), mit derselben Formel; Diagramm lesen; Anlagegüter sortieren (abnutzbar, nicht abnutzbar).
+- **Schreibplatz:** Tabelle, Achsenkreuz, Mustertabelle.
 - **AP:** 2024 NT 5.3.2
 - **Verknüpfung:** 7.5 (Aufwand mindert Gewinn)
 - **Umfang:** 2 + 1 Seiten, digital 2,5, 65 min
 
 #### 7.4 `9.2-investitionsrechnung` · Billiger gekauft, teurer betrieben?
 
-- **Voraussetzungen:** 9.2-abschreibung-linear. Empfohlen: 9.2-investition
+- **Voraussetzungen:** 9.2-abschreibung-linear. Hilfreich: 9.2-investition
 - **Problem:** Ein zweites Angebot kostet nur 60.000,00 €. Jakob: „20.000,00 € gespart, Fall erledigt.“ Goran Babić: „Die braucht mehr Strom und Handarbeit.“
 - **Weg, Teil A: Was kosten beide im Jahr?** (Zinsformel selbst, Schema zeigen)
   1. Tippen, welches Angebot auf Dauer günstiger ist.
@@ -216,7 +221,7 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 - **Pausenstelle:** „Bis hierher reicht es für heute.“ Teil B beginnt mit der fertigen Tabelle.
 - **Weg, Teil B: Wann ist das Geld wieder da?** (Idee selbst, Bestandteile mit Hilfe)
   5. Alltag in zwei Zeilen: Hochdruckreiniger 300,00 €, bringt 100,00 € im Jahr → 3 Jahre.
-  6. Balken „Anteil des Verkaufserlöses, der auf das Fräsen entfällt“ (63.200,00 €): Welche Teile zahlt Jakob in diesem Jahr an andere, welche bleiben im Betrieb? Es bleiben Abschreibung, kalkulatorische Zinsen und zusätzlicher Gewinn (6,00 € × 2.400 = 14.400,00 €).
+  6. Balken „Anteil des Verkaufserlöses, der auf das Fräsen entfällt“ (63.200,00 €): Welche Teile zahlt Jakob in diesem Jahr an andere, welche bleiben im Betrieb? Es bleiben Abschreibung, kalkulatorische Zinsen und zusätzlicher Gewinn (6,00 € × 2.400 = 14.400,00 €). Kreiszahlen: ① Abschreibung und ② kalkulatorische Zinsen aus der Kostentabelle, ③ zusätzlicher Gewinn, alle drei wieder im Nenner von Schritt 7.
   7. 80.000,00 : 32.000,00 = 2,50 Jahre, dann Formel. Angebot 2: Gewinn 9.200,00 € ist angegeben, 2,68 Jahre.
   8. Entscheidung: Beide Rechnungen sprechen für Angebot 1. Aus der Angebotstabelle zwei weitere Gründe nennen: Staubabsaugung eingebaut, geringerer Stromverbrauch, Service aus Augsburg. So kommen soziale und ökologische Ziele dazu, ohne die Rechnung umzustoßen.
 - **Hilfe:** Schritt 3: „Am Anfang stecken 80.000,00 € drin, am Ende 0. Wie viel ist genau dazwischen?“ Schritt 6: „Den Strom bezahlt Jakob dem Energieversorger. Wem bezahlt er die Abschreibung?“
@@ -227,7 +232,7 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
   - Mit Ablenkern: AK 21.000,00, Abschreibung 3.000,00, Zinsen 420,00, Gewinn 3.580,00, fixe Kosten 4.100,00, variable 9.800,00 → 3,00 Jahre.
   - Fehler erklären: 80.000,00 : 14.400,00 = 5,56 Jahre. Was fehlt im Nenner?
   - Zwei weitere Kriterien aus einer Übersicht nennen.
-- **Schreibplatz erzwungen:** Vergleichstabelle, Buchwertlinie, Balken.
+- **Schreibplatz:** Vergleichstabelle, Buchwertlinie, Balken.
 - **AP:** 2023 HT 4.4.1, 4.4.2; 2024 NT 5.2.1, 5.2.2; 2025 HT 4.3
 - **Verknüpfung:** 9.3 (Zinsformel, Finanzierung), 10.4 (fixe und variable Kosten)
 - **Umfang:** 3 + 2 Seiten, digital 4, 115 min in zwei Sitzungen
@@ -241,11 +246,11 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 #### 7.5 `9.2-kauf-buchen` · Die Rechnung kommt
 
 - **Voraussetzungen:** 9.2-anschaffungskosten
-- **Problem:** Am 10.04.{{GJ}} wird geliefert. Ben will die Fracht als Aufwand buchen, wie er es von Ausgangsfrachten kennt.
+- **Problem:** Am 10.04.{{GJ}} wird geliefert. Auf der Rechnung stehen Maschine, Rabatt, Fracht und Montage. Für Frachten kennt Aylin ein eigenes Aufwandskonto. Kommt alles auf das Konto der Maschine oder wird aufgeteilt?
 - **Weg:** Kontenwahl selbst, Begriff zeigen.
-  1. Zwei Buchungen nebeneinander. Bei welcher stehen die vollen AK von 80.000,00 € auf dem Konto?
+  1. Zwei Buchungen nebeneinander: die Fracht als Aufwand wie bei Ausgangsfrachten oder auf dem Konto der Maschine. Bei welcher stehen die vollen AK von 80.000,00 € auf dem Konto?
   2. Begriff „Aktivierung“: auf dem Bestandskonto erfassen.
-  3. Geführt: 0700 MA 80.000,00 und 2600 VORST 15.200,00 an 4400 VE 95.200,00.
+  3. Geführt: 0700 MA 80.000,00 und 2600 VORST 15.200,00 an 4400 VE 95.200,00. Kreiszahlen: ① AK, ② Vorsteuer, ③ Rechnungsbetrag, auf der Rechnung und im Buchungssatz.
   4. Konten: 0700 MA, 0840 FP, 0860 BM, 0870 BGA.
   5. Anlagenkarte: nur Kopf aus dem Beleg ausfüllen (Bezeichnung, Konto, Lieferer, Datum, AK). Nutzungsdauer, Satz und Verfahren sind vorgedruckt.
 - **Hilfe:** „Alles, was zu den AK gehört, kommt auf dasselbe Konto wie die Maschine.“
@@ -254,7 +259,7 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
   - Getrennte Frachtrechnung `fernweg` zum Kompressor: 0700 MA 400,00 und 2600 VORST 76,00 an 4400 VE 476,00.
   - Werbefolie am Kombi, bar: 6870 WER 280,00 und 2600 VORST 53,20 an 2880 KA 333,20. Warum keine Aktivierung?
   - Kauf nach vorgegebener Karte buchen (AP-Form 2024 NT).
-- **Schreibplatz erzwungen:** erster Buchungssatz, Kartenkopf.
+- **Schreibplatz:** erster Buchungssatz, Kartenkopf.
 - **AP:** 2023 HT 4.4.3; 2024 HT 4.5 (braucht 6870 WER aus 8.3); 2024 NT 5.3.1; 2025 HT 4.4
 - **Verknüpfung:** 8.2 (Einkauf auf Ziel)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 3, 60 min
@@ -275,7 +280,7 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
   - Kombi 36.000,00, 6 Jahre, Kauf August: 5 Monate = 2.500,00, Restbuchwert 33.500,00, letztes Jahr 7 Monate = 3.500,00.
   - Restbuchwert aus Anlagenkarte (AP-Form): AK 24.000,00, 8 Jahre, Kauf 18.10.: 3 Monate = 750,00, Restbuchwert 23.250,00.
   - Vier Kaufdaten den Monaten zuordnen.
-- **Schreibplatz erzwungen:** Mustertabelle, Zahlenstrahl, Karte.
+- **Schreibplatz:** Mustertabelle, Zahlenstrahl, Karte.
 - **AP:** 2024 NT 5.3.3; 2025 HT 4.5.1
 - **Verknüpfung:** 10.1 (Monate abgrenzen)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 3, 65 min
@@ -287,11 +292,11 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 - **Weg:** vormachen und begründen lassen, weil das Konto 6520 festgelegt ist.
   1. Zwei Fragen: Was geschieht mit dem Bestand (sinkt → Haben)? Ist Wertverlust Aufwand oder Ertrag (Aufwand → Soll)?
   2. 6520 ABSA an 0700 MA 12.000,00.
-  3. Vier T-Konten führen: 0700 MA (nur die CNC-Fräse), 6520 ABSA, 8010 SBK 68.000,00, 8020 GUV 12.000,00.
+  3. Vier T-Konten führen: 0700 MA (nur die CNC-Fräse), 6520 ABSA, 8010 SBK 68.000,00, 8020 GUV 12.000,00. Kreiszahlen: ① Abschreibung, ② Restbuchwert.
   4. Warum steht die alte Fräse mit 1,00 € im Buch? Läuft sie nach der Nutzungsdauer weiter, bleibt der Erinnerungswert: letzte Abschreibung 3.999,00. Wird sie nicht weiter genutzt: volle 4.000,00, Buchwert 0,00.
 - **Hilfe:** „0700 MA ist ein aktives Bestandskonto. Auf welcher Seite nimmt es ab?“
 - **Übungen (1 S.):** Kombi: 6520 ABSA an 0840 FP 2.500,00; Buchungssatz aus Anlagenkarte; Erinnerungswert bei weitergenutzter Bandsäge (letzter Betrag 1.500,00 → 1.499,00); vier Aussagen richtig/falsch mit Berichtigung.
-- **Schreibplatz erzwungen:** vier T-Konten, erste Buchung.
+- **Schreibplatz:** vier T-Konten, erste Buchung.
 - **AP:** 2025 HT 4.5.2; 2025 NT 2.2.2. Die digitale Datei erklärt zu Aussage B: Gemeint sind die AfA-Tabellen, deshalb wertet der (nicht amtliche) Lösungsvorschlag „richtig“. Genau genommen sind sie eine Vorgabe der Finanzverwaltung, kein Gesetz.
 - **Verknüpfung:** 7.5 (Kontenabschluss)
 - **Umfang:** 2 + 1 Seiten, digital 2,5, 65 min
@@ -310,7 +315,7 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
   - Rechnung `klecks-klammer` vom Oktober: 1 Schreibtisch 1.040,00, 2 Bürostühle zu 320,00, 1 Aktenvernichter 210,00. Buchung 0870 BGA 1.040,00, 0890 GWG 640,00, 6800 BMK 210,00, 2600 VORST 359,10 an 4400 VE 2.249,10.
   - Jahresende dazu: 6540 ABGWG an 0890 GWG 640,00. Schreibtisch 13 Jahre: 80,00 im Jahr, 3 Monate = 20,00.
   - T-Konto 0890 abschließen (AP-Form); Kassenzettel mit Girocard buchen (AP-Form); acht Käufe sortieren.
-- **Schreibplatz erzwungen:** Zahlenstrahl, erste Buchung am 31.12.
+- **Schreibplatz:** Zahlenstrahl, erste Buchung am 31.12.
 - **AP:** 2023 HT 4.5, 5.1.2; 2024 NT 7.1.4; 2025 NT 2.3
 - **Verknüpfung:** 7.4 (Material als Aufwand)
 - **Hinweis für den Bau:** Beide Grenzen als Angabe mit Stand nennen und zentral hinterlegen. Liste, Zahlenstrahl und Übungen hängen daran, vor jedem Neubau prüfen.
@@ -325,19 +330,19 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 #### 7.9 `9.2-immobilie` · Ein Holzlager in Musterau
 
 - **Voraussetzungen:** 9.2-anschaffungskosten, 9.2-kauf-buchen, 9.2-zeitanteilig, 9.2-abschreibung-buchen
-- **Problem:** „Angenommen, Saitgig kauft im September ein Grundstück mit Holzlager.“ Zum Kaufpreis kommen 10.000,00 € Nebenkosten. Ben: „Alles aufs Gebäude, dann schreiben wir mehr ab.“ Darf er das?
+- **Problem:** „Angenommen, Saitgig kauft im September ein Grundstück mit Holzlager.“ Zum Kaufpreis kommen 10.000,00 € Nebenkosten. Im Kaufvertrag stehen zwei Preise, einer für das Grundstück und einer für das Gebäude. Auf den Rechnungen für die Nebenkosten steht nur ein Betrag. Wohin damit?
 - **Weg:** Aufteilung selbst erschließen, sie folgt aus dem fairen Anteil.
   1. Was nutzt sich ab? Nur das Gebäude. Deshalb zählt die Aufteilung.
   2. Zwei Freunde bestellen zusammen (20,00 und 80,00 €), die Lieferung kostet 5,00 €. Wer zahlt wie viel? 1,00 und 4,00 €.
   3. Anteile am Kaufpreis: 20 % und 80 %. Auf Grunderwerbsteuer, Notar und Grundbuch übertragen, Tabelle abschließen: 42.000,00 und 168.000,00. Danach Rechenweg mit Bruchstrich.
   4. Gezeigt: Gebäude mit festem Satz 3 % **von den AK mit Nebenkosten**. 5.040,00 im Jahr, 4 Monate = 1.680,00.
-  5. Buchen: Kaufvertrag 0500 GR 40.000,00 und 0530 BVG 160.000,00 an 4400 VE 200.000,00. Steuerbescheid 0500 GR 1.400,00 und 0530 BVG 5.600,00 an 4830 VFA 7.000,00.
+  5. Buchen: Kaufvertrag 0500 GR 40.000,00 und 0530 BVG 160.000,00 an 4400 VE 200.000,00. Steuerbescheid 0500 GR 1.400,00 und 0530 BVG 5.600,00 an 4830 VFA 7.000,00. Kreiszahlen: ① bis ④ verbinden die Beträge der Tabelle mit den beiden Buchungssätzen.
 - **Hilfe:** Schritt 2: „Wer viermal so viel bestellt, …“ Schritt 3: „Ein Fünftel gehört zum Grundstück.“
 - **Übungen (1,5 S.):**
   - Notar: 0500 GR 400,00, 0530 BVG 1.600,00, 2600 VORST 380,00 an 4400 VE 2.380,00. Grundbuch: 0500 GR 200,00 und 0530 BVG 800,00 an 2800 BK 1.000,00.
   - Neuer Fall: 300.000,00 (90.000,00 / 210.000,00), Nebenkosten 15.000,00 → 4.500,00 / 10.500,00. Gebäude 220.500,00, 3 % = 6.615,00, Kauf Juli: 3.307,50. Abschreibung buchen.
   - Drei Aussagen richtig/falsch (AP-Form).
-- **Schreibplatz erzwungen:** Aufteilungstabelle, erster Buchungssatz.
+- **Schreibplatz:** Aufteilungstabelle, erster Buchungssatz.
 - **AP:** 2024 HT 8.2.1, 8.2.2
 - **Verknüpfung:** 8.6 (Grunderwerbsteuer), 9.4 (Immobilie als Geldanlage)
 - **Umfang:** 2,5 + 1,5 Seiten, digital 3, 85 min
@@ -349,12 +354,12 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 - **Weg:** Kern selbst über einen Geldvergleich, Kreislauf an einer einzelnen Gitarre zeigen.
   1. Zwei Spalten für ein normales Jahr: links Aufwand, rechts „Geld geht dafür vom Konto“. Umsatz 1.334.000,00; Werkstoffe 470.000,00, Personal 480.000,00, Zinsen 28.000,00, Übrige 166.000,00, Abschreibungen 90.000,00. Gedruckt: „Vereinfacht: Alles wird sofort bezahlt. Entnahmen und Tilgung lassen wir weg.“
   2. Gewinn 100.000,00, Geldüberschuss 190.000,00. Welcher Aufwand macht die 90.000,00 € aus?
-  3. Weg von 37,50 € (90.000,00 : 2.400) durch eine Gitarre zeichnen: Wert geht aus der Maschine in die Gitarre, steckt im Verkaufspreis, kommt mit der Zahlung des Kunden zurück, wird für den Ersatz zurückgelegt. Begriffe Substanzerhaltung und Selbstfinanzierung. Ein Satz dazu: „Selbstfinanzierung heißt hier: Das Geld für den Ersatz kommt aus dem eigenen Verkauf. Bei der Eigenfinanzierung meint dasselbe Wort den Gewinn, der im Unternehmen bleibt.“
+  3. Weg von 37,50 € (90.000,00 : 2.400) durch eine Gitarre, als vier gedruckte Stationen in falscher Folge: Wert geht aus der Maschine in die Gitarre, steckt im Verkaufspreis, kommt mit der Zahlung des Kunden zurück, wird für den Ersatz zurückgelegt. Auftrag: „Nummeriere die Stationen in der richtigen Reihenfolge.“ Begriffe Substanzerhaltung und Selbstfinanzierung. Ein Satz dazu: „Selbstfinanzierung heißt hier: Das Geld für den Ersatz kommt aus dem eigenen Verkauf. Bei der Eigenfinanzierung meint dasselbe Wort den Gewinn, der im Unternehmen bleibt.“
   4. Grenze: Die nächste Fräse kostet 88.000,00 €. Es fehlen 8.000,00 €.
   5. Steuerwirkung, ohne Jakobs Steuer auszurechnen: „**Angenommen**, Jakob zahlt für je 100,00 € weniger Gewinn 30,00 € weniger Einkommensteuer.“ 16.000,00 € Abschreibung sparen dann 4.800,00 €. Gedruckt: „Wie viel Steuer jemand wirklich zahlt, hängt von vielen anderen Dingen ab.“
 - **Hilfe:** Schritt 2: „An wen überweist Jakob die Abschreibung?“
 - **Übungen (0,5 S.):** Fünf Aussagen ankreuzen, zu einer den Grund in einem Halbsatz („Abschreibung ist Geld auf dem Konto“, „Ohne Umsatz fließt nichts zurück“, …); Steuerersparnis bei 6.000,00 € Abschreibung, gleiche Annahme: 1.800,00 €.
-- **Schreibplatz erzwungen:** Geldvergleich, Weg der 37,50 €.
+- **Schreibplatz:** Geldvergleich, Nummern der Stationen.
 - **AP:** 2023–2025 nicht belegt, daher kein Verweis
 - **Verknüpfung:** 9.3 (Selbstfinanzierung), 9.1 (Einkommensteuer ist privat)
 - **Umfang:** 1,5 + 0,5 Seiten, digital 1,5, 45 min
@@ -370,27 +375,25 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
   4. 6900 VBEI an 2800 BK 1.200,00 (`Isarschild`, 01.01. bis 31.12.{{GJ}}): Versicherungen sind umsatzsteuerfrei.
 - **Hilfe:** „Vergleiche die letzten drei Zeilen der Belege.“
 - **Übungen (1 S.):** drei neue Belege buchen; sechs eindeutige Vorgänge „aktivieren oder Aufwand“ (z. B. Fracht beim Kauf, Ölwechsel, Standmiete auf einer Messe, neue Maschine), die Lösung nennt je den Grund; Zuordnung Vorgang und Konto.
-- **Schreibplatz erzwungen:** drei Buchungssätze.
+- **Schreibplatz:** drei Buchungssätze.
 - **AP:** 2023 HT 6.4 (Beleg vor dem Bau im Original-PDF ansehen)
 - **Verknüpfung:** 10.1 (Zahlung im Voraus)
 - **Umfang:** 1 + 1 Seiten, digital 1,5, 40 min
 
-#### Zusammenfassung 3 (1 Seite, 15 min)
-
-Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig abschreiben“, Weg der 37,50 €, zwei Wirkungen der Abschreibung (Substanz, Steuer), drei Aufwandskonten mit Umsatzsteuer ja/nein.
-
-### Abschluss
-
 #### 7.12 `9.2-gemischt` · Die Absauganlage kommt doch
 
 - **Voraussetzungen:** 9.2-investition, 9.2-anschaffungskosten, 9.2-investitionsrechnung, 9.2-kauf-buchen, 9.2-zeitanteilig, 9.2-abschreibung-buchen
-- **Teile:** nur Übungen und Lösungen. Beginnt auf neuer Seite.
+- **Teile:** nur Übungen und Lösungen. Letzter Abschnitt des Bereichs 3, wiederholt die Kette aus Bereich 1 und 2.
 - **Kernzahlen:** 25.000,00 – 10 % + Montage 1.500,00 = 24.000,00. 6 Jahre, 4.000,00 im Jahr. Zinsen 3 % = 360,00, Gewinn 3.640,00, Rückfluss 8.000,00 → 3,00 Jahre. Buchung 24.000,00 + 4.560,00 = 28.560,00. Kauf Oktober: 3 Monate = 1.000,00, Restbuchwert 23.000,00.
 - **Kette (AP-Form):** Ziel ableiten → AK → Amortisation → Kriterium nennen → Kauf buchen → Restbuchwert → Abschreibung buchen. Bei jeder Teilaufgabe stehen nötige Vorwerte noch einmal, damit ein Fehler nicht weiterläuft.
 - **Selbsttest:** bis zu 10 Richtig/falsch-Aussagen. Aussagen zu abgewählten Abschnitten werden ausgeblendet. Die Lösung nennt den Abschnitt zum Nachlesen.
-- **Schreibplatz erzwungen:** Selbsttest, Anlagenkarte.
+- **Schreibplatz:** Selbsttest, Anlagenkarte.
 - **AP:** keine neuen Verweise
 - **Umfang:** 0 + 2 Seiten, digital 3, 60 min
+
+#### Zusammenfassung 3 (1 Seite, 15 min)
+
+Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig abschreiben“, Weg der 37,50 €, zwei Wirkungen der Abschreibung (Substanz, Steuer), drei Aufwandskonten mit Umsatzsteuer ja/nein.
 
 ## 8. Übersicht
 
@@ -398,8 +401,8 @@ Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig 
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | 9.2-investition | – | 2 | 1 | | 2 | 50 |
 | 2 | 9.2-anschaffungskosten | – | 1,5 | 1,5 | | 2,5 | 60 |
-| 3 | 9.2-abschreibung-linear | – (empfohlen 2) | 2 | 1 | | 2,5 | 65 |
-| 4 | 9.2-investitionsrechnung | 3 (empfohlen 1) | 3 | 2 | | 4 | 115 |
+| 3 | 9.2-abschreibung-linear | – (hilfreich 2) | 2 | 1 | | 2,5 | 65 |
+| 4 | 9.2-investitionsrechnung | 3 (hilfreich 1) | 3 | 2 | | 4 | 115 |
 | | **Vor dem Kauf** | | 8,5 | 5,5 | 1 | 11 | 305 |
 | 5 | 9.2-kauf-buchen | 2 | 1,5 | 1,5 | | 3 | 60 |
 | 6 | 9.2-zeitanteilig | 3 | 1,5 | 1,5 | | 3 | 65 |
@@ -409,8 +412,8 @@ Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig 
 | 9 | 9.2-immobilie | 2, 5, 6, 7 | 2,5 | 1,5 | | 3 | 85 |
 | 10 | 9.2-kreislauf | 3 | 1,5 | 0,5 | | 1,5 | 45 |
 | 11 | 9.2-laufende-kosten | 5 | 1 | 1 | | 1,5 | 40 |
-| | **Rund um die Anlagen** | | 5 | 3 | 1 | 6 | 185 |
 | 12 | 9.2-gemischt | 1, 2, 4, 5, 6, 7 | 0 | 2 | | 3 | 60 |
+| | **Rund um die Anlagen** | | 5 | 5 | 1 | 9 | 245 |
 | | **Summe** | | **20** | **16** | **3** | **31** | **820** |
 
 - **Gedruckt: 39 Seiten.** Titelseite, Inhalt und Arbeitsplan kommen dazu.
