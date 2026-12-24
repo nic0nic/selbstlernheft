@@ -86,8 +86,5 @@
 > | Zinsen | **7510 ZAW** an **2800 BK** |
 > | Tilgung | **4250 LBKV** an **2800 BK** |
 >
-> Laufzeit bis zu einem Jahr: **4200 KBKV** statt 4250 LBKV
->
-> Zinsen und Disagio sind Aufwand und senken den Gewinn. Die Tilgung ist **kein** Aufwand.
->
-> <p class="klein">Wir buchen das Disagio wie in der Abschlussprüfung sofort ganz als Aufwand. In der 10. Klasse lernst du die Rechnungsabgrenzung. Mit ihr ordnet man Zahlungen dem richtigen Geschäftsjahr zu.</p>
+> Laufzeit bis zu einem Jahr: **4200 KBKV** statt 4250 LBKV\
+> Zinsen und Disagio (sofort ganz gebucht) sind Aufwand und senken den Gewinn. Die Tilgung ist **kein** Aufwand.

@@ -1,7 +1,7 @@
 {
   "lernbereich": 2,
   "titel": "Anlagenbereich",
-  "lehrplan": ["9.2-abschreibung-linear", "9.2-kreislauf", "9.2-investition", "9.2-investitionsrechnung", "9.2-anschaffungskosten", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen", "9.2-immobilie", "9.2-gwg", "9.2-laufende-kosten", "9.2-gemischt"],
+  "lehrplan": ["9.2-abschreibung-linear", "9.2-kreislauf", "9.2-investition", "9.2-investitionsrechnung", "9.2-anschaffungskosten", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen", "9.2-immobilie", "9.2-gwg", "9.2-laufende-kosten", "9.2-gemischt", "9.2-pruefung"],
   "bereiche": [
     {
       "name": "kauf",
@@ -127,6 +127,22 @@
           "thema": "Gemischte Aufgaben",
           "voraussetzungen": ["9.2-investition", "9.2-anschaffungskosten", "9.2-investitionsrechnung", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen"],
           "hilfreich": [],
+          "ap": []
+        }
+      ]
+    },
+    {
+      "name": "pruefung",
+      "titel": "Prüfung auf AP-Niveau",
+      "optional": true,
+      "abschnitte": [
+        {
+          "id": "9.2-pruefung",
+          "nr": "2.13",
+          "titel": "Eine neue Maschine und Post vom Amt",
+          "thema": "Prüfung mit Vorwissen aus der 7. und 8. Klasse und Lernbereich 1",
+          "voraussetzungen": ["9.2-investition", "9.2-anschaffungskosten", "9.2-abschreibung-linear", "9.2-investitionsrechnung", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen", "9.2-gwg", "9.2-laufende-kosten"],
+          "hilfreich": ["9.1-fuehrungsstile", "9.1-privatkonto", "9.2-kreislauf"],
           "ap": []
         }
       ]

@@ -507,7 +507,11 @@ input[type=number]{width:92px}
   /* ---------- Hinweise ---------- */
   function hinweise() {
     const ids = dabei(), out = ansicht === 'heft' ? [...warnungen] : [];
-    ids.forEach((id, i) => (AB[id].voraussetzungen || []).filter(v => AB[v]).forEach(v => {
+    if (ids.some(i => !PRUEFUNG.has(i))) ids.filter(i => PRUEFUNG.has(i)).forEach(id => {   // Prüfung: ein Satz statt einer Zeile je Abschnitt
+      const n = (AB[id].voraussetzungen || []).filter(v => AB[v] && !(ids.indexOf(v) >= 0 && ids.indexOf(v) < ids.indexOf(id))).map(v => AB[v].nr);
+      if (n.length) out.push(`Die Prüfung zu Lernbereich ${AB[id].bereich.lb} fragt auch ${aufzaehlung(n)} ab. Das steht nicht davor im Heft.`);
+    });
+    ids.forEach((id, i) => PRUEFUNG.has(id) || (AB[id].voraussetzungen || []).filter(v => AB[v]).forEach(v => {
       const j = ids.indexOf(v), a = AB[id], b = AB[v];
       if (j < 0) out.push(`${a.nr} ${a.thema} baut auf ${b.nr} ${b.thema} auf. ${b.nr} ist nicht gewählt.`);
       else if (j > i) out.push(`${a.nr} ${a.thema} baut auf ${b.nr} ${b.thema} auf. ${b.nr} steht aber erst danach.`);
@@ -574,7 +578,7 @@ input[type=number]{width:92px}
     setTimeout(() => { document.title = titel; }, 1000);
   }
 
-  $('inhalt').innerHTML = D.lbs.map(lb => `<h3>Lernbereich ${lb.lernbereich}: ${text(lb.titel)}</h3>` + lb.bereiche.map(b => b.optional ? b.abschnitte.map(x => `<label class="wahl"><input type="checkbox" value="${x.id}/u"><b>${text(b.titel)}</b><span class="leise" style="display:block;margin-left:27px">am Ende des Lernbereichs, ${text(x.thema)}</span></label>`).join('') : `<table><thead><tr><th scope="col">${text(b.titel)}</th><th scope="col">Erarbeitung</th><th scope="col">Übungen</th></tr></thead><tbody>` +
+  $('inhalt').innerHTML = D.lbs.map(lb => `<h3>Lernbereich ${lb.lernbereich}: ${text(lb.titel)}</h3>` + lb.bereiche.map(b => b.optional ? b.abschnitte.map(x => `<label class="wahl"><input type="checkbox" value="${x.id}/u"><b>${text(b.titel)}</b><span class="leise" style="display:block;margin-left:27px">am Ende des Lernbereichs, ${text(x.thema.replace(/^Prüfung /, ''))}</span></label>`).join('') : `<table><thead><tr><th scope="col">${text(b.titel)}</th><th scope="col">Erarbeitung</th><th scope="col">Übungen</th></tr></thead><tbody>` +
     b.abschnitte.map(x => `<tr><th scope="row"><b>${x.nr}</b> ${text(x.thema)}</th>` + [['e', 'Erarbeitung'], ['u', 'Übungen']].map(([t, n]) =>
       `<td>${x.teile.includes(t) ? `<label><input type="checkbox" value="${x.id}/${t}" aria-label="${x.nr} ${n}"></label>` : '–'}</td>`).join('') + '</tr>').join('') +
     (b.zf ? `<tr><th scope="row" colspan="3"><label><input type="checkbox" value="${b.key}/zf">Zusammenfassung</label></th></tr>` : '') + '</tbody></table>').join('')).join('');

@@ -103,6 +103,11 @@ Neu für dieses Heft (nicht im Skill, im Beleg als freier Name angeben):
 | Eulenried Factoring GmbH | Eulenried 1, 85049 Ingolstadt | Factor |
 | Autohaus Reginger GmbH | Ringstraße 77, 93053 Regensburg | Fuhrpark |
 | Isarschild Versicherung AG | Isarufer 12, 84034 Landshut | Versicherungen |
+| Pressenbau Zwingenbichler GmbH | Schmiedgasse 21, 84453 Mühldorf | Lieferer der Leimpresse (nur Prüfung LB 02) |
+| Plektrum Zwiesler GmbH | Kornweg 3, 94315 Straubing | Kunde, wird insolvent (nur Prüfung LB 05) |
+| Holzhandel Ferchlinger GmbH | Sägmühlweg 14, 94234 Viechtach | Lieferer für Ahornholz (nur Prüfung LB 03) |
+| Werbewerkstatt Loderhofer GmbH | Färbergasse 6, 93047 Regensburg | Werbeagentur (nur Prüfung LB 04) |
+| Naabtal Solar AG | | Aktiengesellschaft, Aktien bei Saitgig (nur Prüfung LB 04) |
 | Helga Brandner | | mögliche stille Gesellschafterin |
 
 Aktiengesellschaften für die Kapitalanlage: Alpenquell Energie AG (Ökostrom), Isarwerk Automation AG (Maschinenbau), Donautal Medizintechnik AG. Kurse legt LB 04 fest.

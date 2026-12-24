@@ -1,7 +1,7 @@
 {
   "lernbereich": 4,
   "titel": "Kapitalanlage",
-  "lehrplan": ["9.4-magisches-dreieck", "9.4-sachwerte", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf", "9.4-entscheidung"],
+  "lehrplan": ["9.4-magisches-dreieck", "9.4-sachwerte", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf", "9.4-entscheidung", "9.4-pruefung"],
   "bereiche": [
     {
       "name": "anlegen",
@@ -81,6 +81,22 @@
           "voraussetzungen": ["9.4-magisches-dreieck", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf"],
           "hilfreich": ["9.4-sachwerte"],
           "ap": ["AP 2025 HT 2"]
+        }
+      ]
+    },
+    {
+      "name": "pruefung",
+      "titel": "Prüfung auf AP-Niveau",
+      "optional": true,
+      "abschnitte": [
+        {
+          "id": "9.4-pruefung",
+          "nr": "4.8",
+          "titel": "Der Erfolg der neuen Gitarre",
+          "thema": "Prüfung mit Vorwissen aus der 8. Klasse und den Lernbereichen 1 und 3",
+          "voraussetzungen": ["9.4-magisches-dreieck", "9.4-zinsertraege", "9.4-sachwerte", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf"],
+          "hilfreich": ["9.4-entscheidung", "9.1-privatkonto", "9.3-kontokorrent"],
+          "ap": []
         }
       ]
     }

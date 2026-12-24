@@ -1,7 +1,7 @@
 {
   "lernbereich": 3,
   "titel": "Möglichkeiten der Finanzierung",
-  "lehrplan": ["9.3-eigenkapitalquote", "9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-zinsrechnung", "9.3-alternativen", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-entscheidung"],
+  "lehrplan": ["9.3-eigenkapitalquote", "9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-zinsrechnung", "9.3-alternativen", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-entscheidung", "9.3-pruefung"],
   "bereiche": [
     {
       "name": "kapital",
@@ -119,6 +119,22 @@
           "hilfreich": ["9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-eigenkapitalquote", "9.3-kontokorrent", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-lieferantenkredit"],
           "ap": [],
           "ap_mit": [{"ap": "AP 2025 NT 4.1", "braucht": ["9.3-eigenfinanzierung", "9.3-darlehensarten"]}, {"ap": "AP 2023 NT 3.1 bis 3.2.4", "braucht": ["9.3-finanzierungsregel", "9.3-eigenkapitalquote", "9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-darlehensarten", "9.3-effektivzins", "9.3-kredite-buchen"]}, {"ap": "AP 2024 HT 4.2 bis 4.4", "braucht": ["9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen"]}]
+        }
+      ]
+    },
+    {
+      "name": "pruefung",
+      "titel": "Prüfung auf AP-Niveau",
+      "optional": true,
+      "abschnitte": [
+        {
+          "id": "9.3-pruefung",
+          "nr": "3.12",
+          "titel": "Ein Großauftrag braucht Holz und Geld",
+          "thema": "Prüfung mit Vorwissen aus der 8. Klasse und den Lernbereichen 1 und 2",
+          "voraussetzungen": ["9.3-finanzierungsregel", "9.3-eigenkapitalquote", "9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-alternativen"],
+          "hilfreich": ["9.3-entscheidung", "9.1-privatkonto", "9.2-zeitanteilig", "9.2-abschreibung-buchen"],
+          "ap": []
         }
       ]
     }

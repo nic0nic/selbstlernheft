@@ -18,16 +18,12 @@
 > [!AUFGABEN|nr=3.7|zusammen] Angebot und Fehler
 > 7. Die Bank zahlt Saitgig die folgenden Darlehen aus. Bilde jeweils den Buchungssatz.
 >
->    **a)** 45.000,00 €, Disagio 2 %, Laufzeit 6 Jahre\
->    **b)** 18.000,00 €, Disagio 0,5 %, Laufzeit 12 Monate
-> 8. Ben hat die erste Rate eines Annuitätendarlehens mit 3 Jahren Laufzeit so gebucht: `7510 ZAW` an `2800 BK` 12.972,55 €. In der Rate stecken 1.440,00 € Zinsen.
->
->    Gib den richtigen Buchungssatz an und begründe, wie Bens Fehler den Gewinn verändert hätte.
+>    **a)** 45.000,00 €, Disagio 2 %, Laufzeit 6 Jahre &emsp; **b)** 18.000,00 €, Disagio 0,5 %, Laufzeit 12 Monate
+> 8. Ben hat die erste Rate eines Annuitätendarlehens mit 3 Jahren Laufzeit so gebucht: `7510 ZAW` an `2800 BK` 12.972,55 €. In der Rate stecken 1.440,00 € Zinsen. Gib den richtigen Buchungssatz an und begründe, wie Bens Fehler den Gewinn verändert hätte.
 
 > [!AUFGABEN|nr=3.7|zusammen] Vom Angebot zur Rückzahlung
 > 9. Saitgig nimmt dieses Angebot an: Festdarlehen 60.000,00 €, Zinssatz 4,4 % p. a., Disagio 1,5 %, Laufzeit 4 Jahre.
 >
 >    **a)** Bilde den Buchungssatz für die Auszahlung.\
 >    **b)** Die Bank bucht die Zinsen für das erste Jahr ab. Berechne sie und bilde den Buchungssatz.\
->    **c)** Beschreibe die Art der Tilgung beim Festdarlehen.\
->    **d)** Alle Zinsen sind bezahlt. Bilde den Buchungssatz für die Rückzahlung am Ende.
+>    **c)** Beschreibe die Art der Tilgung beim Festdarlehen. &emsp; **d)** Bilde den Buchungssatz für die Rückzahlung.

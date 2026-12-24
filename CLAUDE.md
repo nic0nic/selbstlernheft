@@ -60,6 +60,13 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Summen und Differenzen so anlegen, dass man wirklich **untereinander** rechnet.
 - **Ein Schema statt mehrerer:** Rückwärts oder in der Mitte rechnen die Schüler mit demselben Schema. Keine eigenen Schemata zum Auswendiglernen.
 
+## Wünsche der Lehrkraft vom 25.12.2026
+
+- **Eingeschränktes Vorwissen:** Die Hefte müssen auch mit lückenhaftem Stoff aus 7 und 8 machbar sein. Vorn steht deshalb „Kurz erinnert“ (`werkzeuge/kurz-erinnert.md`: Buchen, Umsatzsteuer, Ziel, Abschluss), in der HTML-Auswahl abwählbar. Beim ersten Buchungssatz eines Lernbereichs steht zusätzlich ein Dreizeiler (`klasse=vor` hält ihn bei der Aufgabe dahinter). Fachwörter beim ersten Vorkommen kurz erklären.
+- **Motivation und roter Faden:** Jeder Bereich sagt am Anfang, worum es geht. Fragen aus dem Fall werden beantwortet. Wiederholende Übungen als freiwilliges Training kennzeichnen.
+- **Prüfungen auf AP-Niveau** am Ende jedes Lernbereichs, wahlweise (`"optional": true`, Ordner `9.N-pruefung`). Für sie gelten eigene Regeln: Punkte, Vorwissen aus 7, 8 und früheren Lernbereichen, Operatoren und Anspruch wie in der AP, keine Hilfen, kein QR-Code. Format und Belege: `BWR/9II/Notes Gesamt/Konzept Prüfungen.md`.
+- **HTML-Auswahl:** Einstellungen hinter dem Zahnrad. Merkblätter als eigener Ausdruck, A4 oder A5 (zwei nebeneinander auf A4 quer).
+
 ## Bausteine je Abschnitt
 
 Ein Abschnitt ist ein Thema (z. B. „Effektiver Zinssatz“), nicht ein ganzer Lernbereich. Mehrere zusammengehörende Abschnitte bilden einen **Bereich** (z. B. „Führung“ in LB 01). Einzeln abwählbar sind:

@@ -7,7 +7,8 @@
     "9.5-ausfall",
     "9.5-wertberichtigung",
     "9.5-factoring",
-    "9.5-kompass"
+    "9.5-kompass",
+    "9.5-pruefung"
   ],
   "bereiche": [
     {
@@ -107,6 +108,33 @@
           ],
           "hilfreich": [
             "9.5-factoring"
+          ],
+          "ap": []
+        }
+      ]
+    },
+    {
+      "name": "pruefung",
+      "titel": "Prüfung auf AP-Niveau",
+      "optional": true,
+      "abschnitte": [
+        {
+          "id": "9.5-pruefung",
+          "nr": "5.7",
+          "titel": "Vom Verkauf bis zum Jahresabschluss",
+          "thema": "Prüfung mit Vorwissen aus der 7. und 8. Klasse und Lernbereich 3",
+          "voraussetzungen": [
+            "9.5-zahlungsverzug",
+            "9.5-zweifelhaft",
+            "9.5-ausfall",
+            "9.5-wertberichtigung",
+            "9.5-factoring"
+          ],
+          "hilfreich": [
+            "9.3-zinsrechnung",
+            "9.3-kontokorrent",
+            "9.3-lieferantenkredit",
+            "9.5-kompass"
           ],
           "ap": []
         }

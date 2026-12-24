@@ -1,25 +1,28 @@
 # Stand
 
-**Zuletzt:** 24.12.2026. Ausführlicher Verlauf: `STAND-Verlauf.md` (nur bei Bedarf lesen).
+**Zuletzt:** 25.12.2026. Ausführlicher Verlauf: `STAND-Verlauf.md` (nur bei Bedarf lesen).
 
 ## Fortschritt
 
-| LB | Heft | Stand |
-|---|---|---|
-| 01 Unternehmensführung | 24 S., 63 Aufgaben | fertig, geprüft, online vorbereitet. Es fehlt die Durchsicht der Lehrkraft |
-| 02 Anlagenbereich | 37 S., 111 Aufgaben | fertig, geprüft, korrigiert, online vorbereitet |
-| 03 Finanzierung | 34 S., 96 Aufgaben | fertig, geprüft, korrigiert, online vorbereitet |
-| 04 Kapitalanlage | 30 S., 76 Aufgaben | fertig, geprüft (Viktor, Noah), korrigiert, online vorbereitet. Die Korrekturen selbst hat niemand gegengelesen |
-| 05 Forderungen | 24 S., 60 Aufgaben | fertig, geprüft (Viktor, Emma), korrigiert, online vorbereitet |
+| LB | Heft (mit „Kurz erinnert“) | Prüfung | Stand |
+|---|---|---|---|
+| 01 Unternehmensführung | 26 S., 63 Aufgaben | 1.8, 56 P | fertig, geprüft, online vorbereitet |
+| 02 Anlagenbereich | 39 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
+| 03 Finanzierung | 36 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
+| 04 Kapitalanlage | 31 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
+| 05 Forderungen | 26 S., 60 Aufgaben | 5.7, 60 P | fertig, geprüft, online vorbereitet |
 
-Obergrenzen Heftseiten: LB 01 25, LB 02 39, LB 03 41, LB 04 39 (kürzer erwünscht), LB 05 28.
+Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39, LB 03 41, LB 04 39 (kürzer erwünscht), LB 05 28.
+
+**25.12.2026:** Schlussprüfung aller Aufgaben (Viktor, Ines), Lernsicht mit wenig Vorwissen (Emma, Noah), fünf Prüfungen (Jonas LB 03 bis 05, Greta LB 01 und 02), alle gegengelesen und korrigiert. Berichte in `BWR/9II/Notes Gesamt/`. HTML-Auswahl mit Zahnrad, Merkblättern (A4/A5), Kästchen, Prüfungen.
 
 ## Als Nächstes (zurzeit läuft kein Agent)
-Alle fünf Lernbereiche sind geschrieben, geprüft, korrigiert, in der HTML-Auswahl und online vorbereitet. Auch der gemeinsame Abgleich ist eingearbeitet (`BWR/9II/Notes Gesamt/`). Offen ist nur noch, was von der Lehrkraft kommt (nächster Abschnitt). Danach:
-1. Rückmeldungen einarbeiten, dann den Stand von `beta` auf `main` bringen.
-2. Firefox, Edge und Safari für die HTML-Auswahl testen (bisher nur Chromium).
+1. Rückmeldungen der Lehrkraft einarbeiten, dann den Stand von `beta` auf `main` bringen.
+2. Edge und Safari für die HTML-Auswahl testen (Chromium und Firefox sind getestet).
+3. Prüfungen mit echten Schülern erproben: Reicht die Zeit (60 bis 65 Minuten)?
 
 ## Von der Lehrkraft offen (nicht dringend)
+- Prüfungen: Die Lösungen stehen auch online. Wer eine Prüfung als echten Leistungsnachweis nutzen will, nimmt die Nummer vorher aus `ONLINE` in `einstellungen.py`.
 - AP 2024 NT 2.3: Ist das Kursdiagramm in der Prüfung abgedruckt und der Kurs 8,00 € am 16. Februar ablesbar? Wenn nicht, entfallen die Verweise auf 2.4 (bei 4.5) und 2.5 (bei 4.6).
 - Pushen: `git -C /home/claude/selbstlernheft push` und `git -C /home/claude/vibe-learning push origin main main:live`.
 - Alle fünf Hefte durchsehen, danach kommt der Stand von `beta` auf `main`.
@@ -31,8 +34,8 @@ Alle fünf Lernbereiche sind geschrieben, geprüft, korrigiert, in der HTML-Ausw
 Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schritt neu gelesen wird. Deshalb: neue Sitzung nach jedem größeren Abschnitt, Berichte sammeln, nur bei fertigen Bereichen oder Entscheidungen melden, Seiten als eine Übersicht mit niedriger Auflösung ansehen.
 
 ## Werkzeuge
-- **Bauen:** `flock <Scratchpad>/chromium.lock nice -n 19 python3 werkzeuge/bauen.py --lb N` (`--nur ID,ID`, `--ohne`, `--lehrkraft`, `-o`). Ausgabe `LB 0N/Heft/Ausgabe/`, nicht in git. Inhalt je LB in `Heft/bereiche.json`. Der Umbruch ist ein Algorithmus (`umbruch-regel.js`).
-- **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 5). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Firefox (letzte Fassung), Edge, Safari.
+- **Bauen:** `flock <Scratchpad>/chromium.lock nice -n 19 python3 werkzeuge/bauen.py --lb N` (`--nur ID,ID`, `--ohne`, `--ohne-erinnert`, `--pruefung`, `--lehrkraft`, `-o`). Ausgabe `LB 0N/Heft/Ausgabe/`, nicht in git. Inhalt je LB in `Heft/bereiche.json`. Der Umbruch ist ein Algorithmus (`umbruch-regel.js`).
+- **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 5). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Edge, Safari.
 - **Kennzeichnung:** `> [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel`, wenn eine Aufgabe den Merkkasten davor braucht. Feld `lehrplan` in `bereiche.json` für die Lehrplan-Reihenfolge.
 - **Online-Lösungen:** Adresse `https://vl.nimals.de/heft/bwr9/#1.5.3-26`, steht auf Papier: nie ändern, veröffentlichte Nummern nicht neu vergeben (in der Beta noch erlaubt). Geprüfte Abschnitte unter `ONLINE` eintragen, committen, dann aus einem sauberen Klon von `beta` `werkzeuge/nach-vibe-learning.sh /home/claude/vibe-learning` laufen lassen und dort nur `pb_public/heft` committen. Andere Dateien dort (z. B. `access_aufgaben`) gehören der Lehrkraft.
 - **AP-Volltexte:** Skill `bwr-ap-lehrplan-mapping`, `scripts/show_ap.py 2023/NT 3 --ganz --loesung`.

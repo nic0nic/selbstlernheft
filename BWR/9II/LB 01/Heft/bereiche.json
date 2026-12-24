@@ -1,6 +1,7 @@
 {
   "lernbereich": 1,
   "titel": "Unternehmensführung und Einkommen des Unternehmers",
+  "lehrplan": ["9.1-fuehrungsaufgaben", "9.1-leitungssysteme", "9.1-fuehrungsstile", "9.1-fuehrungstechniken", "9.1-unternehmerlohn", "9.1-privatkonto", "9.1-privatabschluss", "9.1-pruefung"],
   "bereiche": [
     {
       "name": "fuehrung",
@@ -74,6 +75,22 @@
           "voraussetzungen": ["9.1-privatkonto"],
           "hilfreich": [],
           "ap": ["AP 2023 HT 5.2.1", "AP 2024 NT 6.3.3", "AP 2025 HT 5.2.1"]
+        }
+      ]
+    },
+    {
+      "name": "pruefung",
+      "titel": "Prüfung auf AP-Niveau",
+      "optional": true,
+      "abschnitte": [
+        {
+          "id": "9.1-pruefung",
+          "nr": "1.8",
+          "titel": "Saitgig stellt ein",
+          "thema": "Prüfung mit Vorwissen aus der 7. und 8. Klasse",
+          "voraussetzungen": ["9.1-leitungssysteme", "9.1-fuehrungsstile", "9.1-fuehrungstechniken", "9.1-unternehmerlohn", "9.1-privatkonto", "9.1-privatabschluss"],
+          "hilfreich": ["9.1-fuehrungsaufgaben"],
+          "ap": []
         }
       ]
     }
