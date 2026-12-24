@@ -92,6 +92,7 @@ def main():
         return bool(md)
 
     teil('vorspann', lies(HIER / 'vorspann.md'), HIER)
+    teil('erinnert', lies(HIER / 'kurz-erinnert.md'), HIER)
     teil('hilfen', '# Hilfen', HIER, 'l', '{{FACH}}')
     teil('loesungen', '# Lösungen {neue-seite}', HIER, 'l', '{{FACH}}')
     for nr in einstellungen.AUSWAHL:

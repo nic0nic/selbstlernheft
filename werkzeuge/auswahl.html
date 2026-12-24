@@ -54,6 +54,7 @@ input[type=number]{width:92px}
 <noscript><p><b>Diese Seite braucht JavaScript.</b></p></noscript>
 <div id="auswahl">
 <h2>Inhalt</h2>
+<label class="wahl"><input type="checkbox" id="erinnert"><b>Kurz erinnert</b><span class="leise" style="display:block;margin-left:27px">Eine Seite vorn: Buchen, Umsatzsteuer und Abschluss aus der 7. und 8. Klasse</span></label>
 <div id="inhalt"></div>
 <div class="knoepfe"><button type="button" id="alles">Alles wählen</button><button type="button" id="nichts">Nichts wählen</button></div>
 <h2>Reihenfolge</h2>
@@ -136,12 +137,12 @@ input[type=number]{width:92px}
   // Prüfungen (Bereich mit „optional“) sind erst nach dem Anklicken dabei
   const PRUEFUNG = new Set(ALLE.filter(i => AB[i].bereich.optional)), ANFANG = TEILE.filter(t => !PRUEFUNG.has(t.replace(/\/[eu]$/, '')));
   const WERTE = {folge: ['empfohlen', 'lehrplan', 'eigen'], lineatur: ['linien', 'karo'], mbinhalt: ['zf', 'mk', 'beide'], mbformat: ['a5', 'a4']};
-  const SCHALTER = ['qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
+  const SCHALTER = ['erinnert', 'qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
   // merkblatt: eigener Ausdruck, mb…: Inhalt, Größe, jede Seite doppelt, Zusammenfassung nicht im Heft
   // teile: gewählte Stücke „9.1-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
   // gj: null = nach Datum; umbruch: {Kasten: 'ein' | 'aus'};
   // merke: Ort aller Merkkästen, merkkasten: {Kasten: Ort} für einzelne
-  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}});
+  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}});
   function pruefe(a) {                                      // fremde oder alte Daten auf das beschränken, was es hier gibt
     const s = standard();
     if (!a || typeof a !== 'object' || a.v !== 1 || !Array.isArray(a.teile)) return null;
@@ -310,7 +311,7 @@ input[type=number]{width:92px}
         if (weiter) { kopf = kopf.filter(e => e.matches('.titel')); kopf.forEach(e => { e.querySelector('h1').append(' (weiter)'); e.dataset.kasten += '/' + x.nr; }); }
         kopf[0] && kopf[0].classList.add('pb');
         if (!i) {
-          kopf.splice(1, 0, ...vorspann(ids));
+          kopf.splice(1, 0, ...vorspann(ids), ...(A.erinnert && !PRUEFUNG.has(id) ? stueck('erinnert') : []));
           if (A.verzeichnis) kopf.push(html(`<div class="alltag box keep inhalt" data-kasten="verzeichnis"><div class="allt"><span class="etk">INHALT</span></div><table>${ids.map(j =>
             `<tr><td>${AB[j].nr}</td><td>${text(jahre(AB[j].titel))}<br><span>${text(AB[j].thema || '')}</span></td><td><span class="sref" data-sel='[data-nr="${AB[j].nr}"]'>?</span></td></tr>`).join('')}</table></div>`));
         }
@@ -591,7 +592,7 @@ input[type=number]{width:92px}
   });
   $('gj').onchange = () => { const w = +$('gj').value; if (Number.isInteger(w) && w >= 2020 && w <= 2099) { A.gj = w === autoGj() ? null : w; neu(); } else { formular(); $('meldung').textContent = 'Bitte ein Jahr zwischen 2020 und 2099 eingeben.'; } };
   $('gjauto').onclick = () => { A.gj = null; neu(); };
-  ['qr', 'platz', 'verzeichnis', 'mbdoppelt', 'mbraus'].forEach(k => { $(k).onchange = () => { A[k] = $(k).checked; neu(); }; });
+  ['erinnert', 'qr', 'platz', 'verzeichnis', 'mbdoppelt', 'mbraus'].forEach(k => { $(k).onchange = () => { A[k] = $(k).checked; neu(); }; });
   ['loesung', 'merkblatt'].forEach(k => { $(k).onchange = () => { A[k] = $(k).checked; ansicht = A[k] ? k : 'heft'; neu(); fenster.scrollTo(0, 0); }; });
   Object.keys(NAME).forEach(k => { $('zeig' + k).onclick = () => { ansicht = k; neu(); fenster.scrollTo(0, 0); }; });
   ['lineatur', 'mbinhalt', 'mbformat'].forEach(k => document.querySelectorAll(`[name=${k}]`).forEach(r => { r.onchange = () => { A[k] = r.value; if (k !== 'lineatur') ansicht = 'merkblatt'; neu(); }; }));

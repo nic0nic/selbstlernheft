@@ -11,7 +11,9 @@
   python3 bauen.py --lb 2 --ohne-qr                 ohne QR-Codes zu den Online-Lösungen
   python3 bauen.py --lb 2 --ohne-vorspann           ohne Vorstellung von Saitgig und „So arbeitest du“
 
-Für alle Lernbereiche gelten vorspann.md (steht einmal je Datei, nach der ersten Überschrift), heft.css und
+  python3 bauen.py --lb 2 --ohne-erinnert           ohne die Seite „Kurz erinnert“ (Grundwissen aus 7 und 8)
+
+Für alle Lernbereiche gelten vorspann.md und kurz-erinnert.md (einmal je Datei, nach der ersten Überschrift), heft.css und
 umbruch-regel.js (Überschrift und Fall eines Abschnitts bleiben beim ersten Kasten).
 „Beta“ in der Fußzeile und die Adresse der Online-Lösungen stehen in einstellungen.py.
 
@@ -80,6 +82,7 @@ def main():
     a.add_argument('--ohne', default='')
     a.add_argument('--lehrkraft', action='store_true')
     a.add_argument('--pruefung', action='store_true')
+    a.add_argument('--ohne-erinnert', action='store_true')
     a.add_argument('--ohne-qr', action='store_true')
     a.add_argument('--vorschau', action='store_true')
     a.add_argument('-o', default='')
@@ -144,7 +147,8 @@ def main():
         titel, _, rest = heft[0].partition('\n')
         vorspann = lies(HIER / 'vorspann.md', o.gj).replace('{{START}}', start).replace('{{BEISPIEL}}', beispiel).replace(
             '{{QR}}', '' if o.ohne_qr else ' Oder scanne den **QR-Code** neben der Aufgabe.')
-        heft[0] = '\n\n'.join(x for x in (titel, vorspann, rest.strip()) if x)
+        erinnert = '' if o.ohne_erinnert else lies(HIER / 'kurz-erinnert.md', o.gj)
+        heft[0] = '\n\n'.join(x for x in (titel, vorspann, erinnert, rest.strip()) if x)
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
     fehler = pruefen(heft, hilfen, loesungen)
     if not o.ohne_qr:                       # nicht bei Prüfungen, sonst liegt die Lösung daneben
@@ -153,7 +157,7 @@ def main():
 
     vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),
-               f'{name} Hilfen und Lösungen': (vor % 'Hilfen und Lösungen' + '# Hilfen\n\n' + zusammenhalten(hilfen) + '\n\n# Lösungen {neue-seite}\n\n' + zusammenhalten(loesungen), 'loesung')}
+               f'{name} Hilfen und Lösungen': (vor % 'Hilfen und Lösungen' + ('# Hilfen\n\n' + zusammenhalten(hilfen) + '\n\n' if hilfen else '') + '# Lösungen {neue-seite}\n\n' + zusammenhalten(loesungen), 'loesung')}
     if o.lehrkraft:
         dateien[f'{name} Heft ausgefüllt'] = (vor % 'Heft ausgefüllt' + heft, 'loesung')
     aus = Path(o.o).resolve() if o.o else lb / 'Ausgabe'
