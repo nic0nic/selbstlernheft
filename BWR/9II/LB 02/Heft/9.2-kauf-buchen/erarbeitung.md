@@ -70,7 +70,7 @@
 >    | Lieferer | Maschinenbau Kolbinger | |
 >    | Anschaffungsdatum | 10.04.{{GJ}} | |
 >    | Nutzungsdauer | 5 Jahre, linear, 20 % im Jahr | |
->    | Anschaffungskosten | 95.200,00 € | [[80.000,00|32mm]] € |
+>    | Anschaffungskosten | 95.200,00 € | [[80.000,00 €|42mm]] |
 
 > [!MERKE|zusammen|braucht=2.5.7] Eine Anlage kaufen und buchen
 > Fracht und Montage sind Teil der AK. Sie kommen auf **dasselbe Konto wie die Anlage**.

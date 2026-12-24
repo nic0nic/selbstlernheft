@@ -60,7 +60,7 @@
 >    6540 ABGWG | 1.591,00
 >    an 0890 GWG | 1.591,00
 >    ```
-> 5. Im Dezember kauft Saitgig noch zwei Geräte. Berechne, wie viel Aufwand jedes im Jahr {{GJ}} bringt. Bei normalen Anlagen gilt: Preis geteilt durch Nutzungsdauer, und es zählen nur die Monate ab dem Kauf. **(Hilfe)**
+> 5. Ein neuer Fall: Saitgig kauft im Dezember zwei Geräte. Berechne, wie viel Aufwand jedes in diesem Jahr bringt. Bei normalen Anlagen gilt: Preis geteilt durch Nutzungsdauer, und es zählen nur die Monate ab dem Kauf. Der Kaufmonat zählt ganz. **(Hilfe)**
 >    <div class="bz"><b>A</b> Schwingschleifer, 780,00 € netto: <span class="a" style="min-width:30mm">780,00</span> €</div>
 >    <div class="bz"><b>B</b> Poliermaschine, 960,00 € netto, Nutzungsdauer 8 Jahre: <span class="a" style="min-width:30mm">10,00</span> €</div>
 

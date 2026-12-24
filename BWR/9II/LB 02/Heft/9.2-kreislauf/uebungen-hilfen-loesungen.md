@@ -2,7 +2,7 @@
 
 ### Hilfe 2.10.6 Sätze prüfen
 
-Verfolge jedes Mal den Weg des Geldes: Wer bezahlt es, wohin kommt es und wer kann es ausgeben?
+Verfolge bei A bis D den Weg des Geldes: Fließt überhaupt etwas, wohin kommt es und wer kann es ausgeben? Überlege bei E, welcher Aufwand wegfällt.
 
 # Lösungen
 
@@ -14,7 +14,7 @@ Verfolge jedes Mal den Weg des Geldes: Wer bezahlt es, wohin kommt es und wer ka
 | B | [[richtig]] | Abschreibung ist nur Aufwand. Das gilt mit und ohne Gewinn. |
 | C | [[falsch]] | Für die Abschreibung fließt kein Geld ab. Bezahlt wurde die Fräse beim Kauf. |
 | D | [[falsch]] | [[Was ausgegeben ist, ist nicht mehr da.]] |
-| E | [[richtig]] | Ohne Abschreibung entsteht dafür kein Aufwand mehr. |
+| E | [[richtig]] | Die Abschreibung fällt als Aufwand weg. Strom und Reparaturen bleiben Aufwand. |
 
 **Das muss bei D drinstehen:** Das Geld ist ausgegeben und fehlt dann für die neue Fräse.
 
