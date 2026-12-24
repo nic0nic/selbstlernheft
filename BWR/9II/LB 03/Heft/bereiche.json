@@ -35,6 +35,21 @@
           "ap_mit": [{"ap": "AP 2023 NT 3.1", "braucht": ["9.3-eigenkapitalquote"]}]
         }
       ]
+    },
+    {
+      "name": "bankkredit",
+      "titel": "Bankkredit",
+      "abschnitte": [
+        {
+          "id": "9.3-zinsrechnung",
+          "nr": "3.4",
+          "titel": "Was kostet ein Tag Kredit?",
+          "thema": "Tageszinsen",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": []
+        }
+      ]
     }
   ]
 }
