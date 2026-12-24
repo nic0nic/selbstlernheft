@@ -71,7 +71,7 @@
 
 <div class="pause"><b>Pause.</b> Teil 1 ist geschafft. Vergleiche mit Lösung 1.7.5. Teil 2 dauert ungefähr 60 Minuten.</div>
 
-> [!MERKE|zusammen] Das weißt du aus Teil 1
+> [!MERKE|zusammen|braucht=1.7.6] Das weißt du aus Teil 1
 > Die Entnahmen sind um 35.000,00 € größer als die Einlagen. Der Saldo steht auf der **kleineren** Seite von `3001 P`, hier im Haben. Das Privatkonto **verringert** das Eigenkapital um diesen Saldo. Jetzt kann Miriam das Konto `3000 EK` abschließen.
 
 > [!AUFGABEN|nr=1.7] Teil 2: Das Eigenkapital

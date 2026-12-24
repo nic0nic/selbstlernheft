@@ -1,8 +1,12 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 /* Umbruchregel für alle Hefte, läuft nur im Browser (kein Node, keine festen Seiten, Nummern oder Lernbereiche):
- * Die Überschrift eines Abschnitts und „Das ist der Fall“ bleiben mit dem nächsten Kasten zusammen (Material,
- * Merkkasten oder erste Aufgabe). Passt das nicht mehr auf die Seite, wandert alles auf die nächste. Ist die
- * Gruppe höher als eine ganze Seite, gilt der normale Umbruch.
+ * 1. Die Überschrift eines Abschnitts und „Das ist der Fall“ bleiben mit dem nächsten Kasten zusammen (Material,
+ *    Merkkasten oder erste Aufgabe).
+ * 2. Eine Zwischenüberschrift („Lösung 3.2.4 …“) und ein kurzer Einleitungssatz bleiben beim nächsten Block.
+ * 3. Ein kurzer Satz mit Doppelpunkt am Ende bleibt bei der Tabelle oder dem Kasten dahinter.
+ * Passt so eine Gruppe nicht mehr auf die Seite, wandert alles auf die nächste. Ist die Gruppe höher als eine ganze
+ * Seite, gilt der normale Umbruch. Umbrüche von Hand (auswahl.html) gehen vor: class="pb" beendet die Gruppe,
+ * data-umbruch="aus" am ersten Block schaltet die Regel dort ab.
  *
  * Als <script> geladen entsteht window.UmbruchRegel, bauen.py benutzt sie über umbruch.js.
  *   einsetzen(text)   Text mit dem Skript „umbrechen“ aus arbeitsblatt.js → derselbe Text mit der Regel.
@@ -17,11 +21,16 @@
    *  seite.zurueck()        diese neue Seite wieder verwerfen */
   function abschnitt(bloecke, k, seite) {
     const ist = (i, wahl) => !!bloecke[i] && bloecke[i].matches(wahl);
-    if (!ist(k, '.kap') || !seite.hatInhalt()) return;
+    const kurz = i => ist(i, '.info') && bloecke[i].children.length === 1 && bloecke[i].firstElementChild.matches('p') && bloecke[i].textContent.trim().length <= 250;
+    if (!seite.hatInhalt() || bloecke[k].dataset.umbruch === 'aus') return;
     let ende = k + 1;
-    while (ist(ende, '.szenario, .alltag')) ende++;        // „Das ist der Fall“
+    if (ist(k, '.kap')) while (ist(ende, '.szenario, .alltag')) ende++;     // „Das ist der Fall“
+    else if (ist(k, '.h3') && kurz(k + 1)) while (kurz(ende)) ende++;       // Einleitungssatz
+    else if (!(kurz(k) && bloecke[k].textContent.trim().endsWith(':') && !ist(k - 1, '.kap, .h3, .ak'))) return;
+    if (ist(ende, '.kap, .h3, .titel')) return;            // dahinter fängt schon etwas Neues an
     if (ist(ende, '.ak')) ende++;                          // Überschrift eines Aufgabenkastens, dahinter die erste Aufgabe
-    const gruppe = bloecke.slice(k, ende + 1);
+    const pb = bloecke.findIndex((b, i) => i > k && i <= ende && b.matches('.pb'));
+    const gruppe = bloecke.slice(k, pb < 0 ? ende + 1 : pb);
     if (seite.passt(gruppe)) return;
     seite.neu();
     if (!seite.passt(gruppe)) seite.zurueck();

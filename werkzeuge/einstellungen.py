@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Einstellungen für alle Hefte (bauen.py) und die Online-Lösungen (loesungen-web.py)."""
+"""Einstellungen für alle Hefte (bauen.py), die Online-Lösungen (loesungen-web.py) und die HTML-Auswahl (auswahl.py)."""
 
 # True, solange das Heft nicht freigegeben ist: „Beta“ in den Fußzeilen und Hinweis auf der Lösungsseite.
 BETA = True
@@ -9,3 +9,6 @@ ADRESSE = 'https://vl.nimals.de/heft/bwr9/'
 
 # Nur diese Abschnitte erscheinen online. Erst eintragen, wenn sie fachlich geprüft sind.
 ONLINE = ['1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7']
+
+# Diese Lernbereiche stehen in der HTML-Auswahl „Heft zusammenstellen“.
+AUSWAHL = [1]

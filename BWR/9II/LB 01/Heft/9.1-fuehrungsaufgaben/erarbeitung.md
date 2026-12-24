@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL]
 > Ben ist Auszubildender und neu im Betrieb. Er fragt dich: „Jakob baut keine einzige Gitarre. Was macht der eigentlich den ganzen Tag?“ Auf Jakobs Schreibtisch liegen fünf Zettel zu einer neuen Gitarre für Linkshänder. Mit dieser Übersicht kannst du sie einordnen:
 
-> [!MERKE|zusammen] Aufgaben der Unternehmensführung
+> [!MERKE|zusammen|braucht=1.1.1] Aufgaben der Unternehmensführung
 > **Der Chef sorgt dafür, dass der Betrieb ein Ziel hat und es erreicht.** Dazu gehören **sechs** Aufgaben: fünf Schritte nacheinander und bei jedem Schritt als sechste das Informieren und Koordinieren. **Koordinieren** heißt: die Arbeit aller Beteiligten aufeinander abstimmen.
 >
 > ![Fünf Schritte: Ziele setzen, planen, entscheiden, realisieren, kontrollieren, dann von vorn. Bei jedem Schritt informieren und koordinieren.|84%](../../Ressources/fuehrungsaufgaben.svg)
