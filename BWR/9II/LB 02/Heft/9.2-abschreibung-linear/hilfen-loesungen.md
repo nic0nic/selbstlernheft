@@ -61,7 +61,9 @@ In jedes der fünf Jahre gehört ein gleicher Teil der AK.
 
 **a)** 100 : 8 = [[12,5 %]]
 
-**b)** [[Ich teile 100 % durch die Zahl der Jahre.]]
+**b)** [[Die 100 % verteilen sich auf mehr Jahre, also ist der Teil für ein Jahr kleiner.]]
+
+**So kommst du von den Jahren zum Satz:** Teile 100 % durch die Zahl der Jahre.
 
 **Probe** mit den anderen Spalten: 100 : 4 = 25, 100 : 5 = 20, 100 : 10 = 10. Es passt immer.
 

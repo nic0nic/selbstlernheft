@@ -51,7 +51,7 @@
 >    Lösung: zum Beispiel: Zettel A, da Saitgig ohne Fräse keine Gitarren bauen und nichts verdienen kann.
 
 > [!MERKE|zusammen] Investitionsziele und Investitionsarten
-> **Es gibt keinen Wunsch, der immer Vorrang hat. Es kommt auf das Ziel an.** Jakob kauft zuerst die CNC-Fräse, denn ohne Fräse steht die Fertigung still.
+> **Es gibt keinen Wunsch, der immer Vorrang hat. Es kommt auf das Ziel an.**
 >
 > - Das **Ziel** sagt, wozu ein Betrieb investiert. Eine Investition kann mehrere Ziele zugleich verfolgen.
 > - Die **Art** sagt, was sich im Betrieb ändert.

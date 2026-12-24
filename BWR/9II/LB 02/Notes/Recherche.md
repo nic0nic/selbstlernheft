@@ -104,6 +104,19 @@ Beide Seiten selbst geöffnet und den Wortlaut gelesen. Das Heft stimmt, nichts 
 
 Die Adressen stehen in Abschnitt 5. Der Onlinetext des EStG war beim Lesen auf dem Stand vom 08.12.2026, spätere Änderungen fehlten dort teilweise. Deshalb auch im Bundesgesetzblatt nachgesehen: Das Jahressteuergesetz 2026 (21.12.2026, BGBl. 2026 I Nr. 408, <https://www.recht.bund.de/bgbl/1/2026/408/VO.html>) und das Gesetz vom selben Tag, BGBl. 2026 I Nr. 412 (<https://www.recht.bund.de/bgbl/1/2026/412/VO.html>), ändern § 7 EStG nicht. Damit ist auch die Verkündung geklärt, die in Abschnitt 3 noch als „nicht geprüft“ steht.
 
+### Nachprüfung für 2.5 bis 2.8 (Simon, 24.12.2026)
+
+§§ 6 und 7 EStG auf gesetze-im-internet.de selbst gelesen (Adressen in Abschnitt 5). Das Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408) ändert in § 6 nur Absatz 3 und fügt § 6f ein, die Wertgrenzen bleiben.
+
+| Stelle im Heft | Amtlicher Text |
+|---|---|
+| 2.8: GWG bis 800,00 € | § 6 Abs. 2 Satz 1: abnutzbar, beweglich, selbstständig nutzbar, ohne Vorsteuer „für das einzelne Wirtschaftsgut 800 Euro nicht übersteigen“. Wahlrecht („können“), Abzug in voller Höhe im Jahr der Anschaffung |
+| 2.8: Kleingüter bis 250,00 € | § 6 Abs. 2a Satz 4: „250 Euro nicht übersteigen“, Abzug in voller Höhe. Verzeichnis erst über 250 € (Abs. 2 Satz 4) |
+| 2.8: Monitor ist kein GWG | § 6 Abs. 2 Satz 2 und 3: nicht selbstständig nutzbar, wenn nur zusammen mit anderen, technisch abgestimmten Gütern zu gebrauchen |
+| 2.6: Der Monat des Kaufs zählt ganz | § 7 Abs. 1 Satz 4: Kürzung um ein Zwölftel „für jeden vollen Monat, der dem Monat der Anschaffung […] vorangeht“ |
+
+Das Heft nennt das Wahlrecht nicht: Lehrplan und AP kennen nur die Buchung auf 0890 GWG mit voller Abschreibung.
+
 ## 5. Quellen
 
 - EStG §§ 6, 7: <https://www.gesetze-im-internet.de/estg/__6.html>, <https://www.gesetze-im-internet.de/estg/__7.html>

@@ -1,0 +1,73 @@
+## 2.8 Fünf Jahre rechnen für einen Akkuschrauber?
+
+> [!DAS IST DER FALL|zusammen|klasse=liste zahlen]
+> Aylin hat sechs Käufe gebucht. Alle Preise sind netto und gelten für ein Stück.
+>
+> | Gekauft | Preis | gebucht auf |
+> |---|---|---|
+> | Akkuschrauber | 540,00 € | `0890 GWG` |
+> | Schreibtisch | 801,00 € | `0870 BGA` |
+> | kleines Regal | 250,00 € | `6800 BMK` |
+> | Besprechungstisch | 800,00 € | `0890 GWG` |
+> | Schreibtischlampe | 180,00 € | `6800 BMK` |
+> | Bürostuhl | 251,00 € | `0890 GWG` |
+>
+> Jakob wundert sich: „Drei Konten für ein paar Möbel und Werkzeuge? Nach welcher Regel geht das?“ Finde sie für ihn heraus.
+
+> [!AUFGABEN|nr=2.8|zusammen] Aylins Regel
+> 1. Ordne die sechs Preise von klein nach groß und schreibe das Konto dazu. **(Hilfe)**
+>
+>    | Preis in € | [[180,00|17mm]] | [[250,00|17mm]] | [[251,00|17mm]] | [[540,00|17mm]] | [[800,00|17mm]] | [[801,00|17mm]] |
+>    |---|---|---|---|---|---|---|
+>    | Konto | [[6800|17mm]] | [[6800|17mm]] | [[0890|17mm]] | [[0890|17mm]] | [[0890|17mm]] | [[0870|17mm]] |
+> 2. Zwischen welchen Preisen wechselt das Konto? Ergänze die zwei Grenzen. Es sind glatte Beträge. **(Hilfe)**
+>
+>    | Preis netto für ein Stück | Konto |
+>    |---|---|
+>    | bis [[250,00|24mm]] € | `6800 BMK` Büromaterial und Kleingüter |
+>    | darüber, bis [[800,00|24mm]] € | `0890 GWG` Geringwertige Wirtschaftsgüter |
+>    | noch teurer | normales Konto der Anlage, zum Beispiel `0870 BGA` oder `0700 MA` |
+
+> [!NEUES WORT|zusammen] Kleingüter und GWG
+> **Kleingüter** sind sofort Aufwand. **Geringwertige Wirtschaftsgüter (GWG)** sind Anlagen, die wenig kosten. Beide müssen beweglich und abnutzbar sein, und man muss sie **allein** benutzen können. Ein Monitor läuft nur am Computer. Er gehört deshalb immer zu `0860 BM`, egal was er kostet.
+
+> [!AUFGABEN|nr=2.8|zusammen] Welcher Preis zählt?
+> Es zählt der Preis **ohne Umsatzsteuer**, **nach Abzug des Rabatts** und **für ein Stück**.
+> 3. Berechne den Preis, der zählt, und nenne das Konto. **(Hilfe)**
+>
+>    | Kauf | Preis, der zählt | Konto |
+>    |---|---|---|
+>    | **A** Bandschleifer, 821,10 € mit 19 % Umsatzsteuer | [[690,00|24mm]] € | [[0890 GWG|26mm]] |
+>    | **B** vier Hocker, zusammen 920,00 € netto | [[230,00|24mm]] € | [[6800 BMK|26mm]] |
+>    | **C** Werkbank, 850,00 € netto, davon 10 % Rabatt | [[765,00|24mm]] € | [[0890 GWG|26mm]] |
+
+> [!AUFGABEN|nr=2.8|zusammen] Und am Jahresende?
+> Für GWG gibt es eine Abkürzung: Du schreibst sie im Jahr des Kaufs **ganz** ab, auch wenn sie erst im Dezember kamen. Monate zählst du nicht. Das Aufwandskonto heißt `6540 ABGWG`, Abschreibungen auf GWG.
+> 4. Auf dem Konto stehen die drei GWG aus Aylins Liste. Schließe es am 31.12.{{GJ}} ab. **(Hilfe)**
+>    <div class="bz"><b>a)</b> Berechne, wie viel abgeschrieben wird, und trage Gegenkonto und Betrag ein.</div>
+>
+>    ```tkonto
+>    titel: 0890 GWG
+>    soll: 4400 VE | 540,00
+>    soll: 2800 BK | 800,00
+>    soll: 2880 KA | 251,00
+>    haben: ?6540 ABGWG | ?1.591,00
+>    ```
+>
+>    <div class="bz"><b>b)</b> Bilde den Buchungssatz.</div>
+>
+>    ```buchung luecke
+>    6540 ABGWG | 1.591,00
+>    an 0890 GWG | 1.591,00
+>    ```
+> 5. Lampe und Regal stehen auf `6800 BMK`. Begründe in einem Satz, warum Aylin sie am 31.12. nicht abschreibt.
+>
+>    [[linien 1]]
+>    Lösung: Sie sind schon seit dem Kauf Aufwand.
+
+> [!MERKE|zusammen] Kleine Anschaffungen
+> **Für einen Akkuschrauber rechnet niemand fünf Jahre.** Was wenig kostet, wird im Jahr des Kaufs ganz zu Aufwand.
+>
+> - Lerne die Grenzen und Konten aus Aufgabe 2.8.2. Sie stehen auch in der Zusammenfassung.
+> - Prüfe immer: ohne Umsatzsteuer? Rabatt abgezogen? Preis für **ein** Stück?
+> - Die Grenzen folgen aus dem Einkommensteuergesetz (Stand 12/2026). Der Staat kann sie ändern.

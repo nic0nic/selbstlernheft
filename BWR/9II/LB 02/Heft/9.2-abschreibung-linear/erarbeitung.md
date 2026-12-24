@@ -44,10 +44,10 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >    | Abschreibungssatz | 25 % | 20 % | 10 % | [[12,5 %]] |
 >
 >    <div class="bz"><b>a)</b> Berechne den Satz für 8 Jahre und trage ihn ein.</div>
->    <div class="bz"><b>b)</b> Beschreibe in einem Satz, wie du von den Jahren zum Satz kommst.</div>
+>    <div class="bz"><b>b)</b> Begründe in einem Satz, warum der Satz kleiner wird, wenn die Nutzungsdauer länger ist.</div>
 >
 >    [[linien 1]]
->    Lösung: Ich teile 100 % durch die Zahl der Jahre.
+>    Lösung: Die 100 % verteilen sich auf mehr Jahre, also ist der Teil für ein Jahr kleiner.
 
 > [!AUFGABEN|nr=2.3|zusammen] Es geht auch anders
 > Viele Maschinen verlieren am Anfang mehr Wert als später. Dazu passt die **degressive Abschreibung**. Man zieht jedes Jahr denselben **Prozentsatz vom Restbuchwert** ab, hier 30 %. Die Zahlen an den Linien sind die Abschreibungen der ersten drei Jahre.
@@ -70,6 +70,6 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 > Abschreibungssatz in % = \frac{100}{Nutzungsdauer in Jahren}
 >
 > - Kennst du den Satz, findest du genauso die Jahre: Bei 25 % sind es 100 : 25 = 4 Jahre.
-> - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** am Anfang viel, dann immer weniger. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
+> - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** jedes Jahr der gleiche Prozentsatz vom Restbuchwert. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
 > - **AfA** heißt **Absetzung für Abnutzung**. So nennt das Steuerrecht die Abschreibung.
 > - Grundstücke nutzen sich nicht ab. Sie werden **nicht** planmäßig abgeschrieben.

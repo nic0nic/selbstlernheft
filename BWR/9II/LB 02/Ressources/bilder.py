@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Erzeugt die Grafiken des Bereichs „Vor dem Kauf“ (vier SVG in diesem Ordner). Aufruf ohne Optionen."""
+"""Erzeugt Grafiken für „Vor dem Kauf“ (vier SVG) und „Kauf und Jahresende“ (monate-september.svg). Aufruf ohne Optionen."""
 from pathlib import Path
 Z=Path(__file__).resolve().parent
 F='font-family="Arial,Helvetica,sans-serif"'
@@ -54,7 +54,7 @@ for i,(a,b,v,k) in enumerate(teile):
     w=W*v/63200; m=x+w/2
     s+=f'<rect x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="#fff" stroke="#000" stroke-width="1.6"/>'
     if k: s+=f'<rect class="nur-lsg" x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="{BLAU}" fill-opacity=".3" stroke="#000" stroke-width="1.6"/>'
-    betr=k or ('2.400,00 €' if v==2400 else '')  # berechnete Beträge nicht verraten
+    betr=''  # Beträge berechnen die Schüler in 2.4.3 und 2.4.6
     if w>60:
         s+=T(m,54 if b else 62,a+('' if b else ''),12.5,'middle',True)+(T(m,70,b,12.5,'middle',True) if b else '')
         s+=T(m,95,betr,12.5) if betr else ''
@@ -63,3 +63,11 @@ for i,(a,b,v,k) in enumerate(teile):
         s+=T(z,111,a,12,'middle',True)+T(z,125,b,12,'middle',True)+T(z,139,betr,12)
     x+=w
 svg('erloes-balken.svg',620,146,s)
+# 5 Monatsfelder zum Ausmalen, Lösung ab September
+s=''
+for i,m in enumerate(['Jan','Feb','März','Apr','Mai','Juni','Juli','Aug','Sept','Okt','Nov','Dez']):
+    x=4+52*i
+    s+=f'<rect x="{x}" y="4" width="52" height="30" fill="#fff" stroke="#000" stroke-width="1.4"/>'
+    if i>=8: s+=f'<rect class="nur-lsg" x="{x}" y="4" width="52" height="30" fill="{BLAU}" fill-opacity=".3" stroke="#000" stroke-width="1.4"/>'
+    s+=T(x+26,24,m,13)
+svg('monate-september.svg',632,38,s)

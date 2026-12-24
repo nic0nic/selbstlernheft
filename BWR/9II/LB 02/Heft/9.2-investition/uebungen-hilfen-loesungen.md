@@ -31,7 +31,7 @@
 | Sachanlage | Das leistet sie |
 |---|---|
 | Trockenkammer | [[Sie entzieht dem Holz Feuchtigkeit.]] |
-| Bandsäge | [[Sie schneidet die grobe Form des Korpus aus.]] |
+| Bandsäge | [[Sie schneidet den Körper der Gitarre grob aus.]] |
 | Lackierkabine | [[Sie hält Staub vom frischen Lack fern.]] |
 
 **b)** [[Ohne trockenes Holz stockt die Fertigung, und Saitgig verkauft weniger Gitarren.]]

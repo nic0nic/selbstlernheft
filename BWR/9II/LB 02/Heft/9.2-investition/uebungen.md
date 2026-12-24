@@ -25,7 +25,7 @@
 >
 >    ```zuordnen
 >    Trockenkammer | Sie entzieht dem Holz Feuchtigkeit.
->    Bandsäge | Sie schneidet die grobe Form des Korpus aus.
+>    Bandsäge | Sie schneidet den Körper der Gitarre grob aus.
 >    Lackierkabine | Sie hält Staub vom frischen Lack fern.
 >    ```
 >
@@ -36,7 +36,7 @@
 >
 >    **A** Der alte Lieferwagen wird durch ein Elektroauto ersetzt, das ohne Abgase fährt.\
 >    **B** Neue Werkbänke lassen sich in der Höhe verstellen. Niemand muss mehr gebückt arbeiten.\
->    **C** Eine neue Presse verleimt einen Korpus in der halben Zeit. Dadurch sinken die Lohnkosten.
+>    **C** Eine neue Presse verleimt Gitarrenkörper in der halben Zeit. Dadurch sinken die Lohnkosten.
 > 11. Gib zu jedem Fall an, ob es sich um eine **Ersatz-**, **Erweiterungs-** oder **Rationalisierungsinvestition** handelt.
 >
 >    **D** Der Drucker im Büro ist kaputt. Ein gleichartiges neues Gerät wird gekauft.\

@@ -51,7 +51,25 @@ Er nennt nur noch die Antwort auf den Fall und was Ziel und Art bedeuten. Für d
 - Balken zu 2.4.6: ohne die Beträge, die in 2.4.3 auf derselben Seite zu berechnen sind (`bilder.py`).
 - Umbrüche: 2.2, 2.3 und 2.4 beginnen auf derselben Seite wie ihre erste Aufgabe. Dafür sind einige Texte und die Säulengrafik etwas kleiner.
 
+## Emmas Punkte (Schülersicht)
+
+| Punkt | Entscheidung |
+|---|---|
+| 2.4.6 bis 2.4.8, woher der Gewinn kommt | übernommen, aber als Rechnung statt als Erklärsatz: Geld der Kunden (63.200,00 €) minus Gesamtkosten. So finden die Schüler 14.400,00 € und 9.200,00 € selbst. „6,00 € je Stück“ steht in der Lösung, in 2.4.12 wird damit gerechnet |
+| 2.4.1 b), Abschreibung | übernommen: „linear, also jedes Jahr derselbe Betrag“. Die Lösung geht auf den Verschleiß ein |
+| 2.4.2, warum weniger Geld in der Fräse steckt | übernommen: Ein Teil kommt jedes Jahr über die Verkaufspreise zurück |
+| 2.4.3, nur Tippen | übernommen: Formeln in den Zeilen gestrichen |
+| 2.4.7 a), nur Tippen | übernommen: Die Schüler tragen die drei Teile aus dem Balken selbst mit Namen ein. Im Balken stehen keine Zahlen im Kreis mehr, sie hätten die Teile verraten |
+| 2.4.11 b), nur Abschreiben | übernommen: Übersicht mit vier Merkmalen, nur zwei sprechen für A. „Jakob nimmt A“ bleibt, damit die Lösung eindeutig ist (Viktor S3) |
+| Merkkasten 2.1 | „Jakob kauft zuerst die CNC-Fräse“ gestrichen, steht jetzt im Fall 2.2 |
+| Merkkasten 2.2 | 80.000,00 € gestrichen, Verweis auf die eigene Rechnung |
+| Merkkasten 2.3 | bleibt neben 2.3.4 stehen. Dafür fragt 2.3.4 b) jetzt, **warum** der Satz sinkt, das steht dort nicht. „Immer weniger“ unter 2.3.5 ist gestrichen |
+| Merkkasten 2.4 | bleibt auf der Seite, nennt aber die drei Teile des Rückflusses und die weiteren Gründe nicht mehr. Beides steht in der Zusammenfassung. Auf der nächsten Seite wäre kein Platz (16 Seiten) |
+| 2.4.5 | „Ein Beispiel von zu Hause“ ergänzt |
+| 2.1.9 „Korpus“ | ersetzt durch „Körper der Gitarre“ |
+| 2.1.5, letzte Zeile ergibt sich | abgelehnt: Die Zuordnung ist trotzdem sinnvoll, ein vierter Zettel kostet Platz |
+
 ## Offen
 
-- Der Merkkasten 2.3 (Seite 9) liegt neben 2.3.4 (Seite 8) und zeigt die Formel, die man dort finden soll. Ihn zu verschieben hieße, Seite 9 halb leer zu lassen.
-- Der Merkkasten 2.2 steht auf derselben Seite wie 2.2.2 und 2.2.3, aber darunter.
+- Der Rechenweg zum Abschreibungssatz steht im Merkkasten 2.3 gegenüber von 2.3.4 a).
+- Seite 7, 8 und 10 sind unten zu etwa einem Drittel frei. Die nächsten Aufgaben sind zu hoch dafür.

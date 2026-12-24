@@ -21,7 +21,12 @@
 >     | + | variable Kosten | 38.350,00 | 40.800,00 |
 >     | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
 >
->     **b)** Die Kosten liegen nah beieinander. Maschine A ist leiser und hat eine eingebaute Absaugung, für Maschine B kommt der Kundendienst erst nach einer Woche. Jakob nimmt Maschine A. Nenne dafür zwei Gründe, die nicht aus der Rechnung stammen.
+>     **b)** Die Kosten liegen nah beieinander. Jakob nimmt Maschine A. Wähle dafür zwei Gründe aus der Übersicht und erkläre jeweils kurz, was Saitgig davon hat.
+>
+>     | Maschine | Lautstärke | Farbe | Lieferzeit | Kundendienst kommt |
+>     |---|---|---|---|---|
+>     | A | 72 Dezibel | grau | 3 Wochen | nach 1 Tag |
+>     | B | 88 Dezibel | blau | 1 Woche | nach 1 Woche |
 
 > [!AUFGABEN|nr=2.4|zusammen] Wann ist das Geld zurück?
 > 12. Saitgig möchte eine Bandsäge für 36.000,00 € kaufen. Nutzungsdauer 6 Jahre, Zinssatz 3 %. Über die Säge laufen 1.640 Instrumente im Jahr. Jedes bringt 1,50 € zusätzlichen Gewinn. Berechne die Amortisationszeit und entscheide, ob sich der Kauf lohnt. **(Hilfe)**

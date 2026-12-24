@@ -20,38 +20,38 @@
 >    ```richtigfalsch werte="gleich/sinkt"
 >    [x] Versicherung der Fräse
 >    [ ] Strom beim Fräsen
->    [x] Abschreibung der Fräse
+>    [x] Abschreibung der Fräse (linear, also jedes Jahr derselbe Betrag)
 >    ```
 
 > [!NEUES WORT|zusammen] Fixe und variable Kosten
-> **Fixe Kosten** bleiben bei jeder Stückzahl gleich. **Variable Kosten** steigen mit jedem Stück (Strom, Werkzeug, Handarbeit).
+> **Fixe Kosten** bleiben bei jeder Stückzahl gleich. **Variable Kosten** fallen für jedes Stück an: Strom, Werkzeug, Handarbeit.
 
 > [!AUFGABEN|nr=2.4|zusammen] Zinsen, die niemand bezahlt
-> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank würde es Zinsen bringen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist. Sie heißen <b>kalkulatorische Zinsen</b>.<br>Am Anfang stecken 80.000,00 € in der Fräse, am Ende nichts mehr. Für die Zinsen nimmt man den <b>Durchschnitt</b>. Das ist der Betrag nach der halben Zeit, also dort, wo die gestrichelte Linie die schräge trifft.</p><img src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
+> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank würde es Zinsen bringen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist. Sie heißen <b>kalkulatorische Zinsen</b>.<br>Am Anfang stecken 80.000,00 € in der Fräse. Jedes Jahr kommt ein Teil davon über die Verkaufspreise zurück. Für die Zinsen nimmt man den <b>Durchschnitt</b>: den Betrag nach der halben Zeit, wo die gestrichelte Linie die schräge trifft.</p><img src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
 >
 > 2. Berechne die kalkulatorischen Zinsen für Angebot 1. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Lies ab, wie viel nach der halben Zeit noch in der Fräse steckt: <span class="a" style="min-width:32mm">40.000,00</span> €</div>
 >    <div class="bz"><b>b)</b> Berechne von diesem Durchschnitt 4 % Zinsen für ein Jahr.</div>
 >
->    [[40.000,00|32mm]] · 4 : 100 = [[1.600,00|32mm]] € ②
+>    [[40.000,00|32mm]] · 4 : 100 = [[1.600,00|32mm]] € ①
 >
->    <div class="bz"><b>c)</b> Es geht auch direkt mit den AK. Ergänze die Zahl, durch die du sie teilen musst, damit ② herauskommt.</div>
+>    <div class="bz"><b>c)</b> Es geht auch direkt mit den AK. Ergänze die Zahl, durch die du sie teilen musst, damit ① herauskommt.</div>
 >
->    80.000,00 : [[2|14mm]] · 4 : 100 = ②
+>    80.000,00 : [[2|14mm]] · 4 : 100 = ①
 
 > [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Der Vergleich
 > 3. Berechne die Kosten von **Angebot 1** für ein Jahr. Fülle nur die Spalte „Angebot 1“ aus. **(Hilfe)**
 >
 >    | | Kosten im Jahr in € | Angebot 1 | Angebot 2 |
 >    |---|---|---|---|
->    | | Abschreibung (AK : Nutzungsdauer) | ① [[16.000,00|24mm]] | [[12.000,00]] |
->    | + | kalkulatorische Zinsen (AK : 2 · 4 : 100) | ② [[1.600,00|24mm]] | [[1.200,00]] |
+>    | | Abschreibung | [[16.000,00]] | [[12.000,00]] |
+>    | + | kalkulatorische Zinsen | ① [[1.600,00|24mm]] | [[1.200,00]] |
 >    | + | Wartung und Versicherung | 2.400,00 | 2.400,00 |
 >    | **=** | **fixe Kosten** | [[20.000,00]] | [[15.600,00]] |
->    | + | variable Kosten (Stück · Kosten je Stück) | [[28.800,00]] | [[38.400,00]] |
+>    | + | variable Kosten für 2.400 Instrumente | [[28.800,00]] | [[38.400,00]] |
 >    | **=** | **Gesamtkosten** | [[48.800,00]] | [[54.000,00]] |
 > 4. Prüfe jetzt deinen Tipp.
->    <div class="bz"><b>a)</b> Fülle auch die Spalte „Angebot 2“ aus.</div>
+>    <div class="bz"><b>a)</b> Fülle auch die Spalte „Angebot 2“ aus. Die Zinsen berechnest du wie in Aufgabe 2.4.2 c).</div>
 >    <div class="bz"><b>b)</b> Berechne, um wie viel Euro die günstigere Fräse im Jahr weniger kostet.</div>
 >
 >    [[54.000,00|34mm]] – [[48.800,00|34mm]] = [[5.200,00|30mm]] €
@@ -62,38 +62,43 @@
 > Man berechnet für jede Anlage die Gesamtkosten im Jahr, wie in Teil A, und wählt die niedrigeren.
 
 > [!AUFGABEN|nr=2.4|zusammen] Teil B: Wann ist das Geld wieder da?
-> 5. Du kaufst für 300,00 € einen Hochdruckreiniger und putzt damit Fahrräder. Jedes Jahr hast du dadurch 100,00 € mehr. Berechne, nach wie vielen Jahren du deine 300,00 € wieder hast.
+> 5. Ein Beispiel von zu Hause: Du kaufst für 300,00 € einen Hochdruckreiniger und putzt damit Fahrräder. Jedes Jahr hast du dadurch 100,00 € mehr. Berechne, nach wie vielen Jahren du deine 300,00 € wieder hast.
 >
 >    [[300,00|26mm]] : [[100,00|26mm]] = [[3|16mm]] Jahre
 
 > [!AUFGABEN|nr=2.4|zusammen] Was bleibt im Betrieb?
-> Auch die Fräse verdient ihr Geld zurück, denn die Kunden bezahlen das Fräsen im Verkaufspreis mit. Bei Angebot 1 sieht das so aus:
+> Auch die Fräse verdient ihr Geld zurück, denn die Kunden bezahlen das Fräsen im Verkaufspreis mit. Bei Angebot 1 verteilt sich ihr Geld so:
 >
 > ![Balken 63.200 Euro, fünf Teile: Strom, Werkzeug, Handarbeit; Abschreibung; Wartung und Versicherung; kalkulatorische Zinsen; zusätzlicher Gewinn|100%](../../Ressources/erloes-balken.svg)
 >
 > 6. Finde heraus, wie viel davon jedes Jahr im Betrieb bleibt. **(Hilfe)**
->    <div class="bz"><b>a)</b> Die Fräse bringt an jedem Instrument 6,00 € zusätzlichen Gewinn. Berechne den Gewinn für 2.400 Stück.</div>
+>    <div class="bz"><b>a)</b> Was die Kunden mehr bezahlen als die Gesamtkosten aus Aufgabe 2.4.3, ist der <b>zusätzliche Gewinn</b>. Berechne ihn.</div>
 >
->    2.400 · 6,00 = [[14.400,00|34mm]] € ③
+>    63.200,00 – [[48.800,00|34mm]] = [[14.400,00|34mm]] € ②
 >
 >    <div class="bz"><b>b)</b> Einige Teile des Balkens muss Saitgig dieses Jahr überweisen, zum Beispiel für Strom. Die Fräse ist seit dem Kauf bezahlt, den Gewinn lässt Jakob im Betrieb. Male alle Teile an, die <b>nicht</b> überwiesen werden.</div>
 
 > [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Wie lange dauert es?
-> Was im Betrieb bleibt, heißt **Rückfluss**. Damit holt sich Jakob die AK zurück. ① und ② stehen in Aufgabe 2.4.3, ③ in Aufgabe 2.4.6.
+> Was im Betrieb bleibt, heißt **Rückfluss**. Damit holt sich Jakob die AK zurück.
 > 7. Berechne die Zeit für **Angebot 1**. **(Hilfe)**
->    <div class="bz"><b>a)</b> Fülle die Spalte „Angebot 1“ aus.</div>
+>    <div class="bz"><b>a)</b> Trage die drei Teile des Balkens ein, die im Betrieb bleiben, mit Namen und Betrag für Angebot 1. Die Beträge kennst du aus 2.4.3 und 2.4.6. Berechne die Summe.</div>
 >
 >    | | im Jahr in € | Angebot 1 | Angebot 2 |
 >    |---|---|---|---|
->    | | Abschreibung | ① [[16.000,00|24mm]] | 12.000,00 |
->    | + | kalkulatorische Zinsen | ② [[1.600,00|24mm]] | 1.200,00 |
->    | + | zusätzlicher Gewinn | ③ [[14.400,00|24mm]] | 9.200,00 |
->    | **=** | **Rückfluss** | ④ [[32.000,00|24mm]] | [[22.400,00]] |
+>    | | [[Abschreibung]] | [[16.000,00]] | [[12.000,00]] |
+>    | + | [[kalkulatorische Zinsen]] | [[1.600,00]] | [[1.200,00]] |
+>    | + | [[zusätzlicher Gewinn ②]] | [[14.400,00]] | [[9.200,00]] |
+>    | **=** | **Rückfluss** | [[32.000,00]] | [[22.400,00]] |
 >
 >    <div class="bz"><b>b)</b> Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr dazukommt. Berechne genauso, nach wie vielen Jahren die AK von 80.000,00 € wieder da sind.</div>
 >
 >    [[80.000,00|34mm]] : [[32.000,00|34mm]] = [[2,50|18mm]] Jahre
-> 8. Berechne auch für **Angebot 2** den Rückfluss und die Zeit. Die AK betragen hier 60.000,00 €. Runde auf zwei Stellen nach dem Komma.
+> 8. Jetzt **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.
+>    <div class="bz"><b>a)</b> Berechne den zusätzlichen Gewinn wie in Aufgabe 2.4.6.</div>
+>
+>    63.200,00 – [[54.000,00|34mm]] = [[9.200,00|34mm]] €
+>
+>    <div class="bz"><b>b)</b> Fülle die Spalte „Angebot 2“ aus. Berechne die Zeit, gerundet auf zwei Stellen nach dem Komma.</div>
 >
 >    [[60.000,00|34mm]] : [[22.400,00|34mm]] = [[2,68|18mm]] Jahre
 
@@ -104,17 +109,16 @@
 >    Lösung: Angebot 1. Es kostet im Jahr 5.200,00 € weniger und das Geld ist schneller wieder da (2,50 statt 2,68 Jahre). Außerdem ist die Staubabsaugung eingebaut und der Kundendienst kommt aus Augsburg.
 
 > [!MERKE|zusammen] Zwei Rechnungen vor dem Kauf
-> **Der Kaufpreis allein entscheidet nicht.**
+> **Der Kaufpreis allein entscheidet nicht.** Auch Gründe zählen, die man nicht ausrechnen kann.
 >
 > kalkulatorische Zinsen = \frac{Anschaffungskosten · Zinssatz}{2 · 100}
 >
 > Gesamtkosten = fixe Kosten + variable Kosten
 >
-> Amortisationszeit = \frac{Anschaffungskosten}{Abschreibung + kalkulatorische Zinsen + Gewinn}
+> Amortisationszeit = \frac{Anschaffungskosten}{Rückfluss im Jahr}
 >
 > - Die **Kostenvergleichsrechnung** zeigt, welche Anlage im Jahr weniger kostet.
 > - Die **Amortisationszeit** sagt, nach wie vielen Jahren die AK wieder im Betrieb sind. Kürzer ist besser. Sie muss auf jeden Fall kürzer sein als die Nutzungsdauer.
-> - Auch anderes zählt: Sicherheit, Umwelt, Kundendienst, Lieferzeit.
 
 > [!VERKNÜPFUNG|klasse=vk]
 > Mit fixen und variablen Kosten rechnest du in der 10. Klasse weiter. Zinsen begegnen dir wieder bei der Finanzierung.

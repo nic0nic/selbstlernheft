@@ -1,7 +1,7 @@
 ## 2.2 Was kostet die Fräse wirklich?
 
 > [!DAS IST DER FALL|zusammen|stil=--summe:'Angebotspreis mit Umsatzsteuer']
-> Jakob hat ein Angebot für eine computergesteuerte Oberfräse (CNC-Fräse) bekommen:
+> Jakob ersetzt zuerst die alte Fräse. Für eine computergesteuerte Oberfräse (CNC-Fräse) hat er dieses Angebot:
 >
 > ```beleg rechnung
 > titel: Angebot
@@ -61,7 +61,7 @@
 >    <div class="bz"><b>b)</b> Entscheide mit beiden Spalten: Sind die AK immer so hoch wie der Listenpreis? <span class="a" style="min-width:20mm">nein</span></div>
 
 > [!MERKE|zusammen] Anschaffungskosten berechnen
-> **Keiner von beiden hat recht. Die CNC-Fräse kostet 80.000,00 €.** Dass das genau der Listenpreis ist, war Zufall.
+> **Keiner von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3. Rechne immer mit dem ganzen Schema:
 >
 > <table class="sch"><tr><td></td><td>Anschaffungspreis</td><td>Listenpreis ohne Umsatzsteuer</td></tr><tr><td>–</td><td>Anschaffungspreisminderungen</td><td>Rabatt, Skonto</td></tr><tr><td>+</td><td>Anschaffungsnebenkosten</td><td>einmalig: Fracht, Montage, Einbau, Anmeldung</td></tr><tr class="e"><td>=</td><td>Anschaffungskosten (AK)</td><td></td></tr></table>
 >

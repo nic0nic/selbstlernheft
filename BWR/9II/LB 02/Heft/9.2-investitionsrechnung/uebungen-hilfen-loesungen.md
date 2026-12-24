@@ -16,7 +16,7 @@ Berechne zuerst die drei Teile des Rückflusses: Abschreibung, kalkulatorische Z
 
 ### Hilfe 2.4.13 Welche Zahlen?
 
-Zum Rückfluss gehört nur, was im Betrieb bleibt. Lies im Merkkasten nach, was in der Formel für die Amortisationszeit steht.
+Zum Rückfluss gehört nur, was im Betrieb bleibt. Schau in Aufgabe 2.4.7 nach, welche drei Teile das waren.
 
 # Lösungen
 
@@ -45,9 +45,12 @@ Jetzt ist [[Angebot 2 um 400,00 € günstiger]]. Bei wenigen Stücken zählen d
 
 Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 €
 
-**b)** [[Maschine A: Sie ist leiser und hat eine Absaugung (Gesundheit), und bei B wartet man lange auf den Kundendienst.]] A ist außerdem um 250,00 € günstiger, das ist aber ein Grund aus der Rechnung.
+**b)** Diese zwei Gründe sprechen für A:
 
-**Das muss drinstehen:** zwei Gründe aus dem Text.
+- [[A ist leiser. Das schont das Gehör der Mitarbeiter.]]
+- [[Der Kundendienst kommt schon nach 1 Tag. Die Maschine steht bei einem Schaden nur kurz still.]]
+
+**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt, es steht aber nicht in der Übersicht.
 
 ### Lösung 2.4.12 Bandsäge
 
