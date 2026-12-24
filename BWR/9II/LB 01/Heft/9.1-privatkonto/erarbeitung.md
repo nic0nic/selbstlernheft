@@ -1,7 +1,7 @@
 ## 1.6 Darf der Urlaub vom Geschäftskonto bezahlt werden?
 
 > [!DAS IST DER FALL|zusammen]
-> Aylin bucht bei **Saitgig** (Gitarrenbau, Inhaber Jakob Seite) den Kontoauszug des Geschäftskontos. Bei einer Zeile stockt sie:
+> Aylin bucht den Kontoauszug des Geschäftskontos. Bei einer Zeile stockt sie:
 >
 > ```beleg kontoauszug
 > inhaber: saitgig
@@ -14,11 +14,12 @@
 > Ben, der Auszubildende, sagt: „Kosten halt. Buch es auf `6850 REK`, Reisekosten.“
 
 > [!AUFGABEN|nr=1.6|zusammen] Ist der Urlaub ein Aufwand?
-> 1. Ohne diese Zeile macht Saitgig im Jahr 100.000,00 € Gewinn. Berechne den Gewinn, wenn Aylin auf Ben hört.
+> 1. Ohne diese Zeile macht Saitgig im Jahr 100.000,00 € Gewinn.
+>    <div class="bz"><b>a)</b> Berechne, wie hoch der Gewinn wäre, wenn Aylin den Urlaub wie Ben als Aufwand bucht.</div>
 >
->    Gewinn mit Bens Buchung: [[98.200,00|35mm]] €
+>    100.000,00 – 1.800,00 = [[98.200,00|36mm]] €
 >
->    Hat Saitgig durch den Urlaub **wirklich** schlechter gewirtschaftet? Kreuze die richtige Antwort an.
+>    <div class="bz"><b>b)</b> Hat Saitgig durch den Urlaub <b>wirklich</b> schlechter gewirtschaftet? Kreuze die richtige Antwort an.</div>
 >
 >    ```ankreuzen
 >    [ ] Ja. Das Geld auf der Bank ist ja weg.
@@ -28,7 +29,7 @@
 
 > [!AUFGABEN|nr=1.6|zusammen] Vier Schubladen für das Eigenkapital
 > Auf der Bank fehlen 1.800,00 €. Das Vermögen sinkt, die Schulden bleiben gleich. Also **sinkt das Eigenkapital**. Das Eigenkapital kann sich aber aus ganz verschiedenen Gründen ändern.
-> 2. Ordne die Vorgänge A bis F zu. Schreibe die Buchstaben in die Felder. Trage danach die Namen der Felder ein: **Aufwand**, **Ertrag**, **Privatentnahme**, **Privateinlage**. **(Hilfe)**
+> 2. Ordne die Vorgänge A bis F zu: Schreibe jeden Buchstaben in das passende Feld. Gib danach jedem Feld einen dieser vier Namen: **Aufwand**, **Ertrag**, **Privatentnahme**, **Privateinlage**. **(Hilfe)**
 >
 >    <div class="vorg"><p><b>A</b> Saitgig bezahlt Jakobs Krankenversicherung.</p><p><b>B</b> Saitgig verkauft Gitarren an ein Musikhaus.</p><p><b>C</b> Jakob erbt 20.000,00 € und zahlt sie auf das Geschäftskonto ein.</p><p><b>D</b> Saitgig spendet 500,00 € an die Jugendmusikschule. Der Betrieb bekommt dafür nichts, Jakob spendet als Privatperson.</p><p><b>E</b> Saitgig verbraucht Lack für neue Gitarren.</p><p><b>F</b> Jakobs privater Kastenwagen gehört ab heute dem Betrieb.</p></div>
 >
@@ -37,16 +38,19 @@
 > [!AUFGABEN|nr=1.6|zusammen] Ein eigenes Konto für Privates
 > **Aufwand ist nur, was für den Betrieb verbraucht wird.** Der Urlaub ist deshalb kein Aufwand, sondern eine Privatentnahme. Ben hat sich geirrt.
 >
-> Privatentnahmen und Privateinlagen sammelt Aylin auf dem **Privatkonto `3001 P`**. Es ist ein **Unterkonto** von `3000 EK`, deshalb gelten auf beiden Konten **dieselben Seiten**.
-> 3. Trage bei `3000 EK` ein, wo eine Mehrung (+) und wo eine Minderung (–) steht. Schließe daraus, wo auf `3001 P` die Entnahmen und wo die Einlagen stehen. **(Hilfe)**
+> Privatentnahmen und Privateinlagen sammelt Aylin auf dem **Privatkonto `3001 P`**. Es ist ein **Unterkonto** von `3000 EK`. Deshalb gelten auf beiden Konten **dieselben Seiten**.
+> 3. Bei `3000 EK` siehst du, wo Minderungen und Mehrungen stehen. Trage bei `3001 P` ein, auf welcher Seite die **Entnahmen** und auf welcher Seite die **Einlagen** stehen. **(Hilfe)**
 >
->    <div class="tkonten seiten"><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3000 EK</th><td class="r">Haben</td></tr><tr><td colspan="2"><span class="a">– (Minderung)</span></td><td colspan="2" class="m"><span class="a">+ (Mehrung)</span></td></tr></table><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2"><span class="a">Entnahmen</span></td><td colspan="2" class="m"><span class="a">Einlagen</span></td></tr></table></div>
+>    <div class="tkonten seiten"><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3000 EK</th><td class="r">Haben</td></tr><tr><td colspan="2">– (Minderung)</td><td colspan="2" class="m">+ (Mehrung)</td></tr></table><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2"><span class="a">Entnahmen</span></td><td colspan="2" class="m"><span class="a">Einlagen</span></td></tr></table></div>
 
 > [!AUFGABEN|nr=1.6|zusammen] Die erste Entnahme buchen
-> 4. Im Januar überweist Saitgig 2.250,00 € auf Jakobs privates Girokonto. Ergänze die Überlegung und bilde den Buchungssatz.
+> 4. Im Januar überweist Saitgig 2.250,00 € auf Jakobs privates Girokonto.
+>    <div class="bz"><b>a)</b> Entscheide für jedes Konto: <b>Soll</b> oder <b>Haben</b>?</div>
 >
->    Das Bankguthaben nimmt ab. `2800 BK` ist ein aktives Bestandskonto und steht deshalb im [[Haben|22mm]].\
->    Jakob entnimmt Geld. `3001 P` steht deshalb im [[Soll|22mm]].
+>    Das Bankguthaben nimmt ab. `2800 BK` ist ein aktives Bestandskonto. Es steht im [[Haben|24mm]].\
+>    Jakob entnimmt Geld. Nach Aufgabe 1.6.3 stehen Entnahmen bei `3001 P` im [[Soll|24mm]].
+>
+>    <div class="bz"><b>b)</b> Bilde den Buchungssatz.</div>
 >
 >    ```buchung luecke
 >    3001 P | 2.250,00

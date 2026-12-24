@@ -26,7 +26,7 @@ Jakobs Arbeit ist [[nicht weniger wert]].
 Zinsen Musikladen: 100.000,00 · 4 : 100 = 4.000,00 €\
 Zinsen Tonstudio: 50.000,00 · 4 : 100 = 2.000,00 €
 
-> [!RECHNUNG|zusammen|klasse=liste]
+> [!RECHNUNG|zusammen|klasse=liste zahlen]
 > | | Musikladen | Tonstudio |
 > |---|---|---|
 > | Unternehmerlohn | 45.000,00 | 48.000,00 |

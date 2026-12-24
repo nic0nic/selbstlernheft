@@ -11,9 +11,9 @@ Zu den Namen: „Entnahme“ kommt von herausnehmen, „Einlage“ von hineinleg
 
 ### Hilfe 1.6.3 Die Seiten
 
-`3000 EK` ist ein **passives Bestandskonto**. Der Anfangsbestand steht dort rechts, im Haben. Eine Mehrung steht auf derselben Seite wie der Anfangsbestand, eine Minderung auf der anderen.
-
-Überlege dann: Macht eine Entnahme das Eigenkapital größer oder kleiner?
+1. Frage dich: Macht eine Entnahme das Eigenkapital größer oder kleiner?
+2. Schau beim Konto `3000 EK` nach, auf welcher Seite das steht.
+3. Schreibe das Wort bei `3001 P` auf dieselbe Seite.
 
 ### Hilfe 1.6.5 Jetzt du
 
@@ -27,9 +27,9 @@ Frage zuerst: **Kommt etwas in den Betrieb, oder geht etwas hinaus?**
 
 ### Lösung 1.6.1 Ist der Urlaub ein Aufwand?
 
-100.000,00 – 1.800,00 = [[98.200,00]] €
+**a)** 100.000,00 – 1.800,00 = [[98.200,00]] €
 
-Richtig ist die **zweite** Antwort: [[Nein. Der Urlaub hat mit dem Gitarrenbau nichts zu tun.]]
+**b)** Richtig ist die **zweite** Antwort: [[Nein. Der Urlaub hat mit dem Gitarrenbau nichts zu tun.]]
 
 **Warum die anderen falsch sind:** Weniger Geld auf der Bank heißt nicht automatisch weniger Gewinn. Ein Aufwand entsteht nur, wenn etwas **für den Betrieb** verbraucht wird, zum Beispiel Holz oder Strom.
 
@@ -55,7 +55,7 @@ Richtig ist die **zweite** Antwort: [[Nein. Der Urlaub hat mit dem Gitarrenbau n
 > [!LÖSUNG|zusammen]
 > | Konto | Soll | Haben |
 > |---|---|---|
-> | `3000 EK` | [[– (Minderung)]] | [[+ (Mehrung)]] |
+> | `3000 EK` | – (Minderung) | + (Mehrung) |
 > | `3001 P` | [[Entnahmen]] | [[Einlagen]] |
 
 Eine Entnahme macht das Eigenkapital kleiner. Minderungen stehen beim Eigenkapital im Soll, also auch die Entnahmen. Bei den Einlagen ist es umgekehrt.
@@ -64,7 +64,9 @@ Eine Entnahme macht das Eigenkapital kleiner. Minderungen stehen beim Eigenkapit
 
 ### Lösung 1.6.4 Die erste Entnahme
 
-`2800 BK` steht im [[Haben]], `3001 P` im [[Soll]].
+**a)** `2800 BK` steht im [[Haben]], `3001 P` im [[Soll]].
+
+**b)** Buchungssatz:
 
 ```buchung luecke
 3001 P | 2.250,00

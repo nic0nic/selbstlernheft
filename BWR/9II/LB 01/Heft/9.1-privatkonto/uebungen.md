@@ -5,9 +5,8 @@
 >
 >    ![Spendenbestätigung der Jugendmusikschule Klangwiese über 500,00 €, bezahlt vom Geschäftskonto|72%](../../Ressources/spende.svg)
 
-> [!AUFGABEN|nr=1.6|zusammen] Ein Kontoauszug von Saitgig
-> Saitgig ist der Gitarrenbaubetrieb von Jakob Seite. Du buchst das Geschäftskonto.
-> 7. Gib zu jedem der sechs Posten an, ob er **privat** oder **betrieblich** ist. Bilde dann die Buchungssätze für die Krankenkasse und das Finanzamt. **(Hilfe)**
+> [!AUFGABEN|nr=1.6|zusammen] Ein ganzer Kontoauszug
+> 7. Du buchst das Geschäftskonto. Gib zu jedem der sechs Posten an, ob er **privat** oder **betrieblich** ist. Bilde dann die Buchungssätze für die Krankenkasse und das Finanzamt. **(Hilfe)**
 >
 >    ```beleg kontoauszug
 >    inhaber: saitgig

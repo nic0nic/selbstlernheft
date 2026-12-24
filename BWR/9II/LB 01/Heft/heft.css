@@ -11,15 +11,18 @@
 .geld .t{width:150mm}.geld .t td{padding:.8mm 2mm;vertical-align:middle}.geld .t td:has(.a){height:7.2mm}
 .geld .t td:first-child{width:11mm;text-align:center;font-weight:bold}.geld .t td:last-child,.geld .t th:last-child{width:34mm;text-align:right;white-space:nowrap}
 .liste .t{width:auto}.liste .t td,.liste .t th{padding:.5mm 2.5mm}.liste .t td:last-child,.liste .t th:last-child{text-align:right;white-space:nowrap}
-/* Buchungen und T-Konten */
+.zahlen .t td:nth-last-child(2),.zahlen .t th:nth-last-child(2){text-align:right;white-space:nowrap}
+/* Buchungen und T-Konten. Soll und Haben sind gleich breit: feste Spalten, je 25 % */
+/* Übungen auf dem Block: Konten nur zum Lesen, deshalb niedrige Zeilen */
+.s .liste .task .tk tr:not(.tt) td{height:5.6mm}
 .bz{margin:1mm 0 .5mm}.task .buchungen{margin-left:11mm}
-.tk{table-layout:auto}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}
-.seiten .tk,.faelle .tk{table-layout:fixed}.seiten .tk tr td:nth-child(n),.faelle .tk tr td:nth-child(n){width:25%}.seiten .tk td{white-space:normal}.seiten.breit .tk tr:not(.tt) td{vertical-align:top}.seiten.breit{grid-template-columns:1fr}
+.tk{table-layout:fixed}.tk tr td:nth-child(n){width:25%}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}
+.seiten .tk td{white-space:normal}.seiten.breit .tk tr:not(.tt) td{vertical-align:top}.seiten.breit{grid-template-columns:1fr}
 .s .task .tk tr:not(.tt) td{border-bottom:.4pt solid #999}
-.summen{display:grid;grid-template-columns:1fr 1fr;max-width:none;margin:0 0 2mm;font-size:9.5pt}
+.summen{display:grid;grid-template-columns:1fr 1fr;max-width:none;margin:0 0 2mm;font-size:9.5pt}.summen>span{text-align:right;padding-right:1mm}
 .vorg{columns:2;column-gap:7mm;margin:1.5mm 0 2mm}.vorg p{break-inside:avoid;padding-left:4mm;text-indent:-4mm;margin-bottom:1.2mm}
 .raster{display:grid;grid-template-columns:26mm 1fr 1fr;border:1pt solid #000;margin:0 0 2mm}.raster>*{padding:1.4mm 2.5mm;border:.6pt solid #000}.raster>b{background:#e6e6e6}.raster p{margin:1mm 0 1.6mm}
-.faelle{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin:0 0 2.5mm}.faelle .tk{margin:1mm 0 1.5mm}.faelle .sal{background:#ddd}.ueb .faelle p{line-height:1.5;margin:0}
+.faelle{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin:0 0 2.5mm}.faelle .tk{margin:1mm 0 1.5mm}.faelle .sal{background:#ddd}.faelle.ein{grid-template-columns:62mm 1fr;align-items:center}.ueb .faelle p{line-height:1.5;margin:0}
 .sch td{padding:.2mm 1.5mm}.sch .e td{border-top:1pt solid #000;font-weight:bold}.sch td:first-child{font-weight:bold;width:7mm;text-align:center}
 .ueb{margin-top:6mm}.fig{margin:1mm auto 2mm}.fig svg{display:block;margin:0 auto}
 .ueb p{line-height:1.45;margin-bottom:2mm}.ueb ul{margin-bottom:1.5mm}
@@ -27,4 +30,4 @@ code{font-family:inherit;font-size:inherit;font-weight:bold;white-space:nowrap}
 .pause{border-top:1.2pt dashed #000;border-bottom:1.2pt dashed #000;padding:2mm 0;margin:4mm 0;text-align:center}
 .vk{background:none;border:.8pt solid #888;font-size:9.5pt}.ap{text-align:right;font-size:10pt;margin:0 0 3mm}.ap b{border:1pt solid #000;padding:.5mm 2mm}
 /* Zusammenfassung: eng gesetzt, damit sie auf eine Seite passt */
-.zf{font-size:10pt;line-height:1.3;margin-bottom:2.5mm}.zf .t td,.zf .t th{padding:.45mm 2mm}.zf p,.zf ul,.zf .faelle{margin-bottom:1mm}.zf{padding-top:3.5mm;margin-top:4.5mm}.zf .fig{margin:.5mm auto 1mm}.zf .tkonten{margin:0 0 2mm}.zf .faelle{margin-top:2mm}.zf .drei3{grid-template-columns:1fr 1fr 1.1fr;gap:4mm}.zf .sch{font-size:9.5pt}
+.zf{font-size:10pt;line-height:1.3;margin-bottom:2.5mm}.zf .t td,.zf .t th{padding:.45mm 2mm}.zf p,.zf ul,.zf .faelle{margin-bottom:1mm}.zf{padding-top:3.5mm;margin-top:4.5mm}.zf .fig{margin:.5mm auto 1mm}.zf .tkonten{margin:0 0 2mm}.zf .faelle{margin-top:2mm}.zf .sch{font-size:9.5pt}

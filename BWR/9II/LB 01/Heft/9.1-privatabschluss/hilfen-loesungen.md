@@ -5,12 +5,12 @@
 - Frage bei jeder Zeile: Nimmt Jakob etwas heraus (Entnahme) oder gibt er etwas hinein (Einlage)?
 - Entnahmen stehen im **Soll**, Einlagen im **Haben**.
 - Das Gegenkonto siehst du in der Spalte „Weg“: Bank ist `2800 BK`, Kasse ist `2880 KA`, Fuhrpark ist `0840 FP`.
-- Zur Kontrolle: Links stehen fünf Beträge, rechts zwei.
+- Zur Kontrolle: Links stehen fünf Beträge, rechts zwei. Die dritte Zeile rechts füllst du erst in Aufgabe 1.7.5.
 
 ### Hilfe 1.7.4 Wohin mit dem Saldo?
 
-- `8020 GUV` sammelt Aufwendungen und Erträge. Daraus ergibt sich, wie **erfolgreich** das Unternehmen war.
-- `8010 SBK` ist das Schlussbilanzkonto. Dorthin gehen nur die Hauptkonten, die auch in der Bilanz stehen.
+- Auf `8020 GUV` kommen nur Aufwendungen und Erträge. Ist Privates ein Aufwand? Schau in den Merkkasten von Abschnitt 1.6.
+- Auf `8010 SBK` gehen nur die Hauptkonten, die auch in der Bilanz stehen.
 - Schau dir die Nummer an: 300**1** gehört zu 300**0**.
 
 ### Hilfe 1.7.5 Der Buchungssatz
@@ -26,28 +26,32 @@ Der Saldo steht bei `3001 P` im **Haben**. Also steht `3001 P` auch im Buchungss
 
 ### Hilfe 1.7.8 Untereinander rechnen
 
-Frage bei jeder Zeile: Wird das Eigenkapital dadurch größer (+) oder kleiner (–)? Die Summen der Entnahmen und der Einlagen stehen in Aufgabe 1.7.3.
+Frage bei jeder Zeile: Wird das Eigenkapital dadurch größer (+) oder kleiner (–)? ② ist die Summe der Entnahmen, ③ die Summe der Einlagen. Beide hast du in Aufgabe 1.7.3 berechnet.
 
 ### Hilfe 1.7.9 Die Einlagen sind größer
 
-1. Einlagen: neue Erbschaft und Kastenwagen zusammenzählen.
-2. Welche Seite ist jetzt größer? Der Saldo steht auf der **kleineren**.
+1. Welche Seite ist jetzt größer? Der Saldo steht auf der **kleineren**. Er ist der Unterschied zwischen 75.500,00 € und 59.500,00 €.
+2. Das Gegenkonto ist dasselbe wie in Aufgabe 1.7.5.
 3. Steht der Saldo bei `3001 P` im Soll, steht `3001 P` auch im Buchungssatz im Soll.
-4. Sind die Einlagen größer, erhöht das Privatkonto das Eigenkapital. Zähle den Saldo dazu.
 
-### Hilfe 1.7.10 Rückwärts rechnen
+### Hilfe 1.7.10 Der Gewinn fehlt
 
-Gesucht ist nur der **Gewinn**. Die Entnahmen haben das Eigenkapital gesenkt, sind aber kein Aufwand. Mach das rückgängig. Die Einlage hat das Eigenkapital erhöht, ist aber kein Ertrag. Mach auch das rückgängig.
-
-Du rechnest also von unten nach oben und drehst jedes Vorzeichen um.
+1. Wie hoch war das Eigenkapital, **bevor** die Einlagen dazukamen? 195.000,00 – 30.000,00 = 165.000,00 €
+2. Wie hoch wäre es, wenn sie nichts entnommen hätte? Zähle die Entnahmen wieder dazu.
+3. Jetzt fehlt nur noch ein Schritt: Wie viel ist das mehr als am 01.01.?
 
 # Lösungen
 
 ### Lösung 1.7.1 Was Jakob erwartet
 
-Erwartet: [[312.000,00 + 100.000,00]] = [[412.000,00]] €
-
-Es fehlen: 412.000,00 – 377.000,00 = [[35.000,00]] €
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | Jakobs Rechnung | € |
+> |---|---|---|
+> | | Eigenkapital am 01.01. | 312.000,00 |
+> | + | Gewinn | 100.000,00 |
+> | **=** | **So viel erwartet Jakob.** | [[412.000,00]] |
+> | – | So viel schreibt Miriam in die Bilanz. | 377.000,00 |
+> | **=** | **So viel fehlt ihm.** ① | [[35.000,00]] |
 
 ### Lösung 1.7.2 Das Privatkonto
 
@@ -71,19 +75,23 @@ Die Reihenfolge der Zeilen ist egal. Wichtig ist die Seite.
 
 ### Lösung 1.7.3 Der Saldo
 
-Entnahmen: 27.000,00 + 21.000,00 + 10.800,00 + 500,00 + 200,00 = [[59.500,00]] €
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | Konto `3001 P` | € |
+> |---|---|---|
+> | | Summe der Entnahmen (Soll) ② | [[59.500,00]] |
+> | – | Summe der Einlagen (Haben) ③ | [[24.500,00]] |
+> | **=** | **Saldo** ④ | [[35.000,00]] |
 
-Einlagen: 20.000,00 + 4.500,00 = [[24.500,00]] €
+Entnahmen: 27.000,00 + 21.000,00 + 10.800,00 + 500,00 + 200,00 = 59.500,00 €\
+Einlagen: 20.000,00 + 4.500,00 = 24.500,00 €
 
-Saldo: 59.500,00 – 24.500,00 = [[35.000,00]] €
-
-Der Saldo ist [[genauso groß]] wie der Betrag, der Jakob fehlt. Er hat 35.000,00 € mehr entnommen als eingelegt.
+Jakob hat 35.000,00 € mehr entnommen als eingelegt. Genau dieser Betrag fehlt ihm in Aufgabe 1.7.1.
 
 ### Lösung 1.7.4 Wohin mit dem Saldo?
 
-- Nicht auf `8020 GUV`, da Privates kein [[Erfolg]] des Unternehmens ist.
-- Nicht direkt auf `8010 SBK`, da `3001 P` nur ein [[Unterkonto]] ist.
-- Sondern auf [[3000 EK]], denn dazu gehört das Privatkonto.
+Richtig ist die **zweite** Antwort: [[auf 3000 EK, da 3001 P ein Unterkonto davon ist]].
+
+**Warum die anderen falsch sind:** Entnahmen sind kein Aufwand, deshalb haben sie auf `8020 GUV` nichts zu suchen. Auf `8010 SBK` kommen nur Hauptkonten. Ein Unterkonto wird immer zuerst über sein Hauptkonto abgeschlossen. Das kennst du schon, zum Beispiel von `6001 BZKR` und `6000 AWR`.
 
 ### Lösung 1.7.5 Das Privatkonto abschließen
 
@@ -136,15 +144,22 @@ Der Schlussbestand steht im Konto `3000 EK` im Soll. Deshalb steht `3000 EK` auc
 ### Lösung 1.7.8 Dieselbe Rechnung untereinander
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | Eigenkapital im Jahr {{GJ}} | € |
+> | | a) Eigenkapital im Jahr {{GJ}} | € |
 > |---|---|---|
 > | | Eigenkapital am 01.01. | 312.000,00 |
-> | [[+]] | Gewinn | [[100.000,00]] |
-> | [[–]] | Entnahmen | [[59.500,00]] |
-> | [[+]] | Einlagen | [[24.500,00]] |
-> | **=** | **Eigenkapital am 31.12.** | [[377.000,00]] |
+> | [[+]] | Gewinn | 100.000,00 |
+> | [[–]] | Entnahmen ② | [[59.500,00]] |
+> | [[+]] | Einlagen ③ | [[24.500,00]] |
+> | **=** | **Eigenkapital am 31.12.** ⑤ | [[377.000,00]] |
 
-Eigenkapitalveränderung: [[377.000,00 – 312.000,00]] = [[65.000,00]] €. Das Eigenkapital ist [[gestiegen]].
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | b) Veränderung | € |
+> |---|---|---|
+> | | Eigenkapital am 31.12. ⑤ | [[377.000,00]] |
+> | – | Eigenkapital am 01.01. | 312.000,00 |
+> | **=** | **Eigenkapitalveränderung** | [[65.000,00]] |
+
+Das Eigenkapital ist [[gestiegen]], da das Ergebnis positiv ist.
 
 **Warum gestiegen?** Das Privatkonto verringert es um 35.000,00 €, der Gewinn erhöht es aber um 100.000,00 €. Zusammen ergibt das 65.000,00 € mehr.
 
@@ -152,9 +167,7 @@ Bei Entnahmen und Einlagen kommen die **ganzen Summen** hin, nicht der Saldo. We
 
 ### Lösung 1.7.9 Die Einlagen sind größer
 
-Einlagen: 71.000,00 + 4.500,00 = [[75.500,00]] €
-
-Saldo: 75.500,00 – 59.500,00 = [[16.000,00]] €
+**a)** Saldo: 75.500,00 – 59.500,00 = [[16.000,00]] €
 
 ```tkonto luecke
 titel: 3001 P
@@ -163,27 +176,39 @@ haben: Einlagen | 75.500,00
 saldo: 3000 EK
 ```
 
+**b)** Buchungssatz:
+
 ```buchung luecke
 3001 P | 16.000,00
 an 3000 EK | 16.000,00
 ```
 
-Eigenkapital am 31.12.: [[312.000,00 + 100.000,00 + 16.000,00]] = [[428.000,00]] €
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | c) mit der höheren Erbschaft | € |
+> |---|---|---|
+> | | Eigenkapital am 01.01. | 312.000,00 |
+> | + | Gewinn | 100.000,00 |
+> | – | Entnahmen | 59.500,00 |
+> | + | Einlagen | 75.500,00 |
+> | **=** | **Eigenkapital am 31.12.** | [[428.000,00]] |
 
-**Typische Fehler:** Kastenwagen vergessen, dann kommen 11.500,00 € Saldo heraus. Oder den Buchungssatz aus Fall 1 abgeschrieben: Jetzt erhöht das Privatkonto das Eigenkapital, also steht `3000 EK` im Haben.
+**Typischer Fehler:** den Buchungssatz aus Aufgabe 1.7.5 abgeschrieben. Jetzt erhöht das Privatkonto das Eigenkapital, also steht `3000 EK` im Haben.
 
 ### Lösung 1.7.10 Der Gewinn des Ladens
 
-**a)** 195.000,00 – 180.000,00 = [[15.000,00]] €
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | Laden | € |
+> |---|---|---|
+> | | Eigenkapital am 01.01. | 180.000,00 |
+> | + | Gewinn | [[25.000,00]] |
+> | – | Entnahmen | 40.000,00 |
+> | + | Einlagen | 30.000,00 |
+> | **=** | **Eigenkapital am 31.12.** | 195.000,00 |
 
-**b)** [[dazurechnen]]\
-[[15.000,00 + 40.000,00]] = [[55.000,00]] €
+Von unten nach oben: [[195.000,00 – 30.000,00 + 40.000,00 – 180.000,00 = 25.000,00 €]]
 
-Die Entnahmen haben das Eigenkapital verkleinert. Sie sind aber kein Aufwand und haben mit dem Erfolg nichts zu tun. Deshalb rechnest du sie wieder dazu.
+**Warum das stimmt:** Einlagen vergrößern das Eigenkapital, sind aber kein Ertrag. Entnahmen verkleinern das Eigenkapital, sind aber kein Aufwand. Erst wenn beides herausgerechnet ist, bleibt der Gewinn.
 
-**c)** [[abziehen]]\
-[[55.000,00 – 30.000,00]] = [[25.000,00]] € Gewinn
+**Probe:** 180.000,00 + 25.000,00 – 40.000,00 + 30.000,00 = 195.000,00 €
 
-**Probe vorwärts:** 180.000,00 + 25.000,00 – 40.000,00 + 30.000,00 = 195.000,00 €
-
-**Typische Fehler:** Hast du 5.000,00 € heraus? Dann hast du die Vorzeichen nicht umgedreht. Hast du 15.000,00 € als Gewinn genommen? Das ist nur die Veränderung des Eigenkapitals, darin stecken auch Entnahmen und Einlagen.
+**Typische Fehler:** Hast du 5.000,00 € heraus? Dann hast du die Einlagen dazugezählt und die Entnahmen abgezogen. Hast du 15.000,00 € heraus? Das ist nur die Veränderung des Eigenkapitals, darin stecken auch Entnahmen und Einlagen.
