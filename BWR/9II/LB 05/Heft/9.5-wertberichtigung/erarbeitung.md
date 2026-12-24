@@ -40,7 +40,7 @@
 >    <div class="bz"><b>c)</b> Welche der drei Regeln zur Umsatzsteuer gilt hier? Gib an, was das für <code>4800 UST</code> bedeutet.<br><span class="a" style="min-width:160mm">Regel Nr. 3: Die Umsatzsteuer nicht anfassen.</span></div>
 
 > [!NEUES WORT|zusammen] Einzelwertberichtigung
-> Die Forderungen bleiben also auf `2470 ZWFO` stehen. Was davon wohl fehlen wird, kommt auf ein eigenes Konto daneben, `3670 EWB`. Es ist ein **Gegenposten**. Weil man jeden Kunden einzeln schätzt, heißt das **Einzelwertberichtigung**.
+> Die Forderungen bleiben also auf `2470 ZWFO` stehen. Was davon wohl fehlen wird, kommt auf ein eigenes Konto daneben, `3670 EWB`. Es ist ein **Gegenposten**: Was die Forderungen wohl wert sind, sieht man erst, wenn man ihn in Gedanken von ihnen abzieht. Weil man jeden Kunden einzeln schätzt, heißt das **Einzelwertberichtigung**.
 >
 > ![Links das Konto 2470 ZWFO mit 28.560,00 Euro im Soll, rechts daneben als Gegenposten das Konto 3670 EWB mit der Summe der geschätzten Ausfälle im Haben|88%](../../Ressources/gegenposten.svg)
 >

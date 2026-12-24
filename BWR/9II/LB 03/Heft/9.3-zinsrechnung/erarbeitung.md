@@ -45,7 +45,7 @@
 >    350,00 : [[50,00|24mm]] = [[7|16mm]], der Zinssatz war also [[7|16mm]] %.
 
 > [!AUFGABEN|nr=3.4|zusammen] Drei Formeln, ein Muster
-> Der Weg aus Aufgabe 3.4.4 passt auch in eine Formel. Sie steht im mittleren Kästchen. Sieh sie genau an: Welche Größe wird gesucht? Welche beiden stehen unten? Genauso sind die Formeln für das Kapital und für die Tage gebaut.
+> Der Weg aus Aufgabe 3.4.4 steht als Formel im mittleren Kästchen. Die beiden anderen sind genauso gebaut. Schau, welche Größe gesucht ist und welche beiden unten stehen.
 > 5. Ergänze die beiden anderen Formeln. **(Hilfe)**
 >
 >    <div class="karten k3"><div><b>Kapital gesucht</b><p>K = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">p · t</span></span></span></p></div><div><b>Zinssatz gesucht</b><p>p = <span class="bruch"><span>Z · 100 · 360</span><span>K · t</span></span></p></div><div><b>Tage gesucht</b><p>t = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">K · p</span></span></span></p></div></div>

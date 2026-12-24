@@ -4,6 +4,7 @@
  *    Merkkasten oder erste Aufgabe).
  * 2. Eine Zwischenüberschrift („Lösung 3.2.4 …“) und ein kurzer Einleitungssatz bleiben beim nächsten Block.
  * 3. Ein kurzer Satz mit Doppelpunkt am Ende bleibt bei der Tabelle oder dem Kasten dahinter.
+ * 4. Ein Kasten mit klasse=vor („Kurz erinnert“) bleibt bei der Aufgabe dahinter.
  * Passt so eine Gruppe nicht mehr auf die Seite, wandert alles auf die nächste. Ist die Gruppe höher als eine ganze
  * Seite, gilt der normale Umbruch. Umbrüche von Hand (auswahl.html) gehen vor: class="pb" beendet die Gruppe,
  * data-umbruch="aus" am ersten Block schaltet die Regel dort ab.
@@ -25,6 +26,7 @@
     if (!seite.hatInhalt() || bloecke[k].dataset.umbruch === 'aus') return;
     let ende = k + 1;
     if (ist(k, '.kap')) while (ist(ende, '.szenario, .alltag')) ende++;     // „Das ist der Fall“
+    else if (ist(k, '.vor')) ;                             // Kasten für die nächste Aufgabe
     else if (ist(k, '.h3') && kurz(k + 1)) while (kurz(ende)) ende++;       // Einleitungssatz
     else if (!(kurz(k) && bloecke[k].textContent.trim().endsWith(':') && !ist(k - 1, '.kap, .h3, .ak'))) return;
     if (ist(ende, '.kap, .h3, .titel')) return;            // dahinter fängt schon etwas Neues an

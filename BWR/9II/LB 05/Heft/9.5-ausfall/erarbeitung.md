@@ -1,7 +1,7 @@
 ## 5.3 Wie viel hat Jakob wirklich verloren?
 
 > [!DAS IST DER FALL|zusammen]
-> Es ist der 20. Juli {{GJ}}. Das Bandwerk Ottenhofer schuldet Saitgig 9.520,00 €. Im Juni hat es Insolvenz beantragt, seitdem ist die Forderung zweifelhaft und umgebucht. Heute schreibt das Amtsgericht: Der Antrag ist **mangels Masse** abgewiesen, das Vermögen reicht nicht einmal für die Kosten des Verfahrens. Auch Herr Ottenhofer, der privat haften muss, hat kein Vermögen mehr. Der Auszubildende Ben sagt: „Dann haben wir 9.520,00 € verloren.“ Aylin aus der Buchhaltung sagt: „Nein, 8.000,00 €.“ Du klärst, wer recht hat.
+> Es ist der 20. Juli {{GJ}}. Das Bandwerk Ottenhofer schuldet Saitgig 9.520,00 €. Im Juni hat es Insolvenz beantragt, seitdem ist die Forderung zweifelhaft und umgebucht. Heute schreibt das Amtsgericht: Der Antrag ist **mangels Masse** abgewiesen, das Vermögen reicht nicht einmal für die Kosten des Verfahrens. Herr Ottenhofer muss auch mit seinem eigenen Geld für die Firma einstehen (er **haftet** privat). Aber er hat selbst kein Vermögen mehr. Der Auszubildende Ben sagt: „Dann haben wir 9.520,00 € verloren.“ Aylin aus der Buchhaltung sagt: „Nein, 8.000,00 €.“ Du klärst, wer recht hat.
 
 > [!AUFGABEN|nr=5.3|zusammen] Teil A: Zurück zum Verkauf
 > Im Februar hat Saitgig dem Bandwerk Gitarren und Bässe für 9.520,00 € verkauft. In diesem Betrag stecken 19 % Umsatzsteuer.

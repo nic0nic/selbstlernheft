@@ -43,7 +43,7 @@
 >
 >    <div class="tkonten seiten"><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3000 EK</th><td class="r">Haben</td></tr><tr><td colspan="2">– (Minderung)</td><td colspan="2" class="m">+ (Mehrung)</td></tr></table><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2"><span class="a">Entnahmen</span></td><td colspan="2" class="m"><span class="a">Einlagen</span></td></tr></table></div>
 
-> [!GUT ZU WISSEN] Kurz erinnert: Buchen
+> [!GUT ZU WISSEN|zusammen|klasse=vor] Kurz erinnert: Buchen
 > **Aktive Konten** (Bank, Kasse, Fuhrpark): Zugang im Soll, Abgang im Haben.\
 > **Buchungssatz: Soll an Haben.** Geld von der Bank in die Kasse: `2880 KA` an `2800 BK`.
 

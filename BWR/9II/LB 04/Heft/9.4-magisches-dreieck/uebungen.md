@@ -1,6 +1,7 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=4.1|zusammen] Was ist den Leuten wichtig?
+> **Freiwilliges Training:** Hier festigst du die Fachwörter. Wenn sie dir noch schwerfallen, lohnt sich das besonders.
 > 8. Gib zu jedem Satz das passende Fachwort an: **Liquidität, Sicherheit, Rendite, ökologisch, sozial** oder **ethisch**. Jedes kommt genau einmal vor.
 >
 >    **A** „Aus jedem angelegten Euro soll möglichst viel werden.“\

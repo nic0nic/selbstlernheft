@@ -1,7 +1,8 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=3.6|zusammen] Effektiv gerechnet
-> Alle Kredite in diesen Aufgaben werden erst am Ende in einer Summe getilgt.
+> Alle Kredite in diesen Aufgaben werden erst am Ende in einer Summe getilgt.\
+> **3.6.7 und 3.6.8 sind freiwilliges Training:** Mit ihnen sitzt die Formel sicher. Fühlst du dich schon fit, starte gleich bei 3.6.9.
 > 7. Berechne den effektiven Zinssatz: Kredit 50.000,00 €, Zinssatz 4,2 %, Disagio 2 %, Laufzeit 1.440 Tage.
 > 8. Eine Bank wirbt: „Effektiv unter 6 %!“ Ihr Angebot: Kredit 36.000,00 €, Zinssatz 5 %, Disagio 1,5 %, Laufzeit 540 Tage. Überprüfe die Aussage rechnerisch.
 > 9. Saitgig braucht 40.000,00 € für 1.080 Tage. Angebot A: Zinssatz 5,2 %, kein Disagio. Angebot B: Zinssatz 4,6 %, Disagio 2 %. Begründe rechnerisch, welches Angebot günstiger ist. **(Hilfe)**

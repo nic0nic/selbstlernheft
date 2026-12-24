@@ -3,7 +3,7 @@
 ### Hilfe 3.2.5 Branchenvergleich
 
 - a) Berechne zuerst die Quote von Saitgig. Dann: höher oder tiefer, und um wie viel?
-- b) Jetzt ist die Quote gegeben und das Eigenkapital gesucht. Wie viel sind 38 % vom Gesamtkapital?
+- b) Rechne zuerst aus, wie hoch das Eigenkapital sein müsste. Vergleiche dann mit dem, was da ist.
 
 # Lösungen
 

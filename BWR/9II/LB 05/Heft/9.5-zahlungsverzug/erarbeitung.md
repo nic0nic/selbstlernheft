@@ -60,9 +60,14 @@
 >    [[linien 2]]
 >    Lösung: Nein. Saitgig hat dafür nichts geliefert. Die Beträge ersetzen nur den Schaden durch das Warten.
 
+> [!ZUR ERINNERUNG|zusammen|klasse=vor] Soll an Haben
+> Vor „an“ steht das Soll, nach „an“ das Haben.\
+> Bank und Forderungen: mehr im Soll, weniger im Haben. Schulden: umgekehrt.\
+> Aufwand im Soll, Ertrag im Haben.
+
 > [!AUFGABEN|nr=5.1|zusammen] Mahnung und Zahlung buchen
 > Dreiklinger schuldet jetzt mehr als vorher. Verzugszinsen und Mahngebühr sind für Saitgig Erträge. Für Mahngebühren nimmt man `5430 ASBE` (Andere sonstige betriebliche Erträge). Das Konto für die Zinsen findest du im Kontenplan bei den Erträgen.
-> 6. Bilde den Buchungssatz für die Beträge ① und ② der Mahnung. Die Rechnung selbst ist seit dem Verkauf gebucht. **(Hilfe)**
+> 6. Bilde den Buchungssatz für die Beträge ① und ② der Mahnung. Die Rechnung selbst ist schon gebucht: Beim Verkauf auf Ziel (der Kunde zahlt später) kam sie als Forderung auf `2400 FO` ins Soll, Gegenkonten waren `5000 UEFE` und `4800 UST`. **(Hilfe)**
 >
 >    ```buchung luecke
 >    2400 FO | 236,35

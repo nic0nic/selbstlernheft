@@ -13,7 +13,7 @@
 ### Hilfe 3.9.6 Die Buchung
 
 - Beginne mit der Schuld: `4400 VE` steht mit dem ganzen Rechnungsbetrag im Soll.
-- Umsatzsteuer im Skonto = Bruttoskonto – Nettoskonto
+- Das Nettoskonto hast du in Aufgabe 3.9.2 schon berechnet (②).
 - Die drei Beträge im Haben ergeben zusammen den Rechnungsbetrag.
 
 # Lösungen

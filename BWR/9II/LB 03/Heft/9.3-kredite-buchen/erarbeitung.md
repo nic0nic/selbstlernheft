@@ -1,7 +1,7 @@
 ## 3.7 Zwei Zahlen für einen Kredit
 
 > [!DAS IST DER FALL|zusammen]
-> Saitgig hat für eine computergesteuerte Oberfräse (CNC-Fräse) ein Darlehen aufgenommen. Heute ist das Geld da. Du hilfst Aylin in der Buchhaltung. Im Vertrag und auf dem Kontoauszug stehen verschiedene Zahlen:
+> Ein neuer Fall mit eigenen Zahlen: Saitgig hat für eine computergesteuerte Oberfräse (CNC-Fräse) ein Abzahlungsdarlehen aufgenommen. Heute ist das Geld da. Du hilfst Aylin in der Buchhaltung. Im Vertrag und auf dem Kontoauszug stehen verschiedene Zahlen:
 >
 > <div class="karten k1"><div><b>Darlehensvertrag</b><p>Disagio: 1 % ②, Darlehen: 80.000,00 € ③, Zinsen: 4,5 % im Jahr<br>Laufzeit: 5 Jahre, Tilgung: 16.000,00 € am Ende jedes Jahres</p></div></div>
 >
@@ -27,6 +27,11 @@
 >    <div class="bz"><b>b)</b> Berechne, wie viel Saitgig damit mehr getilgt hätte, als im Haben steht. Gib dann an, welcher Betrag von Anfang an im Haben stehen muss.</div>
 >
 >    [[80.000,00 – 79.200,00|44mm]] = [[800,00|22mm]] € zu viel, ins Haben gehören [[80.000,00|28mm]] €
+
+> [!ZUR ERINNERUNG|zusammen|klasse=vor] Soll an Haben
+> Vor „an“ steht das Soll, nach „an“ das Haben.\
+> Bank und Forderungen: mehr im Soll, weniger im Haben. Schulden: umgekehrt.\
+> Aufwand im Soll, Ertrag im Haben.
 
 > [!AUFGABEN|nr=3.7|zusammen] Die Auszahlung buchen
 > Das **Disagio** ist der Teil, den die Bank gleich einbehält. Es zählt wie Zinsen, die Saitgig im Voraus zahlt. Zinsen sind Aufwand, dafür gibt es das Konto `7510 ZAW` (Zinsaufwendungen).

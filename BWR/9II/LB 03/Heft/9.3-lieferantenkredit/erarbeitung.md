@@ -3,10 +3,10 @@
 > [!DAS IST DER FALL|zusammen]
 > Eine Lieferung Ahorn und Mahagoni ist da, die Rechnung liegt dabei. Theresa, die Leiterin des Einkaufs, fragt in der Verwaltung nach: Soll Saitgig schnell zahlen oder sich Zeit lassen? Das Bankkonto ist gerade leer. Saitgig darf es aber überziehen und zahlt dafür 9 % Zinsen im Jahr (Kontokorrentkredit).
 >
-> <div class="karten k1"><div><b>Rechnung von Tonholz (Auszug)</b><p>Hölzer netto 8.000,00 € + 19 % Umsatzsteuer 1.520,00 € = <b>Rechnungsbetrag 9.520,00 €</b><br>Zahlung innerhalb von 10 Tagen mit <b>3 % Skonto</b>, innerhalb von 30 Tagen ohne Abzug</p></div></div>
+> <div class="karten k1"><div><b>Rechnung von Tonholz (Auszug)</b><p>Hölzer netto 8.000,00 € + 19 % Umsatzsteuer 1.520,00 € = <b>Rechnungsbetrag 9.520,00 €</b><br>Zahlung innerhalb von 10 Tagen mit <b>3 % Skonto</b>, innerhalb von 30 Tagen ohne Abzug (<b>Zahlungsziel</b>)</p></div></div>
 
 > [!AUFGABEN|nr=3.9|zusammen|klasse=geld] Zwei Termine
-> **Skonto** ist ein Nachlass für alle, die schnell zahlen. Man zieht ihn vom Rechnungsbetrag ab.
+> **Skonto** ist ein Nachlass für alle, die schnell zahlen. Man zieht ihn vom Rechnungsbetrag ab. Vom Rechnungsbetrag gerechnet heißt er **Bruttoskonto**.
 > 1. Vergleiche die beiden Termine.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Saitgig am 10. Tag überweisen muss.</div>
 >
@@ -24,7 +24,7 @@
 > Saitgig hat das Holz schon und zahlt erst später. Der Lieferer leiht Saitgig also Geld: Das ist ein **Lieferantenkredit**. Bis zum 10. Tag kostet er nichts. Wer länger wartet, verliert das Skonto. Das ist der Preis für die Tage danach.
 
 > [!AUFGABEN|nr=3.9|zusammen] Was spart Saitgig wirklich?
-> Im Bruttoskonto stecken 19 % Umsatzsteuer. Die ist für Saitgig nicht gespart: Wer weniger zahlt, bekommt auch weniger Vorsteuer vom Finanzamt zurück. Wirklich gespart ist nur das **Nettoskonto**. Es entspricht 100 %, das Bruttoskonto 119 %.
+> Im Bruttoskonto stecken 19 % Umsatzsteuer. Beim Einkauf heißt sie **Vorsteuer**: Saitgig zahlt sie an den Lieferer und bekommt sie vom Finanzamt zurück. Wer weniger zahlt, bekommt auch weniger zurück, sie ist also nicht gespart. Wirklich gespart ist nur das **Nettoskonto**. Es entspricht 100 %, das Bruttoskonto 119 %.
 > 2. Berechne das Nettoskonto.
 >
 >    [[285,60 : 1,19|60mm]] = [[240,00|30mm]] € ②
@@ -66,7 +66,7 @@
 > Saitgig zahlt die Rechnung von Tonholz am 10. Tag. Die Schuld beim Lieferer ist damit **ganz** erledigt, obwohl weniger Geld vom Konto geht. Den Unterschied bucht man im Haben auf zwei Konten:
 >
 > - das Nettoskonto auf `6002 NR` (Nachlässe für Rohstoffe)
-> - die Umsatzsteuer darin auf `2600 VORST`, denn die Vorsteuer wird kleiner
+> - die Umsatzsteuer darin (Bruttoskonto – Nettoskonto) auf `2600 VORST`, denn die Vorsteuer wird kleiner
 > 6. Bilde den Buchungssatz. Die Rechnung steht bisher auf `4400 VE`. **(Hilfe)**
 >
 >    ```buchung luecke

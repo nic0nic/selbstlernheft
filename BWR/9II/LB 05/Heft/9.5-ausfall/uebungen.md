@@ -23,4 +23,4 @@
 >    buchung: 14.11. | Gutschrift Musikladen | Teilzahlung auf alte Rechnung | 1.500,00
 >    ```
 >
-> 13. Bilde den Buchungssatz. **(Hilfe)**
+> 13. Bilde den Buchungssatz. Runde auf Cent. **(Hilfe)**

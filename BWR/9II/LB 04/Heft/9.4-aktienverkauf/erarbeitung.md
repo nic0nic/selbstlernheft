@@ -49,8 +49,8 @@
 >    haben: ?② | ?3.636,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Im Buchungssatz müssen Soll und Haben gleich groß sein. Vergleiche deine beiden Einträge: Es fehlen noch <span class="a" style="min-width:26mm">1.314,00</span> € im <span class="a" style="min-width:26mm">Haben</span>.</div>
->    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Ist er ein Aufwand oder ein Ertrag? Begründe mit der Seite im Konto. <span class="a" style="min-width:150mm">Ertrag, denn Erträge stehen im Haben.</span></div>
+>    <div class="bz"><b>b)</b> Im Buchungssatz müssen Soll und Haben gleich groß sein. Vergleiche deine zwei neuen Einträge (① und ②): Es fehlen noch <span class="a" style="min-width:26mm">1.314,00</span> € im <span class="a" style="min-width:26mm">Haben</span>.</div>
+>    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Denke daran: Aufwand steht im Soll, Ertrag im Haben. Ist er ein Aufwand oder ein Ertrag? Begründe mit der Seite aus b). <span class="a" style="min-width:150mm">Ertrag, denn Erträge stehen im Haben.</span></div>
 > 4. Suche im Kontenplan das Konto für den Betrag aus 4.6.3 c). Bilde dann den ganzen Buchungssatz.
 >
 >    ```buchung luecke
@@ -89,7 +89,7 @@
 >    haben: ?② | ?5.050,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Vergleiche deine beiden Einträge: Auf welcher Seite fehlt jetzt etwas, und was bedeutet das? <span class="a" style="min-width:150mm">Im Soll fehlen 1.486,00 €. Dort stehen Aufwendungen.</span></div>
+>    <div class="bz"><b>b)</b> Vergleiche deine zwei neuen Einträge (① und ②): Auf welcher Seite fehlt jetzt etwas, und was bedeutet das? <span class="a" style="min-width:150mm">Im Soll fehlen 1.486,00 €. Dort stehen Aufwendungen.</span></div>
 >    <div class="bz"><b>c)</b> Suche das passende Konto im Kontenplan und bilde den Buchungssatz.</div>
 >
 >    ```buchung luecke

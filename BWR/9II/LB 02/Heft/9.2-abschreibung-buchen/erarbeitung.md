@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL|zusammen]
 > Es ist der 31.12.{{GJ}}. Auf dem Konto `0700 MA` steht die CNC-Fräse mit 80.000,00 €. So viel hat sie im April gekostet. Inzwischen hat sie 12.000,00 € an Wert verloren. Aylin sagt: „So darf sie nicht in die Bilanz. Buch bitte die Abschreibung und schließ die Konten ab.“ Die anderen Maschinen lassen wir hier weg.
 
-> [!GUT ZU WISSEN] Kurz erinnert: Buchen
+> [!GUT ZU WISSEN|zusammen|klasse=vor] Kurz erinnert: Buchen
 > **Aktive Konten** (Maschinen, Bank): Zugang im Soll, Abgang im Haben. **Aufwand** steht im Soll.\
 > **Buchungssatz: Soll an Haben.**
 

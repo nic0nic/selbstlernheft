@@ -14,7 +14,7 @@
 
 - a) Das Bankkonto steigt, also steht die Gutschrift im Soll. Auf `1500 WP` stehen die Aktien im Soll. Damit dort nichts übrig bleibt, muss derselbe Betrag auf die andere Seite.
 - b) Schau nur auf deine beiden neuen Einträge: einer im Soll, einer im Haben. Welcher ist kleiner?
-- c) Denke an die Gehälter und an die Umsatzerlöse: Was steht im Soll, was im Haben?
+- c) Auf welcher Seite hast du in b) den fehlenden Betrag gefunden?
 
 ### Hilfe 4.6.6 Der zweite Verkauf
 

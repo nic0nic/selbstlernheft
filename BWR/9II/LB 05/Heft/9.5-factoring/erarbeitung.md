@@ -7,7 +7,7 @@
 > Beim **Factoring** verkauft ein Unternehmen eine offene Forderung an eine Factoringgesellschaft, den **Factor**. Der Kunde zahlt später an ihn. Hat der Factor das Ausfallrisiko im Vertrag übernommen, trägt er auch den Verlust, wenn der Kunde nicht zahlt.
 
 > [!AUFGABEN|nr=5.5|zusammen|klasse=werte] Mit oder ohne Factor?
-> 1. Berechne die Gebühr für das Factoring.
+> 1. Berechne die Gebühr für das Factoring. Kennst du sie noch aus Lernbereich 3, trage sie direkt ein.
 >
 >    [[47.600,00 · 3 : 100|60mm]] = [[1.428,00|28mm]] €
 > 2. Trage ein, wie viel Geld Jakob in jedem Fall verliert oder als Gebühr zahlt. In den 47.600,00 € stecken 7.600,00 € Umsatzsteuer. Sie werden bei einem Ausfall korrigiert, sind also nicht verloren. **(Hilfe)**

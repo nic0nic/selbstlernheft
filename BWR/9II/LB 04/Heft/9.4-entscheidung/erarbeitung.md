@@ -5,7 +5,7 @@
 
 > [!AUFGABEN|nr=4.7|zusammen] Was haben die Aktien gebracht?
 > <table class="t"><tr><th>Verkauf Alpenquell</th><th>Verkauf Isarwerk</th><th>Dividenden aller Aktien</th><th>Depotgebühr</th></tr><tr><td>Kursgewinn<br>1.314,00 €</td><td>Kursverlust<br>1.486,00 €</td><td>1. Jahr: 258,00 €<br>2. Jahr: 138,00 €</td><td>36,00 €<br>in jedem Jahr</td></tr></table>
-> 1. Berechne, wie viel die Aktien in den zwei Jahren zusammen gebracht haben. Rechne untereinander. **(Hilfe)**
+> 1. Berechne, wie viel die Aktien in den zwei Jahren zusammen gebracht haben. Rechne mit den Beträgen der Tabelle untereinander: Was kam dazu (+), was ging weg (–)? Die Spesen stecken schon in Kursgewinn und Kursverlust. **(Hilfe)**
 >
 >    [[linien 6]]
 >    Lösung: siehe Lösung 4.7.1

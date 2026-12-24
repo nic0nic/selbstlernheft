@@ -8,7 +8,7 @@
 >
 >    **a)** Berechne den Verzugszinssatz.\
 >    **b)** Gib an, wo der Basiszinssatz veröffentlicht wird.\
->    **c)** Prüfe die Verzugszinsen durch eine Rechnung.\
+>    **c)** Prüfe die Verzugszinsen durch eine Rechnung. Gerechnet wird bis zum Datum der Mahnung.\
 >    **d)** Bilde den Buchungssatz zur Mahnung.
 
 > [!AUFGABEN|nr=5.1|zusammen] Eine Privatkundin zahlt zu spät

@@ -1,7 +1,7 @@
 ## 4.5 3.600,00 € bestellt, 3.636,00 € abgebucht
 
 > [!DAS IST DER FALL|zusammen]
-> Jakob hat 12.000,00 € übrig, mit denen er zehn Jahre lang nichts vorhat. Davon will er **Aktien** kaufen, also kleine Anteile an Aktiengesellschaften. Er sucht drei Unternehmen aus, die er kennt. Ein Fonds kauft viele verschiedene Aktien und verteilt so das Risiko. Jakob will aber selbst auswählen. Im Oktober kauft er die ersten Aktien. Du rechnest nach und buchst.
+> Jetzt ist Topf C aus 4.1 dran: 12.000,00 €, mit denen Jakob zehn Jahre lang nichts vorhat. Davon will er **Aktien** kaufen, also kleine Anteile an Aktiengesellschaften. Er sucht drei Unternehmen aus, die er kennt. Ein Fonds kauft viele verschiedene Aktien und verteilt so das Risiko. Jakob will aber selbst auswählen. Im Oktober kauft er die ersten Aktien. Du rechnest nach und buchst.
 
 > [!AUFGABEN|nr=4.5|zusammen|stil=--spalte:'Aussage'] Teil A: Vor dem Kauf
 > Mit Aktien kann man auf zwei Arten verdienen: Der Preis an der Börse, der **Kurs**, steigt. Oder die Gesellschaft macht Gewinn und zahlt einen Teil davon aus, die **Dividende**.
@@ -78,7 +78,7 @@
 > Jakob will die Aktien jahrelang behalten. Sie gehören deshalb zum Anlagevermögen, wie eine Maschine. Das Konto heißt `1500 WP` (Wertpapiere des Anlagevermögens). Für die 200 Aktien von Alpenquell gibt es zwei Vorschläge. Kurswert 3.600,00 € ①, Spesen 36,00 € ②, Banklastschrift 3.636,00 € ③:
 >
 > <div class="karten k2"><div><b>Vorschlag von Ben</b><p>Die Aktien sind 3.600,00 € wert. Die Spesen sind Kosten des Geldverkehrs, Konto <code>6750 KGV</code>.</p></div><div><b>Vorschlag von Aylin</b><p>Alle 3.636,00 € gehören auf <code>1500 WP</code>.</p></div></div>
-> 5. Hätte Jakob die Aktien auch ohne die Spesen bekommen? Entscheide, welcher Vorschlag stimmt, und begründe. Zum Vergleich: Die Fracht für eine Maschine gehört zu ihren Anschaffungskosten. **(Hilfe)**
+> 5. Hätte Jakob die Aktien auch ohne die Spesen bekommen? Entscheide, welcher Vorschlag stimmt, und begründe. Zum Vergleich: Die Fracht für eine Maschine gehört zu ihren Anschaffungskosten. Dazu zählt, was man zahlt, um sie zu bekommen und nutzen zu können. **(Hilfe)**
 >
 >    [[linien 2]]
 >    Lösung: Aylin hat recht. Ohne die Spesen hätte Jakob die Aktien nicht bekommen, sie gehören zum Wert der Aktien.
@@ -124,5 +124,6 @@
 
 > [!MERKE|zusammen] Aktien kaufen und behalten
 > - **Kauf:** Die ganze Banklastschrift kommt auf `1500 WP`. Man sagt: Die Aktien **stehen mit** diesem Betrag **zu Buche**.
+> - **Rückwärts:** Banklastschrift : 101 · 100 = Kurswert. 1 % von der Banklastschrift abzuziehen ist falsch.
 > - **Dividende:** Anteil am Gewinn, den eine AG an ihre Aktionäre auszahlt. Für Saitgig ist sie ein Ertrag.
 > - **Depotgebühr:** Bankgebühr für das Aufbewahren, also ein Aufwand.

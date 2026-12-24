@@ -1,7 +1,7 @@
 ## 4.2 Was bringen neun Monate Festgeld?
 
 > [!DAS IST DER FALL|zusammen]
-> Saitgig hat 12.000,00 € übrig, aber nicht für immer: Das Geld ist für eine neue Lackierkabine bestimmt. Sie kommt im Juni nächsten Jahres, die Rechnung ist am 15. Juni fällig. Bis dahin soll das Geld auf ein **Festgeldkonto**. Dort liegt es für eine feste Zeit, vorher kommt man nicht heran. Miriam, die Leiterin der Verwaltung, hat zwei Angebote geholt. Du prüfst sie.
+> Jetzt ist Topf B aus 4.1 dran: Saitgig hat 12.000,00 € übrig, aber nicht für immer: Das Geld ist für eine neue Lackierkabine bestimmt. Sie kommt im Juni nächsten Jahres, die Rechnung ist am 15. Juni fällig. Bis dahin soll das Geld auf ein **Festgeldkonto**. Dort liegt es für eine feste Zeit, vorher kommt man nicht heran. Miriam, die Leiterin der Verwaltung, hat zwei Angebote geholt. Du prüfst sie.
 
 > [!AUFGABEN|nr=4.2|zusammen] Zwei Angebote
 > <div class="karten k2"><div><b>Angebot 1</b><p>Festgeld für 9 Monate<br>10. September {{GJ}} bis 10. Juni {{GJ+1}}<br>Zinssatz: <b>3 % p. a.</b></p></div><div><b>Angebot 2</b><p>Festgeld für 12 Monate<br>10. September {{GJ}} bis 10. September {{GJ+1}}<br>Zinssatz: <b>3,2 % p. a.</b></p></div></div>
@@ -45,6 +45,11 @@
 >
 >    [[linien 2]]
 >    Lösung: 6.000,00 · 1,5 · 80 : (100 · 360) = 20,00 €
+
+> [!ZUR ERINNERUNG|zusammen|klasse=vor] Soll an Haben
+> Vor „an“ steht das Soll, nach „an“ das Haben.\
+> Bank und Forderungen: mehr im Soll, weniger im Haben. Schulden: umgekehrt.\
+> Aufwand im Soll, Ertrag im Haben.
 
 > [!AUFGABEN|nr=4.2|zusammen] Die Zinsen kommen aufs Konto
 > Am 10. Juni kommen 12.000,00 € Festgeld zurück. Die Zinsen stehen auf einem eigenen Auszug:

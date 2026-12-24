@@ -35,8 +35,8 @@
 >    <div class="bz"><b>b)</b> Gib an, welches Geld <b>genau</b> so lange bleibt, nicht länger, wie die CNC-Fräse genutzt wird: <span class="a" style="min-width:36mm">das Darlehen</span></div>
 
 > [!AUFGABEN|nr=3.1|zusammen|klasse=werte] Was ändert sich in der Bilanz?
-> Die Bilanz trennt nach Zeit:
-> - **Anlagevermögen** nutzt Saitgig lange, zum Beispiel Gebäude und Maschinen.
+> Die **Bilanz** zeigt links den Besitz, rechts, woher das Geld kommt, nach Zeit getrennt:
+> - **Anlagevermögen** bleibt lange (Maschinen), **Umlaufvermögen** nur kurz (Holz, Bankguthaben).
 > - **Eigenkapital** ist Geld, das Jakob gehört. **Fremdkapital** sind Schulden. Es ist **langfristig**, wenn es länger als ein Jahr bleibt, zum Beispiel ein Darlehen über 5 Jahre. Sonst ist es **kurzfristig**, zum Beispiel ein überzogenes Konto.
 >
 > 3. Saitgig hat zwei Möglichkeiten: Es bezahlt die CNC-Fräse vom Konto oder es nimmt dafür ein Darlehen über 5 Jahre auf (80.000,00 €). **(Hilfe)**

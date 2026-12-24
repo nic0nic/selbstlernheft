@@ -64,7 +64,7 @@
 >    an 2800 BK | 12,90
 >    ```
 >
->    <div class="bz"><b>d)</b> Berechne den Kontostand nach allen Buchungen: <span class="a" style="min-width:32mm">17.887,10</span> €</div>
+>    <div class="bz"><b>d)</b> Nimm den Kontostand vom 25.04. aus Aufgabe 3.8.1. Berechne den Stand nach den Buchungen b) und c): <span class="a" style="min-width:32mm">17.887,10</span> €</div>
 
 > [!AUFGABEN|nr=3.8|zusammen] Dasselbe privat
 > Auch Privatleute dürfen ihr Konto oft überziehen. Dann heißt der Kredit **Dispositionskredit**, kurz Dispo.

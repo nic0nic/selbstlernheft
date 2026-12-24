@@ -9,7 +9,7 @@
 ### Hilfe 4.5.4 Vom Kontoauszug zum Stückkurs
 
 - Der abgebuchte Betrag ist die Banklastschrift. Wie viel Prozent sind das im Schema?
-- Rechne zuerst auf 1 % und dann auf 100 %.
+- Rechne zuerst auf 1 % und dann auf 100 %. 1 % von der Banklastschrift abzuziehen geht nicht, denn die Spesen sind 1 % vom Kurswert.
 - 100 % sind der Kurswert für alle Aktien. Gesucht ist der Preis für eine.
 
 ### Hilfe 4.5.5 Ben oder Aylin?

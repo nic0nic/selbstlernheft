@@ -7,7 +7,8 @@
 > Jemand kauft heute einen Goldbarren und verkauft ihn nach drei Jahren dem Händler zurück:
 >
 > <div class="karten k3"><div><b>Preise des Händlers heute</b><p>Er verkauft den Barren für 3.000,00 €.<br>Er kauft ihn für 2.850,00 € zurück.</p></div><div><b>Preise in drei Jahren</b><p>Sein Rückkaufpreis ist 8 % höher als der Rückkaufpreis heute.</p></div><div><b>Schließfach</b><p>Dort liegt der Barren.<br>Kosten: 60,00 € im Jahr</p></div></div>
-> 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Rechne untereinander und schreibe zu jedem Betrag, was er bedeutet. **(Hilfe)**
+> 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Rechne untereinander und schreibe zu jedem Betrag, was er bedeutet. **(Hilfe)**\
+>    Beginne so: Rückkaufpreis in drei Jahren = 2.850,00 € + 8 % davon = …
 >
 >    [[linien 7]]
 >    Lösung: siehe Lösung 4.3.1
@@ -76,7 +77,8 @@
 >    <div class="bz"><b>c)</b> Gib an, wie viel Saitgig in diesem Monat an der Miete verdient. <span class="a" style="min-width:30mm">100,00</span> €</div>
 >    <div class="bz">Begründe: <span class="a" style="min-width:120mm">Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.</span></div>
 
-> [!MERKE|zusammen] Sachwerte
+> [!MERKE|zusammen|braucht=4.3.6] Sachwerte
 > - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt.
 > - **Rendite** in % = \frac{(Miete im Jahr – Kosten im Jahr) · 100}{eingesetztes Geld} (mit Notar, Steuer, Makler)
 > - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Wohnungen vermietet man meist ohne Umsatzsteuer. Bei allen anderen Mieten rechnest du in diesem Heft mit 19 %, wenn nichts anderes dabeisteht.
+> - **Rückwärts:** Die Überweisung sind 119 %. Miete ohne Umsatzsteuer = Betrag : 1,19

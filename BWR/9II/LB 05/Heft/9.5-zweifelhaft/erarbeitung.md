@@ -57,7 +57,7 @@
 >    <div class="bz"><b>c)</b> Berechne, wie viel jetzt noch auf <code>2400 FO</code> steht. Mit diesem Geld kann Jakob am ehesten rechnen.</div>
 >
 >    [[53.786,35 – 11.900,00 – 9.520,00|82mm]] = [[32.366,35|30mm]] €
-> 3. In den Rechnungen steckt Umsatzsteuer. Schuldet Wiesgruber nach dem Umzug weniger als vorher? Begründe damit, warum du den ganzen Betrag umbuchst und die Umsatzsteuer nicht anfasst.
+> 3. In den Rechnungen steckt Umsatzsteuer. Schuldet Wiesgruber nach dem Umzug weniger als vorher? Begründe damit, warum die Umsatzsteuer bleibt, wie sie ist.
 >
 >    [[linien 2]]
 >    Lösung: Nein, er schuldet weiter alles. Verloren ist noch nichts. Die ganze Forderung wechselt nur das Konto.
