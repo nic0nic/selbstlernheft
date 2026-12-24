@@ -28,7 +28,7 @@
 >    ```
 
 > [!AUFGABEN|nr=1.6|zusammen] Vier Schubladen für das Eigenkapital
-> Auf der Bank fehlen 1.800,00 €. Das Vermögen sinkt, die Schulden bleiben gleich. Also **sinkt das Eigenkapital**. Kommt Geld oder eine Sache dazu, steigt es. Dafür kann es ganz verschiedene Gründe geben, betriebliche und private.
+> Auf der Bank fehlen 1.800,00 €. Das Vermögen sinkt, die Schulden bleiben gleich. Also **sinkt das Eigenkapital**. Kommt Vermögen ohne Schulden dazu, steigt es. Dafür kann es ganz verschiedene Gründe geben, betriebliche und private.
 > 2. Ordne die Vorgänge A bis F zu: Schreibe jeden Buchstaben in das passende Feld. Gib danach jedem Feld einen dieser vier Namen: **Aufwand**, **Ertrag**, **Privatentnahme**, **Privateinlage**. **(Hilfe)**
 >
 >    <div class="vorg"><p><b>A</b> Saitgig bezahlt Jakobs Krankenversicherung.</p><p><b>B</b> Saitgig verkauft Gitarren an ein Musikhaus.</p><p><b>C</b> Jakob erbt 20.000,00 € und zahlt sie auf das Geschäftskonto ein.</p><p><b>D</b> Saitgig spendet 500,00 € an die Jugendmusikschule. Der Betrieb bekommt dafür nichts, Jakob spendet als Privatperson.</p><p><b>E</b> Saitgig verbraucht Lack für neue Gitarren.</p><p><b>F</b> Jakobs privater Kastenwagen gehört ab heute dem Betrieb.</p></div>

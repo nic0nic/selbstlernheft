@@ -93,3 +93,20 @@ Viktor, Fachprüfer, 24.12.2026. Geprüft: Quellen zu 1.1 bis 1.4, Vorspann, Zus
 | Konzept, Abschnitt 4 | Prüffrage zum Führungsstil angeglichen |
 
 **Noch offen (Kann):** `Konzept.md` 6.3, Schritt 3 nennt als Tabellenzeile noch „Wer entscheidet?“, im Heft steht „Wer ist an der Entscheidung beteiligt?“.
+
+## Nachprüfung 2 (Viktor, 24.12.2026, Stand ee20fd0)
+
+**Urteil: online-reif**, sobald die Berichtigung in 1.6.2 gebaut ist. Geprüft wurden nur die Änderungen seit 3eb4f44, dazu Heft S. 1 bis 12 und 14 und Lösungen S. 8 bis 10 im Bild. Kein offenes Muss.
+
+- **1.1:** Die Übersicht steht vor 1.1.1, jeder Zettel passt zu genau einem Schritt. In 1.1.2 stimmen 15 Stück und 30 % vom Soll, das Vorzeichen entfällt. c) führt eindeutig auf „informieren und koordinieren“.
+- **1.2, Stab:** Alle Zeichnungen, Merkkasten, Zusammenfassung, Hilfen und Lösungen zeigen die seitliche Abzweigung. Der direkt angehängte Stab gilt ausdrücklich auch. In 1.2.8 c bleibt es bei Ebene 3, die Regel dazu steht im Merkkasten.
+- **1.4:** 1.4.1 ist ohne Hilfe lösbar. „Alles andere entscheidet weiterhin Jakob“ grenzt Emils Bereich ab, 1.4.2 bleibt eindeutig.
+- **1.5.2, 1.7.2:** Rechnung und Gegenkonten stimmen, die Angaben stehen vor der Aufgabe.
+- **Rolle:** 4 Abteilungsleiter, Aylin, Ben und 6 im Gitarrenbau sind 12, „du“ kommst dazu und stehst nicht im Organigramm. Die privaten Zahlen gibt Jakob selbst heraus.
+- **Verweise und AP-Angaben** stimmen weiter.
+
+| Selbst berichtigt | Änderung |
+|---|---|
+| 1.6.2, Einleitung | „Kommt Geld oder eine Sache dazu, steigt es“ stimmt nicht bei Kredit oder Kauf auf Ziel → „Kommt Vermögen ohne Schulden dazu, steigt es“ |
+
+**Offen (Sollte):** Bei 1.4 stehen die Abmachungen auf S. 9, Aufgabe 1.4.1 auf S. 10. Man muss blättern, und die neue Umbruchregel verlangt beides zusammen. Vorschlag: 1.4 auf S. 10 beginnen. Das ergibt vermutlich 25 Seiten, die Obergrenze wäre eingehalten.
