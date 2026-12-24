@@ -20,7 +20,7 @@
 > 9. Nenne zu jedem Fall die Ursache der Wertminderung.
 >
 >    **A** Nach einem Blitzschlag startet die Steuerung der Bandsäge nicht mehr.\
->    **B** Das Sägeblattlager und die Lager der Räder sind nach Jahren ausgeleiert.\
+>    **B** Die Bandführung und die Lager der Räder sind nach Jahren ausgeleiert.\
 >    **C** Ein neues Modell schneidet doppelt so schnell. Die alte Säge will niemand mehr kaufen.
 > 10. Sortiere in **abnutzbar** und **nicht abnutzbar**: Lieferwagen, Parkplatzgrundstück, Werkbank, Wiese hinter der Werkstatt, Bürogebäude.
 > 11. Zwei Maschinen haben je 20.000,00 € gekostet. Am Ende von Jahr 1 und Jahr 2 sind das die Restbuchwerte: Maschine A 16.000,00 € und 12.000,00 €, Maschine B 15.000,00 € und 11.250,00 €. Gib für jede an, ob **linear** oder **degressiv** abgeschrieben wird, und begründe mit den Abschreibungsbeträgen.

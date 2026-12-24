@@ -16,7 +16,7 @@ Berechne zuerst die drei Teile des Rückflusses: Abschreibung, kalkulatorische Z
 
 ### Hilfe 2.4.13 Welche Zahlen?
 
-Zum Rückfluss gehört nur, was im Betrieb bleibt. Lies in der Merkbox nach, was in der Formel für die Amortisationszeit steht.
+Zum Rückfluss gehört nur, was im Betrieb bleibt. Lies im Merkkasten nach, was in der Formel für die Amortisationszeit steht.
 
 # Lösungen
 
