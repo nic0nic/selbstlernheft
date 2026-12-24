@@ -1,7 +1,7 @@
 ## 5.3 Wie viel hat Jakob wirklich verloren?
 
 > [!DAS IST DER FALL|zusammen]
-> Es ist der 20. Juli {{GJ}}. Das Bandwerk Ottenhofer schuldet Saitgig 9.520,00 €. Im Juni hat es Insolvenz beantragt, seitdem ist die Forderung zweifelhaft und umgebucht. Heute schreibt das Amtsgericht: Der Antrag ist **mangels Masse** abgewiesen, das Vermögen reicht nicht einmal für die Kosten des Verfahrens. Auch der Inhaber, der privat haften muss, hat kein Vermögen mehr. Der Auszubildende Ben sagt: „Dann haben wir 9.520,00 € verloren.“ Aylin aus der Buchhaltung sagt: „Nein, 8.000,00 €.“ Du klärst, wer recht hat.
+> Es ist der 20. Juli {{GJ}}. Das Bandwerk Ottenhofer schuldet Saitgig 9.520,00 €. Im Juni hat es Insolvenz beantragt, seitdem ist die Forderung zweifelhaft und umgebucht. Heute schreibt das Amtsgericht: Der Antrag ist **mangels Masse** abgewiesen, das Vermögen reicht nicht einmal für die Kosten des Verfahrens. Auch Herr Ottenhofer, der privat haften muss, hat kein Vermögen mehr. Der Auszubildende Ben sagt: „Dann haben wir 9.520,00 € verloren.“ Aylin aus der Buchhaltung sagt: „Nein, 8.000,00 €.“ Du klärst, wer recht hat.
 
 > [!AUFGABEN|nr=5.3|zusammen] Zurück zum Verkauf
 > Im Februar hat Saitgig dem Bandwerk Gitarren und Bässe für 9.520,00 € verkauft. In diesem Betrag stecken 19 % Umsatzsteuer.
@@ -97,7 +97,7 @@
 > | = | **Umsatzsteuer im Ausfall** | 304,00 | 380,00 |
 
 > [!AUFGABEN|nr=5.3|zusammen] 20. Dezember: Eine Überraschung
-> Auf dem Bankkonto sind 3.570,00 € eingegangen. Der Inhaber, der für das Bandwerk Ottenhofer privat haftet, hat geerbt und zahlt einen Teil der alten Rechnung. **Abschreiben heißt nicht verzichten:** Er schuldet das Geld weiter. Auf `2470 ZWFO` steht von Ottenhofer aber seit Juli nichts mehr.
+> Auf dem Bankkonto sind 3.570,00 € eingegangen. Herr Ottenhofer, der für das Bandwerk privat haftet, hat geerbt und zahlt einen Teil der alten Rechnung. **Abschreiben heißt nicht verzichten:** Er schuldet das Geld weiter. Auf `2470 ZWFO` steht von Ottenhofer aber seit Juli nichts mehr.
 > 7. Entwickle den Buchungssatz. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Suche im Kontenplan bei den Erträgen das passende Konto: <span class="a" style="min-width:42mm">5495 EFO</span></div>
 >    <div class="bz"><b>b)</b> Lies im Merkkasten „Wann ändert sich die Umsatzsteuer?“ nach. Es gilt Regel Nr. <span class="a" style="min-width:12mm">2</span>, die Umsatzsteuer steht also im <span class="a" style="min-width:24mm">Haben</span>.</div>
@@ -114,7 +114,7 @@
 >    an 5495 EFO | 3.000,00
 >    4800 UST | 570,00
 >    ```
-> 8. Beantworte jetzt die Frage aus der Überschrift. An Ottenhofer hat Saitgig am Ende <span class="a" style="min-width:52mm">8.000,00 – 3.000,00</span> = <span class="a" style="min-width:26mm">5.000,00</span> € verloren, an Wiesgruber <span class="a" style="min-width:26mm">6.000,00</span> €.
+> 8. Wie viel hat Jakob wirklich verloren? Rechne mit den Nettobeträgen. An Ottenhofer hat Saitgig am Ende <span class="a" style="min-width:52mm">8.000,00 – 3.000,00</span> = <span class="a" style="min-width:26mm">5.000,00</span> € verloren, an Wiesgruber <span class="a" style="min-width:26mm">6.000,00</span> €.
 
 > [!MERKE|zusammen|braucht=5.3.9, 5.3.10, 5.3.11, 5.3.12, 5.3.13] Buchungskarten: Ausfall und spätere Zahlung
 > | Anlass | Buchungssatz | Brutto oder netto? | Umsatzsteuer |

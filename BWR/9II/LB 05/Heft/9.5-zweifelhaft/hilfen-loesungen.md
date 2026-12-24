@@ -95,7 +95,7 @@ Wiesgruber besitzt noch 110.000,00 €. Dem Großhandel schuldet er 110.000,00 �
 **b)** Gerecht ist: [[Alle bekommen den gleichen Anteil von dem, was Wiesgruber ihnen schuldet.]]
 
 - „Alle gleich viel“ passt nicht: Saitgig bekäme 22.000,00 €, also mehr als die 11.900,00 €, die Wiesgruber schuldet. Der Großhandel bekäme nur ein Fünftel seiner Forderung.
-- „Die kleinsten zuerst“ passt nicht: Saitgig bekäme alles, der Großhandel fast nichts.
+- „Die kleinsten zuerst“ passt nicht: Saitgig bekäme alles, der Großhandel gar nichts. Das Geld ist schon bei der Vermieterin zu Ende.
 
 ### Lösung 5.2.5 Was bekommt Saitgig?
 

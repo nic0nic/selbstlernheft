@@ -108,21 +108,7 @@
           "hilfreich": [
             "9.5-factoring"
           ],
-          "ap": [],
-          "ap_mit": [
-            {
-              "ap": "AP 2023 HT 7",
-              "braucht": [
-                "9.5-factoring"
-              ]
-            },
-            {
-              "ap": "AP 2025 HT 6",
-              "braucht": [
-                "9.5-factoring"
-              ]
-            }
-          ]
+          "ap": []
         }
       ]
     }

@@ -125,4 +125,4 @@
 >    <div class="bz"><b>b)</b> Berechne, um wie viel der Gewinn sinkt: <span class="a" style="min-width:52mm">9.700,00 + 1.200,00</span> = <span class="a" style="min-width:28mm">10.900,00</span> €</div>
 
 > [!VERKNÜPFUNG|klasse=vk]
-> Eine Maschine wird direkt abgeschrieben: Ihr Wertverlust geht vom Konto `0700 MA` weg (Lernbereich 2). Weitere Buchungen zum Jahresabschluss folgen in der 10. Klasse.
+> Eine Maschine wird direkt abgeschrieben: Ihr Wertverlust geht vom Konto `0700 MA` weg (Lernbereich 2). Buchungen zum 31.12. heißen in der Prüfung **vorbereitende Abschlussbuchungen**. Weitere folgen in der 10. Klasse.

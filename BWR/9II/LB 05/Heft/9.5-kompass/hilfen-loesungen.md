@@ -16,11 +16,11 @@
 ### Lösung 5.6.1 Drei Gründe
 
 > [!RECHNUNG|zusammen]
-> | Grund | Karten | Umsatzsteuer auf der Karte |
+> | Das ist passiert | Karten | Umsatzsteuer auf der Karte |
 > |---|---|---|
 > | Der Verlust steht fest. | [[D, E]] | im Soll |
 > | Abgeschriebenes Geld kommt doch. | [[F]] | im Haben |
-> | Weder noch. | [[A, B, C, G, H]] | kommt nicht vor |
+> | Keines von beiden. | [[A, B, C, G, H]] | kommt nicht vor |
 
 **Typischer Fehler:** G und H bei „Der Verlust steht fest“. Am 31.12. wird der Verlust aber nur geschätzt.
 

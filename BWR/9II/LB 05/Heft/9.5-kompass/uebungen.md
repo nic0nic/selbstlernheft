@@ -28,4 +28,4 @@
 > 5. Drei der vier Buchungen sind falsch. Finde sie, beschreibe jeweils den Fehler und bilde den richtigen Buchungssatz. **(Hilfe)**
 
 > [!AUFGABEN|nr=5.6|zusammen] Wie in der Prüfung
-> 6. Bearbeite zwei ganze Prüfungsaufgaben ohne Hilfen, je etwa 15 Minuten: **a)** AP 2023 HT 7, **b)** AP 2025 HT 6. Die Teile darin kennst du aus den Abschnitten zu Zahlungsverzug, Insolvenz, Ausfall, Wertberichtigung und Factoring (5.5).
+> 6. Diese Aufgabe ist ein Zusatz für alle, die die Originalprüfungen haben. Bearbeite zwei ganze Prüfungsaufgaben ohne Hilfen, je etwa 15 Minuten: **a)** AP 2023 HT 7, **b)** AP 2025 HT 6. Hast du Abschnitt 5.5 (Factoring) nicht im Heft, lässt du 2023 HT 7.4 und 2025 HT 6.2 weg.

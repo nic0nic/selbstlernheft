@@ -31,7 +31,7 @@ BLOCK = [['Übungen: Bearbeite sie auf einem Block', 'Übungen'],
 
 def lies(p):
     """Wie bauen.lies, aber {{GJ}} bleibt für den Browser stehen."""
-    return p.read_text(encoding='utf-8').replace(' €', '\u00a0€').strip() if p.exists() else ''
+    return bauen.fest(p.read_text(encoding='utf-8')).strip() if p.exists() else ''
 
 
 def mit_jahr(text):

@@ -22,13 +22,13 @@
 > 3. In allen anderen Fällen → Umsatzsteuer **nicht anfassen**.
 
 > [!AUFGABEN|nr=5.6|zusammen] Drei Gründe für acht Karten
-> 1. Ordne jede Karte einem Grund zu. Schreibe die Buchstaben in die Tabelle. Kontrolliere dich mit den drei Regeln zur Umsatzsteuer: Passt die Umsatzsteuer auf der Karte dazu? **(Hilfe)**
+> 1. Was ist auf jeder Karte mit dem Geld passiert? Schreibe die Buchstaben in die passende Zeile. Kontrolliere dich mit den drei Regeln zur Umsatzsteuer: Passt die Umsatzsteuer auf der Karte dazu? **(Hilfe)**
 >
->    | Grund | Karten |
+>    | Das ist passiert | Karten |
 >    |---|---|
 >    | Der Verlust steht fest. | [[D, E|70mm]] |
 >    | Abgeschriebenes Geld kommt doch. | [[F|70mm]] |
->    | Weder noch. | [[A, B, C, G, H|70mm]] |
+>    | Keines von beiden. | [[A, B, C, G, H|70mm]] |
 
 > [!AUFGABEN|nr=5.6|zusammen] Der Entscheidungsbaum
 > Der Baum gilt für alles, was **nach dem Verkauf** passiert. Passieren zwei Dinge, gehst du zweimal durch.

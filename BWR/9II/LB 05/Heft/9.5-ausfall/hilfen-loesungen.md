@@ -119,7 +119,7 @@ an 2470 ZWFO | 11.900,00
 
 ### Lösung 5.3.7 Das Geld kommt doch noch
 
-Der Inhaber zahlt 3.570,00 € auf die Forderung, die im Juli abgeschrieben wurde.
+Herr Ottenhofer zahlt 3.570,00 € auf die Forderung, die im Juli abgeschrieben wurde.
 
 **a)** [[5495 EFO]], „Erträge aus abgeschriebenen Forderungen“
 

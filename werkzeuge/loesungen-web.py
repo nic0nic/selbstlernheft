@@ -14,7 +14,7 @@ Ergebnis: index.html (Vorlage loesungen-web.html, dazu die Übersicht) und je Le
 import glob, hashlib, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
-import einstellungen, qr
+import bauen, einstellungen, qr
 
 HIER = Path(__file__).resolve().parent
 QUELLE = HIER.parent / 'BWR/9II'
@@ -30,7 +30,7 @@ def finde_blatt():
 
 
 def lies(p):
-    return p.read_text(encoding='utf-8').replace(' €', '\u00a0€') if p.exists() else ''
+    return bauen.fest(p.read_text(encoding='utf-8')) if p.exists() else ''
 
 
 def klartext(s):

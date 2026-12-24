@@ -16,7 +16,7 @@
 /* Übungen auf dem Block: Konten nur zum Lesen, deshalb niedrige Zeilen */
 .s .liste .task .tk tr:not(.tt) td{height:5.6mm}
 .bz{margin:1mm 0 .5mm}.task .buchungen{margin-left:11mm}
-.tk{table-layout:fixed}.tk tr td:nth-child(n){width:25%}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}
+.tk{table-layout:fixed}.tk tr td:nth-child(n){width:25%}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}.tk .a{font-size:8pt}
 .seiten .tk td{white-space:normal}.seiten.breit .tk tr:not(.tt) td{vertical-align:top}.seiten.breit{grid-template-columns:1fr}
 .s .task .tk tr:not(.tt) td{border-bottom:.4pt solid #999}
 .summen{display:grid;grid-template-columns:1fr 1fr;max-width:none;margin:0 0 2mm;font-size:9.5pt}.summen>span{text-align:right;padding-right:1mm}

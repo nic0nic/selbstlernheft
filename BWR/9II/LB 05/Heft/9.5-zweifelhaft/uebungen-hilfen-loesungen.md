@@ -17,7 +17,7 @@
 
 ### Hilfe 5.2.11 Aussagen und Folgen
 
-- a) Gehe im Schaubild „Antrag, Prüfung, Eröffnung“ jeden Weg mit dem Finger nach.
+- a) Gehe im Schaubild bei Aufgabe 5.2.6 jeden Weg mit dem Finger nach.
 - b) Überlege bei jeder der drei Personen, was sie verlieren kann oder nicht mehr darf.
 
 # Lösungen
@@ -28,7 +28,7 @@
 |---|---|---|
 | A | [[nein]] | erst in zwei Wochen fällig, zahlt immer pünktlich |
 | B | [[ja]] | dritte Mahnung ohne Antwort |
-| C | [[nein]] | eine Mahnung, bisher zuverlässig |
+| C | [[nein]] | eine Mahnung, bisher immer bezahlt |
 | D | [[ja]] | bittet um Stundung |
 | E | [[ja]] | Insolvenzantrag |
 | F | [[nein]] | noch nicht fällig, zahlt am Ende der Frist |

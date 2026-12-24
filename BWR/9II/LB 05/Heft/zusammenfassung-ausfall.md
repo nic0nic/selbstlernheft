@@ -17,14 +17,14 @@
 > | ein Unternehmen | Basiszinssatz + 9 Prozentpunkte | 40,00 € |
 > | eine Privatperson (Verbraucher) | Basiszinssatz + 5 Prozentpunkte | keine |
 >
-> Auf Zinsen und Gebühr kommt keine Umsatzsteuer: Keine Lieferung, keine Umsatzsteuer.
+> Der Verzug beginnt am Tag nach dem Zahlungstermin. Der Basiszinssatz steht im Bundesanzeiger. Keine Lieferung, keine Umsatzsteuer auf Zinsen und Gebühr.
 
 > [!MERKE|zusammen|klasse=zf] Drei Arten von Forderungen
 > | Forderung | Daran erkennt man sie |
 > |---|---|
-> | **einwandfrei** | noch nicht fällig oder erst einmal gemahnt, Kunde zahlt sonst zuverlässig |
+> | **einwandfrei** | noch nicht fällig oder erst einmal gemahnt, Kunde hat bisher immer bezahlt |
 > | **zweifelhaft** | mehrmals gemahnt, Bitte um Aufschub (Stundung) oder Insolvenzantrag |
-> | **uneinbringlich** | Verfahren beendet oder abgelehnt, kein Vermögen mehr da |
+> | **uneinbringlich** | Verfahren beendet oder Antrag abgewiesen, kein Vermögen mehr da |
 
 > [!MERKE|zusammen|klasse=zf] Insolvenz
 > - **Insolvenzquote** in % = (Vermögen – Kosten des Verfahrens) · 100 : alle Schulden

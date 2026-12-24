@@ -292,7 +292,7 @@ input[type=number]{width:92px}
       if (hat(id + '/u')) out.push(...stueck(id + '/u'));
       out.push(...merkkaesten(out.splice(anfang), x.nr, sammlung[b.key] = sammlung[b.key] || []));
       const ap = [...(x.ap || []), ...(x.ap_mit || []).filter(m => m.braucht.every(v => da.has(v))).map(m => m.ap)].sort();
-      if (ap.length) out.push(html(`<div class="roh" data-ap="${x.nr}"><div class="ap">Jetzt lösbar: <b>${text(ap.join(', '))}</b></div></div>`));
+      if (ap.length) out.push(html(`<div class="roh" data-ap="${x.nr}"><div class="ap">Jetzt lösbar: <b>${ap.map(a => text(a).replace(/ /g, '&nbsp;')).join(', ')}</b></div></div>`));
       const letzter = !ids.slice(i + 1).some(j => AB[j].bereich === b);
       if (letzter && sammlung[b.key].length) out.push(html(`<h3 class="h3" data-kasten="${b.key}/merke">Merkkästen: ${text(b.titel)}</h3>`), ...sammlung[b.key]);
       if (letzter && hat(b.key + '/zf')) {

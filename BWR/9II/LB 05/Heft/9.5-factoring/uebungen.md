@@ -1,7 +1,7 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=5.5|zusammen] Vorteil oder Nachteil?
-> 5. Ein Unternehmen verkauft seine Forderungen an einen Factor. Ordne jede Aussage in eine Tabelle mit den Spalten „Vorteil“ und „Nachteil“ für das Unternehmen ein. Es genügt der Buchstabe.
+> 5. Angenommen, Saitgig verkauft Forderungen an einen Factor. Ordne jede Aussage in eine Tabelle mit den Spalten „Vorteil“ und „Nachteil“ für Saitgig ein. Es genügt der Buchstabe.
 >
 >    **a)** Der Factor mahnt, Aylin hat weniger Arbeit.\
 >    **b)** Der Factor mahnt, ein Stammkunde ist verärgert.\

@@ -162,7 +162,7 @@ Der Ablauf geht vorwärts: 10.06. (7.1), 15.06. und 01.08. (7.2), 20.07., 10.12.
 - Die Ausgangsbilanz enthält keine EWB und keine PWB. Saitgig bildet beide {{GJ}} zum ersten Mal („Neubildung“).
 - **Keine Forderung, die ausfällt oder berichtigt wird, enthält Verzugszinsen oder Mahngebühren.** Sonst wäre „: 1,19“ falsch, denn darauf fällt keine Umsatzsteuer an. Das gilt auch für alle neuen Aufgaben. Dem Schüler sagt es die Akte Wiesgruber (7.2).
 - Ein echtes Insolvenzverfahren dauert meist länger als ein paar Monate. Hier endet es im selben Jahr, damit keine alte EWB aufzulösen ist. Ein Satz im Heft sagt das.
-- Übungen führen keine weiteren Kundennamen ein („ein Musikladen“). Im Arbeitsplan am Heftanfang steht eine Liste „Wer ist wer?“ mit den vier Hauptkunden.
+- Übungen führen keine weiteren Kundennamen ein („ein Musikladen“).
 
 ## 6. Verwechslungsgefahr: so entsteht die Entscheidungshilfe
 

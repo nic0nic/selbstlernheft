@@ -59,10 +59,15 @@ def finde_blatt():
     return max(treffer, key=os.path.getmtime)
 
 
+def fest(text):
+    """Festes Leerzeichen vor € und bei Zahlen vor %."""
+    return re.sub(r'(?<=\d) %', '\u00a0%', text.replace(' €', '\u00a0€'))
+
+
 def lies(p, gj):
     if not p.exists():
         return ''
-    return re.sub(r'\{\{GJ\s*([+-]\s*\d+)?\s*\}\}', lambda m: str(gj + int((m[1] or '0').replace(' ', ''))), p.read_text(encoding='utf-8')).replace(' €', '\u00a0€').strip()
+    return fest(re.sub(r'\{\{GJ\s*([+-]\s*\d+)?\s*\}\}', lambda m: str(gj + int((m[1] or '0').replace(' ', ''))), p.read_text(encoding='utf-8'))).strip()
 
 
 def main():
@@ -97,6 +102,7 @@ def main():
     # Mitgedruckt wird, was gewählt ist und schon Bausteine hat
     dabei = {i for i in alle if (not nur or i in nur) and any((lb / i / f'{t}.md').exists() for t in {'erarbeitung', 'uebungen'} - ohne)}
     heft, hilfen, loesungen = [], [], []
+    luecke = False
     for bereich in bereiche:
         teile = []
         for x in bereich['abschnitte']:
@@ -105,6 +111,7 @@ def main():
                 continue
             fehlt = set(x.get('voraussetzungen', [])) & set(alle) - dabei
             if fehlt:
+                luecke = True
                 print(f"Hinweis: {ident} setzt {', '.join(sorted(fehlt))} voraus.")
             ap = x.get('ap', []) + [m['ap'] for m in x.get('ap_mit', []) if set(m['braucht']) <= dabei]
             d = lb / ident
@@ -120,7 +127,7 @@ def main():
                     hilfen.append(h.replace('# Hilfen', '').strip())
                     loesungen.append(s.strip())
             if ap:
-                teile.append(f'<div class="ap">Jetzt lösbar: <b>{", ".join(sorted(ap))}</b></div>')
+                teile.append(f'<div class="ap">Jetzt lösbar: <b>{", ".join(a.replace(" ", "&nbsp;") for a in sorted(ap))}</b></div>')
         if teile:
             z = '' if 'zusammenfassung' in ohne else lies(lb / f'zusammenfassung-{bereich["name"]}.md', o.gj)
             heft += [lies(lb / f'bereich-{bereich["name"]}.md', o.gj), *teile, z]
@@ -128,7 +135,7 @@ def main():
         sys.exit('Keine Bausteine gefunden.')
     # Beginnt die Auswahl nicht mit Abschnitt 1, sagt der Kopf, dass nichts fehlt
     erste = re.search(r'^## <span class="nr">([\d.]+)', '\n'.join(heft), flags=re.M)
-    start = f'Dieses Heft beginnt mit Abschnitt {erste[1]}. Es fehlt nichts. ' if erste and not erste[1].endswith('.1') else ''
+    start = f'Dieses Heft beginnt mit Abschnitt {erste[1]}. {"" if luecke else "Es fehlt nichts. "}' if erste and not erste[1].endswith('.1') else ''
     beispiel = f'{erste[1]}.2' if erste else '1.5.2'
     if not o.ohne_vorspann:
         titel, _, rest = heft[0].partition('\n')

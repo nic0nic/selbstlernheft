@@ -50,7 +50,7 @@
 >    ```
 
 > [!AUFGABEN|nr=3.10|zusammen] Unterlage 3: Geld für eine offene Rechnung
-> Der Musikversand Zupfinger GmbH hat Gitarren gekauft und schuldet Saitgig 47.600,00 €. Er zahlt erst in 90 Tagen. Saitgig könnte die Forderung an die Eulenried Factoring GmbH **verkaufen**. Diese zahlt sofort und behält 3 % der Forderung als Gebühr. Dafür bekommt sie später das ganze Geld vom Kunden. Das nennt man **Factoring**.
+> Der Musikversand Zupfinger hat Gitarren gekauft und schuldet Saitgig 47.600,00 €. Er zahlt erst in 90 Tagen. Saitgig könnte die Forderung an die Eulenried Factoring GmbH **verkaufen**. Diese zahlt sofort und behält 3 % der Forderung als Gebühr. Dafür bekommt sie später das ganze Geld vom Kunden. Das nennt man **Factoring**.
 > 5. Untersuche das Angebot. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Gebühr.</div>
 >

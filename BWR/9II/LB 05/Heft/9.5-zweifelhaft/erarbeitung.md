@@ -4,7 +4,7 @@
 > Es ist der 15. Juni {{GJ}}. Vier Kunden haben ihre Rechnungen noch nicht bezahlt. Zusammen schulden sie Saitgig 53.786,35 €. Jakob will mit dem Geld Holz kaufen. Aylin aus der Buchhaltung bremst ihn: „So viel ist es nur auf dem Papier.“ Du gehst die Akten der Kunden durch und klärst, womit Jakob rechnen kann.
 
 > [!MATERIAL|zusammen] Fünf Kundenakten
-> <div class="karten k2"><div><b>A: Musikhaus Notenschlüssel OHG</b><p><b>17.850,00 €</b>, fällig am 30. Juni</p><p>Stammkunde. Hat bisher jede Rechnung pünktlich bezahlt.</p></div><div><b>B: Musikhaus Dreiklinger GmbH</b><p><b>14.516,35 €</b> (mit Verzugszinsen und Mahngebühr), fällig seit 25. April</p><p>Am 10. Juni zum ersten Mal gemahnt. Antwort: „Das Geld kommt noch in diesem Monat.“ Hat bisher immer bezahlt, nur oft zu spät.</p></div><div><b>C: Gitarrenstube Wiesgruber e. K.</b><p><b>11.900,00 €</b>, fällig seit 10. März</p><p>Im April und im Mai gemahnt, keine Antwort. Verzugszinsen und Mahngebühren hat Jakob nicht berechnet. Am 12. Juni schreibt Herr Wiesgruber: „Ich kann zurzeit nicht zahlen. Bitte warten Sie bis zum Herbst.“</p></div><div><b>D: Bandwerk Ottenhofer KG</b><p><b>9.520,00 €</b>, fällig seit 20. März</p><p>Zeitung vom 13. Juni: „Das Bandwerk Ottenhofer kann seine Rechnungen nicht mehr bezahlen. Gestern hat es beim Amtsgericht einen <b>Insolvenzantrag</b> gestellt.“</p></div></div>
+> <div class="karten k2"><div><b>A: Musikhaus Notenschlüssel OHG</b><p><b>17.850,00 €</b>, fällig am 30. Juni</p><p>Stammkunde. Hat bisher jede Rechnung pünktlich bezahlt.</p></div><div><b>B: Musikhaus Dreiklinger GmbH</b><p><b>14.516,35 €</b> (mit Verzugszinsen und Mahngebühr), fällig seit 25. April</p><p>Am 10. Juni zum ersten Mal gemahnt. Antwort: „Das Geld kommt noch in diesem Monat.“ Hat bisher jede Rechnung bezahlt, manchmal erst nach der ersten Mahnung.</p></div><div><b>C: Gitarrenstube Wiesgruber e. K.</b><p><b>11.900,00 €</b>, fällig seit 10. März</p><p>Im April und im Mai gemahnt, keine Antwort. Verzugszinsen und Mahngebühren hat Jakob nicht berechnet. Am 12. Juni schreibt Herr Wiesgruber: „Ich kann zurzeit nicht zahlen. Bitte warten Sie bis zum Herbst.“</p></div><div><b>D: Bandwerk Ottenhofer KG</b><p><b>9.520,00 €</b>, fällig seit 20. März</p><p>Zeitung vom 13. Juni: „Das Bandwerk Ottenhofer kann seine Rechnungen nicht mehr bezahlen. Gestern hat es beim Amtsgericht einen <b>Insolvenzantrag</b> gestellt.“</p></div></div>
 >
 > <div class="karten k1"><div><b>E: ein Musikladen, alter Fall.</b> Der Laden ist aufgelöst, alles ist verkauft. Das Gericht schreibt: „Das Verfahren ist beendet. Für Saitgig ist kein Geld übrig.“ Diese Forderung ist in den 53.786,35 € nicht enthalten.</div></div>
 
@@ -22,9 +22,9 @@
 > [!MERKE|zusammen|braucht=5.2.2, 5.2.8, 5.2.9] Drei Arten von Forderungen
 > | Forderung | Das Geld … | Daran erkennt man es |
 > |---|---|---|
-> | **einwandfrei** | kommt wohl | noch nicht fällig oder erst **einmal** gemahnt, Kunde zahlt sonst zuverlässig |
+> | **einwandfrei** | kommt wohl | noch nicht fällig oder erst **einmal** gemahnt, Kunde hat bisher immer bezahlt |
 > | **zweifelhaft** | ist fraglich | **mehrmals** gemahnt, Bitte um Aufschub (**Stundung**) oder Insolvenzantrag |
-> | **uneinbringlich** | kommt sicher nicht mehr | Verfahren beendet oder abgelehnt, kein Vermögen mehr da |
+> | **uneinbringlich** | kommt sicher nicht mehr | Verfahren beendet oder Antrag abgewiesen, kein Vermögen mehr da |
 >
 > Wie sicher ein Kunde zahlen kann und zahlen wird, nennt man seine **Bonität**.
 

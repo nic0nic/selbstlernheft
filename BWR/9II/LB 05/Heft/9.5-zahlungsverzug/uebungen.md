@@ -12,7 +12,7 @@
 >    **d)** Bilde den Buchungssatz zur Mahnung.
 
 > [!AUFGABEN|nr=5.1|zusammen] Eine Privatkundin zahlt zu spät
-> 9. Eine Privatperson (Verbraucher) hat bei Saitgig eine Gitarre Riff One für 761,60 € gekauft. Sie ist seit 72 Zinstagen in Verzug. Der Basiszinssatz beträgt 2,00 % (angenommen). Saitgig verlangt alles, was nach dem Gesetz erlaubt ist. **(Hilfe)**
+> 9. Eine Privatperson (Verbraucher) hat bei Saitgig eine Gitarre Riff One für 761,60 € gekauft. Sie ist seit 72 Zinstagen in Verzug. Der Basiszinssatz beträgt 2,00 % (angenommen). Saitgig verlangt Verzugszinsen und, falls sie hier erlaubt ist, auch die Pauschale. **(Hilfe)**
 >
 >    **a)** Berechne, wie viel die Kundin insgesamt überweisen muss.\
 >    **b)** Bilde den Buchungssatz zur Mahnung.

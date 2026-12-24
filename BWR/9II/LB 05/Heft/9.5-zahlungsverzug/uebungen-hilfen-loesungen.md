@@ -45,7 +45,7 @@ an 5710 ZE | 50,58
 
 **a)** Verzugszinssatz: 2,00 + 5 = [[7]] %\
 Verzugszinsen: 761,60 · 7 · 72 : (100 · 360) = [[10,66]] €\
-Eine Pauschale (Mahngebühr) darf Saitgig nach dem Merkkasten [[nicht]] verlangen.\
+Die Pauschale von 40,00 € darf Saitgig nach dem Merkkasten [[nicht]] verlangen.\
 761,60 + 10,66 = [[772,26]] €
 
 **b)**

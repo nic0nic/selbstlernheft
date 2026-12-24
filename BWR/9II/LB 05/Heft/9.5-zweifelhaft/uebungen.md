@@ -5,7 +5,7 @@
 >
 >    **A** Die Rechnung ist erst in zwei Wochen fällig. Der Kunde zahlt immer pünktlich.\
 >    **B** Die dritte Mahnung ist ohne Antwort geblieben.\
->    **C** Der Kunde hat eine Mahnung bekommen. Er hat bisher zuverlässig gezahlt und kündigt das Geld für nächste Woche an.\
+>    **C** Der Kunde hat eine Mahnung bekommen. Er hat bisher immer bezahlt und kündigt das Geld für nächste Woche an.\
 >    **D** Der Kunde bittet um Stundung bis zum nächsten Frühjahr.\
 >    **E** Der Kunde hat beim Amtsgericht einen Insolvenzantrag gestellt.\
 >    **F** Der Kunde nutzt die Zahlungsfrist immer bis zum letzten Tag aus und zahlt dann. Die neue Rechnung ist in zehn Tagen fällig.
