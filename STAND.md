@@ -49,4 +49,4 @@ Zurzeit nichts.
 4. Offen aus dem Abgleich: neun Kann-Punkte und eine Regel, was in der Zusammenfassung entfällt, wenn ein Abschnitt abgewählt ist. Vor der HTML-Auswahl klären.
 5. Vor dem Bau von LB 03: Kaufpreis der Fräse in AP 2023 NT 3.2.5 im Original ansehen (77.610,00 € ist auch der Auszahlungsbetrag des Darlehens).
 6. Vor dem Bau von LB 04: Beleg „Wertpapierabrechnung“ anlegen, Kursdiagramm zu AP 2024 NT 2.4 und 2.5 im Original prüfen.
-7. **Idee der Lehrkraft:** Lösungen online auf vibe learning, QR-Code und Link an den Aufgaben. Technisch möglich (Seiten dort sind ohne Anmeldung erreichbar, `qrencode` ist installiert). Wartet auf die Zusage zum Vorschlag.
+7. **Online-Lösungen mit QR-Code** (Wunsch der Lehrkraft): Quelle und Bau nur hier im Repo, fertige Dateien kopiert ein Skript nach `vibe-learning/pb_public/` (Vorbild: `scripts/pockettype/nach-vibe-learning.sh`). Dort nie von Hand ändern, Lizenzhinweis CC BY-SA mitliefern. Feste Adressen je Aufgabe, zuerst „Hilfe“ und „Lösung“ als Knöpfe, ein QR-Code je Aufgabenblock (`qrencode`), abschaltbar. Beginnt, wenn Mara fertig ist. Die Adresse vor dem ersten Druck mit der Lehrkraft festlegen.

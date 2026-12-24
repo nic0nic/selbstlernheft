@@ -44,7 +44,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 
 ## Rückmeldung der Lehrkraft zum ersten gebauten Bereich (24.12.2026)
 
-- **Keine Lückentexte in der Erarbeitung.** Wörter oder Satzteile, die ohne Vorwissen nicht zu erschließen sind, nie als Lücke. Stattdessen eine eindeutige Aufgabe mit Operator, oder der Satz steht einfach als Infotext da. Eine Wortlücke nur ausnahmsweise und dann mit Wortspeicher. Insgesamt deutlich weniger Lücken.
+- **Lückentexte nur, wo sie wirklich etwas bringen.** Sie sind erlaubt, aber oft die bequeme Lösung. Vor jeder Lücke fragen: Kann der Schüler sie mit dem füllen, was bis dahin im Heft steht? Weiß er, was gemeint ist? Lernt er dabei etwas? Sonst geht es besser: eindeutige Aufgabe mit Operator, Infotext ohne Lücke, oder ein Wortspeicher dazu. Nicht zu viele Lücken auf einmal.
 - Platz für Ergebnisse gibt es weiter: Rechenfelder, Tabellen, T-Konten, Buchungssätze. Der Schüler muss vorher wissen, was dort hineingehört.
 - Gehört ein Wert im Text zu einer Stelle in einer Rechnung oder Tabelle, bekommen beide dieselbe **Zahl im Kreis** (①, ②).
 - **Saitgig nicht immer wieder vorstellen.** Das ganze Heft spielt dort. Wer Jakob ist und was der Betrieb macht, steht einmal vorn.
