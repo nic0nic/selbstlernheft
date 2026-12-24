@@ -20,11 +20,7 @@
 
 > [!AUFGABEN|nr=2.5|zusammen] Was hat die Fräse gekostet?
 > 1. Berechne die AK der CNC-Fräse mit den Beträgen aus der Rechnung.
->    <div class="bz"><b>a)</b> Listenpreis – Rabatt + Fracht + Montage = <span class="a" style="min-width:36mm">80.000,00</span> € ①</div>
->    <div class="bz"><b>b)</b> Vergleiche ① mit dem Listenpreis. Erkläre mit Beträgen aus der Rechnung, was dir auffällt.</div>
->
->    [[linien 1]]
->    Lösung: Beide sind gleich, denn der Rabatt ist so hoch wie Fracht und Montage zusammen (4.000,00 €).
+>    <div class="bz">Listenpreis – Rabatt + Fracht + Montage = <span class="a" style="min-width:36mm">80.000,00</span> € ①</div>
 
 > [!AUFGABEN|nr=2.5|zusammen] Ein Konto oder zwei?
 > Maschinen haben das Konto `0700 MA`. Aylin aus der Buchhaltung gibt dir eine Regel mit: „Auf dem Konto einer Anlage müssen die **vollen AK** stehen.“
@@ -46,7 +42,7 @@
 > | `0700 MA` | `0840 FP` | `0860 BM` | `0870 BGA` |
 
 > [!AUFGABEN|nr=2.5|zusammen] Buchen wie beim Einkauf
-> Beim Einkauf von Werkstoffen auf Ziel buchst du den Aufwand und die Vorsteuer an die Verbindlichkeiten. Hier ist es genauso. Nur steht statt des Aufwandskontos das Konto der Anlage.
+> **Auf Ziel** heißt: Saitgig bezahlt erst später und hat bis dahin Verbindlichkeiten (`4400 VE`). So buchst du Holz für 100,00 € netto: `6000 AWR` 100,00 und `2600 VORST` 19,00 an `4400 VE` 119,00. Bei einer Anlage steht statt des Aufwandskontos das Konto der Anlage.
 > 3. Im Buchungsprogramm steht schon ein Entwurf: `0700 MA` an `4400 VE` 95.200,00 €. Erkläre den Fehler in einem Satz.
 >
 >    [[linien 1]]

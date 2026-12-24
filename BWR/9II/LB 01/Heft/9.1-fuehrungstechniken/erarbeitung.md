@@ -21,7 +21,7 @@
 >    Theresa bekommt [[eine Grenze|32mm]], Emil [[einen Bereich|32mm]], Goran [[ein Ziel|32mm]].
 
 > [!MERKE|zusammen|klasse=zf|braucht=1.4.3, 1.4.4] Drei Führungstechniken
-> **Mit guten Abmachungen muss der Chef nur noch wenig selbst entscheiden.** Die Namen sind englisch.
+> **Jakob schafft es zum Konzert:** Selbst beantworten muss er nur zwei der fünf Anfragen.
 >
 > | Technik | Was bekommt der Mitarbeiter? | Vorteil | Nachteil |
 > |---|---|---|---|

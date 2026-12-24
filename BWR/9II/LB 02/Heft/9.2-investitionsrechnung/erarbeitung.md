@@ -27,7 +27,7 @@
 > **Fixe Kosten** bleiben bei jeder Stückzahl gleich. **Variable Kosten** fallen für jedes Stück an: Strom, Werkzeug, Handarbeit.
 
 > [!AUFGABEN|nr=2.4|zusammen] Zinsen, die niemand bezahlt
-> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank würde es Zinsen bringen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist. Sie heißen <b>kalkulatorische Zinsen</b>.<br>Am Anfang stecken 80.000,00 € in der Fräse. Jedes Jahr kommt ein Teil davon über die Verkaufspreise zurück. Für die Zinsen nimmt man den <b>Durchschnitt</b>: den Betrag nach der halben Zeit, wo die gestrichelte Linie die schräge trifft.</p><img src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
+> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank würde es Zinsen bringen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist. Sie heißen <b>kalkulatorische Zinsen</b>.<br>Am Anfang stecken 80.000,00 € in der Fräse, am Ende nichts mehr. Die Verkaufspreise bringen das Geld nach und nach zurück. Die Zinsen rechnet man deshalb vom <b>Durchschnitt</b>. Das ist der Betrag nach der halben Zeit.</p><img src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
 >
 > 2. Berechne die kalkulatorischen Zinsen für Angebot 1. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Lies ab, wie viel nach der halben Zeit noch in der Fräse steckt: <span class="a" style="min-width:32mm">40.000,00</span> €</div>
@@ -56,7 +56,7 @@
 >
 >    [[54.000,00|34mm]] – [[48.800,00|34mm]] = [[5.200,00|30mm]] €
 
-<div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
+<div class="pause"><b>Pause.</b> Teil A ist geschafft! Hattest du richtig getippt? Teil B dauert ungefähr 45 Minuten.</div>
 
 > [!NEUES WORT|zusammen] Kostenvergleichsrechnung
 > Man berechnet für jede Anlage die Gesamtkosten im Jahr, wie in Teil A, und wählt die niedrigeren.
@@ -67,7 +67,7 @@
 >    [[300,00|26mm]] : [[100,00|26mm]] = [[3|16mm]] Jahre
 
 > [!AUFGABEN|nr=2.4|zusammen] Was bleibt im Betrieb?
-> Auch die Fräse verdient ihr Geld zurück, denn die Kunden bezahlen das Fräsen im Verkaufspreis mit. Bei Angebot 1 verteilt sich ihr Geld so:
+> Auch die Fräse verdient ihr Geld zurück, denn die Kunden bezahlen das Fräsen im Verkaufspreis mit. Angenommen, sie zahlen dafür 63.200,00 € im Jahr. Bei Angebot 1 verteilt sich das Geld so:
 >
 > ![Balken 63.200 Euro, fünf Teile: Strom, Werkzeug, Handarbeit; Abschreibung; Wartung und Versicherung; kalkulatorische Zinsen; zusätzlicher Gewinn|100%](../../Ressources/erloes-balken.svg)
 >
@@ -90,7 +90,7 @@
 >    | + | [[zusätzlicher Gewinn ②]] | [[14.400,00]] | [[9.200,00]] |
 >    | **=** | **Rückfluss** | [[32.000,00]] | [[22.400,00]] |
 >
->    <div class="bz"><b>b)</b> Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr dazukommt. Berechne genauso, nach wie vielen Jahren die AK von 80.000,00 € wieder da sind.</div>
+>    <div class="bz"><b>b)</b> Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr dazukommt. Berechne genauso, nach wie vielen Jahren die AK von 80.000,00 € wieder da sind. Diese Zeit heißt <b>Amortisationszeit</b>.</div>
 >
 >    [[80.000,00|34mm]] : [[32.000,00|34mm]] = [[2,50|18mm]] Jahre
 > 8. Jetzt **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.

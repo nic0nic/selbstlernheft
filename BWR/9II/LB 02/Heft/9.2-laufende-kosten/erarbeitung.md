@@ -47,7 +47,7 @@
 >    ```
 
 > [!MERKE|zusammen] Laufende Kosten der Anlagen
-> **Was eine Anlage nur erhält, mietet oder versichert, ist Aufwand.** Es wird sofort in voller Höhe gebucht und nicht abgeschrieben.
+> **Was eine Anlage nur erhält (Reparatur und Wartung: `6160 FRI`), mietet oder versichert, ist Aufwand.** Es wird sofort in voller Höhe gebucht und nicht abgeschrieben.
 >
 > Vorsteuer buchst du nur, wenn auf dem Beleg Umsatzsteuer steht.
 

@@ -4,7 +4,7 @@
 > Saitgig macht im Jahr 100.000,00 € Gewinn. Jakobs Tochter Lotte (14) staunt: „So viel! Dann sind wir ja reich. Mach doch die E-Gitarre Riff One billiger. Bei uns kostet sie 640 Euro, bei der Konkurrenz nur 600.“ Jakob gibt dir seine Zahlen: „Rechne bitte nach, ob ich mir das leisten kann.“
 
 > [!AUFGABEN|nr=1.5|klasse=geld] Was braucht Jakobs Familie zum Leben?
-> 1. Auf der Gehaltsliste stehen Miriam (Verwaltung), Goran (Fertigung), Theresa (Einkauf), Emil (Verkauf) und alle anderen Beschäftigten. Jakob leitet das Unternehmen, steht aber **nicht** auf der Liste. Kreuze an, wovon er lebt.
+> 1. Auf der Gehaltsliste stehen alle Beschäftigten, auch Miriam, Goran, Theresa und Emil. Jakob leitet das Unternehmen, steht aber **nicht** auf der Liste. Kreuze an, wovon er lebt.
 >
 >    ```ankreuzen
 >    [ ] von einem Gehalt, das er sich als Chef überweist
@@ -61,7 +61,7 @@
 >    | **=** | **Rest für neue Vorhaben** | [[9.520,00]] |
 
 > [!AUFGABEN|nr=1.5|zusammen] Woher kommt das Geld für Jakobs Lohn?
-> Die Kunden bezahlen es mit dem Preis. Die **Selbstkosten** sind alle Kosten für Herstellung und Verkauf. Darauf schlägt Jakob einen Gewinn auf (ohne Skonto und Rabatt gerechnet):
+> Die Kunden bezahlen es mit dem Preis. Die **Selbstkosten** sind alle Kosten für Herstellung und Verkauf. Darauf schlägt Jakob einen Gewinn auf (Nachlässe für Kunden lassen wir hier weg):
 >
 > ![Selbstkosten plus Gewinnzuschlag gleich Verkaufspreis|64%](../../Ressources/preis.svg)
 >
@@ -70,7 +70,7 @@
 >    [[66.000,00|36mm]] ② : 2.400 = [[27,50|28mm]] € je Instrument
 
 > [!AUFGABEN|nr=1.5|zusammen|klasse=geld] Zurück zu Lottes Idee
-> 6. Angenommen, die Riff One kostet netto nur noch 600,00 € statt 640,00 €. Saitgig verkauft trotzdem nicht mehr als bisher: 1.100 Stück im Jahr. **(Hilfe)**
+> 6. Angenommen, die Riff One kostet netto nur noch 600,00 € statt 640,00 €. Saitgig verkauft trotzdem nicht mehr als bisher: 1.100 Stück im Jahr. Die Kosten bleiben gleich. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld dadurch im ganzen Jahr fehlt.</div>
 >
 >    1.100 · [[40,00|26mm]] = [[44.000,00|36mm]] € ④

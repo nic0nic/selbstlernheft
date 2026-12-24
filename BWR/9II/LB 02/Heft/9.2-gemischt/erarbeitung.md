@@ -59,3 +59,5 @@
 >    [ ] I: Das Konto 0700 MA wird über 8020 GUV abgeschlossen.
 >    [x] J: Eine Maschine, die nach der Nutzungsdauer weiterläuft, bleibt mit 1,00 € in den Büchern.
 >    ```
+
+**Geschafft!** Du hast eine Anlage vom Angebot bis in die Bilanz begleitet. Bei acht oder mehr richtigen Sätzen sitzt der Stoff.

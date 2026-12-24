@@ -3,6 +3,10 @@
 > [!DAS IST DER FALL|zusammen]
 > Es ist der 31.12.{{GJ}}. Auf dem Konto `0700 MA` steht die CNC-Fräse mit 80.000,00 €. So viel hat sie im April gekostet. Inzwischen hat sie 12.000,00 € an Wert verloren. Aylin sagt: „So darf sie nicht in die Bilanz. Buch bitte die Abschreibung und schließ die Konten ab.“ Die anderen Maschinen lassen wir hier weg.
 
+> [!GUT ZU WISSEN] Kurz erinnert: Buchen
+> **Aktive Konten** (Maschinen, Bank): Zugang im Soll, Abgang im Haben. **Aufwand** steht im Soll.\
+> **Buchungssatz: Soll an Haben.**
+
 > [!AUFGABEN|nr=2.7|zusammen|stil=--spalte:'Das passiert'] Soll oder Haben?
 > `0700 MA` ist ein aktives Bestandskonto. Der Wertverlust einer Anlage ist für den Betrieb ein **Aufwand**.
 > 1. Kreuze an, auf welcher Seite gebucht wird. **(Hilfe)**
@@ -19,7 +23,7 @@
 >    ```
 
 > [!AUFGABEN|nr=2.7|zusammen] Vier Konten bis zur Bilanz
-> Am Jahresende schließt du die Konten ab wie in der 7. Klasse: Bestandskonten über `8010 SBK`, Aufwandskonten über `8020 GUV`.
+> Am Jahresende schließt du die Konten ab. Der Saldo (Unterschied der Seiten) eines Bestandskontos geht auf `8010 SBK` (Schlussbilanzkonto), der eines Aufwandskontos auf `8020 GUV` (Gewinn und Verlust).
 > 3. Führe die vier Konten. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Trage den Buchungssatz aus Aufgabe 2.7.2 in <code>0700 MA</code> und <code>6520 ABSA</code> ein.</div>
 >    <div class="bz"><b>b)</b> Berechne den Saldo von <code>0700 MA</code>. Das ist der Restbuchwert ②. Trage ihn auf der kleineren Seite ein und übertrage ihn auf <code>8010 SBK</code>.</div>

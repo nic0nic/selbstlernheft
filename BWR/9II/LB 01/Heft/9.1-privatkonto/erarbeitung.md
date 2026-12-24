@@ -43,6 +43,10 @@
 >
 >    <div class="tkonten seiten"><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3000 EK</th><td class="r">Haben</td></tr><tr><td colspan="2">– (Minderung)</td><td colspan="2" class="m">+ (Mehrung)</td></tr></table><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2"><span class="a">Entnahmen</span></td><td colspan="2" class="m"><span class="a">Einlagen</span></td></tr></table></div>
 
+> [!GUT ZU WISSEN] Kurz erinnert: Buchen
+> **Aktive Konten** (Bank, Kasse, Fuhrpark): Zugang im Soll, Abgang im Haben.\
+> **Buchungssatz: Soll an Haben.** Geld von der Bank in die Kasse: `2880 KA` an `2800 BK`.
+
 > [!AUFGABEN|nr=1.6|zusammen] Die erste Entnahme buchen
 > 4. Im Januar überweist Saitgig 2.250,00 € auf Jakobs privates Girokonto.
 >    <div class="bz"><b>a)</b> Entscheide für jedes Konto: <b>Soll</b> oder <b>Haben</b>?</div>

@@ -43,7 +43,7 @@
 >
 >    [[linien 2]]
 >    Lösung: Es besteht Gefahr, deshalb muss es schnell gehen. Für eine Besprechung ist keine Zeit.
-> 5. Wie viel durften die Mitarbeiter in den Protokollen mitbestimmen? Schreibe A, B und C an die passende Stelle unter den Balken.
+> 5. Wie viel durften die Mitarbeiter in den Protokollen mitbestimmen? Schreibe A, B und C an die passende Stelle unter den Balken. Mehrere Buchstaben dürfen an derselben Stelle stehen.
 >
 >    ![Balken: links bestimmt der Chef, rechts bestimmen die Mitarbeiter mit|86%](../../Ressources/fuehrungsbalken.svg)
 

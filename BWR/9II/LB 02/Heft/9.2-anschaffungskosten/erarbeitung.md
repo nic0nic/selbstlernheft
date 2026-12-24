@@ -1,7 +1,7 @@
 ## 2.2 Was kostet die Fräse wirklich?
 
 > [!DAS IST DER FALL|zusammen|stil=--summe:'Angebotspreis mit Umsatzsteuer']
-> Jakob ersetzt zuerst die alte Fräse. Für eine computergesteuerte Oberfräse (CNC-Fräse) hat er dieses Angebot:
+> Jakob hat sich entschieden: Zuerst wird die alte Fräse ersetzt, ohne sie steht die Werkstatt. Die Absauganlage ist später dran. Für eine computergesteuerte Oberfräse (CNC-Fräse) hat er dieses Angebot:
 >
 > ```beleg rechnung
 > titel: Angebot
@@ -63,7 +63,7 @@
 > [!MERKE|zusammen] Anschaffungskosten berechnen
 > **Keiner von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3. Rechne immer mit dem ganzen Schema:
 >
-> <table class="sch"><tr><td></td><td>Anschaffungspreis</td><td>Listenpreis ohne Umsatzsteuer</td></tr><tr><td>–</td><td>Anschaffungspreisminderungen</td><td>Rabatt, Skonto</td></tr><tr><td>+</td><td>Anschaffungsnebenkosten</td><td>einmalig: Fracht, Montage, Einbau, Anmeldung</td></tr><tr class="e"><td>=</td><td>Anschaffungskosten (AK)</td><td></td></tr></table>
+> <table class="sch"><tr><td></td><td>Anschaffungspreis</td><td>Listenpreis ohne Umsatzsteuer</td></tr><tr><td>–</td><td>Anschaffungspreisminderungen</td><td>Rabatt, Skonto (Nachlass für schnelles Zahlen)</td></tr><tr><td>+</td><td>Anschaffungsnebenkosten</td><td>einmalig: Fracht, Montage, Einbau, Anmeldung</td></tr><tr class="e"><td>=</td><td>Anschaffungskosten (AK)</td><td></td></tr></table>
 >
 > **Nicht dabei:** Umsatzsteuer und laufende Kosten wie Versicherung, Strom, Schmieröl oder Wartung.
 

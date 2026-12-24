@@ -30,7 +30,7 @@
 > Rechne nur mit diesen sieben Posten, nicht mit anderen Beispielen aus dem Heft.
 
 > [!AUFGABEN|nr=1.7|klasse=geld] Konto füllen und Saldo bilden
-> 2. Übertrage die sieben Beträge in das Konto `3001 P`. Schreibe das Gegenkonto davor, du erkennst es an der Spalte „Weg“. Die erste Zeile ist schon fertig. Lass **rechts die dritte Zeile** und ganz unten **die Summen** noch frei. **(Hilfe)**
+> 2. Übertrage die sieben Beträge in das Konto `3001 P`. Schreibe vor jeden Betrag das **Gegenkonto**, also das andere Konto aus dem Buchungssatz. Du erkennst es an der Spalte „Weg“. Die erste Zeile ist schon fertig. Lass **rechts die dritte Zeile** und ganz unten **die Summen** noch frei. **(Hilfe)**
 >
 >    ```tkonto
 >    titel: 3001 P
@@ -57,6 +57,8 @@
 > [!AUFGABEN|nr=1.7|zusammen] Wohin mit dem Saldo?
 > 4. Beim Abschluss kommt der Saldo auf ein anderes Konto. Kreuze an, auf welches. **(Hilfe)**
 >
+>    `8020 GUV` (Gewinn und Verlust) sammelt Aufwand und Ertrag. `8010 SBK` (Schlussbilanzkonto) sammelt die Endbestände.
+>
 >    ```ankreuzen
 >    [ ] auf 8020 GUV, da Entnahmen Aufwand sind
 >    [x] auf 3000 EK, da 3001 P ein Unterkonto davon ist
@@ -69,13 +71,13 @@
 >    an 3001 P | 35.000,00
 >    ```
 
-<div class="pause"><b>Pause.</b> Teil A ist geschafft. Vergleiche mit Lösung 1.7.5. Teil B dauert ungefähr 60 Minuten.</div>
+<div class="pause"><b>Pause.</b> Teil A ist geschafft. Vergleiche mit Lösung 1.7.5. Teil B dauert ungefähr 60 Minuten, nach Aufgabe 1.7.8 kannst du noch einmal Pause machen.</div>
 
 > [!MERKE|zusammen|braucht=1.7.6] Das weißt du aus Teil A
 > Die Entnahmen sind um 35.000,00 € größer als die Einlagen. Der Saldo steht auf der **kleineren** Seite von `3001 P`, hier im Haben. Das Privatkonto **verringert** das Eigenkapital um diesen Saldo. Jetzt kann Miriam das Konto `3000 EK` abschließen.
 
 > [!AUFGABEN|nr=1.7] Teil B: Das Eigenkapital
-> 6. Vervollständige das Konto (**AB** heißt Anfangsbestand): Trage den Gewinn (Gegenkonto `8020 GUV`) und den Saldo ④ aus dem Privatkonto (Gegenkonto `3001 P`) ein. Berechne dann den Schlussbestand. Er geht an `8010 SBK`. Schreibe unter beide Seiten die Summe. **(Hilfe)**
+> 6. Vervollständige das Konto (**AB** heißt Anfangsbestand): Trage den Gewinn (Gegenkonto `8020 GUV`) und den Saldo ④ aus dem Privatkonto (Gegenkonto `3001 P`) ein. Berechne dann den Schlussbestand. Er steht wie ein Saldo auf der **kleineren** Seite und geht an `8010 SBK`. Schreibe unter beide Seiten die Summe. **(Hilfe)**
 >    ```tkonto
 >    titel: 3000 EK
 >    soll: ?3001 P | ?35.000,00
@@ -123,6 +125,8 @@
 >
 >    Das Eigenkapital ist in diesem Jahr [[gestiegen|34mm]].
 
+<div class="pause"><b>Jakobs Frage ist geklärt.</b> 1.7.9 und 1.7.10 üben zwei Sonderfälle.</div>
+
 > [!AUFGABEN|nr=1.7|zusammen|klasse=geld] Und wenn die Einlagen größer sind?
 > 9. Angenommen, Jakobs Erbschaft wäre 71.000,00 € gewesen. Alles andere bleibt gleich. Die Summe der Einlagen ist dann 71.000,00 + 4.500,00 = 75.500,00 €. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Schließe das Konto ab: Trage links den Saldo mit dem Gegenkonto ein und unten die Summen.</div>
@@ -152,7 +156,7 @@
 >    | **=** | **Eigenkapital am 31.12.** | [[428.000,00]] |
 
 > [!AUFGABEN|nr=1.7|zusammen|klasse=geld] Und wenn der Gewinn fehlt?
-> 10. Emils Schwester hat einen kleinen Laden. Sie kennt ihr Eigenkapital, ihre Entnahmen und ihre Einlagen, aber nicht ihren Gewinn. Das Schema bleibt gleich, nur eine andere Zeile ist leer. Berechne den Gewinn: Fang unten beim 31.12. an und rechne Zeile für Zeile **nach oben**. Mach dabei jede Zeile rückgängig. Aus + wird –, aus – wird +. **(Hilfe)**
+> 10. Emils Schwester hat einen kleinen Laden. Sie kennt ihr Eigenkapital, ihre Entnahmen und ihre Einlagen, aber nicht ihren Gewinn. Das Schema bleibt gleich, nur eine andere Zeile ist leer. Berechne den Gewinn: Fang unten beim 31.12. an und rechne Zeile für Zeile **nach oben**. Mach dabei jede Zeile rückgängig. Aus + wird –, aus – wird +. Mit kleinen Zahlen: 10 + ▢ – 3 = 12. Rückwärts: 12 + 3 – 10 = 5. **(Hilfe)**
 >
 >     | | Laden | € |
 >     |---|---|---|

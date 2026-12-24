@@ -3,7 +3,7 @@
 Alle Beträge sind netto, also ohne Umsatzsteuer, wenn nichts anderes dasteht.
 
 > [!AUFGABEN|nr=2.2|zusammen] Ein Kombi für Saitgig
-> 5. Saitgig kauft beim Autohaus Reginger einen Kombi. Listenpreis 38.000,00 €, 10 % Rabatt, Überführung 900,00 €, Einbau eines Regals 900,00 €. Die Kfz-Versicherung kostet 1.100,00 € im Jahr, getankt wird jede Woche für 90,00 €. Berechne die Anschaffungskosten. **(Hilfe)**
+> 5. Saitgig kauft beim Autohaus Reginger einen Kombi. Listenpreis 38.000,00 €, 10 % Rabatt, Überführung (Transport zu Saitgig) 900,00 €, Einbau eines Regals 900,00 €. Die Kfz-Versicherung kostet 1.100,00 € im Jahr, getankt wird jede Woche für 90,00 €. Berechne die Anschaffungskosten. **(Hilfe)**
 
 > [!AUFGABEN|nr=2.2|zusammen] Zwei Schleifmaschinen
 > 6. Berechne für beide Angebote die Anschaffungskosten und gib an, welches günstiger ist.

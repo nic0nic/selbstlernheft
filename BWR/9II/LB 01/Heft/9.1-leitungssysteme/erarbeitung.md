@@ -21,6 +21,8 @@
 >
 >    [[3|14mm]] Pfeile hin + [[3|14mm]] Pfeile zurück = [[6|14mm]] Pfeile
 >
+>    Bei jedem Pfeil muss die Frage warten, bis jemand Zeit hat. So werden aus drei Metern fünf Stunden.
+>
 >    <div class="bz"><b>c)</b> Jeden Tag gibt es neun solche Fragen. Jede kostet Jakob 10 Minuten. Berechne, wie lange er damit beschäftigt ist.</div>
 >
 >    [[9 · 10|30mm]] = [[90|20mm]] Minuten am Tag
@@ -78,7 +80,7 @@
 > |---|---|---|
 > | Jeder hat genau **einen** direkten Vorgesetzten. | Mitarbeiter haben **mehrere** direkte Vorgesetzte. | Einliniensystem mit **Stabsstelle**. Sie berät die Leitung und hat **kein Weisungsrecht**. |
 > | **Erkennen:** eine Linie von jedem Mitarbeiter nach oben | **Erkennen:** mehrere Linien von einem Mitarbeiter nach oben | **Erkennen:** eine Linie nach oben, dazu zweigt unter der Leitung **seitlich** ein Kasten ab |
-> | **+** klare Zuständigkeit<br>**+** gute Kontrolle | **+** kurze Dienstwege<br>**+** Leitung wird entlastet | **+** Leitung entscheidet mit Fachwissen |
+> | **+** klare Zuständigkeit<br>**+** gute Kontrolle | **+** kurze Dienstwege (Wege für Fragen und Weisungen)<br>**+** Leitung wird entlastet | **+** Leitung entscheidet mit Fachwissen |
 > | **–** lange Dienstwege<br>**–** Leitung ist überlastet | **–** widersprüchliche Weisungen<br>**–** unklare Zuständigkeit | **–** zusätzliche Kosten<br>**–** Streit, wenn der Rat nicht befolgt wird |
 >
 > **Hierarchieebenen** zählst du von oben: Leitung 1, Abteilungsleiter 2, Mitarbeiter 3. Die Stabsstelle ist keine eigene Ebene.

@@ -14,7 +14,7 @@ Bei Weg 1 fehlt die Fracht auf dem Konto der Maschine. Ziehe sie von ① ab.
 ### Lösung 2.5.1 Anschaffungskosten
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | a) CNC-Fräse | € |
+> | | CNC-Fräse | € |
 > |---|---|---|
 > | | Listenpreis | 80.000,00 |
 > | – | Rabatt (80.000,00 · 5 : 100) | 4.000,00 |
@@ -24,9 +24,7 @@ Bei Weg 1 fehlt die Fracht auf dem Konto der Maschine. Ziehe sie von ① ab.
 
 **Typischer Fehler:** 95.200,00 €. Das ist der Betrag mit Umsatzsteuer. Die Umsatzsteuer gehört nicht zu den AK.
 
-**b)** [[Beide sind gleich, denn der Rabatt ist so hoch wie Fracht und Montage zusammen (4.000,00 €).]]
-
-Das ist Zufall. Meistens kommt ein anderer Betrag heraus als der Listenpreis.
+Dass wieder der Listenpreis herauskommt, ist Zufall: Der Rabatt ist so hoch wie Fracht und Montage zusammen. Meistens kommt ein anderer Betrag heraus als der Listenpreis.
 
 ### Lösung 2.5.2 Zwei Wege
 

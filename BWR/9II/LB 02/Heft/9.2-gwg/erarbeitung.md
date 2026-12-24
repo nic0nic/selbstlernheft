@@ -32,7 +32,8 @@
 > **Kleingüter** sind sofort Aufwand. **Geringwertige Wirtschaftsgüter (GWG)** sind Anlagen, die wenig kosten. Beide müssen beweglich und abnutzbar sein, und man muss sie **allein** benutzen können. Ein Monitor läuft nur am Computer. Er gehört deshalb immer zu `0860 BM`, egal was er kostet.
 
 > [!AUFGABEN|nr=2.8|zusammen] Welcher Preis zählt?
-> Es zählt der Preis **ohne Umsatzsteuer**, **nach Abzug des Rabatts** und **für ein Stück**.
+> Es zählt der Preis **ohne Umsatzsteuer**, **nach Abzug des Rabatts** und **für ein Stück**.\
+> Ist die Umsatzsteuer schon enthalten, sind das 119 %. Beispiel: 238,00 € : 1,19 = 200,00 €.
 > 3. Berechne den Preis, der zählt, und nenne das Konto. **(Hilfe)**
 >
 >    | Kauf | Preis, der zählt | Konto |
@@ -44,7 +45,7 @@
 > [!AUFGABEN|nr=2.8|zusammen] Und am Jahresende?
 > Für GWG gibt es eine Abkürzung: Du schreibst sie im Jahr des Kaufs **ganz** ab, auch wenn sie erst im Dezember kamen. Monate zählst du nicht. Das Aufwandskonto heißt `6540 ABGWG`, Abschreibungen auf GWG.
 > 4. Auf dem Konto stehen die drei GWG aus Aylins Liste. Schließe es am 31.12.{{GJ}} ab. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel abgeschrieben wird, und trage Gegenkonto und Betrag ein.</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel abgeschrieben wird, und trage rechts das Aufwandskonto und den Betrag ein.</div>
 >
 >    ```tkonto
 >    titel: 0890 GWG
