@@ -44,8 +44,9 @@ Zurzeit nichts.
 
 ## Als Nächstes
 1. Erarbeitungen für „Geld des Unternehmers“ (Mara): fertig, 8 Seiten. Bauen: `python3 "BWR/9II/LB 01/Heft/bauen.py"`.
-2. Bereich „Geld des Unternehmers“ komplett: Heft 13 Seiten, Hilfen und Lösungen 12, 35 Aufgaben. Kritik von Viktor und Emma eingearbeitet (`LB 01/Notes/`). **Wartet auf Durchsicht der Lehrkraft.** Vorher keinen weiteren Bereich beginnen. Ihre Rückmeldung als Regel in `CLAUDE.md` übernehmen.
+2. Bereich „Geld des Unternehmers“ komplett: Heft 13 Seiten, Hilfen und Lösungen 12, 35 Aufgaben. Kritik von Viktor und Emma eingearbeitet (`LB 01/Notes/`). Erste Rückmeldung der Lehrkraft steht als Regel in `CLAUDE.md`, **Mara arbeitet sie ein**. Vorher keinen weiteren Bereich beginnen. Ihre Rückmeldung als Regel in `CLAUDE.md` übernehmen.
 3. LB 02 bis 05 der Lehrkraft zur Freigabe vorlegen. Der Abgleich ist fertig (`BWR/9II/Abgleich.md`), ohne offene Muss-Punkte.
 4. Offen aus dem Abgleich: neun Kann-Punkte und eine Regel, was in der Zusammenfassung entfällt, wenn ein Abschnitt abgewählt ist. Vor der HTML-Auswahl klären.
 5. Vor dem Bau von LB 03: Kaufpreis der Fräse in AP 2023 NT 3.2.5 im Original ansehen (77.610,00 € ist auch der Auszahlungsbetrag des Darlehens).
 6. Vor dem Bau von LB 04: Beleg „Wertpapierabrechnung“ anlegen, Kursdiagramm zu AP 2024 NT 2.4 und 2.5 im Original prüfen.
+7. **Idee der Lehrkraft:** Lösungen online auf vibe learning, QR-Code und Link an den Aufgaben. Technisch möglich (Seiten dort sind ohne Anmeldung erreichbar, `qrencode` ist installiert). Wartet auf die Zusage zum Vorschlag.

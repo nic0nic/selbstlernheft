@@ -42,6 +42,16 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
 - Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
 
+## Rückmeldung der Lehrkraft zum ersten gebauten Bereich (24.12.2026)
+
+- **Keine Lückentexte in der Erarbeitung.** Wörter oder Satzteile, die ohne Vorwissen nicht zu erschließen sind, nie als Lücke. Stattdessen eine eindeutige Aufgabe mit Operator, oder der Satz steht einfach als Infotext da. Eine Wortlücke nur ausnahmsweise und dann mit Wortspeicher. Insgesamt deutlich weniger Lücken.
+- Platz für Ergebnisse gibt es weiter: Rechenfelder, Tabellen, T-Konten, Buchungssätze. Der Schüler muss vorher wissen, was dort hineingehört.
+- Gehört ein Wert im Text zu einer Stelle in einer Rechnung oder Tabelle, bekommen beide dieselbe **Zahl im Kreis** (①, ②).
+- **Saitgig nicht immer wieder vorstellen.** Das ganze Heft spielt dort. Wer Jakob ist und was der Betrieb macht, steht einmal vorn.
+- **T-Konten symmetrisch:** Soll und Haben gleich breit, die Mittellinie in der Mitte.
+- Summen und Differenzen so anlegen, dass man wirklich **untereinander** rechnet.
+- **Ein Schema statt mehrerer:** Rückwärts oder in der Mitte rechnen die Schüler mit demselben Schema. Keine eigenen Schemata zum Auswendiglernen.
+
 ## Bausteine je Abschnitt
 
 Ein Abschnitt ist ein Thema (z. B. „Effektiver Zinssatz“), nicht ein ganzer Lernbereich. Mehrere zusammengehörende Abschnitte bilden einen **Bereich** (z. B. „Führung“ in LB 01). Einzeln abwählbar sind:
