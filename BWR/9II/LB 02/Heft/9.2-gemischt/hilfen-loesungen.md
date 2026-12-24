@@ -62,7 +62,7 @@ Zum Beispiel:
 
 Nach 3 Jahren ist das Geld wieder da. Genutzt wird die Anlage 6 Jahre. Der Kauf lohnt sich.
 
-**Typische Fehler:** Hast du 6,59 Jahre? Dann hast du nur durch den Gewinn geteilt. Hast du 2,87 Jahre? Dann hast du die Zinsen von den vollen 24.000,00 € berechnet. Nachlesen: 2.4
+**Typische Fehler:** Hast du 6,59 Jahre? Dann hast du nur durch den Gewinn geteilt. Hast du 2,87 Jahre? Dann hast du die Zinsen von den vollen 24.000,00 € berechnet. Nachlesen: 2.3 und 2.4
 
 ### Lösung 2.12.4 Zwei Gründe
 

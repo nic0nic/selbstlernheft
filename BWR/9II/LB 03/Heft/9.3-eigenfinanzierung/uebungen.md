@@ -8,7 +8,7 @@
 >    **C** Der Inhaber verzichtet in diesem Jahr darauf, Gewinn zu entnehmen.\
 >    **D** Eine Bank zahlt ein Darlehen aus.\
 >    **E** Eine AG verkauft neue Anteile.
-> 6. Saitgig hat im Geschäftsjahr {{GJ-1}} einen Gewinn von 100.000,00 € erzielt, Jakob hat davon 59.500,00 € entnommen. Im neuen Jahr soll eine Absauganlage für 38.000,00 € gekauft werden.\
+> 6. Saitgig hat im Geschäftsjahr {{GJ}} einen Gewinn von 100.000,00 € erzielt, Jakob hat davon 59.500,00 € entnommen. Im neuen Jahr soll ein Zuschnittautomat für 38.000,00 € gekauft werden.\
 >    Zeige auf, dass eine Selbstfinanzierung möglich ist. **(Hilfe)**
 
 > [!AUFGABEN|nr=3.3|zusammen] Rechnen und entscheiden

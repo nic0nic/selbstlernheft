@@ -60,7 +60,7 @@
 >    Lösung: Das Gesamtkapital steigt. Das gleiche Eigenkapital ist davon ein kleinerer Teil.
 
 > [!MERKE|zusammen] Eigenkapitalquote
-> <p class="formel">Eigenkapitalquote = <span class="bruch"><span>Eigenkapital · 100</span><span>Gesamtkapital</span></span> %</p>
+> <p class="formel">Eigenkapitalquote in % = <span class="bruch"><span>Eigenkapital · 100</span><span>Gesamtkapital</span></span></p>
 >
 > Sie sagt, wie viel Euro von je 100 € Kapital dem Unternehmen selbst gehören. Saitgig: 30 %
 >

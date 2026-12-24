@@ -19,7 +19,7 @@
 > [!MERKE|zusammen|klasse=zf] 4.2 Zinserträge
 > Zinsen = \frac{Kapital · Zinssatz · Tage}{100 · 360}
 >
-> Beim Zinssatz nur die Zahl einsetzen (2 % → 2). Jeder Monat hat 30 Tage, der Tag der Einzahlung zählt nicht mit.
+> Beim Zinssatz nur die Zahl einsetzen (2 % → 2). Jeder Monat hat 30 Tage, der erste Tag zählt nicht, der letzte zählt.
 >
 > Zinsgutschrift: `2800 BK` an `5710 ZE`. Das zurückgezahlte Geld ist kein Ertrag.
 

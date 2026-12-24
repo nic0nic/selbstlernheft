@@ -18,7 +18,7 @@
 >    <div class="bz"><b>b)</b> bei Angebot 2.</div>
 >
 >    [[12.000,00 · 3,2 : 100|60mm]] = [[384,00|28mm]] €
-> 2. Welches Angebot soll Jakob nehmen? Entscheide und begründe.
+> 2. Entscheide, welches Angebot Jakob nehmen soll, und begründe.
 >
 >    [[linien 2]]
 >    Lösung: Angebot 1. Bei Angebot 2 kommt das Geld erst im September zurück, die Rechnung ist aber am 15. Juni fällig.
@@ -29,7 +29,8 @@
 > <p class="formel">Zinsen = <span class="bruch"><span>Kapital · Zinssatz · Tage</span><span>100 · 360</span></span></p>
 >
 > **Kapital** ist das angelegte Geld. Beim Zinssatz setzt du nur die Zahl ein, bei 2 % also 2.\
-> **Zinstage zählen:** Jeder Monat hat 30 Tage. Der Tag der Einzahlung zählt nicht mit.
+> **Zinstage zählen:** Jeder Monat hat 30 Tage. Der erste Tag zählt nicht, der letzte zählt.\
+> Bei den Krediten heißt dieselbe Formel kurz Z = K · p · t : (100 · 360).
 >
 > **Beispiel:** 9.000,00 € zu 2 % p. a., vom 10. März bis zum 25. Juni\
 > Zinstage: 20 (März) + 30 (April) + 30 (Mai) + 25 (Juni) = 105
@@ -50,7 +51,7 @@
 >
 > ```beleg kontoauszug
 > inhaber: saitgig
-> nr: 6
+> nr: 21
 > datum: 10.06.{{GJ+1}}
 > alt: 31.450,00
 > buchung: 10.06. | Zinsen Festgeld | 12.000,00 EUR, 3 % p. a., 270 Tage | 270,00
@@ -59,7 +60,7 @@
 >
 >    [[linien 2]]
 >    Lösung: Die Zinsen hat Saitgig verdient. Die 12.000,00 € gehörten Saitgig schon vorher.
-> 5. Suche im Kontenplan das Konto für Zinsen, die man **bekommt**. Buche die Zinsen (ohne Steuern).
+> 5. Suche im Kontenplan das Konto für Zinsen, die man **bekommt**. Bilde den Buchungssatz für die Zinsen (ohne Steuern).
 >
 >    ```buchung luecke
 >    2800 BK | 270,00

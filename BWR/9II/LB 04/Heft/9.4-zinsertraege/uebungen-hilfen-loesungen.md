@@ -2,7 +2,7 @@
 
 ### Hilfe 4.2.6 Drei Rechnungen
 
-Bei C zählst du zuerst die Zinstage: Jeder Monat hat 30 Tage, der Tag der Einzahlung zählt nicht mit.
+Bei C zählst du zuerst die Zinstage: Jeder Monat hat 30 Tage, der erste Tag zählt nicht, der letzte zählt.
 
 ### Hilfe 4.2.9 Bens Fehler
 

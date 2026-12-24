@@ -3,9 +3,9 @@
 > [!DAS IST DER FALL|zusammen]
 > Jakob hat 12.000,00 € übrig, mit denen er zehn Jahre lang nichts vorhat. Davon will er **Aktien** kaufen, also kleine Anteile an Aktiengesellschaften. Er sucht drei Unternehmen aus, die er kennt. Ein Fonds kauft viele verschiedene Aktien und verteilt so das Risiko. Jakob will aber selbst auswählen. Im Oktober kauft er die ersten Aktien. Du rechnest nach und buchst.
 
-> [!AUFGABEN|nr=4.5|zusammen|stil=--spalte:'Aussage'] Vor dem Kauf
+> [!AUFGABEN|nr=4.5|zusammen|stil=--spalte:'Aussage'] Teil A: Vor dem Kauf
 > Mit Aktien kann man auf zwei Arten verdienen: Der Preis an der Börse, der **Kurs**, steigt. Oder die Gesellschaft macht Gewinn und zahlt einen Teil davon aus, die **Dividende**.
-> 1. Was spricht für Aktien, was dagegen? Kreuze an.
+> 1. Kreuze an, was für Aktien spricht und was dagegen.
 >
 >    ```richtigfalsch werte=dafür/dagegen
 >    [x] Der Kurs kann steigen, ohne dass man etwas tun muss.
@@ -21,7 +21,7 @@
 >
 > ```beleg kontoauszug
 > inhaber: saitgig
-> nr: 41
+> nr: 45
 > datum: Oktober {{GJ}}
 > alt: 43.000,00
 > buchung: Okt. | Kauf 200 Aktien Alpenquell Energie AG | Stückkurs 18,00 EUR | -3.636,00
@@ -47,6 +47,8 @@
 > | = | **Banklastschrift** ③ | 101 % | 4.545,00 € |
 >
 > Das Schema gilt auch rückwärts. Trage ein, was du kennst, und rechne mit den Prozenten weiter. Die 100 % sind immer der Kurswert.
+>
+> <p class="klein"><b>Zahlen im Kreis:</b> ① meint im selben Abschnitt immer dieselbe Größe. Bei einem anderen Fall ist der Betrag ein anderer.</p>
 
 > [!AUFGABEN|nr=4.5|zusammen|klasse=geld doppelt] Die dritte Aktie
 > Jakob möchte noch 40 Aktien der Donautal Medizintechnik AG. Der Stückkurs beträgt 80,00 €.
@@ -72,7 +74,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
 
-> [!AUFGABEN|nr=4.5|zusammen] Zwei Vorschläge für die Buchung
+> [!AUFGABEN|nr=4.5|zusammen] Teil B: Zwei Vorschläge für die Buchung
 > Jakob will die Aktien jahrelang behalten. Sie gehören deshalb zum Anlagevermögen, wie eine Maschine. Das Konto heißt `1500 WP` (Wertpapiere des Anlagevermögens). Für die 200 Aktien von Alpenquell gibt es zwei Vorschläge. Kurswert 3.600,00 € ①, Spesen 36,00 € ②, Banklastschrift 3.636,00 € ③:
 >
 > <div class="karten k2"><div><b>Vorschlag von Ben</b><p>Die Aktien sind 3.600,00 € wert. Die Spesen sind Kosten des Geldverkehrs, Konto <code>6750 KGV</code>.</p></div><div><b>Vorschlag von Aylin</b><p>Alle 3.636,00 € gehören auf <code>1500 WP</code>.</p></div></div>
@@ -80,7 +82,7 @@
 >
 >    [[linien 2]]
 >    Lösung: Aylin hat recht. Ohne die Spesen hätte Jakob die Aktien nicht bekommen, sie gehören zum Wert der Aktien.
-> 6. Buche die beiden Käufe. Schreibe ①, ② oder ③ an den Betrag, den du buchst.
+> 6. Bilde die Buchungssätze für die beiden Käufe. Schreibe ①, ② oder ③ an den Betrag, den du buchst.
 >    <div class="bz"><b>a)</b> 200 Aktien Alpenquell</div>
 >
 >    ```buchung luecke
@@ -100,7 +102,7 @@
 > 7. Bearbeite die Dividende. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Dividende für eine Aktie: <span class="a" style="min-width:62mm">1.800.000,00 : 4.000.000</span> = <span class="a" style="min-width:24mm">0,45</span> €</div>
 >    <div class="bz"><b>b)</b> Dividende für Saitgig: <span class="a" style="min-width:62mm">200 · 0,45</span> = <span class="a" style="min-width:24mm">90,00</span> €</div>
->    <div class="bz"><b>c)</b> Das Geld kommt auf das Bankkonto. Suche im Kontenplan das passende Ertragskonto und buche.</div>
+>    <div class="bz"><b>c)</b> Das Geld kommt auf das Bankkonto. Suche im Kontenplan das passende Ertragskonto und bilde den Buchungssatz.</div>
 >
 >    ```buchung luecke
 >    2800 BK | 90,00
@@ -109,7 +111,7 @@
 
 > [!AUFGABEN|nr=4.5|zusammen] Gebühr für das Depot
 > Aktien liegen bei der Bank in einem **Depot**, das ist ein Konto für Wertpapiere. Dafür bucht die Bank jedes Jahr 36,00 € Depotgebühr ab. Solche Gebühren der Bank stehen auf `6750 KGV` (Kosten des Geldverkehrs).
-> 8. Buche die Depotgebühr.
+> 8. Bilde den Buchungssatz für die Depotgebühr.
 >
 >    ```buchung luecke
 >    6750 KGV | 36,00

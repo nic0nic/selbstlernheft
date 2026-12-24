@@ -139,7 +139,7 @@ Keiner mehr offen. Erledigt am 24.12.2026:
 - **Konten:** Alle Nummern und Kürzel stehen so in `kontenplan.md`.
 - **Lehrplan:** Zwischen den LB fällt nichts durch. Die praxisorientierte Maßnahme kommt auf Entscheidung der Lehrkraft nicht ins Heft (S7 geschlossen).
 - **AP doppelt:** Jede Teilaufgabe steht in genau einem Abschnitt. Gewollt doppelt sind nur ganze Aufgaben zum Training: 2023 NT 3, 2024 HT 4, 2025 NT 4 in `9.3-entscheidung` und 2023 HT 7, 2025 HT 6 in `9.5-kompass`. 2025 HT 2 steht ganz in `9.4-entscheidung`, davor nur 2.4 in `9.4-zinsertraege`.
-- **AP-Zahl in LB 02** (früher K10): 2023 HT 6.4 zählt im Skill zu einem anderen LB, 2023 NT 3.2.5 steht mit Absicht in LB 03. Kein Fehler.
+- **AP-Zahl in LB 02** (früher K10): 2023 HT 6.4 zählt im Skill zu einem anderen LB, 2023 NT 3.2.5 steht mit Absicht in keinem Heft (Entscheidung 24.12.2026): Der Lösungsvorschlag nimmt den Auszahlungsbetrag des Darlehens als Anschaffungskosten. Kein Fehler.
 - **Entscheidungen der Lehrkraft:** alle umgesetzt.
 
 ## 6. Protokoll meiner Änderungen (24.12.2026)

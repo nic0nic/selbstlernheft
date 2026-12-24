@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL]
 > Es ist der 31.12.{{GJ}}. Miriam macht den Jahresabschluss. Jakob wundert sich: „Am 1. Januar hatte ich 312.000,00 € Eigenkapital. Dazu kommen 100.000,00 € Gewinn. Miriam schreibt aber nur 377.000,00 € in die Bilanz. Hat sie sich verrechnet?“ Er bittet dich, das zu prüfen.
 
-> [!AUFGABEN|nr=1.7|zusammen|klasse=geld] Teil 1: Das Privatkonto
+> [!AUFGABEN|nr=1.7|zusammen|klasse=geld] Teil A: Das Privatkonto
 > 1. Berechne, wie viel Eigenkapital Jakob erwartet und wie viel ihm fehlt.
 >
 >    | | Jakobs Rechnung | € |
@@ -69,12 +69,12 @@
 >    an 3001 P | 35.000,00
 >    ```
 
-<div class="pause"><b>Pause.</b> Teil 1 ist geschafft. Vergleiche mit Lösung 1.7.5. Teil 2 dauert ungefähr 60 Minuten.</div>
+<div class="pause"><b>Pause.</b> Teil A ist geschafft. Vergleiche mit Lösung 1.7.5. Teil B dauert ungefähr 60 Minuten.</div>
 
-> [!MERKE|zusammen|braucht=1.7.6] Das weißt du aus Teil 1
+> [!MERKE|zusammen|braucht=1.7.6] Das weißt du aus Teil A
 > Die Entnahmen sind um 35.000,00 € größer als die Einlagen. Der Saldo steht auf der **kleineren** Seite von `3001 P`, hier im Haben. Das Privatkonto **verringert** das Eigenkapital um diesen Saldo. Jetzt kann Miriam das Konto `3000 EK` abschließen.
 
-> [!AUFGABEN|nr=1.7] Teil 2: Das Eigenkapital
+> [!AUFGABEN|nr=1.7] Teil B: Das Eigenkapital
 > 6. Vervollständige das Konto (**AB** heißt Anfangsbestand): Trage den Gewinn (Gegenkonto `8020 GUV`) und den Saldo ④ aus dem Privatkonto (Gegenkonto `3001 P`) ein. Berechne dann den Schlussbestand. Er geht an `8010 SBK`. Schreibe unter beide Seiten die Summe. **(Hilfe)**
 >    ```tkonto
 >    titel: 3000 EK

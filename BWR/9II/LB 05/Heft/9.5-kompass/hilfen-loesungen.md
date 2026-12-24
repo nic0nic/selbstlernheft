@@ -1,8 +1,8 @@
 # Hilfen
 
-### Hilfe 5.6.1 Drei Gründe
+### Hilfe 5.6.1 Acht Karten sortieren
 
-- Lies nur die Spalte „Anlass“. Frage bei jeder Karte: Ist Geld verloren, ist es nur unsicher oder keines von beidem?
+- Lies nur die Spalte „Anlass“. Frage bei jeder Karte: Steht ein Verlust schon fest? Kommt Geld, das schon abgeschrieben war? Zweimal nein heißt: letzte Zeile.
 - Eine Schätzung ist noch kein feststehender Verlust.
 - Kommt `4800 UST` auf der Karte vor? Auf welcher Seite? Vergleiche mit den drei Regeln.
 
@@ -13,7 +13,7 @@
 
 # Lösungen
 
-### Lösung 5.6.1 Drei Gründe
+### Lösung 5.6.1 Acht Karten sortieren
 
 > [!RECHNUNG|zusammen]
 > | Das ist passiert | Karten | Umsatzsteuer auf der Karte |

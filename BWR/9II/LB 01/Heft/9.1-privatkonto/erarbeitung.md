@@ -6,9 +6,9 @@
 > ```beleg kontoauszug
 > inhaber: saitgig
 > nr: 14
-> datum: 08.04.{{GJ}}
+> datum: 10.02.{{GJ}}
 > alt: 41.300,00
-> buchung: 07.04. | Überweisung an Reisebüro | Urlaub Familie Seite | -1.800,00
+> buchung: 09.02. | Überweisung an Reisebüro | Urlaub Familie Seite | -1.800,00
 > ```
 >
 > Ben, der Auszubildende, sagt: „Kosten halt. Buch es auf `6850 REK`, Reisekosten.“

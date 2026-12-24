@@ -1,7 +1,7 @@
 ## 5.5 Kann man das Risiko verkaufen?
 
 > [!DAS IST DER FALL|zusammen]
-> Der Musikversand Zupfinger kauft Gitarren für 47.600,00 € und zahlt erst in 90 Tagen. „Und wenn er gar nicht zahlt?“, fragt Jakob. Die Eulenried Factoring GmbH bietet an, Saitgig die Forderung sofort abzukaufen. Als Gebühr behält sie 3 % vom Forderungsbetrag. Das Ausfallrisiko übernimmt sie im Vertrag.
+> Der Musikversand Zupfinger kauft Gitarren für 47.600,00 € und zahlt erst in 90 Tagen. „Und wenn er gar nicht zahlt?“, fragt Jakob. Die Eulenried Factoring GmbH bietet an, Saitgig die Forderung sofort abzukaufen. Als Gebühr behält sie 3 % vom Forderungsbetrag. Das Ausfallrisiko übernimmt sie im Vertrag. Vielleicht kennst du das Angebot aus Lernbereich 3. Dort ging es um schnelles Geld, hier geht es um die Sicherheit.
 
 > [!NEUES WORT|zusammen] Factoring
 > Beim **Factoring** verkauft ein Unternehmen eine offene Forderung an eine Factoringgesellschaft, den **Factor**. Der Kunde zahlt später an ihn. Hat der Factor das Ausfallrisiko im Vertrag übernommen, trägt er auch den Verlust, wenn der Kunde nicht zahlt.

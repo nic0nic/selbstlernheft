@@ -8,7 +8,7 @@
 >
 > <div class="karten k1"><div><b>E: ein Musikladen, alter Fall.</b> Der Laden ist aufgelöst, alles ist verkauft. Das Gericht schreibt: „Das Verfahren ist beendet. Für Saitgig ist kein Geld übrig.“ Diese Forderung ist in den 53.786,35 € nicht enthalten.</div></div>
 
-> [!AUFGABEN|nr=5.2|zusammen] Kommt das Geld noch?
+> [!AUFGABEN|nr=5.2|zusammen] Teil A: Kommt das Geld noch?
 > 1. Schätze jede Forderung ein: **kommt wohl**, **fraglich** oder **kommt sicher nicht mehr**. Unterstreiche in der Akte die Stelle, an der du es erkennst, und schreibe sie in Stichworten auf. **(Hilfe)**
 >
 >    | Akte | Einschätzung | Daran erkenne ich es |
@@ -26,7 +26,7 @@
 > | **zweifelhaft** | ist fraglich | **mehrmals** gemahnt, Bitte um Aufschub (**Stundung**) oder Insolvenzantrag |
 > | **uneinbringlich** | kommt sicher nicht mehr | Verfahren beendet oder Antrag abgewiesen, kein Vermögen mehr da |
 >
-> Wie sicher ein Kunde zahlen kann und zahlen wird, nennt man seine **Bonität**.
+> Wie sicher ein Kunde zahlen kann und zahlen wird, nennt man seine **Bonität** oder Kreditwürdigkeit.
 
 > [!AUFGABEN|nr=5.2|zusammen] Zweifelhafte Forderungen ziehen um
 > Zweifelhafte Forderungen stehen auf einem eigenen Konto: `2470 ZWFO`. Dann sieht Jakob auf einen Blick, bei welchem Geld er vorsichtig sein muss. Auf beiden Forderungskonten steht ein Zugang im Soll und ein Abgang im Haben.
@@ -64,7 +64,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 50 Minuten.</div>
 
-> [!AUFGABEN|nr=5.2|zusammen] 1. August: Wiesgruber ist zahlungsunfähig
+> [!AUFGABEN|nr=5.2|zusammen] Teil B: 1. August: Wiesgruber ist zahlungsunfähig
 > <div class="textbild halb"><div><p>Auch Herr Wiesgruber hat Insolvenz beantragt. Er ist der <b>Schuldner</b>, er muss zahlen. Alle, denen er noch Geld schuldet, sind seine <b>Gläubiger</b>.</p><p>Was er noch besitzt, ist zusammen <b>110.000,00 €</b> wert.</p></div><table class="t"><tr><th>Gläubiger</th><th style="text-align:right">Forderung in €</th></tr><tr><td>Großhandel für Instrumente</td><td style="text-align:right">110.000,00</td></tr><tr><td>Vermieterin des Ladens</td><td style="text-align:right">55.000,00</td></tr><tr><td>Finanzamt</td><td style="text-align:right">45.100,00</td></tr><tr><td>Stadtwerke</td><td style="text-align:right">18.000,00</td></tr><tr><td>Saitgig</td><td style="text-align:right">11.900,00</td></tr><tr><td><b>alle Schulden zusammen</b></td><td style="text-align:right"><b>240.000,00</b></td></tr></table></div>
 > 4. Angenommen, es gibt keine Regeln. Der Großhandel ist am schnellsten und holt sich alles, was Wiesgruber ihm schuldet. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Für die anderen vier Gläubiger bleiben zusammen <span class="a" style="min-width:32mm">0,00</span> €.</div>
@@ -115,7 +115,7 @@
 >    | [[G|14mm]] | kein Eintreiben des Geldes auf eigene Faust mehr |
 
 > [!MERKE|zusammen|braucht=5.2.10, 5.2.11] Insolvenz
-> - **Insolvenzquote** in % = (Vermögen – Kosten des Verfahrens) · 100 : alle Schulden
+> - **Insolvenzquote** in % = \frac{(Vermögen – Kosten des Verfahrens) · 100}{alle Schulden}
 > - **Mangels Masse** abgewiesen oder eingestellt: Das Vermögen reicht nicht einmal für die Kosten. Es gibt keine Quote.
 > - **Sanierung:** Der Betrieb geht weiter. **Liquidation:** Der Betrieb wird aufgelöst, sein Vermögen verkauft.
 
@@ -125,4 +125,4 @@
 > | **Umbuchung:** Die Zahlung wird unsicher. | `2470 ZWFO`<br>an `2400 FO` | ganze Forderung, brutto | nicht anfassen |
 
 > [!VERKNÜPFUNG|klasse=vk]
-> Warum haftet Herr Wiesgruber auch mit Haus und Erspartem? Er ist Einzelunternehmer, genau wie Jakob. Das kennst du aus der Unternehmensführung.
+> Warum haftet Herr Wiesgruber auch mit Haus und Erspartem? Er ist Einzelunternehmer, genau wie Jakob. Das kennst du vom Unternehmerlohn (Lernbereich 1).

@@ -25,7 +25,7 @@ Jakob bekommt sofort 47.600,00 – 1.428,00 = 46.172,00 €.
 In den 47.600,00 € stecken 7.600,00 € Umsatzsteuer. Die Gebühr beträgt 1.428,00 €.
 
 > [!RECHNUNG|zusammen|klasse=werte]
-> | | Zupfinger zahlt | Zupfinger zahlt nicht |
+> | Jakob verliert oder zahlt … | wenn Zupfinger zahlt | wenn Zupfinger nicht zahlt |
 > |---|---|---|
 > | **ohne** Factoring | [[0,00 €]] | [[40.000,00 €]] |
 > | **mit** Factoring | [[1.428,00 €]] | [[1.428,00 €]] |

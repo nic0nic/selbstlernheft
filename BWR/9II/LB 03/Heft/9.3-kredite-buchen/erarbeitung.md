@@ -8,9 +8,9 @@
 > ```beleg kontoauszug
 > inhaber: saitgig
 > nr: 31
-> datum: 02.07.{{GJ}}
+> datum: 05.05.{{GJ}}
 > alt: 39.000,00
-> buchung: 01.07. | Auszahlung Darlehen ① | CNC-Fräse | 79.200,00
+> buchung: 04.05. | Auszahlung Darlehen ① | CNC-Fräse | 79.200,00
 > ```
 
 > [!AUFGABEN|nr=3.7|zusammen] Welche Zahl gehört auf das Schuldenkonto?
@@ -30,7 +30,7 @@
 
 > [!AUFGABEN|nr=3.7|zusammen] Die Auszahlung buchen
 > Das **Disagio** ist der Teil, den die Bank gleich einbehält. Es zählt wie Zinsen, die Saitgig im Voraus zahlt. Zinsen sind Aufwand, dafür gibt es das Konto `7510 ZAW` (Zinsaufwendungen).
-> 2. Buche die Auszahlung. **(Hilfe)**
+> 2. Bereite die Buchung der Auszahlung vor und bilde den Buchungssatz. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne das Disagio: 1 % vom Darlehen.</div>
 >
 >    [[80.000,00 · 1 : 100|52mm]] = [[800,00|28mm]] € ②
@@ -85,4 +85,4 @@
 >
 > Zinsen und Disagio sind Aufwand und senken den Gewinn. Die Tilgung ist **kein** Aufwand.
 >
-> <p class="klein">Wir buchen das Disagio wie in der Abschlussprüfung sofort ganz als Aufwand. In der 10. Klasse lernst du, Aufwand auf mehrere Jahre zu verteilen.</p>
+> <p class="klein">Wir buchen das Disagio wie in der Abschlussprüfung sofort ganz als Aufwand. In der 10. Klasse lernst du die Rechnungsabgrenzung. Mit ihr ordnet man Zahlungen dem richtigen Geschäftsjahr zu.</p>

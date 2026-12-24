@@ -11,14 +11,14 @@
 >    ```beleg kontoauszug
 >    inhaber: saitgig
 >    nr: 23
->    datum: 12.06.{{GJ}}
+>    datum: 12.03.{{GJ}}
 >    alt: 38.700,00
->    buchung: 02.06. | Krankenkasse | Beitrag Jakob Seite | -950,00
->    buchung: 02.06. | Rentenkasse | Altersvorsorge Jakob Seite | -800,00
->    buchung: 05.06. | Isarschild Versicherung AG | Betriebshaftpflicht Saitgig | -310,00
->    buchung: 09.06. | Musikhaus Notenschlüssel OHG | Zahlung unserer Rechnung | 3.808,00
->    buchung: 10.06. | Finanzamt | Einkommensteuer Jakob Seite | -2.500,00
->    buchung: 10.06. | Kirchensteueramt | Kirchensteuer Jakob Seite | -200,00
+>    buchung: 02.03. | Krankenkasse | Beitrag Jakob Seite | -950,00
+>    buchung: 02.03. | Rentenkasse | Altersvorsorge Jakob Seite | -800,00
+>    buchung: 05.03. | Isarschild Versicherung AG | Betriebshaftpflicht Saitgig | -310,00
+>    buchung: 09.03. | Musikhaus Notenschlüssel OHG | Zahlung unserer Rechnung | 3.808,00
+>    buchung: 10.03. | Finanzamt | Einkommensteuer Jakob Seite | -2.500,00
+>    buchung: 10.03. | Kirchensteueramt | Kirchensteuer Jakob Seite | -200,00
 >    ```
 
 > [!AUFGABEN|nr=1.6|zusammen] Bar und als Sache

@@ -10,7 +10,7 @@
 >    [[linien 6]]
 >    Lösung: siehe Lösung 4.7.1
 >
-> 2. Zum Vergleich: Festgeld mit 3 % Zinsen im Jahr. Die Zinsen werden jedes Jahr ausgezahlt. Was hätten die 11.918,00 € in zwei Jahren gebracht?
+> 2. Zum Vergleich: Festgeld mit 3 % Zinsen im Jahr. Die Zinsen werden jedes Jahr ausgezahlt. Berechne, was die 11.918,00 € in zwei Jahren gebracht hätten.
 >
 >    [[11.918,00 · 3 : 100 · 2|72mm]] = [[715,08|28mm]] €
 > 3. Angenommen, der Kurs von Isarwerk wäre gleich geblieben. Dann wären dort nur die Spesen verloren: 100,00 € statt 1.486,00 €.
@@ -18,7 +18,7 @@
 >
 >    [[152,00 + 1.486,00 – 100,00|72mm]] = [[1.538,00|28mm]] €
 >
->    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beantworte Jakobs Frage mit beiden Beträgen. Was hätte sein Risiko kleiner gemacht?</div>
+>    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beantworte Jakobs Frage mit beiden Beträgen. Nenne außerdem, was sein Risiko kleiner gemacht hätte.</div>
 >
 >    [[linien 3]]
 >    Lösung: Diesmal wäre Festgeld besser gewesen: 715,08 € statt 152,00 €. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
@@ -33,7 +33,7 @@
 >    Festgeld: [[6.000,00 + 2 · 180,00|66mm]] = [[6.360,00|28mm]] €\
 >    Aktien, bester Fall: [[6.000,00 + 2.400,00|66mm]] = [[8.400,00|28mm]] €\
 >    Aktien, schlechtester Fall: [[6.000,00 – 1.800,00|66mm]] = [[4.200,00|28mm]] €
-> 5. Was empfiehlst du ihr? Schreibe deinen Rat in zwei bis vier Sätzen. Verwende mindestens zwei Beträge aus 4.7.4 und zwei der Wörter **Liquidität**, **Sicherheit**, **Rendite**. **(Hilfe)**
+> 5. Empfiehl ihr eine Möglichkeit. Schreibe deinen Rat in zwei bis vier Sätzen. Verwende mindestens zwei Beträge aus 4.7.4 und zwei der Wörter **Liquidität**, **Sicherheit**, **Rendite**. **(Hilfe)**
 >
 >    [[linien 5]]
 >    Lösung: siehe Lösung 4.7.5

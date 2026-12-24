@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL|zusammen]
 > Zwei Jahre nach dem Kauf: Das Dach der Werkstatt muss dringend erneuert werden. Jakob braucht Geld und verkauft die Aktien von zwei Unternehmen, Alpenquell und Isarwerk, je 200 Stück. Die Alpenquell-Aktie hat beim Kauf 18,00 € gekostet, jetzt ist ihr Kurs 25,00 €. Jakobs Tochter Lotte rechnet: „200 · 7,00 € sind 1.400,00 € Gewinn!“ Aylin aus der Buchhaltung sagt: „Es ist weniger.“ Du klärst, wie viel es wirklich ist.
 
-> [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Die Abrechnung der Bank
+> [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Teil A: Die Abrechnung der Bank
 > Auch beim Verkauf verlangt die Bank Spesen: 1 % vom **Kurswert** (Stückzahl · Stückkurs). Auf dem Konto kommen für die 200 Aktien von Alpenquell 4.950,00 € an. Das ist die **Bankgutschrift** ①.
 > 1. Finde heraus, wie die Bank vom Kurswert auf 4.950,00 € kommt. Fülle das Schema aus. **(Hilfe)**
 >
@@ -61,7 +61,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
 
-> [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Die zweite Aktie
+> [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Teil B: Die zweite Aktie
 > Bei Isarwerk ist es genau umgekehrt: Die 200 Aktien haben beim Kauf 25,00 € je Stück gekostet, jetzt ist der Kurs 18,00 €. Beim Kauf wurden mit Spesen 5.050,00 € abgebucht ②.
 > 5. Lotte sagt vorsichtig: „Dann sind es wohl 1.400,00 € Verlust.“
 >    <div class="bz"><b>a)</b> Schätze zuerst: Der Verlust ist in Wirklichkeit &nbsp;☐ kleiner &nbsp;☐ genauso groß &nbsp;☐ größer.</div>
@@ -97,7 +97,7 @@
 >    7460 VAWP | 1.486,00
 >    an 1500 WP | 5.050,00
 >    ```
-> 7. Vergleiche beide Verkäufe mit den 1.400,00 €, die Lotte jedes Mal gerechnet hat. Was machen die Spesen mit einem Gewinn, was mit einem Verlust?
+> 7. Vergleiche beide Verkäufe mit den 1.400,00 €, die Lotte jedes Mal gerechnet hat. Beschreibe, wie die Spesen einen Gewinn und wie sie einen Verlust verändern.
 >
 >    [[linien 2]]
 >    Lösung: Sie machen einen Gewinn kleiner und einen Verlust größer, hier beide Male um 86,00 €.

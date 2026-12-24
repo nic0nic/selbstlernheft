@@ -51,7 +51,7 @@ Die Aktien haben in zwei Jahren 152,00 € gebracht, Festgeld hätte 715,08 € 
 
 **Das muss drinstehen:**
 
-- Festgeld war diesmal besser, mit einer Zahl als Beleg.
+- Festgeld war diesmal besser, mit beiden Beträgen: 715,08 € und 152,00 €.
 - Streuung (viele verschiedene Aktien oder ein Fonds) senkt das Risiko.
 
 Für die nächsten Jahre beweist der Rückblick nichts. Vorher wusste niemand, dass Isarwerk fällt.

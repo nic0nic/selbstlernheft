@@ -18,7 +18,7 @@
 > Zinsen zahlt man immer für die **Restschuld**.
 
 > [!MERKE|zusammen|klasse=zf] 3.6 Effektiver Zinssatz
-> <p class="formel">effektiver Zinssatz = <span class="bruch"><span>Kreditkosten · 100 · 360</span><span>Auszahlungsbetrag · Tage</span></span></p>
+> <p class="formel">effektiver Zinssatz in % = <span class="bruch"><span>Kreditkosten · 100 · 360</span><span>Auszahlungsbetrag · Tage</span></span></p>
 >
 > Beispiel: 80.000,00 €, 4,1 %, 1 % Disagio, 1.800 Tage
 >

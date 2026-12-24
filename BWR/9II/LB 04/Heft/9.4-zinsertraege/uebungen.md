@@ -10,11 +10,11 @@
 >    | **C** | 15.000,00 € | 2 % p. a. | 10. März bis 10. September |
 
 > [!AUFGABEN|nr=4.2|zusammen] Ein Auszug und ein Satz
-> 7. Buche die Gutschrift der Zinsen (ohne Steuern).
+> 7. Bilde den Buchungssatz für die Gutschrift der Zinsen (ohne Steuern).
 >
 >    ```beleg kontoauszug
 >    inhaber: saitgig
->    nr: 9
+>    nr: 53
 >    datum: 18.12.{{GJ}}
 >    alt: 24.600,00
 >    buchung: 18.12. | Festgeld, Rückzahlung | angelegtes Geld zurück | 25.000,00

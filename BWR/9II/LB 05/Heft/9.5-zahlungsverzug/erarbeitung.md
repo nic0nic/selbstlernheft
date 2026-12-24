@@ -1,7 +1,7 @@
 ## 5.1 Darf Jakob fürs Warten Geld verlangen?
 
 > [!DAS IST DER FALL|zusammen]
-> Es ist der 10. Juni {{GJ}}. Das Musikhaus Dreiklinger hat Gitarren und Bässe bekommen, aber noch nichts bezahlt: 14.280,00 €, fällig am 25. April. Weil genau dieses Geld fehlt, muss Jakob sein Geschäftskonto überziehen. Die Bank verlangt dafür 9 % Zinsen im Jahr. „Soll ich fürs Warten auch noch draufzahlen?“, fragt er. Du findest heraus, was er von Dreiklinger verlangen darf, und buchst es.
+> Es ist der 10. Juni {{GJ}}. Das Musikhaus Dreiklinger hat Gitarren und Bässe bekommen, aber noch nichts bezahlt: 14.280,00 €, fällig am 25. April. Angenommen, Jakob muss für genau diesen Betrag so lange sein Geschäftskonto überziehen. Die Bank verlangt dafür 9 % Zinsen im Jahr. „Soll ich fürs Warten auch noch draufzahlen?“, fragt er. Du findest heraus, was er von Dreiklinger verlangen darf, und buchst es.
 
 > [!AUFGABEN|nr=5.1|zusammen] Was kostet das Warten?
 > **Zur Erinnerung:** Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span> Monat 30 Tage, der erste Tag zählt nicht, der letzte zählt.
@@ -41,7 +41,9 @@
 >
 >    [[14.280,00 · 11 · 45 : (100 · 360)|82mm]] = [[196,35|28mm]] €
 >
->    <div class="bz"><b>c)</b> Reicht das, um die Zinsen der Bank aus Aufgabe 5.1.1 zu bezahlen? <span class="a" style="min-width:62mm">Ja, 196,35 € sind mehr als 160,65 €.</span></div>
+>    <div class="bz"><b>c)</b> Prüfe, ob das reicht, um die Zinsen der Bank aus Aufgabe 5.1.1 zu bezahlen. <span class="a" style="min-width:62mm">Ja, 196,35 € sind mehr als 160,65 €.</span></div>
+>
+> <p class="klein"><b>Zahlen im Kreis:</b> ① meint im selben Abschnitt immer dieselbe Größe. Bei einem anderen Fall ist der Betrag ein anderer.</p>
 
 > [!AUFGABEN|nr=5.1|zusammen|klasse=geld] Die Mahnung
 > Aylin aus der Buchhaltung schreibt heute die Mahnung. Zwei Beträge und die Summe fehlen noch.
@@ -60,14 +62,14 @@
 
 > [!AUFGABEN|nr=5.1|zusammen] Mahnung und Zahlung buchen
 > Dreiklinger schuldet jetzt mehr als vorher. Verzugszinsen und Mahngebühr sind für Saitgig Erträge. Für Mahngebühren nimmt man `5430 ASBE` (Andere sonstige betriebliche Erträge). Das Konto für die Zinsen findest du im Kontenplan bei den Erträgen.
-> 6. Buche die Beträge ① und ② der Mahnung. Die Rechnung selbst ist seit dem Verkauf gebucht. **(Hilfe)**
+> 6. Bilde den Buchungssatz für die Beträge ① und ② der Mahnung. Die Rechnung selbst ist seit dem Verkauf gebucht. **(Hilfe)**
 >
 >    ```buchung luecke
 >    2400 FO | 236,35
 >    an 5710 ZE | 196,35
 >    5430 ASBE | 40,00
 >    ```
-> 7. Ende Juni überweist Dreiklinger alles, was auf der Mahnung steht. Buche den Zahlungseingang.
+> 7. Ende Juni überweist Dreiklinger alles, was auf der Mahnung steht. Bilde den Buchungssatz für den Zahlungseingang.
 >
 >    ```buchung luecke
 >    2800 BK | 14.516,35

@@ -3,7 +3,7 @@
 > [!DAS IST DER FALL|zusammen]
 > Es ist der 20. Juli {{GJ}}. Das Bandwerk Ottenhofer schuldet Saitgig 9.520,00 €. Im Juni hat es Insolvenz beantragt, seitdem ist die Forderung zweifelhaft und umgebucht. Heute schreibt das Amtsgericht: Der Antrag ist **mangels Masse** abgewiesen, das Vermögen reicht nicht einmal für die Kosten des Verfahrens. Auch Herr Ottenhofer, der privat haften muss, hat kein Vermögen mehr. Der Auszubildende Ben sagt: „Dann haben wir 9.520,00 € verloren.“ Aylin aus der Buchhaltung sagt: „Nein, 8.000,00 €.“ Du klärst, wer recht hat.
 
-> [!AUFGABEN|nr=5.3|zusammen] Zurück zum Verkauf
+> [!AUFGABEN|nr=5.3|zusammen] Teil A: Zurück zum Verkauf
 > Im Februar hat Saitgig dem Bandwerk Gitarren und Bässe für 9.520,00 € verkauft. In diesem Betrag stecken 19 % Umsatzsteuer.
 > 1. Ergänze, was Aylin damals gebucht hat. Berechne dafür zuerst den Nettobetrag.
 >
@@ -37,7 +37,7 @@
 > **Es gilt Zeile C, Aylin hat recht.** Steht fest, dass das Geld nicht mehr kommt, wird die Umsatzsteuer korrigiert. Hat Saitgig sie schon ans Finanzamt gezahlt, wird sie verrechnet.
 >
 > Für die Buchung drehst du den Buchungssatz vom Verkauf um: Forderung und Umsatzsteuer wechseln die Seite. Nur die Umsatzerlöse bleiben, denn verkauft hat Saitgig ja. An ihre Stelle tritt ein Aufwand, `6950 ABFO` (Abschreibungen auf Forderungen). Man sagt: Die Forderung wird **abgeschrieben**.
-> 3. Buche den Ausfall der Forderung an das Bandwerk Ottenhofer. Überlege zuerst, auf welchem Konto sie seit Juni steht. **(Hilfe)**
+> 3. Bilde den Buchungssatz für den Ausfall der Forderung an das Bandwerk Ottenhofer. Überlege zuerst, auf welchem Konto sie seit Juni steht. **(Hilfe)**
 >
 >    ```buchung luecke
 >    6950 ABFO | 8.000,00
@@ -59,7 +59,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 50 Minuten.</div>
 
-> [!AUFGABEN|nr=5.3|zusammen|klasse=geld doppelt] 10. Dezember: Ein Teil kommt doch
+> [!AUFGABEN|nr=5.3|zusammen|klasse=geld doppelt] Teil B: 10. Dezember: Ein Teil kommt doch
 > Die Gitarrenstube Wiesgruber schuldet Saitgig 11.900,00 €, die Forderung steht auf `2470 ZWFO`. Jetzt ist das Insolvenzverfahren zu Ende. Die **Insolvenzquote** beträgt 40 %: So viel Prozent der Forderung überweist der Insolvenzverwalter. Mehr kommt nicht.
 >
 > Verloren ist nur, was nicht bezahlt wird. Dieser **Bruttoausfall** enthält noch Umsatzsteuer, er entspricht 119 %. Der **Nettoausfall** entspricht 100 %.
@@ -78,7 +78,7 @@
 >
 >    [[linien 2]]
 >    Lösung: 7.140,00 € sind schon mit Umsatzsteuer, also 119 %. Die 19 % gelten aber vom Nettobetrag (100 %).
-> 6. Am 10. Dezember geht der Anteil von Saitgig auf dem Bankkonto ein, der Rest fällt aus. Buche beides in einem Buchungssatz. Schreibe die Kreiszahlen ① bis ④ an die Beträge. **(Hilfe)**
+> 6. Am 10. Dezember geht der Anteil von Saitgig auf dem Bankkonto ein, der Rest fällt aus. Bilde dafür einen einzigen Buchungssatz. Schreibe die Kreiszahlen ① bis ④ an die Beträge. **(Hilfe)**
 >
 >    ```buchung luecke
 >    2800 BK | 4.760,00

@@ -21,7 +21,7 @@
 > 2. Kommt abgeschriebenes Geld doch noch → Umsatzsteuer darauf ins **Haben**.
 > 3. In allen anderen Fällen → Umsatzsteuer **nicht anfassen**.
 
-> [!AUFGABEN|nr=5.6|zusammen] Drei Gründe für acht Karten
+> [!AUFGABEN|nr=5.6|zusammen] Acht Karten sortieren
 > 1. Was ist auf jeder Karte mit dem Geld passiert? Schreibe die Buchstaben in die passende Zeile. Kontrolliere dich mit den drei Regeln zur Umsatzsteuer: Passt die Umsatzsteuer auf der Karte dazu? **(Hilfe)**
 >
 >    | Das ist passiert | Karten |

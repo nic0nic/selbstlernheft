@@ -9,7 +9,7 @@
 > - Der **Kurs** ist der Preis einer Aktie an der Börse. Er ändert sich ständig: Wollen mehr Leute kaufen als verkaufen, steigt er. Wollen mehr Leute verkaufen, fällt er.
 
 > [!AUFGABEN|nr=4.4|zusammen|stil=--spalte:'Nachricht'] Nachrichten bewegen Kurse
-> 1. Wie ändert sich der Kurs der Aktie nach diesen Nachrichten? Kreuze an.
+> 1. Kreuze an, wie sich der Kurs der Aktie nach diesen Nachrichten ändert.
 >
 >    ```richtigfalsch werte=steigt/fällt
 >    [x] Die AG hat einen großen Auftrag bekommen. Viele wollen jetzt ihre Aktien kaufen.
@@ -46,7 +46,7 @@
 >
 >    <table class="t"><tr><th style="width:44mm">Jakob kauft …</th><th>Rechnung</th><th style="width:38mm">Wert nach einem Jahr</th></tr><tr><td>nur Aktie X</td><td style="height:9mm"><span class="a" style="min-width:74mm">12.000,00 + 4.800,00</span></td><td style="text-align:right"><span class="a" style="min-width:26mm">16.800,00</span> €</td></tr><tr><td>nur Aktie Y</td><td style="height:9mm"><span class="a" style="min-width:74mm">12.000,00 – 3.600,00</span></td><td style="text-align:right"><span class="a" style="min-width:26mm">8.400,00</span> €</td></tr><tr><td>von jeder Aktie für 4.000,00 €</td><td style="height:14mm"><span class="a" style="min-width:74mm">5.600,00 + 2.800,00 + 4.080,00</span></td><td style="text-align:right"><span class="a" style="min-width:26mm">12.480,00</span> €</td></tr></table>
 >
->    <div class="bz"><b>b)</b> Beim Kauf weiß niemand, welche Aktie steigt. Was spricht dafür, das Geld aufzuteilen? Und worauf verzichtet man dabei?</div>
+>    <div class="bz"><b>b)</b> Beim Kauf weiß niemand, welche Aktie steigt. Nenne einen Grund, das Geld aufzuteilen, und gib an, worauf man dabei verzichtet.</div>
 >
 >    [[linien 3]]
 >    Lösung: Dafür: Ein Verlust bei einer Aktie kann durch die anderen ausgeglichen werden. Verzicht: Der höchste Gewinn ist nicht mehr möglich.
@@ -67,8 +67,8 @@
 >
 > Mehr dazu lernst du in WR (Wirtschaft und Recht).
 
-> [!MERKE|zusammen] Börse und Streuung
+> [!MERKE|zusammen|braucht=4.4.7, 4.4.8] Börse und Streuung
 > - Der **Kurs** steigt, wenn mehr Leute kaufen als verkaufen wollen.
 > - Ein **Index** wie der **DAX** zeigt, wie sich viele Aktien zusammen entwickeln. Einzelne Aktien können sich ganz anders bewegen.
 > - Wer sein Geld auf verschiedene Anlagen verteilt, am besten auf Unternehmen aus verschiedenen Branchen (zum Beispiel Autos, Strom, Medizin), senkt das Risiko. Das heißt **Streuung** (Fachwort: Diversifikation). Fallen alle Kurse, schützt sie nur wenig.
-> - Änderung in Prozent = Änderung in € · 100 : alter Wert
+> - Änderung in % = \frac{Änderung · 100}{alter Wert}

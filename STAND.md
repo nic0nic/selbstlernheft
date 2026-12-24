@@ -14,14 +14,16 @@
 
 Obergrenzen Heftseiten: LB 01 25, LB 02 39, LB 03 41, LB 04 39 (kürzer erwünscht), LB 05 28.
 
-## Als Nächstes
-Alle fünf Lernbereiche sind geschrieben, geprüft, in der HTML-Auswahl und online vorbereitet.
-1. **Gegenlesen der Korrekturen** in LB 02, 04 und 05 (Ines) und **Abgleich über alle fünf Hefte** (Helene): Ergebnisse in `BWR/9II/Notes Gesamt/`, danach einarbeiten.
+## Als Nächstes (zurzeit läuft kein Agent)
+Alle fünf Lernbereiche sind geschrieben, geprüft, korrigiert, in der HTML-Auswahl und online vorbereitet. Auch der gemeinsame Abgleich ist eingearbeitet (`BWR/9II/Notes Gesamt/`). Offen ist nur noch, was von der Lehrkraft kommt (nächster Abschnitt). Danach:
+1. Rückmeldungen einarbeiten, dann den Stand von `beta` auf `main` bringen.
+2. Firefox, Edge und Safari für die HTML-Auswahl testen (bisher nur Chromium).
 
 ## Von der Lehrkraft offen (nicht dringend)
 - AP 2024 NT 2.3: Ist das Kursdiagramm in der Prüfung abgedruckt und der Kurs 8,00 € am 16. Februar ablesbar? Wenn nicht, entfallen die Verweise auf 2.4 (bei 4.5) und 2.5 (bei 4.6).
 - Pushen: `git -C /home/claude/selbstlernheft push` und `git -C /home/claude/vibe-learning push origin main main:live`.
-- LB 01 durchsehen, danach kommt der Stand von `beta` auf `main`.
+- Alle fünf Hefte durchsehen, danach kommt der Stand von `beta` auf `main`.
+- Zwei Empfehlungen aus dem Abgleich sind umgesetzt, bei Bedarf widersprechen: AP 2023 NT 3.2.5 steht in keinem Heft (Lösungsvorschlag schreibt vom Auszahlungsbetrag des Darlehens ab), die Factoring-Gebühr wird in 3.10.5 und 5.5.1 gerechnet.
 - QR-Code von einem Ausdruck mit dem Handy testen.
 - WR-Heft: eigenes Heft oder Zusatzteil (`WR/Inhalte aus BwR.md`)?
 

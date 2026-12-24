@@ -17,7 +17,7 @@
 >
 >    ```beleg kontoauszug
 >    inhaber: saitgig
->    nr: 87
+>    nr: 49
 >    datum: 14.11.{{GJ}}
 >    alt: 12.480,00
 >    buchung: 14.11. | Gutschrift Musikladen | Teilzahlung auf alte Rechnung | 1.500,00

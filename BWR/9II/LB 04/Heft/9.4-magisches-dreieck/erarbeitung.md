@@ -1,9 +1,9 @@
 ## 4.1 30.000,00 € übrig: Gibt es die perfekte Geldanlage?
 
 > [!DAS IST DER FALL|zusammen]
-> Es ist September. Auf dem Geschäftskonto liegen 30.000,00 €, die Saitgig gerade nicht braucht. Löhne und Rechnungen der nächsten Monate sind schon eingeplant. Zinsen bringt das Konto nicht. Kredite kann Jakob damit nicht zurückzahlen: Sie haben feste Laufzeiten. Also will er das Geld **anlegen**, damit es mehr wird. In der Pause hat jeder einen Tipp. Ben, der Azubi: „Gold!“ Aylin aus der Buchhaltung: „Tagesgeld.“ Emil aus dem Verkauf: „Aktien. Mein Schwager hat sein Geld damit verdoppelt.“ Du sollst die Tipps prüfen.
+> Es ist September. Auf dem Geschäftskonto liegen 30.000,00 €, die Saitgig gerade nicht braucht. Löhne und Rechnungen der nächsten Monate sind schon eingeplant. Zinsen bringt das Konto nicht. Kredite kann Jakob damit nicht zurückzahlen: Sie haben feste Laufzeiten. Also will er das Geld **anlegen**, damit es mehr wird. In der Pause hat jeder einen Tipp. Ben, der Auszubildende: „Gold!“ Aylin aus der Buchhaltung: „Tagesgeld.“ Emil aus dem Verkauf: „Aktien. Mein Schwager hat sein Geld damit verdoppelt.“ Du sollst die Tipps prüfen.
 
-> [!AUFGABEN|nr=4.1|zusammen] Drei Töpfe
+> [!AUFGABEN|nr=4.1|zusammen] Teil A: Drei Töpfe
 > Jakob teilt das Geld auf. Auf seinem Notizzettel steht:
 >
 > <div class="karten k3"><div><b>Topf A: 6.000,00 €</b><p>Reserve. Fällt eine Maschine aus, muss ich die Reparatur sofort bezahlen.</p></div><div><b>Topf B: 12.000,00 €</b><p>Neue Lackierkabine. Sie wird in neun Monaten geliefert. Der Preis steht schon fest.</p></div><div><b>Topf C: 12.000,00 €</b><p>Für später. In den nächsten zehn Jahren habe ich damit nichts vor.</p></div></div>
@@ -29,14 +29,14 @@
 
 > [!AUFGABEN|nr=4.1|zusammen] Was fällt dir auf?
 > 3. Werte deine Tabelle aus.
->    <div class="bz"><b>a)</b> Gibt es eine Anlage, die dreimal „gut“ hat? Antwort: <span class="a" style="min-width:60mm">Es gibt keine.</span></div>
+>    <div class="bz"><b>a)</b> Gib an, ob eine Anlage dreimal „gut“ hat. Antwort: <span class="a" style="min-width:60mm">Es gibt keine.</span></div>
 >    <div class="bz"><b>b)</b> Drei Anlagen haben beim Verdienst „mittel“ oder „gut“. Nenne sie und schreibe dazu, wo sie „schlecht“ sind.</div>
 >
 >    [[Festgeld|40mm]] schlecht bei: [[Geld zurück|40mm]]\
 >    [[Aktien|40mm]] schlecht bei: [[Verlust|40mm]]\
 >    [[Wohnung|40mm]] schlecht bei: [[Geld zurück|40mm]]
 >
->    <div class="bz"><b>c)</b> Was muss man also in Kauf nehmen, wenn man mehr verdienen will? Antworte in einem Satz.</div>
+>    <div class="bz"><b>c)</b> Beschreibe in einem Satz, was man in Kauf nehmen muss, wenn man mehr verdienen will.</div>
 >
 >    [[linien 2]]
 >    Lösung: Man muss länger auf sein Geld warten oder einen Verlust riskieren.
@@ -48,7 +48,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
 
-> [!AUFGABEN|nr=4.1|zusammen] Was macht mein Geld dort?
+> [!AUFGABEN|nr=4.1|zusammen] Teil B: Was macht mein Geld dort?
 > Für eine **nachhaltige Geldanlage** prüft man das Unternehmen nach drei Kriterien (Maßstäben):
 >
 > - **ökologisch:** Das Unternehmen schont Umwelt und Klima.
@@ -57,7 +57,7 @@
 >
 > <div class="karten k3"><div><b>Alpenquell Energie AG</b><p>„Wir lieben die Natur.“ Strom nur aus Wasser und Sonne, von einem unabhängigen Institut geprüft.</p></div><div><b>Donautal Medizintechnik AG</b><p>Alle bekommen Tariflohn. Im letzten Jahr gab es keinen schweren Arbeitsunfall.</p></div><div><b>Eine dritte Gesellschaft</b><p>Sie stellt Waffen her und verkauft sie in viele Länder. Jakob schließt sie deshalb aus.</p></div></div>
 > 5. Untersuche die drei Unternehmen.
->    <div class="bz"><b>a)</b> Zu welchem Kriterium passen die Angaben? Jedes kommt einmal vor.</div>
+>    <div class="bz"><b>a)</b> Ordne jeder Gesellschaft das Kriterium zu, zu dem die Angaben passen. Jedes kommt einmal vor.</div>
 >
 >    | Alpenquell | Donautal | dritte Gesellschaft |
 >    |---|---|---|
@@ -71,7 +71,7 @@
 > [!AUFGABEN|nr=4.1|zusammen] Drei Ziele, ein Dreieck
 > Für die drei Fragen von den Karten gibt es Fachwörter:
 >
-> - **Liquidität:** Wie schnell wird aus der Anlage wieder Geld auf dem Konto?
+> - **Liquidität:** Wie schnell wird aus der Anlage wieder Geld auf dem Konto? (Bei einem Unternehmen heißt Liquidität: Es kann alle fälligen Zahlungen pünktlich leisten.)
 > - **Sicherheit:** Wie gut ist das Geld vor Verlust geschützt?
 > - **Rendite:** Wie viel Prozent verdient man im Jahr mit dem angelegten Geld?
 > 6. An jeder Seite des Dreiecks fehlt eine Anlage: **Aktien**, **Festgeld** oder **Tagesgeld**. Sie erreicht die Ziele an den beiden Enden der Seite, aber nicht das Ziel gegenüber. Trage sie ein. **(Hilfe)**
@@ -83,7 +83,7 @@
 >
 > <div class="karten k1"><div><b>Werbung einer Geld-App</b><p>„15 % Gewinn im Jahr, garantiert! Jederzeit auszahlbar! Null Risiko! Nur noch heute!“</p></div></div>
 > 7. Prüfe die Werbung.
->    <div class="bz"><b>a)</b> Welches Ziel verspricht die App jeweils? Schreibe das Fachwort dazu.</div>
+>    <div class="bz"><b>a)</b> Gib mit dem Fachwort an, welches Ziel die App jeweils verspricht.</div>
 >
 >    | „15 % Gewinn im Jahr“ | „Jederzeit auszahlbar“ | „Null Risiko“ |
 >    |---|---|---|

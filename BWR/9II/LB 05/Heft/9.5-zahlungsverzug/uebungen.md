@@ -4,7 +4,7 @@
 > Aylin legt dir eine Mahnung an einen Musikladen (eine GmbH) vor. Der Basiszinssatz beträgt –0,50 % (angenommen).
 >
 > <table class="t"><tr><th colspan="2">Saitgig · Mahnung vom 20.10.{{GJ}}</th></tr><tr><td>Rechnung Nr. {{GJ}}-156, fällig am 10.09.{{GJ}}</td><td style="text-align:right">5.355,00 €</td></tr><tr><td>Verzugszinsen</td><td style="text-align:right">50,58 €</td></tr><tr><td>Mahngebühr</td><td style="text-align:right">40,00 €</td></tr><tr><td><b>Bitte überweisen Sie sofort</b></td><td style="text-align:right"><b>5.445,58 €</b></td></tr></table>
-> 8. Prüfe die Mahnung und buche sie. **(Hilfe)**
+> 8. Prüfe die Mahnung und bilde den Buchungssatz. **(Hilfe)**
 >
 >    **a)** Berechne den Verzugszinssatz.\
 >    **b)** Gib an, wo der Basiszinssatz veröffentlicht wird.\

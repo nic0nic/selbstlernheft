@@ -1,7 +1,7 @@
 ## 4.3 Gold verliert nie?
 
 > [!DAS IST DER FALL|zusammen]
-> Geld muss nicht auf einem Konto liegen. Man kann auch **Sachwerte** kaufen, zum Beispiel Gold oder eine Wohnung. In einem Video hat Ben, der Azubi, zwei Sprüche gehört: „Gold verliert nie!“ und „Mit einer Wohnung verdienst du im Schlaf!“ Du rechnest beide nach.
+> Geld muss nicht auf einem Konto liegen. Man kann auch **Sachwerte** kaufen, zum Beispiel Gold oder eine Wohnung. In einem Video hat Ben, der Auszubildende, zwei Sprüche gehört: „Gold verliert nie!“ und „Mit einer Wohnung verdienst du im Schlaf!“ Du rechnest beide nach.
 
 > [!AUFGABEN|nr=4.3|zusammen] Spruch 1: Gold verliert nie
 > Jemand kauft heute einen Goldbarren und verkauft ihn nach drei Jahren dem Händler zurück:
@@ -26,11 +26,11 @@
 >
 > Die **Rendite** sagt, wie viel Prozent des eingesetzten Geldes man in einem Jahr verdient.
 > 3. Prüfe das Angebot. **(Hilfe)**
->    <div class="bz"><b>a)</b> Wie viel Geld muss man für den Kauf insgesamt einsetzen?</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel Geld man für den Kauf insgesamt einsetzen muss.</div>
 >
 >    [[200.000,00 + 20.000,00|64mm]] = [[220.000,00|30mm]] €
 >
->    <div class="bz"><b>b)</b> Wie viel bleibt in einem Jahr von der Miete übrig?</div>
+>    <div class="bz"><b>b)</b> Berechne, wie viel in einem Jahr von der Miete übrig bleibt.</div>
 >
 >    [[9.000,00 – 2.400,00|64mm]] = [[6.600,00|30mm]] €
 >
@@ -59,7 +59,7 @@
 > <p class="klein">Für andere Edelmetalle wie Silber und Platin gilt Ähnliches wie für Gold.</p>
 
 > [!AUFGABEN|nr=4.3|zusammen] Vermieten, was schon da ist
-> Eine Wohnung ist für Saitgig zu teuer. Angenommen, im Hof wäre aber ein **Stellplatz** für ein Auto frei. Die Inhaberin von „Klecks & Klammer“, einem Laden für Bürobedarf, möchte ihn mieten. Im Vertrag steht: 100,00 € im Monat, dazu 19 % Umsatzsteuer. Die Miete kommt jeden Monat auf das Bankkonto.
+> Eine Wohnung ist für Saitgig zu teuer. Angenommen, im Hof wäre aber ein **Stellplatz** für ein Auto frei. Die Inhaberin einer Töpferei in der Nachbarschaft möchte ihn mieten. Im Vertrag steht: 100,00 € im Monat, dazu 19 % Umsatzsteuer. Die Miete kommt jeden Monat auf das Bankkonto.
 > 5. Bearbeite die Miete für einen Monat. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel die Mieterin überweist.</div>
 >
@@ -73,10 +73,10 @@
 >    4800 UST | 19,00
 >    ```
 >
->    <div class="bz"><b>c)</b> Wie viel verdient Saitgig in diesem Monat an der Miete? <span class="a" style="min-width:30mm">100,00</span> €</div>
+>    <div class="bz"><b>c)</b> Gib an, wie viel Saitgig in diesem Monat an der Miete verdient. <span class="a" style="min-width:30mm">100,00</span> €</div>
 >    <div class="bz">Begründe: <span class="a" style="min-width:120mm">Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.</span></div>
 
 > [!MERKE|zusammen] Sachwerte
 > - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt.
-> - **Rendite** in % = (Miete – Kosten im Jahr) · 100 : eingesetztes Geld (mit Notar, Steuer, Makler)
-> - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Wohnungen vermietet man meist ohne Umsatzsteuer. In diesem Heft buchst du 19 %, wenn nichts anderes dabeisteht.
+> - **Rendite** in % = \frac{(Miete im Jahr – Kosten im Jahr) · 100}{eingesetztes Geld} (mit Notar, Steuer, Makler)
+> - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Wohnungen vermietet man meist ohne Umsatzsteuer. Bei allen anderen Mieten rechnest du in diesem Heft mit 19 %, wenn nichts anderes dabeisteht.

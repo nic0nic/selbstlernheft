@@ -9,7 +9,7 @@
 > 2. Kommt abgeschriebenes Geld doch noch → Umsatzsteuer darauf ins **Haben**.
 > 3. In allen anderen Fällen → Umsatzsteuer **nicht anfassen**.
 
-> [!AUFGABEN|nr=5.4|zusammen] Der schlimmste Fall
+> [!AUFGABEN|nr=5.4|zusammen] Teil A: Der schlimmste Fall
 > Bei drei Kunden ist die Zahlung unsicher. Ihre Forderungen stehen auf `2470 ZWFO` (zweifelhafte Forderungen). Einer davon ist Griffbrett Hollerbach. Der Laden schuldet Saitgig 5.950,00 € brutto, also mit 19 % Umsatzsteuer.
 > 1. Angenommen, es steht fest: Hollerbach zahlt gar nichts.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Jakob dann wirklich verliert.</div>
@@ -47,7 +47,7 @@
 > Der geschätzte Verlust ist ein Aufwand, genau wie beim Ausfall. Er kommt auf `6950 ABFO` (Abschreibungen auf Forderungen).
 
 > [!AUFGABEN|nr=5.4|zusammen] Die Schätzung buchen
-> 4. Buche die Einzelwertberichtigung ① für alle drei Kunden zusammen. **(Hilfe)**
+> 4. Bilde den Buchungssatz für die Einzelwertberichtigung ① für alle drei Kunden zusammen. **(Hilfe)**
 >
 >    ```buchung luecke
 >    6950 ABFO | 9.700,00
@@ -63,7 +63,7 @@
 
 <div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 30 Minuten.</div>
 
-> [!AUFGABEN|nr=5.4|zusammen|klasse=werte] Auch einwandfreie Kunden zahlen manchmal nicht
+> [!AUFGABEN|nr=5.4|zusammen|klasse=werte] Teil B: Auch einwandfreie Kunden zahlen manchmal nicht
 > Die übrigen Kunden gelten als einwandfrei. Trotzdem fällt später meist ein kleiner Teil aus. Miriam hat nachgesehen, wie das in zwei früheren Jahren war. Ob von den Forderungen aus {{GJ-1}} alle bezahlt werden, steht noch nicht fest.
 > 5. Werte die beiden Jahre aus.
 >    <div class="bz"><b>a)</b> Berechne die Summen.</div>
@@ -97,7 +97,7 @@
 >    | | davon 1 % = Pauschalwertberichtigung ② | [[1.200,00 €]] |
 >
 >    <div class="bz"><b>b)</b> Begründe, warum die zweifelhaften Forderungen zuerst abgezogen werden.<br><span class="a" style="min-width:160mm">Sie sind schon einzeln berichtigt und würden sonst zweimal berichtigt.</span></div>
-> 7. Buche die Pauschalwertberichtigung ②. Gehe vor wie bei der Einzelwertberichtigung.
+> 7. Bilde den Buchungssatz für die Pauschalwertberichtigung ②. Gehe vor wie bei der Einzelwertberichtigung.
 >
 >    ```buchung luecke
 >    6950 ABFO | 1.200,00
@@ -125,4 +125,4 @@
 >    <div class="bz"><b>b)</b> Berechne, um wie viel der Gewinn sinkt: <span class="a" style="min-width:52mm">9.700,00 + 1.200,00</span> = <span class="a" style="min-width:28mm">10.900,00</span> €</div>
 
 > [!VERKNÜPFUNG|klasse=vk]
-> Eine Maschine wird direkt abgeschrieben: Ihr Wertverlust geht vom Konto `0700 MA` weg (Lernbereich 2). Buchungen zum 31.12. heißen in der Prüfung **vorbereitende Abschlussbuchungen**. Weitere folgen in der 10. Klasse.
+> Eine Maschine wird direkt abgeschrieben: Ihr Wertverlust geht vom Konto `0700 MA` weg (Lernbereich 2). Abschreibungen und Wertberichtigungen bucht man am 31.12., bevor man die Konten abschließt. In der Prüfung heißen sie deshalb **vorbereitende Abschlussbuchungen**. Weitere folgen in der 10. Klasse.

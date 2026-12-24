@@ -1,6 +1,6 @@
 # Hilfen
 
-### Hilfe 3.3.6 Absauganlage
+### Hilfe 3.3.6 Zuschnittautomat
 
 Wie viel vom Gewinn ist im Betrieb geblieben? Vergleiche diesen Betrag mit dem Preis der Anlage.
 
@@ -23,11 +23,11 @@ Wie viel vom Gewinn ist im Betrieb geblieben? Vergleiche diesen Betrag mit dem P
 
 C heißt auch Thesaurierung. A, B, C und E gehören zur Eigenfinanzierung, nur D macht Schulden.
 
-### Lösung 3.3.6 Absauganlage
+### Lösung 3.3.6 Zuschnittautomat
 
 Im Betrieb geblieben: [[100.000,00 – 59.500,00 = 40.500,00]] €
 
-[[40.500,00 € sind mehr als 38.000,00 €. Die Absauganlage kann also durch Selbstfinanzierung (Thesaurierung) bezahlt werden.]]
+[[40.500,00 € sind mehr als 38.000,00 €. Der Zuschnittautomat kann also durch Selbstfinanzierung (Thesaurierung) bezahlt werden.]]
 
 **Das muss drinstehen:** die beiden verglichenen Beträge und der Name der Finanzierungsform.
 
