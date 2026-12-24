@@ -21,7 +21,7 @@
 > [!MERKE|zusammen|klasse=zf] 1.3 Führungsstile
 > | | autoritativ | kooperativ |
 > |---|---|---|
-> | **Einbezogen?** | nein, er entscheidet allein | ja, er bezieht sie ein |
+> | **Einbezogen?** | nein, der Chef entscheidet allein | ja, der Chef bezieht die Mitarbeiter ein |
 > | **Signalwörter** | ordnet an, kontrolliert | einbeziehen, partnerschaftlich |
 > | **Vorteile** | schnell, klare Anweisungen | mehr Wissen, motiviert |
 > | **Nachteile** | Wissen ungenutzt, Unmut | dauert länger |
@@ -36,4 +36,4 @@
 > | **Delegation** | einen **Bereich** | motiviert | Überforderung möglich |
 > | **Objectives** | ein **Ziel** | eigene Ideen | Leistungsdruck |
 >
-> „Es handelt sich um Management by Delegation, **da** er einen Bereich bekommt.“
+> „Es handelt sich um Management by Delegation, **da** Emil einen Bereich bekommt.“

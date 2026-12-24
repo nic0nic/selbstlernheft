@@ -2,7 +2,7 @@
 
 ### Hilfe 1.1.4 Tätigkeiten zuordnen
 
-Schreibe dir zuerst die sechs Aufgaben auf: die fünf Schritte und das, was bei jedem Schritt dazugehört. Frage dann bei jeder Tätigkeit: Wird hier etwas gewollt, vorbereitet, gewählt, getan, nachgeprüft oder abgestimmt?
+Schreibe dir zuerst die sechs Aufgaben auf: die fünf Schritte und das, was bei jedem Schritt dazugehört. Frage dann bei jeder Tätigkeit: Wird hier etwas gewollt, vorbereitet, gewählt, umgesetzt, nachgeprüft oder abgestimmt?
 
 # Lösungen
 

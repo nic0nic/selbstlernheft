@@ -98,7 +98,7 @@ Obergrenze 25 gedruckte Seiten (15 + 8 + 2) eingehalten. „Lösungen“ meint d
 
 **Prüffragen**
 - Leitungssystem: Wie viele Linien führen von einer Person nach **oben**? Bei jedem Mitarbeiter genau eine → Einliniensystem. Bei einigen mehrere → Mehrliniensystem. Bei jedem genau eine **und** neben der Leitung ein Kasten ohne Linie nach unten → Stabliniensystem.
-- Führungsstil: Wer **entscheidet**: der Chef allein oder mit den Mitarbeitern?
+- Führungsstil: Entscheidet der Chef **allein**, oder **bezieht** er die Mitarbeiter **ein**?
 - Führungstechnik: Was bekommt der Mitarbeiter: eine **Grenze** (Exception), einen **Bereich** (Delegation) oder ein **Ziel** (Objectives)?
 
 **Hilfen und Lösungen (digitale Datei):** Hilfen stehen vorn, Lösungen dahinter, beide nach Aufgabennummer. Im Heft steht nur „Hilfe 2.3“ oder „Lösung 2.3“. Die Lösungen zeigen Rechenweg, typischen Fehler und bei Texten den Pflichtinhalt. Das **gesicherte Ergebnis** steht dagegen im Heft, am Ende jeder Erarbeitung.

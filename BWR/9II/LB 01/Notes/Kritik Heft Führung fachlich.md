@@ -73,3 +73,23 @@ Viktor, Fachprüfer, 24.12.2026. Geprüft: Quellen zu 1.1 bis 1.4, Vorspann, Zus
 - **AP-Verweise:** alle neun Aufgaben im Original gelesen und lösbar (zu 2023 HT 3.4.3 siehe S1, zu 2024 NT 6.1.3 siehe S5). Die Organigramme zu 2023 NT 2.2 und 2024 NT 6.1 fehlen im Volltext.
 - **Kurztitel** verraten nichts, jede Hilfe und Lösung ist einzeln verständlich.
 - **Regeln der Lehrkraft:** Lücken füllbar, Saitgig einmal vorn vorgestellt, Stabliniensystem kompakt, Ping-Pong mit Empfehlung vorhanden.
+
+## Nachprüfung (Viktor, 24.12.2026, Stand 8b6fe91)
+
+**Urteil: druckreif und online-reif**, sobald neu gebaut ist und das Heft weiter 25 Seiten hat. Geprüft wurden nur die geänderten Stellen. Kein offenes Muss, kein offenes Sollte.
+
+- **M1 erledigt:** Emils Abmachung enthält keinen Vorbehalt mehr. Karte, Anfrage „Lieferwagen“, Hilfe, Lösungen 1.4.1 bis 1.4.3 und Merkkasten passen zusammen.
+- **S1 erledigt:** Die Prüffrage führt bei AP 2023 HT 3.4.3 („lässt … die Meinungen der Belegschaft miteinfließen“) jetzt zu „kooperativ“. Zusammenfassung und Lösungen sagen dasselbe.
+- **S2 bis S6, K1 bis K5 erledigt.** 1.2.5 ist eindeutig, die Lösung passt zu den Zetteln in 1.2.4.
+- **1.1.2:** Hilfe und Rechnung stimmen und verraten das Ergebnis nicht.
+- **Zusammenfassung:** nach dem Straffen fachlich vollständig.
+
+| Selbst berichtigt | Änderung |
+|---|---|
+| Lösung 1.1.2 b) | Auftrag fragt nach „dieser Abweichung“ (–15), deshalb gilt auch –30 % |
+| Hilfe 1.1.4 | „getan“ → „umgesetzt“, weil A jetzt ein Auftrag ist und keine Handarbeit |
+| Zusammenfassung 1.3 | „er“ und „sie“ ohne Bezug → „der Chef“, „die Mitarbeiter“ |
+| Zusammenfassung 1.4 | Musterantwort „da er …“ → „da Emil …“ |
+| Konzept, Abschnitt 4 | Prüffrage zum Führungsstil angeglichen |
+
+**Noch offen (Kann):** `Konzept.md` 6.3, Schritt 3 nennt als Tabellenzeile noch „Wer entscheidet?“, im Heft steht „Wer ist an der Entscheidung beteiligt?“.

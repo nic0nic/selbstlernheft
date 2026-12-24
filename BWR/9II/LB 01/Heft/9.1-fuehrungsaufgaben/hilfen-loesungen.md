@@ -32,7 +32,7 @@
 
 **a)** Ist minus Soll: 35 – 50 = [[–15]] Stück. Es wurden 15 Gitarren weniger verkauft als geplant.
 
-**b)** 15 · 100 : 50 = [[30]] %. Der Verkauf liegt 30 % unter dem Soll.
+**b)** 15 · 100 : 50 = [[30]] %. Der Verkauf liegt 30 % unter dem Soll. Auch –30 % ist richtig.
 
 **Typischer Fehler:** durch 35 geteilt, dann kommen rund 43 % heraus. Verglichen wird immer mit dem **Soll**, das ist der Grundwert.
 
