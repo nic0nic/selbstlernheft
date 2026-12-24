@@ -1,0 +1,65 @@
+# Hilfen
+
+### Hilfe 2.9.6 Notar
+
+Im Soll stehen drei Zeilen: die beiden Anlagekonten und die Vorsteuer.
+
+### Hilfe 2.9.7 Neuer Fall
+
+Berechne zuerst, wie viel Prozent vom Kaufpreis auf das Grundstück entfallen. Geh dann Schritt für Schritt wie in den Aufgaben 2.9.3 und 2.9.4 vor.
+
+# Lösungen
+
+### Lösung 2.9.6 Notar und Grundbuch
+
+**a)**
+
+```buchung
+0500 GR | 400,00
+0530 BVG | 1.600,00
+2600 VORST | 380,00
+an 4400 VE | 2.380,00
+```
+
+**b)**
+
+```buchung
+0500 GR | 200,00
+0530 BVG | 800,00
+an 2800 BK | 1.000,00
+```
+
+**Typischer Fehler:** ein Aufwandskonto. Notar und Grundbuch fallen einmal beim Kauf an und gehören deshalb zu den AK.
+
+### Lösung 2.9.7 Neuer Fall
+
+**a)** Grundstück: 90.000,00 : 300.000,00 · 100 = 30 %, Gebäude: 70 %
+
+> [!RECHNUNG|zusammen|klasse=rechne]
+> | | in € | gesamt | Grundstück | Gebäude |
+> |---|---|---|---|---|
+> | | Kaufpreis | 300.000,00 | 90.000,00 | 210.000,00 |
+> | + | Nebenkosten | 15.000,00 | [[4.500,00]] | [[10.500,00]] |
+> | **=** | **Anschaffungskosten** | [[315.000,00]] | [[94.500,00]] | [[220.500,00]] |
+
+**b)** Volles Jahr: 220.500,00 · 3 : 100 = 6.615,00 €
+
+Juli bis Dezember sind 6 Monate: 6.615,00 · 6 : 12 = [[3.307,50]] €
+
+**c)**
+
+```buchung
+6520 ABSA | 3.307,50
+an 0530 BVG | 3.307,50
+```
+
+**Typischer Fehler:** `0500 GR` im Haben. Abgeschrieben wird nur das Gebäude.
+
+### Lösung 2.9.8 Stimmt das?
+
+| Satz | Antwort | Berichtigung oder Grund |
+|---|---|---|
+| A | [[falsch]] | Den Notar bezahlt der Käufer, also Saitgig. |
+| B | [[richtig]] | Die Gebühr ist kein Aufwand. Sie gehört zu den AK und wird aktiviert. |
+| C | [[falsch]] | Die Grundbuchgebühr enthält keine Umsatzsteuer. Vorsteuer gibt es nur beim Notar. |
+| D | [[richtig]] | Sie steckt in den AK des Grundstücks, und das nutzt sich nicht ab. |
