@@ -59,13 +59,13 @@
 > [!MERKE|zusammen] Goldene Finanzierungsregel
 > **Geld muss mindestens so lange bleiben, wie es gebunden ist.** Die CNC-Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.
 >
-> <p class="formel">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p>
+> <div style="display:flex;gap:3mm;align-items:center"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>
 >
 > So sieht das bei Saitgig vor dem Kauf aus. Das Zeichen ≤ heißt „höchstens so groß wie“:
 >
 > ![Bilanzbild: links Anlagevermögen 780.000 Euro, rechts Eigenkapital 312.000 Euro und langfristiges Fremdkapital 520.000 Euro reichen weiter nach unten|76%](../../Ressources/bilanz-regel.svg)
 >
-> 780.000,00 € ≤ 832.000,00 €: Die Regel ist eingehalten. Dann reicht auch das Umlaufvermögen für die kurzfristigen Schulden, weil beide Seiten der Bilanz gleich groß sind.
+> 780.000,00 € ≤ 832.000,00 €: Die Regel ist eingehalten.
 >
 > **So antwortest du in der Prüfung:** „Die Maschine wird 5 Jahre genutzt. **Deshalb** soll auch der Kredit 5 Jahre laufen.“
 >

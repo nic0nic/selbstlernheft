@@ -1,0 +1,12 @@
+### Übungen: Bearbeite sie auf einem Block
+
+> [!AUFGABEN|nr=3.2|zusammen] Vergleichen
+> 5. Saitgig hat 312.000,00 € Eigenkapital und 1.040.000,00 € Gesamtkapital. Der Durchschnitt der Branche liegt bei einer Eigenkapitalquote von 38 %. **(Hilfe)**
+>
+>    **a)** Vergleiche die Eigenkapitalquote von Saitgig mit der Branche.\
+>    **b)** Berechne, wie viel Eigenkapital Saitgig bei gleichem Gesamtkapital für 38 % bräuchte und wie viel davon fehlt.
+> 6. Die Eigenkapitalquote einer Schlosserei betrug {{GJ-3}} noch 44 % und {{GJ-2}} noch 36 %. Für {{GJ-1}} sind gegeben: Eigenkapital 116.000,00 €, Gesamtkapital 400.000,00 €.
+>
+>    **a)** Berechne die Eigenkapitalquote für {{GJ-1}}.\
+>    **b)** Beschreibe die Entwicklung und nenne einen möglichen Nachteil, der daraus folgt.\
+>    **c)** Nenne einen Vorteil einer hohen Eigenkapitalquote.
