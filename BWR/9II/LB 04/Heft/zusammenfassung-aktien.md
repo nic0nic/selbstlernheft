@@ -24,7 +24,7 @@
 > |---|---|
 > | Der Kurs kann steigen. | Der Kurs kann fallen. |
 > | Dividende | Dividende ist nicht sicher. |
-> | an jedem Börsentag verkäuflich | bei Insolvenz meist wertlos |
+> | an jedem Börsentag verkäuflich | bei einer Pleite (Insolvenz) meist wertlos |
 
 > [!MERKE|zusammen|klasse=zf] Vor einer Anlage fragen
 > 1. Wann brauche ich das Geld? Bald benötigtes Geld gehört nicht in Aktien.

@@ -41,7 +41,9 @@ Der Schutz gilt je Kunde und je Bank. Lies bei B und C nach, was Sicherheit und 
 
 40.000,00 · 80 : 100 = [[32.000,00]] €
 
-**Typischer Fehler:** „Liquidität“, weil Tagesgeld vorkommt. Der größte Teil liegt aber im Festgeld und ist neun Monate nicht verfügbar.
+**Typischer Fehler:** „Liquidität“, weil Tagesgeld vorkommt. Der größte Teil liegt aber im Festgeld und da kommt Helga erst nach der festen Zeit heran.
+
+**Für die Prüfung:** Manchmal passen zwei Ziele. Liegt das meiste Geld auf Tagesgeldkonten, kannst du Liquidität **oder** Sicherheit nennen. Es zählt die Begründung mit dem Diagramm.
 
 ### Lösung 4.1.11 Lottes Gitarre
 

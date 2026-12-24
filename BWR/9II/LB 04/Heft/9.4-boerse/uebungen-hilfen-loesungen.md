@@ -71,7 +71,9 @@ Aus dem Diagramm: 3.200, 4.000, 4.400 und 5.200 Depots.
 ### Lösung 4.4.9 Bens Rechnung
 
 **Satz 1:** 100 % ist der alte Kurs von 50,00 €.\
-30,00 · 100 : 50,00 = [[60]] %
+30,00 · 100 : 50,00 = [[60]] %. Der Kurs ist um 60 % gestiegen.
 
 **Satz 2:** Jetzt sind 80,00 € die 100 %.\
-60 % von 80,00 € sind 48,00 €, 80,00 – 48,00 = [[32,00]] €. Der Kurs steht also nicht wieder bei 50,00 €, sondern weit darunter.
+30,00 · 100 : 80,00 = [[37,5]] %. Fällt der Kurs um 37,5 %, steht er wieder bei 50,00 €.
+
+**Probe:** 60 % von 80,00 € sind 48,00 €. Dann stünde der Kurs nur noch bei 32,00 €.

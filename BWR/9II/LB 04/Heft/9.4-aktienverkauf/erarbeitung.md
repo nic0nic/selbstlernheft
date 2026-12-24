@@ -1,7 +1,7 @@
 ## 4.6 200 · 7,00 € = 1.400,00 € Gewinn?
 
 > [!DAS IST DER FALL|zusammen]
-> Zwei Jahre nach dem Kauf: Das Dach der Werkstatt muss dringend erneuert werden. Jakob braucht Geld und verkauft zwei seiner Aktien, Alpenquell und Isarwerk, je 200 Stück. Die Alpenquell-Aktie hat beim Kauf 18,00 € gekostet, jetzt ist ihr Kurs 25,00 €. Jakobs Tochter Lotte rechnet: „200 · 7,00 € sind 1.400,00 € Gewinn!“ Aylin aus der Buchhaltung sagt: „Es ist weniger.“ Du klärst, wie viel es wirklich ist.
+> Zwei Jahre nach dem Kauf: Das Dach der Werkstatt muss dringend erneuert werden. Jakob braucht Geld und verkauft die Aktien von zwei Unternehmen, Alpenquell und Isarwerk, je 200 Stück. Die Alpenquell-Aktie hat beim Kauf 18,00 € gekostet, jetzt ist ihr Kurs 25,00 €. Jakobs Tochter Lotte rechnet: „200 · 7,00 € sind 1.400,00 € Gewinn!“ Aylin aus der Buchhaltung sagt: „Es ist weniger.“ Du klärst, wie viel es wirklich ist.
 
 > [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Die Abrechnung der Bank
 > Auch beim Verkauf verlangt die Bank Spesen: 1 % vom **Kurswert** (Stückzahl · Stückkurs). Auf dem Konto kommen für die 200 Aktien von Alpenquell 4.950,00 € an. Das ist die **Bankgutschrift** ①.
@@ -27,7 +27,7 @@
 >    [[linien 2]]
 >    Lösung: Lotte hat die Spesen vergessen: 36,00 € beim Kauf und 50,00 € beim Verkauf.
 
-> [!MERKE|zusammen] Ein Schema für Kauf und Verkauf
+> [!MERKE|zusammen|braucht=4.6.3, 4.6.5] Ein Schema für Kauf und Verkauf
 > <table class="t"><tr><th colspan="3">Kauf</th><th colspan="3">Verkauf</th></tr><tr><td></td><td>Kurswert</td><td>100 %</td><td></td><td>Kurswert</td><td>100 %</td></tr><tr><td><b>+</b></td><td>Spesen</td><td>1 %</td><td><b>–</b></td><td>Spesen</td><td>1 %</td></tr><tr><td><b>=</b></td><td><b>Banklastschrift</b></td><td>101 %</td><td><b>=</b></td><td><b>Bankgutschrift</b></td><td>99 %</td></tr></table>
 >
 > **Kurswert** = Stückzahl · Stückkurs. Nur das Vorzeichen der Spesen ändert sich. Rückwärts rechnest du mit denselben Prozenten.

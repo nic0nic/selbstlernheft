@@ -86,7 +86,7 @@ an 1500 WP | 3.434,00
 
 Richtig gerechnet: 3.300,00 – 33,00 = 3.267,00 € Bankgutschrift, 3.267,00 – 2.929,00 = 338,00 € Kursgewinn.
 
-- **Emil** hat den Kurswert statt der Bankgutschrift gebucht. Die Spesen kommen nie auf dem Konto an.
+- **Emil** hat den Kurswert statt der Bankgutschrift gebucht. Auf dem Konto kommen nur 3.267,00 € an, die Spesen sind schon abgezogen.
 - **Lotte** hat auf `1500 WP` die Bankgutschrift ausgebucht. Dort muss der Wert weg, mit dem die Aktien zu Buche stehen. Der Kursgewinn fehlt.
 
 ```buchung luecke

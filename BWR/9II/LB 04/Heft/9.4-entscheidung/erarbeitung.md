@@ -18,10 +18,10 @@
 >
 >    [[152,00 + 1.486,00 – 100,00|72mm]] = [[1.538,00|28mm]] €
 >
->    <div class="bz"><b>b)</b> Beantworte Jakobs Frage. Was hätte sein Risiko kleiner gemacht?</div>
+>    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beantworte Jakobs Frage mit beiden Beträgen. Was hätte sein Risiko kleiner gemacht?</div>
 >
 >    [[linien 3]]
->    Lösung: Diesmal wäre Festgeld besser gewesen. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
+>    Lösung: Diesmal wäre Festgeld besser gewesen: 715,08 € statt 152,00 €. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
 
 > [!AUFGABEN|nr=4.7|zusammen] Jetzt berätst du
 > Theresa aus dem Einkauf fragt dich privat um Rat. Sie hat 6.000,00 € gespart und will in **zwei Jahren** ein gebrauchtes Auto für **6.300,00 €** kaufen. Bis dahin kann sie nichts dazulegen, braucht das Geld aber auch nicht. Sie hat drei Möglichkeiten (Zahlen angenommen, Zinsen werden jedes Jahr ausgezahlt):

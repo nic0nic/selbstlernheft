@@ -61,7 +61,7 @@ Von jeder Aktie für 4.000,00 €:
 > | Z | 4.000,00 + 80,00 | [[4.080,00]] |
 > | **zusammen** | | [[12.480,00]] |
 
-**b)** [[Dafür spricht: Der Verlust bei einer Aktie wird durch die anderen ausgeglichen. Verzichten muss man auf den höchsten Gewinn.]]
+**b)** [[Dafür spricht: Der Verlust bei einer Aktie kann durch die anderen ausgeglichen werden. Verzichten muss man auf den höchsten Gewinn.]]
 
 **Das muss drinstehen:** weniger Risiko **und** weniger Gewinn als mit der besten Aktie allein.
 

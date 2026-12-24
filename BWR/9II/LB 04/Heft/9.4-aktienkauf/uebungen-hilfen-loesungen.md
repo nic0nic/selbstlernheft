@@ -10,7 +10,7 @@ Die abgebuchten 7.878,00 € sind 101 %. Rechne zuerst auf 100 %.
 
 ### Hilfe 4.5.15 Bens Buchungen
 
-Prüfe bei 1 das Vorzeichen der Spesen, bei 2 das Konto für die Erträge und bei 3, ob die Aktien durch die Gebühr mehr wert werden.
+Rechne bei 1 den Betrag mit dem Schema nach. Vergleiche 2 und 3 mit dem Kasten „Aktien kaufen und behalten“: Was für ein Geld ist das, und wofür zahlt man?
 
 # Lösungen
 

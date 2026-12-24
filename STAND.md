@@ -7,25 +7,23 @@
 | LB | Heft | Stand |
 |---|---|---|
 | 01 Unternehmensführung | 24 S., 63 Aufgaben | fertig, geprüft, online vorbereitet. Es fehlt die Durchsicht der Lehrkraft |
-| 02 Anlagenbereich | 37 S., 111 Aufgaben | Kritik von Viktor und Emma eingearbeitet (Simon). Die dabei neu geschriebenen Aufgaben sind noch ungeprüft |
+| 02 Anlagenbereich | 37 S., 111 Aufgaben | fertig, geprüft, korrigiert, online vorbereitet |
 | 03 Finanzierung | 34 S., 96 Aufgaben | fertig, geprüft, korrigiert, online vorbereitet |
-| 04 Kapitalanlage | 24 S. | Erarbeitungen 4.1 bis 4.7 fertig (Mara), Übungen und Zusammenfassung nur zu 4.1 bis 4.3 (Lukas). Ungeprüft |
+| 04 Kapitalanlage | 30 S., 76 Aufgaben | fertig, geprüft (Viktor, Noah), korrigiert, online vorbereitet. Die Korrekturen selbst hat niemand gegengelesen |
 | 05 Forderungen | – | nur Konzept (28 S., Kritik eingearbeitet) |
 
 Obergrenzen Heftseiten: LB 01 25, LB 02 39, LB 03 41, LB 04 39 (kürzer erwünscht), LB 05 28.
 
 ## Als Nächstes (zurzeit läuft kein Agent)
-1. **Übungen und Zusammenfassungen LB 04, 4.4 bis 4.7** (Aufgabenentwickler/in): erste Nummern 4.4.5, 4.5.10, 4.6.8, 4.7.6. Dateien `zusammenfassung-boerse.md`, `zusammenfassung-aktien.md`.
-   - Noch nicht geübt: Diagramme lesen, Text zu ETF auswerten (nur falls ohne eigene Fonds-Aufgabe sinnvoll, siehe Entscheidung im Konzept), Stückdividende aus der Gutschrift, Kette Kauf, Dividende, Verkauf mit gesuchtem altem Wert, Geschäftsfall formulieren, Schülerfehler finden, gemischtes Journal.
-   - Verbrauchte Zahlen: 4.4 Kurse 18,00 → 18,90, 25,00 → 24,00, 80,00 → 81,60 €, Einbruch 20 % und 25 % zurück. 4.5: 100 zu 45,00, 200 zu 18,00, 200 zu 25,00, 40 zu 80,00 €, rückwärts 2.828,00 €, Dividende 0,45 €, Depotgebühr 36,00 €. 4.6: 200 Alpenquell zu 25,00, Isarwerk zu 18,00 €. 4.7: Theresa.
+1. **LB 05 Forderungen** nach `LB 05/Konzept.md` und `Abgleich.md` bauen, mit frischen Agenten: Erarbeitungen (Mara oder Simon, Opus high), dann Übungen und Zusammenfassungen (Paula oder Lukas, Sonnet medium), dann Fachprüfung und Schülersicht parallel, dann Korrektur. Ablauf und Aufträge haben sich bei LB 04 bewährt.
+   - Den Prüfern sagen: Firmennamen per Websuche prüfen, Wörter und Regeln suchen, die erst nach der Aufgabe vorkommen, und Hilfen, die den Fehler schon nennen.
    - Falle: Text nach einer `Lösung:`-Zeile verschwindet im selben Aufgabenteil.
-2. **Fachprüfung (Viktor oder Ines):** in LB 02 nur die neuen Aufgaben 2.5.1, 2.5.3, 2.5.5, 2.8.5, 2.9.8, 2.10.4, 2.10.6, 2.11.2, 2.11.4, 2.11.5, 2.12.3 (`LB 02/Notes/Antwort auf Kritik Heft 2.5 bis 2.12.md`). Danach LB 02 unter `ONLINE` freigeben und übertragen. Dann LB 04 ganz.
-   - LB 04: AP 2024 NT 2.4 und 2.5 brauchen ein Kursdiagramm, das im Skill fehlt. Klären, ob es in der Prüfung steht, sonst Verweise streichen.
-3. **Schülersicht LB 04** (Emma oder Noah), dann Korrektur. LB 04 danach unter `AUSWAHL` und `ONLINE` eintragen.
-4. **LB 05** nach Konzept und `Abgleich.md`: Erarbeitungen, Übungen, Kritik wie bei den anderen. Dafür frische Agenten starten.
-5. Kleinigkeiten an den Werkzeugen: festes Leerzeichen vor „%“; bei `bauen.py --nur` steht „Es fehlt nichts“ auch bei fehlender Voraussetzung.
+   - Danach LB 05 unter `ONLINE` und `AUSWAHL` eintragen.
+2. **HTML-Auswahl mit LB 04** im Browser durchsehen: gebaut, aber nicht angesehen (Diagramme in 4.4 sind Inline-SVG).
+3. Kleinigkeiten an den Werkzeugen: festes Leerzeichen vor „%“; bei `bauen.py --nur` steht „Es fehlt nichts“ auch bei fehlender Voraussetzung.
 
 ## Von der Lehrkraft offen (nicht dringend)
+- AP 2024 NT 2.3: Ist das Kursdiagramm in der Prüfung abgedruckt und der Kurs 8,00 € am 16. Februar ablesbar? Wenn nicht, entfallen die Verweise auf 2.4 (bei 4.5) und 2.5 (bei 4.6).
 - Pushen: `git -C /home/claude/selbstlernheft push` und `git -C /home/claude/vibe-learning push origin main main:live`.
 - LB 01 durchsehen, danach kommt der Stand von `beta` auf `main`.
 - QR-Code von einem Ausdruck mit dem Handy testen.
@@ -36,7 +34,7 @@ Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schri
 
 ## Werkzeuge
 - **Bauen:** `flock <Scratchpad>/chromium.lock nice -n 19 python3 werkzeuge/bauen.py --lb N` (`--nur ID,ID`, `--ohne`, `--lehrkraft`, `-o`). Ausgabe `LB 0N/Heft/Ausgabe/`, nicht in git. Inhalt je LB in `Heft/bereiche.json`. Der Umbruch ist ein Algorithmus (`umbruch-regel.js`).
-- **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 3). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Firefox (letzte Fassung), Edge, Safari.
+- **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 4). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Firefox (letzte Fassung), Edge, Safari.
 - **Kennzeichnung:** `> [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel`, wenn eine Aufgabe den Merkkasten davor braucht. Feld `lehrplan` in `bereiche.json` für die Lehrplan-Reihenfolge.
 - **Online-Lösungen:** Adresse `https://vl.nimals.de/heft/bwr9/#1.5.3-26`, steht auf Papier: nie ändern, veröffentlichte Nummern nicht neu vergeben (in der Beta noch erlaubt). Geprüfte Abschnitte unter `ONLINE` eintragen, committen, dann aus einem sauberen Klon von `beta` `werkzeuge/nach-vibe-learning.sh /home/claude/vibe-learning` laufen lassen und dort nur `pb_public/heft` committen. Andere Dateien dort (z. B. `access_aufgaben`) gehören der Lehrkraft.
 - **AP-Volltexte:** Skill `bwr-ap-lehrplan-mapping`, `scripts/show_ap.py 2023/NT 3 --ganz --loesung`.

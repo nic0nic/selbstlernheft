@@ -10,7 +10,7 @@
 > 9. Saitgig verkauft 300 Aktien zum Stückkurs von 21,50 € (Spesen 1 %). Die Aktien stehen mit 7.423,50 € zu Buche. Berechne die Bankgutschrift und den Kurserfolg und bilde den Buchungssatz. **(Hilfe)**
 
 > [!AUFGABEN|nr=4.6|zusammen] Die ganze Geschichte
-> Die Aktien der Speichenwerk AG wurden erst gekauft, dann gab es eine Dividende, später wurden sie wieder verkauft. Die Spesen betragen beide Male 1 %.
+> Die Aktien der Tretlinger Fahrrad AG wurden erst gekauft, dann gab es eine Dividende, später wurden sie wieder verkauft. Die Spesen betragen beide Male 1 %.
 > 10. Bilde zu jedem Vorgang den Buchungssatz. **(Hilfe)**
 >
 >    **a)** Kauf von 100 Aktien zum Stückkurs von 34,00 €.\
@@ -29,7 +29,7 @@
 > [!AUFGABEN|nr=4.6|zusammen] Zwei Lösungen, zweimal falsch
 > 50 Aktien stehen mit 2.929,00 € zu Buche. Sie werden zum Stückkurs von 66,00 € verkauft (Spesen 1 %).
 >
-> <div class="karten k2"><div><b>Lösung von Emil</b><p><code>2800 BK</code> 3.300,00 €<br>an <code>1500 WP</code> 2.929,00 €<br>an <code>5650 EAWP</code> 371,00 €</p></div><div><b>Lösung von Lotte</b><p><code>2800 BK</code> 3.267,00 €<br>an <code>1500 WP</code> 3.267,00 €</p></div></div>
+> <div class="karten k2"><div><b>Lösung von Emil</b><p><code>2800 BK</code> 3.300,00 €<br>an <code>1500 WP</code> 2.929,00 €<br><code>5650 EAWP</code> 371,00 €</p></div><div><b>Lösung von Lotte</b><p><code>2800 BK</code> 3.267,00 €<br>an <code>1500 WP</code> 3.267,00 €</p></div></div>
 > 12. Beschreibe bei beiden den Fehler und bilde den richtigen Buchungssatz. **(Hilfe)**
 
 > [!AUFGABEN|nr=4.6|zusammen] Zum Knobeln

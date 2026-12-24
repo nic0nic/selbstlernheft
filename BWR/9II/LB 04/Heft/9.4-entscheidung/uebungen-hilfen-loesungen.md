@@ -10,7 +10,7 @@ Der Kurserfolg ist Bankgutschrift minus Banklastschrift. Dazu kommen die Dividen
 
 ### Hilfe 4.7.8 Alles durcheinander
 
-Entscheide bei jedem Vorgang: Kommt Geld auf das Bankkonto oder geht es weg? Bei E und F vergleichst du die Gutschrift mit dem Wert, mit dem die Aktien zu Buche stehen. Bei G rechnest du mit der Tageszinsformel.
+Entscheide bei jedem Vorgang: Kommt Geld auf das Bankkonto oder geht es weg? Bei E und F vergleichst du die Gutschrift mit dem Wert, mit dem die Aktien zu Buche stehen. Bei G rechnest du mit der Zinsformel für einzelne Tage aus 4.2.
 
 # Lösungen
 

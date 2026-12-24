@@ -3,7 +3,7 @@
 > [!AUFGABEN|nr=4.5|zusammen] Eine Abrechnung buchen
 > Saitgig bekommt von der Bank diese Abrechnung:
 >
-> <table class="t"><tr><th colspan="2">Donau-Kreditbank · Wertpapierabrechnung Kauf</th></tr><tr><td>80 Aktien Speichenwerk AG, Stückkurs 47,50 €</td><td style="text-align:right">3.800,00 €</td></tr><tr><td>Spesen 1 %</td><td style="text-align:right">38,00 €</td></tr><tr><td><b>Banklastschrift</b></td><td style="text-align:right"><b>3.838,00 €</b></td></tr></table>
+> <table class="t"><tr><th colspan="2">Donau-Kreditbank · Wertpapierabrechnung Kauf</th></tr><tr><td>80 Aktien Tretlinger Fahrrad AG, Stückkurs 47,50 €</td><td style="text-align:right">3.800,00 €</td></tr><tr><td>Spesen 1 %</td><td style="text-align:right">38,00 €</td></tr><tr><td><b>Banklastschrift</b></td><td style="text-align:right"><b>3.838,00 €</b></td></tr></table>
 > 10. Bilde den Buchungssatz.
 
 > [!AUFGABEN|nr=4.5|zusammen] Selbst abrechnen
@@ -13,10 +13,10 @@
 > ```beleg kontoauszug
 > inhaber: saitgig
 > nr: 17
-> datum: Mai {{GJ}}
+> datum: Mai {{GJ+1}}
 > alt: 21.400,00
 > buchung: Mai | Kauf 120 Aktien Isarwerk Automation AG | Stückkurs 23,00 EUR, Spesen 1 % | -2.787,60
-> buchung: Mai | Dividende Speichenwerk AG | 300 Aktien | 195,00
+> buchung: Mai | Dividende Tretlinger Fahrrad AG | 300 Aktien | 195,00
 > buchung: Mai | Depotgebühr | Depot-Nr. 4417 | -28,50
 > ```
 > 12. Bilde zu jeder Zeile des Kontoauszugs den Buchungssatz. **(Hilfe)**

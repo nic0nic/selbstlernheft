@@ -6,7 +6,7 @@
 > [!AUFGABEN|nr=4.3|zusammen] Spruch 1: Gold verliert nie
 > Jemand kauft heute einen Goldbarren und verkauft ihn nach drei Jahren dem Händler zurück:
 >
-> <div class="karten k3"><div><b>Preise des Händlers heute</b><p>Verkauf: 3.000,00 €<br>Rückkauf: 2.850,00 €</p></div><div><b>Preise in drei Jahren</b><p>Beim Rückkauf zahlt der Händler 8 % mehr als heute.</p></div><div><b>Schließfach</b><p>Dort liegt der Barren.<br>Kosten: 60,00 € im Jahr</p></div></div>
+> <div class="karten k3"><div><b>Preise des Händlers heute</b><p>Er verkauft den Barren für 3.000,00 €.<br>Er kauft ihn für 2.850,00 € zurück.</p></div><div><b>Preise in drei Jahren</b><p>Sein Rückkaufpreis ist 8 % höher als der Rückkaufpreis heute.</p></div><div><b>Schließfach</b><p>Dort liegt der Barren.<br>Kosten: 60,00 € im Jahr</p></div></div>
 > 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Rechne untereinander und schreibe zu jedem Betrag, was er bedeutet. **(Hilfe)**
 >
 >    [[linien 7]]
@@ -76,5 +76,7 @@
 >    <div class="bz"><b>c)</b> Wie viel verdient Saitgig in diesem Monat an der Miete? <span class="a" style="min-width:30mm">100,00</span> €</div>
 >    <div class="bz">Begründe: <span class="a" style="min-width:120mm">Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.</span></div>
 
-> [!GUT ZU WISSEN]
-> Viele Vermietungen sind von der Umsatzsteuer befreit, vor allem die von Wohnungen. Stellplätze für Fahrzeuge sind es meistens nicht. In diesem Heft buchst du Mieten mit 19 % Umsatzsteuer, wenn nichts anderes dabeisteht.
+> [!MERKE|zusammen] Sachwerte
+> - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt.
+> - **Rendite** in % = (Miete – Kosten im Jahr) · 100 : eingesetztes Geld (mit Notar, Steuer, Makler)
+> - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Wohnungen vermietet man meist ohne Umsatzsteuer. In diesem Heft buchst du 19 %, wenn nichts anderes dabeisteht.

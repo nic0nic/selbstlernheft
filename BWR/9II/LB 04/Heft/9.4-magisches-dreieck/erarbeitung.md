@@ -29,7 +29,7 @@
 
 > [!AUFGABEN|nr=4.1|zusammen] Was fällt dir auf?
 > 3. Werte deine Tabelle aus.
->    <div class="bz"><b>a)</b> Suche die Anlage, die dreimal „gut“ hat. Ergebnis: <span class="a" style="min-width:60mm">Es gibt keine.</span></div>
+>    <div class="bz"><b>a)</b> Gibt es eine Anlage, die dreimal „gut“ hat? Antwort: <span class="a" style="min-width:60mm">Es gibt keine.</span></div>
 >    <div class="bz"><b>b)</b> Drei Anlagen haben beim Verdienst „mittel“ oder „gut“. Nenne sie und schreibe dazu, wo sie „schlecht“ sind.</div>
 >
 >    [[Festgeld|40mm]] schlecht bei: [[Geld zurück|40mm]]\

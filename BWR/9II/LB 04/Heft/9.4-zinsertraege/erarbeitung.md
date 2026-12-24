@@ -66,4 +66,4 @@
 >    an 5710 ZE | 270,00
 >    ```
 
-<div class="pause"><b>Pause.</b> Dieses Kapitel ist geschafft, für heute reicht das.</div>
+<div class="pause"><b>Pause.</b> Die Erarbeitung zu 4.2 ist geschafft. Die Übungen kannst du auch später machen.</div>

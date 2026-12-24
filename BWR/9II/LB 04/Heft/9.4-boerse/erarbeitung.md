@@ -49,7 +49,7 @@
 >    <div class="bz"><b>b)</b> Beim Kauf weiß niemand, welche Aktie steigt. Was spricht dafür, das Geld aufzuteilen? Und worauf verzichtet man dabei?</div>
 >
 >    [[linien 3]]
->    Lösung: Dafür: Ein Verlust bei einer Aktie wird durch die anderen ausgeglichen. Verzicht: Der höchste Gewinn ist nicht mehr möglich.
+>    Lösung: Dafür: Ein Verlust bei einer Aktie kann durch die anderen ausgeglichen werden. Verzicht: Der höchste Gewinn ist nicht mehr möglich.
 
 > [!AUFGABEN|nr=4.4|zusammen] Und wenn alle Kurse fallen?
 > In einer Krise fallen oft fast alle Aktien. Dann hilft auch das Aufteilen wenig. Angenommen, Aktien für 12.000,00 € verlieren zusammen 20 %.
@@ -70,5 +70,5 @@
 > [!MERKE|zusammen] Börse und Streuung
 > - Der **Kurs** steigt, wenn mehr Leute kaufen als verkaufen wollen.
 > - Ein **Index** wie der **DAX** zeigt, wie sich viele Aktien zusammen entwickeln. Einzelne Aktien können sich ganz anders bewegen.
-> - Wer sein Geld auf verschiedene Anlagen verteilt, senkt das Risiko. Das heißt **Streuung** (Fachwort: Diversifikation). Fallen alle Kurse, schützt sie nur wenig.
+> - Wer sein Geld auf verschiedene Anlagen verteilt, am besten auf Unternehmen aus verschiedenen Branchen (zum Beispiel Autos, Strom, Medizin), senkt das Risiko. Das heißt **Streuung** (Fachwort: Diversifikation). Fallen alle Kurse, schützt sie nur wenig.
 > - Änderung in Prozent = Änderung in € · 100 : alter Wert

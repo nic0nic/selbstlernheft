@@ -76,7 +76,7 @@
 > Jakob will die Aktien jahrelang behalten. Sie gehören deshalb zum Anlagevermögen, wie eine Maschine. Das Konto heißt `1500 WP` (Wertpapiere des Anlagevermögens). Für die 200 Aktien von Alpenquell gibt es zwei Vorschläge. Kurswert 3.600,00 € ①, Spesen 36,00 € ②, Banklastschrift 3.636,00 € ③:
 >
 > <div class="karten k2"><div><b>Vorschlag von Ben</b><p>Die Aktien sind 3.600,00 € wert. Die Spesen sind Kosten des Geldverkehrs, Konto <code>6750 KGV</code>.</p></div><div><b>Vorschlag von Aylin</b><p>Alle 3.636,00 € gehören auf <code>1500 WP</code>.</p></div></div>
-> 5. Hätte Jakob die Aktien auch ohne die Spesen bekommen? Entscheide, welcher Vorschlag stimmt, und begründe. Denke daran, wie man die Fracht beim Kauf einer Maschine behandelt. **(Hilfe)**
+> 5. Hätte Jakob die Aktien auch ohne die Spesen bekommen? Entscheide, welcher Vorschlag stimmt, und begründe. Zum Vergleich: Die Fracht für eine Maschine gehört zu ihren Anschaffungskosten. **(Hilfe)**
 >
 >    [[linien 2]]
 >    Lösung: Aylin hat recht. Ohne die Spesen hätte Jakob die Aktien nicht bekommen, sie gehören zum Wert der Aktien.
