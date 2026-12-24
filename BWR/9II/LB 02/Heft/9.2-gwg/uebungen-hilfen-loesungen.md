@@ -29,7 +29,7 @@ Prüfe zuerst: Kann man das Gerät allein benutzen? Dann erst den Preis für ein
 an 4400 VE | 2.249,10
 ```
 
-**Typischer Fehler:** Die 640,00 € für beide Stühle auf `0870 BGA`, weil 640,00 nahe an der Grenze wirkt. Es zählt der Preis für **einen** Stuhl.
+**Typischer Fehler:** alles auf `0870 BGA`, weil es Büromöbel auf einer Rechnung sind. Prüfe jeden Posten einzeln, und zwar mit dem Preis für **ein** Stück.
 
 ### Lösung 2.8.7 Schreibtisch
 

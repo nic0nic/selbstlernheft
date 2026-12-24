@@ -168,7 +168,7 @@
 >     [[linien 3]]
 >     Lösung: 195.000,00 – 30.000,00 + 40.000,00 – 180.000,00 = 25.000,00 €
 
-> [!MERKE|zusammen] Privatkonto abschließen und Eigenkapital berechnen
+> [!MERKE|zusammen|braucht=1.7.13, 1.7.14] Privatkonto abschließen und Eigenkapital berechnen
 > <div class="faelle"><div><b>Fall 1: Entnahmen größer als Einlagen</b><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2">Entnahmen</td><td colspan="2" class="m">Einlagen</td></tr><tr><td colspan="2"></td><td colspan="2" class="m sal"><b>Saldo</b></td></tr></table><p><code>3000 EK</code> <b>an</b> <code>3001 P</code><br>Das Privatkonto <b>verringert</b> das Eigenkapital um den Saldo.</p></div><div><b>Fall 2: Einlagen größer als Entnahmen</b><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2">Entnahmen</td><td colspan="2" class="m">Einlagen</td></tr><tr><td colspan="2" class="sal"><b>Saldo</b></td><td colspan="2" class="m"></td></tr></table><p><code>3001 P</code> <b>an</b> <code>3000 EK</code><br>Das Privatkonto <b>erhöht</b> das Eigenkapital um den Saldo.</p></div></div>
 >
 > Gewinn: `8020 GUV` **an** `3000 EK`, bei Verlust umgekehrt. Zum Schluss: `3000 EK` **an** `8010 SBK`

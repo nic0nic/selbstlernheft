@@ -21,7 +21,7 @@
 >     | + | variable Kosten | 38.350,00 | 40.800,00 |
 >     | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
 >
->     **b)** Die Kosten liegen nah beieinander. Jakob nimmt Maschine A. Wähle dafür zwei Gründe aus der Übersicht und erkläre jeweils kurz, was Saitgig davon hat.
+>     **b)** Die Kosten liegen nah beieinander. Jakob nimmt Maschine A. Wähle dafür zwei Gründe aus der Tabelle unten und erkläre jeweils kurz, was Saitgig davon hat.
 >
 >     | Maschine | Lautstärke | Farbe | Lieferzeit | Kundendienst kommt |
 >     |---|---|---|---|---|

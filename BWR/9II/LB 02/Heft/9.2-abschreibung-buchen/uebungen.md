@@ -1,10 +1,10 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=2.7|zusammen] Der Kombi am Jahresende
-> 7. Saitgig hat in diesem Jahr einen Kombi gekauft (AK 36.000,00 €). Die Abschreibung ① für dieses Jahr beträgt 2.500,00 €.
+> 7. Saitgig hat in diesem Jahr einen Kombi gekauft (AK 36.000,00 €). Die Abschreibung für dieses Jahr beträgt 2.500,00 €.
 >
 >    **a)** Bilde den Buchungssatz für die Abschreibung.\
->    **b)** Zeichne das Konto `0840 FP` mit den AK und der Abschreibung und schließe es ab. Nenne den Restbuchwert ②.\
+>    **b)** Zeichne das Konto `0840 FP` mit den AK und der Abschreibung und schließe es ab. Nenne den Restbuchwert.\
 >    **c)** Bilde den Abschlussbuchungssatz für `0840 FP`.
 
 > [!AUFGABEN|nr=2.7|zusammen] Aus der Anlagenkarte

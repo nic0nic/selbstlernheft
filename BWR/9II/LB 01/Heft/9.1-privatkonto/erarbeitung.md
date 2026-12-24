@@ -83,7 +83,7 @@
 >    an 3001 P | 4.500,00
 >    ```
 
-> [!MERKE|zusammen] Privatkonto
+> [!MERKE|zusammen|braucht=1.6.7, 1.6.9] Privatkonto
 > **Darf der Urlaub vom Geschäftskonto bezahlt werden? Ja, aber als Privatentnahme.** Er ist kein Aufwand, denn er dient nicht dem Betrieb. Der Gewinn ändert sich nicht.
 >
 > ![Betrieb und Familie: Entnahme geht vom Betrieb zur Familie, Einlage von der Familie zum Betrieb|84%](../../Ressources/entnahme-einlage.svg)

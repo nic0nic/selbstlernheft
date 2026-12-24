@@ -6,7 +6,7 @@ Wie viel Abschreibung gehört zu einem Monat? Wie oft steckt das in 2.000,00 €
 
 ### Hilfe 2.6.9 Kombi
 
-Zu c): Zähle wie in Aufgabe 2.6.6, wie viele Monate vom Ende des sechsten Kalenderjahrs schon verbraucht sind. Insgesamt sind es 6 · 12 Monate.
+Zu c): Zähle wie in Aufgabe 2.6.6, wie viele Monate bis zum Ende des sechsten Kalenderjahrs schon gezählt wurden. Insgesamt sind es 6 · 12 Monate.
 
 # Lösungen
 

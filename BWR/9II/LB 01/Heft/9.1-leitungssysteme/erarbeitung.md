@@ -71,7 +71,7 @@
 >
 >    Beraterin → [[Jakob|34mm]] → [[Goran|34mm]] → Gitarrenbauer
 
-> [!MERKE|zusammen|klasse=drittel] Drei Leitungssysteme
+> [!MERKE|zusammen|klasse=drittel|braucht=1.2.8, 1.2.10] Drei Leitungssysteme
 > ![Drei kleine Organigramme: Einliniensystem, Mehrliniensystem, Stabliniensystem|84%](../../Ressources/leitungssysteme.svg)
 >
 > | Einliniensystem | Mehrliniensystem | Stabliniensystem |

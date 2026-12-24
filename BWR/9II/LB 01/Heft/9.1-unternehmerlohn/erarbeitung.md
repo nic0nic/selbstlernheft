@@ -88,7 +88,7 @@
 >    [[linien 2]]
 >    Lösung: Nein. Der neue Gewinn deckt nicht einmal den Unternehmerlohn. Es fehlen 10.000,00 €.
 
-> [!MERKE|zusammen] Unternehmerlohn
+> [!MERKE|zusammen|braucht=1.5.10] Unternehmerlohn
 > **Nein, reich ist Jakob nicht.** Der Gewinn von 100.000,00 € ist zum größten Teil schon verplant:
 >
 > ![Balken: Gewinn 100.000 Euro, davon Unternehmerlohn 66.000, Verzinsung 12.480, Risikoprämie 12.000, Rest 9.520|86%](../../Ressources/gewinn-balken.svg)

@@ -15,7 +15,7 @@ Gesucht ist die Abschreibung für ein volles Jahr: Anschaffungskosten durch Nutz
 an 0840 FP | 2.500,00
 ```
 
-**b)** Restbuchwert: 36.000,00 – 2.500,00 = [[33.500,00]] € ②
+**b)** Restbuchwert: 36.000,00 – 2.500,00 = [[33.500,00]] €
 
 ```tkonto
 titel: 0840 FP
@@ -23,6 +23,8 @@ soll: 4400 VE | 36.000,00
 haben: 6520 ABSA | 2.500,00
 haben: 8010 SBK | 33.500,00
 ```
+
+Vor den 36.000,00 € darf auch `2800 BK` stehen. Die Aufgabe sagt nicht, wie der Kombi bezahlt wurde.
 
 **c)**
 

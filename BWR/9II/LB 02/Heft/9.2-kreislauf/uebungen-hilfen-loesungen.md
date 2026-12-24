@@ -18,7 +18,7 @@ Verfolge bei A bis D den Weg des Geldes: Fließt überhaupt etwas, wohin kommt e
 
 **Das muss bei D drinstehen:** Das Geld ist ausgegeben und fehlt dann für die neue Fräse.
 
-### Lösung 2.10.7 Trockenkammer
+### Lösung 2.10.7 Presse
 
 Abschreibung: 30.000,00 : 5 = 6.000,00 €
 

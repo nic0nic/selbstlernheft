@@ -43,11 +43,11 @@ Auch richtig: Die Leitung wird entlastet, weil Fragen nicht über sie laufen. Di
 > [!LÖSUNG|zusammen|klasse=liste]
 > | Aussage | System |
 > |---|---|
-> | A zwei Leiter geben Aufträge | [[M]] |
-> | B Juristin ohne Weisungsrecht | [[S]] |
-> | C alles läuft über die Leitung, ohne Beratung | [[E]] |
-> | D zwei Vorgesetzte streiten | [[M]] |
-> | E Kosten für eine Fachkraft, die nur berät | [[S]] |
+> | 1 zwei Leiter geben Aufträge | [[M]] |
+> | 2 Juristin ohne Weisungsrecht | [[S]] |
+> | 3 alles läuft über die Leitung, ohne Beratung | [[E]] |
+> | 4 zwei Vorgesetzte streiten | [[M]] |
+> | 5 Kosten für eine Fachkraft, die nur berät | [[S]] |
 
 ### Lösung 1.2.11 Organigramm eines Ladens
 

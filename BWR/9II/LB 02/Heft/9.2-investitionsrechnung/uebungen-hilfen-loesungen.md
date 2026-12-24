@@ -50,7 +50,7 @@ Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 
 - [[A ist leiser. Das schont das Gehör der Mitarbeiter.]]
 - [[Der Kundendienst kommt schon nach 1 Tag. Die Maschine steht bei einem Schaden nur kurz still.]]
 
-**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt, es steht aber nicht in der Übersicht.
+**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt. Gefragt sind aber Gründe aus der unteren Tabelle, und dort stehen keine Kosten.
 
 ### Lösung 2.4.12 Bandsäge
 
