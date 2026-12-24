@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Einstellungen für alle Hefte (bauen.py) und die Online-Lösungen (loesungen-web.py)."""
+
+# True, solange das Heft nicht freigegeben ist: „Beta“ in den Fußzeilen und Hinweis auf der Lösungsseite.
+BETA = True
+
+# Steht gedruckt auf Papier: nie ändern. Veröffentlichte Aufgabennummern nicht neu vergeben.
+ADRESSE = 'https://vl.nimals.de/heft/bwr9/'
+
+# Nur diese Abschnitte erscheinen online. Erst eintragen, wenn sie fachlich geprüft sind.
+ONLINE = ['1.5', '1.6', '1.7']

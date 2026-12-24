@@ -103,7 +103,7 @@ def main():
     erste = re.search(r'^## <span class="nr">([\d.]+)', '\n'.join(heft), flags=re.M)
     start = f'Dieses Heft beginnt mit Abschnitt {erste[1]}. Es fehlt nichts. ' if erste and not erste[1].endswith('.1') else ''
     beispiel = f'{erste[1]}.2' if erste else '1.5.2'
-    heft[0] += '\n\n' + lies(HIER / 'vorspann.md', o.gj).replace('{{START}}', start).replace('{{BEISPIEL}}', beispiel)
+    heft[0] += '\n\n' + lies(HIER / 'vorspann.md', o.gj).replace('{{START}}', start).replace('{{BEISPIEL}}', beispiel).replace('{{QR}}', '' if o.ohne_qr else ' Oder scanne den **QR-Code** neben der Aufgabe.')
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
     fehler = pruefen(heft, hilfen, loesungen)
     if not o.ohne_qr:
