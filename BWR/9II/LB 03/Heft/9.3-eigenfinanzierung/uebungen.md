@@ -8,11 +8,11 @@
 >    **C** Der Inhaber verzichtet in diesem Jahr darauf, Gewinn zu entnehmen.\
 >    **D** Eine Bank zahlt ein Darlehen aus.\
 >    **E** Eine AG verkauft neue Anteile.
-> 6. Eine Schreinerei hat im Geschäftsjahr {{GJ-1}} einen Gewinn von 64.000,00 € erzielt, die Inhaberin hat davon 20.000,00 € entnommen. Im neuen Jahr soll eine Absauganlage für 38.000,00 € gekauft werden.\
+> 6. Saitgig hat im Geschäftsjahr {{GJ-1}} einen Gewinn von 100.000,00 € erzielt, Jakob hat davon 59.500,00 € entnommen. Im neuen Jahr soll eine Absauganlage für 38.000,00 € gekauft werden.\
 >    Zeige auf, dass eine Selbstfinanzierung möglich ist. **(Hilfe)**
 
 > [!AUFGABEN|nr=3.3|zusammen] Rechnen und entscheiden
-> 7. Eine Gärtnerei braucht 60.000,00 €. Ein stiller Gesellschafter würde das Geld für 6 % vom Gewinn oder Verlust geben, die Bank als Darlehen für 5 % Zinsen im Jahr.
+> 7. Für einen Anbau braucht Saitgig 60.000,00 €. Ein stiller Gesellschafter würde das Geld für 6 % vom Gewinn oder Verlust geben, die Bank als Darlehen für 5 % Zinsen im Jahr.
 >
 >    **a)** Berechne beide Kosten für ein Jahr mit 70.000,00 € Gewinn und für ein Jahr mit 15.000,00 € Verlust.\
 >    **b)** Nenne einen Grund, der für die Eigenfinanzierung spricht.

@@ -1,7 +1,7 @@
 ## 3.2 Wem gibt die Bank eher Geld?
 
 > [!DAS IST DER FALL]
-> Zwei Gitarrenbauer fragen bei derselben Bank nach einem Kredit. Saitgig hat 312.000,00 € Eigenkapital, die Moosrain Gitarrenbau GmbH nur 240.000,00 €. Trotzdem bekommt Moosrain den Kredit leichter. Was sieht die Bank, das Jakob nicht sieht?
+> Zwei Gitarrenbauer fragen bei derselben Bank nach einem Kredit. Saitgig hat 312.000,00 € Eigenkapital, die Moosrain Gitarrenbau GmbH nur 240.000,00 €. Trotzdem bekommt Moosrain den Kredit leichter. Jakob will von dir wissen, worauf die Bank achtet.
 
 > [!AUFGABEN|nr=3.2|klasse=rechne] Wie viel ist eigenes Geld?
 > Das **Gesamtkapital** ist alles Geld, mit dem ein Unternehmen arbeitet: eigenes (**Eigenkapital**) und geliehenes (**Fremdkapital**).
@@ -14,7 +14,7 @@
 >    | – | Eigenkapital | 312.000,00 | 240.000,00 |
 >    | **=** | **Fremdkapital** ① | [[728.000,00]] | [[360.000,00]] |
 >
->    <div class="bz"><b>b)</b> Stell dir vor, das Gesamtkapital besteht aus lauter 100-€-Scheinen. Berechne, wie viel Euro von je 100 € eigenes Geld sind.</div>
+>    <div class="bz"><b>b)</b> Stell dir vor, das Gesamtkapital besteht aus lauter 100-€-Scheinen. Berechne, wie viel Euro von je 100 € eigenes Geld sind. Das ist eine Prozentrechnung, das Gesamtkapital sind 100 %.</div>
 >
 >    Saitgig: [[312.000,00 · 100 : 1.040.000,00|80mm]] = [[30|16mm]] €\
 >    Moosrain: [[240.000,00 · 100 : 600.000,00|80mm]] = [[40|16mm]] €
@@ -44,9 +44,9 @@
 > Der Anteil des eigenen Geldes heißt **Eigenkapitalquote**. Eine Bank achtet auf sie: Je höher die Quote, desto eher übersteht das Unternehmen eine Krise und zahlt den Kredit zurück. Man sagt, es ist **krisenfest**.
 
 > [!AUFGABEN|nr=3.2|zusammen|klasse=werte] Was macht eine neue Maschine mit der Quote?
-> Jakob braucht 80.000,00 € für eine computergesteuerte Oberfräse (CNC-Fräse). Er kann ein Darlehen aufnehmen oder privates Geld in Saitgig einlegen. Eine private Einlage zählt zum Eigenkapital.
+> Saitgig braucht 80.000,00 € für eine computergesteuerte Oberfräse (CNC-Fräse). Möglich ist ein Darlehen (Fremdkapital) oder eine private Einlage von Jakob (Eigenkapital). Das Gesamtkapital steigt in beiden Fällen um 80.000,00 €.
 > 4. Vergleiche die beiden Möglichkeiten. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die Eigenkapitalquoten. Runde auf zwei Stellen nach dem Komma.</div>
+>    <div class="bz"><b>a)</b> Berechne die Eigenkapitalquoten wie in Aufgabe 3.2.1 b). Runde auf zwei Stellen nach dem Komma.</div>
 >
 >    | | vorher | mit Darlehen | mit privater Einlage |
 >    |---|---|---|---|

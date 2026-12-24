@@ -27,7 +27,7 @@ Es fehlen: [[395.200,00 – 312.000,00 = 83.200,00]] €
 
 <p class="formel"><span class="bruch"><span>116.000,00 · 100</span><span>400.000,00</span></span> = <span class="a">29</span> %</p>
 
-**b)** [[Die Eigenkapitalquote ist in zwei Jahren von 44 % auf 29 % gesunken.]] Möglicher Nachteil: [[Die Schlosserei ist weniger kreditwürdig.]]
+**b)** [[Die Eigenkapitalquote ist in zwei Jahren von 44 % auf 29 % gesunken.]] Möglicher Nachteil: [[Das Musikhaus ist weniger kreditwürdig.]]
 
 Auch richtig: weniger krisenfest, Kredite werden schwerer zu bekommen oder teurer, stärker von Geldgebern abhängig.
 

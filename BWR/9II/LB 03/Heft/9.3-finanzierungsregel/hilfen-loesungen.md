@@ -25,9 +25,9 @@ Die CNC-Fräse wird 5 Jahre genutzt. Wie lange soll das Geld dafür bleiben? Sch
 
 **b)** Fällig sind 40.000,00 € für Löhne, Gehälter und Abgaben: 40.000,00 – [[29.000,00]] ① = [[11.000,00]] €
 
-Der Kauf selbst würde also klappen. Zehn Tage später könnte Jakob aber die Löhne nicht ganz bezahlen.
+Der Kauf selbst würde also klappen. Zehn Tage später könnte Saitgig aber die Löhne nicht ganz bezahlen.
 
-**Typischer Fehler:** nur mit dem Guthaben gerechnet, 80.000,00 – 39.000,00 = 41.000,00 €. So viel müsste Jakob überziehen. Gefragt ist aber, was danach noch übrig ist.
+**Typischer Fehler:** nur mit dem Guthaben gerechnet, 80.000,00 – 39.000,00 = 41.000,00 €. So weit müsste Saitgig das Konto überziehen. Gefragt ist aber, was danach noch übrig ist.
 
 ### Lösung 3.1.2 Der Zeitstrahl
 
@@ -44,7 +44,7 @@ Es bleibt 5 Jahre, und die CNC-Fräse wird 5 Jahre genutzt. Das Eigenkapital ble
 
 ### Lösung 3.1.3 Zwei Möglichkeiten
 
-Jakob kauft die CNC-Fräse für 80.000,00 €. Er bezahlt sie vom Konto oder mit einem Darlehen über 5 Jahre.
+Saitgig kauft die CNC-Fräse für 80.000,00 € und bezahlt sie vom Konto oder mit einem Darlehen über 5 Jahre.
 
 > [!LÖSUNG|zusammen|klasse=werte]
 > | in € | vor dem Kauf | Konto überzogen | Darlehen 5 Jahre |

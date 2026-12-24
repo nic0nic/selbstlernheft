@@ -1,13 +1,13 @@
 ## 3.4 Was kostet ein Tag Kredit?
 
 > [!DAS IST DER FALL]
-> Holz ist gerade günstig. Jakob will auf Vorrat kaufen und leiht sich dafür 24.000,00 € von der Bank. Sie verlangt 6 % Zinsen p. a., das heißt: im Jahr. Jakob braucht das Geld aber nur vom 10. März bis zum 25. Mai. Wie viel Zinsen muss er dafür zahlen?
+> Holz ist gerade günstig. Saitgig will auf Vorrat kaufen und leiht sich dafür 24.000,00 € von der Bank. Sie verlangt 6 % Zinsen p. a., das heißt: im Jahr. Saitgig braucht das Geld aber nur vom 10. März bis zum 25. Mai. Miriam, die Leiterin der Verwaltung, will von dir wissen: Wie viel Zinsen kostet das?
 
 > [!AUFGABEN|nr=3.4|zusammen] Vom Jahr zum Tag
 > Banken machen es sich einfach: Jeder Monat hat 30 Tage, das Jahr hat 360 Tage. Vom 10. März bis zum 25. Mai sind es dann 75 Tage.
 > 1. Berechne die Zinsen Schritt für Schritt. **(Hilfe)**
 >
->    | Jakob leiht das Geld für … | Rechnung | Zinsen in € |
+>    | Saitgig leiht das Geld für … | Rechnung | Zinsen in € |
 >    |---|---|---|
 >    | 1 Jahr | [[24.000,00 · 6 : 100]] | [[1.440,00]] |
 >    | 1 Monat | [[1.440,00 : 12]] | [[120,00]] |
@@ -18,7 +18,7 @@
 >
 >    24.000,00 [[· 6 : 100 : 360 · 75|80mm]] = 300,00 €
 >
->    <div class="bz"><b>b)</b> Ersetze die Zahlen durch Buchstaben: <b>K</b> für Kapital (das geliehene Geld), <b>p</b> für den Zinssatz, <b>t</b> für die Tage. Schreibe über den Bruchstrich alles, womit du malnimmst, und darunter alles, wodurch du teilst.</div>
+>    <div class="bz"><b>b)</b> Ersetze die Zahlen durch Buchstaben: <b>K</b> für Kapital (das geliehene Geld), <b>p</b> für den Zinssatz, <b>t</b> für die Tage. Schreibe über den Bruchstrich alles, womit du malnimmst, und darunter alles, wodurch du teilst. Die 100 und die 360 bleiben als Zahlen stehen.</div>
 >
 >    Zinsen Z = <span class="bruch"><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">K · p · t</span></span><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">100 · 360</span></span></span>
 
@@ -34,7 +34,7 @@
 > [!AUFGABEN|nr=3.4|zusammen] Rückwärts rechnen
 > Was du entwickelt hast, heißt **Tageszinsformel**: Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span>
 >
-> Für einen älteren Kredit über 30.000,00 € hat Jakob nach 60 Tagen 350,00 € Zinsen gezahlt. Den Zinssatz weiß er nicht mehr.
+> Für einen älteren Kredit über 30.000,00 € hat Saitgig nach 60 Tagen 350,00 € Zinsen gezahlt. Der Zinssatz steht nicht mehr in den Unterlagen.
 > 4. Finde den Zinssatz heraus.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Zinsen es bei einem Zinssatz von 1 % gewesen wären.</div>
 >
@@ -45,7 +45,7 @@
 >    350,00 : [[50,00|24mm]] = [[7|16mm]], der Zinssatz war also [[7|16mm]] %.
 
 > [!AUFGABEN|nr=3.4|zusammen] Drei Formeln, ein Muster
-> Der Weg aus Aufgabe 3.4.4 passt auch in eine Formel. Sie steht im mittleren Kästchen. Nach demselben Muster findest du Formeln für das Kapital und für die Tage.
+> Der Weg aus Aufgabe 3.4.4 passt auch in eine Formel. Sie steht im mittleren Kästchen. Sieh sie genau an: Welche Größe wird gesucht? Welche beiden stehen unten? Genauso sind die Formeln für das Kapital und für die Tage gebaut.
 > 5. Ergänze die beiden anderen Formeln. **(Hilfe)**
 >
 >    <div class="karten k3"><div><b>Kapital gesucht</b><p>K = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">p · t</span></span></span></p></div><div><b>Zinssatz gesucht</b><p>p = <span class="bruch"><span>Z · 100 · 360</span><span>K · t</span></span></p></div><div><b>Tage gesucht</b><p>t = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">K · p</span></span></span></p></div></div>

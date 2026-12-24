@@ -48,6 +48,33 @@
           "voraussetzungen": [],
           "hilfreich": [],
           "ap": []
+        },
+        {
+          "id": "9.3-darlehensarten",
+          "nr": "3.5",
+          "titel": "Gleicher Kredit, drei Preise. Warum?",
+          "thema": "Darlehensarten",
+          "voraussetzungen": [],
+          "hilfreich": ["9.3-zinsrechnung"],
+          "ap": ["AP 2023 NT 3.2.1", "AP 2025 NT 4.3.3"]
+        },
+        {
+          "id": "9.3-effektivzins",
+          "nr": "3.6",
+          "titel": "Welcher Kredit ist wirklich günstig?",
+          "thema": "Kreditvergleich",
+          "voraussetzungen": ["9.3-zinsrechnung"],
+          "hilfreich": ["9.3-darlehensarten"],
+          "ap": ["AP 2023 NT 3.2.3", "AP 2024 HT 4.3.1", "AP 2025 NT 4.3.1"]
+        },
+        {
+          "id": "9.3-kredite-buchen",
+          "nr": "3.7",
+          "titel": "Zwei Zahlen für einen Kredit",
+          "thema": "Kredite buchen",
+          "voraussetzungen": ["9.3-darlehensarten"],
+          "hilfreich": ["9.3-effektivzins"],
+          "ap": ["AP 2023 NT 3.2.4", "AP 2024 HT 4.3.2", "AP 2025 NT 4.3.2"]
         }
       ]
     }

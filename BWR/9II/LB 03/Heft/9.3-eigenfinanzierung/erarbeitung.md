@@ -1,13 +1,13 @@
 ## 3.3 Was kostet Geld ohne Zinsen?
 
 > [!DAS IST DER FALL]
-> Für eine computergesteuerte Oberfräse (CNC-Fräse) braucht Jakob 80.000,00 €. Zinsen will er dafür nicht zahlen. Am Küchentisch sammelt er mit seiner Frau Nora drei Möglichkeiten, die ohne Bank auskommen.
+> Für eine computergesteuerte Oberfräse (CNC-Fräse) braucht Saitgig 80.000,00 €. Jakob will dafür keine Zinsen zahlen. Er legt dir drei Möglichkeiten ohne Bank vor. Du sollst sie für ihn vergleichen.
 
 > [!MATERIAL|zusammen] Drei Möglichkeiten
-> <div class="karten k3"><div><b>A Gewinn behalten</b><p>Jakob lässt den Gewinn einiger Jahre im Unternehmen, statt ihn für sich zu entnehmen.</p></div><div><b>B Eigene Ersparnisse</b><p>Jakob nimmt 80.000,00 € von seinem privaten Sparkonto und legt sie in Saitgig ein.</p></div><div><b>C Helga Brandner</b><p>Sie gibt 80.000,00 € und wird <b>stille Gesellschafterin</b>. Im Betrieb redet sie nicht mit. Ihr Geld lässt sie mindestens 10 Jahre dort.</p></div></div>
+> <div class="karten k3"><div><b>A Gewinn behalten</b><p>Jakob lässt den Gewinn einiger Jahre im Unternehmen, statt ihn zu entnehmen. So bezahlt Saitgig die Fräse selbst.</p></div><div><b>B Eigene Ersparnisse</b><p>Jakob nimmt 80.000,00 € von seinem privaten Sparkonto und legt sie in Saitgig ein.</p></div><div><b>C Helga Brandner</b><p>Sie beteiligt sich mit 80.000,00 € als <b>stille Gesellschafterin</b>. Im Betrieb redet sie nicht mit. Ihr Geld bleibt mindestens 10 Jahre.</p></div></div>
 
 > [!AUFGABEN|nr=3.3|zusammen] Drei Fachwörter
-> 1. Ordne jeder Möglichkeit ihr Fachwort zu: **Beteiligungsfinanzierung**, **Einlagenfinanzierung**, **Selbstfinanzierung (Thesaurierung)**. Gib auch an, ob das Geld aus dem Unternehmen selbst (**innen**) oder von **außen** kommt. **(Hilfe)**
+> 1. Ordne jeder Möglichkeit ihr Fachwort zu: **Beteiligungsfinanzierung**, **Einlagenfinanzierung**, **Selbstfinanzierung (Thesaurierung)**. Achte auf die Texte oben. Gib auch an, ob das Geld schon im Unternehmen war (**innen**) oder neu dazukommt (**außen**). **(Hilfe)**
 >
 >    | Möglichkeit | Fachwort | innen oder außen? |
 >    |---|---|---|
@@ -20,7 +20,7 @@
 > - **Selbstfinanzierung** sagt man auch zu dem Geld, das über die Verkaufspreise für den Ersatz alter Maschinen zurückkommt (Abschreibung).
 
 > [!AUFGABEN|nr=3.3|zusammen|klasse=werte] Ist Helgas Geld umsonst?
-> Helga sagt: „Zinsen will ich keine, sondern 8 % vom Gewinn. Läuft es schlecht, trage ich 8 % vom Verlust.“ Die Bank würde Jakob dieselben 80.000,00 € als Darlehen geben, für 4,5 % Zinsen im Jahr.
+> Helga sagt: „Zinsen will ich keine, sondern 8 % vom Gewinn. Läuft es schlecht, trage ich 8 % vom Verlust.“ Die Bank verlangt für ein Darlehen über 80.000,00 € jedes Jahr 4,5 % Zinsen, egal wie das Jahr läuft.
 > 2. Vergleiche die Kosten für das erste Jahr. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Zinsen der Bank.</div>
 >
@@ -36,12 +36,10 @@
 >
 >    <p class="klein">Gemeint ist der Gewinn oder Verlust, bevor Helga oder die Bank Geld bekommt.</p>
 >
->    <div class="bz"><b>c)</b> Gib an, in welchem Jahr das Geld der Bank für Jakob billiger ist als das von Helga.</div>
->
->    im Jahr mit [[100.000,00 € Gewinn|60mm]]
+>    <div class="bz"><b>c)</b> Ergänze: Das Geld der Bank ist für Saitgig billiger als das von Helga im Jahr mit <span class="a" style="min-width:42mm">100.000,00 € Gewinn</span></div>
 
 > [!AUFGABEN|nr=3.3|zusammen] Helga oder die Bank?
-> Helgas Geld wird **Eigenkapital**, ein Darlehen ist **Fremdkapital**. Deshalb spricht man von **Eigenfinanzierung** und **Fremdfinanzierung**. Das Darlehen muss Jakob in 5 Jahren zurückzahlen.
+> Helgas Geld wird **Eigenkapital**, ein Darlehen ist **Fremdkapital**. Deshalb spricht man von **Eigenfinanzierung** und **Fremdfinanzierung**. Das Darlehen muss Saitgig in 5 Jahren zurückzahlen.
 > 3. Entscheide, ob die Aussage zur Eigen- oder zur Fremdfinanzierung passt (**eigen** oder **fremd**).
 >
 >    ```richtigfalsch werte=eigen/fremd
@@ -53,7 +51,7 @@
 >    ```
 
 > [!AUFGABEN|nr=3.3|zusammen|klasse=werte] Tausende Eigentümer
-> Eine **Aktiengesellschaft (AG)** gehört vielen **Aktionären**. Jede **Aktie** ist ein kleiner Anteil am Unternehmen und zählt bei Abstimmungen eine Stimme. Die Isarwerk Automation AG braucht Geld für eine Halle und verkauft 100.000 neue Aktien (**junge Aktien**) zu je 24,00 €. Die größte Aktionärin kauft keine.
+> Eine **Aktiengesellschaft (AG)** gehört vielen **Aktionären**. Jede **Aktie** ist ein kleiner Anteil und zählt bei Abstimmungen eine Stimme. Wer mehr als die Hälfte hat, kann allein entscheiden. Die Isarwerk Automation AG verkauft für eine neue Halle 100.000 neue Aktien (**junge Aktien**) zu je 24,00 €. Die größte Aktionärin kauft keine.
 > 4. Untersuche, was sich dadurch ändert. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld die AG bekommt.</div>
 >

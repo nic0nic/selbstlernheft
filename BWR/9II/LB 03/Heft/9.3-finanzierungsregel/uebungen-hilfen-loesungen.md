@@ -1,6 +1,6 @@
 # Hilfen
 
-### Hilfe 3.1.5 Bäckerei
+### Hilfe 3.1.5 Die neue Halle
 
 Du brauchst nur drei der vier Zahlen. Was nutzt der Betrieb lange? Welches Geld bleibt lange?
 
@@ -10,15 +10,15 @@ Lies noch einmal, wann ein Unternehmen **liquide** ist. Welche Zahlung ist bald 
 
 # Lösungen
 
-### Lösung 3.1.5 Bäckerei
+### Lösung 3.1.5 Die neue Halle
 
-Gegeben: Anlagevermögen 450.000,00 €, Eigenkapital 170.000,00 €, langfristiges Fremdkapital 240.000,00 €.
+Gegeben: Anlagevermögen 1.180.000,00 €, Eigenkapital 330.000,00 €, langfristiges Fremdkapital 790.000,00 €.
 
-Eigenkapital + langfristiges Fremdkapital: [[170.000,00 + 240.000,00 = 410.000,00]] €
+Eigenkapital + langfristiges Fremdkapital: [[330.000,00 + 790.000,00 = 1.120.000,00]] €
 
-[[450.000,00 € > 410.000,00 €]]
+[[1.180.000,00 € > 1.120.000,00 €]]
 
-[[Die Goldene Finanzierungsregel ist nicht eingehalten. Es fehlen 40.000,00 € an Geld, das lange bleibt.]]
+[[Die Goldene Finanzierungsregel ist nicht eingehalten. Es fehlen 60.000,00 € an Geld, das lange bleibt.]]
 
 Das Zeichen > heißt „größer als“.
 
@@ -36,10 +36,10 @@ Passend ist [[C, das Darlehen über 6 Jahre]].
 
 ### Lösung 3.1.7 Gewinn und Konto
 
-[[18.000,00 – 4.000,00 = 14.000,00]] €
+[[40.000,00 – 9.000,00 = 31.000,00]] €
 
-[[Die Schreinerin ist nicht liquide, denn ihr fehlen in einer Woche 14.000,00 € für die Löhne. Ein Gewinn heißt nicht, dass das Geld schon auf dem Konto liegt.]]
+[[Saitgig ist nicht liquide, denn in einer Woche fehlen 31.000,00 € für Löhne, Gehälter und Abgaben. Ein Gewinn heißt nicht, dass das Geld schon auf dem Konto liegt.]]
 
-**Das muss drinstehen:** Liquide ist, wer alle fälligen Zahlungen pünktlich leisten kann. Die 35.000,00 € der Kunden kommen dafür zu spät.
+**Das muss drinstehen:** Liquide ist, wer alle fälligen Zahlungen pünktlich leisten kann. Die 119.000,00 € der Kunden kommen dafür zu spät.
 
-**Typischer Fehler:** die 35.000,00 € zum Konto dazugezählt. Sie sind erst in vier Wochen da.
+**Typischer Fehler:** die 119.000,00 € zum Konto dazugezählt. Sie sind erst in vier Wochen da.

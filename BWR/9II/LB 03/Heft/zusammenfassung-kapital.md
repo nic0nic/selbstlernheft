@@ -5,7 +5,7 @@
 >
 > **Geld muss mindestens so lange bleiben, wie es gebunden ist.**
 >
-> <div style="display:flex;gap:3mm;align-items:center"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>
+> <div style="display:flex;gap:3mm;align-items:center;margin-bottom:2mm"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>
 >
 > ![Bilanzbild: Eigenkapital und langfristiges Fremdkapital reichen weiter nach unten als das Anlagevermögen|62%](../../Ressources/bilanz-regel.svg)
 >

@@ -25,13 +25,13 @@ C heißt auch Thesaurierung. A, B, C und E gehören zur Eigenfinanzierung, nur D
 
 ### Lösung 3.3.6 Absauganlage
 
-Im Betrieb geblieben: [[64.000,00 – 20.000,00 = 44.000,00]] €
+Im Betrieb geblieben: [[100.000,00 – 59.500,00 = 40.500,00]] €
 
-[[44.000,00 € sind mehr als 38.000,00 €. Die Absauganlage kann also durch Selbstfinanzierung (Thesaurierung) bezahlt werden.]]
+[[40.500,00 € sind mehr als 38.000,00 €. Die Absauganlage kann also durch Selbstfinanzierung (Thesaurierung) bezahlt werden.]]
 
 **Das muss drinstehen:** die beiden verglichenen Beträge und der Name der Finanzierungsform.
 
-**Typischer Fehler:** die 64.000,00 € verglichen. Was entnommen wurde, ist nicht mehr im Betrieb.
+**Typischer Fehler:** die 100.000,00 € verglichen. Was entnommen wurde, ist nicht mehr im Betrieb.
 
 ### Lösung 3.3.7 Gesellschafter oder Bank
 

@@ -1,10 +1,10 @@
 ## 3.1 Warum nicht einfach das Konto überziehen?
 
 > [!DAS IST DER FALL]
-> Jakob will eine computergesteuerte Oberfräse (CNC-Fräse) kaufen. Sie kostet 80.000,00 €. Auf dem Bankkonto von Saitgig liegen 39.000,00 €. Die Bank erlaubt Jakob, das Konto um bis zu 70.000,00 € zu überziehen. Er fragt dich: „Kann ich die Fräse nicht einfach vom Konto bezahlen?“
+> Saitgig braucht eine computergesteuerte Oberfräse (CNC-Fräse) für 80.000,00 €. Auf dem Bankkonto liegen 39.000,00 €. Die Bank erlaubt, das Konto um bis zu 70.000,00 € zu überziehen. Du arbeitest in der Verwaltung mit. Jakob, der Chef, gibt dir einen Auftrag: „Prüfe bitte, ob wir die Fräse einfach vom Konto bezahlen können.“
 
 > [!AUFGABEN|nr=3.1|zusammen|klasse=geld] Reicht das Geld auf dem Konto?
-> 1. Rechne für Jakob nach.
+> 1. Prüfe, ob das Geld reicht.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld nach dem Kauf noch verfügbar ist.</div>
 >
 >    | | Bankkonto | € |
@@ -28,7 +28,7 @@
 > Kauft Jakob die CNC-Fräse, **investiert** er: Er steckt Geld in etwas, das der Betrieb länger nutzt. Woher das Geld dafür kommt, nennt man **Finanzierung**. Beides hat eine Dauer.
 >
 > 2. Vergleiche die Zeiten.
->    <div class="bz"><b>a)</b> Zeichne in jede Zeile einen Balken: So lange ist das Geld gebunden oder so lange bleibt es.</div>
+>    <div class="bz"><b>a)</b> Zeichne in jede Zeile einen Balken: So lange ist das Geld gebunden oder so lange bleibt es. Was über 10 Jahre hinausgeht, bekommt einen Pfeil. Kann die Bank das Geld jederzeit zurückverlangen, bleibt die Zeile leer. Die erste Zeile ist fertig.</div>
 >
 >    ![Sechs Zeilen mit Zeitachse von 0 bis 10 Jahren: Gebäude, CNC-Fräse, Holz, Eigenkapital, Darlehen, überzogenes Konto|96%](../../Ressources/zeitstrahl-fristen.svg)
 >
@@ -37,9 +37,9 @@
 > [!AUFGABEN|nr=3.1|zusammen|klasse=werte] Was ändert sich in der Bilanz?
 > Die Bilanz trennt nach Zeit:
 > - **Anlagevermögen** nutzt Saitgig lange, zum Beispiel Gebäude und Maschinen.
-> - **Eigenkapital** ist Geld, das Jakob gehört. **Fremdkapital** sind Schulden. Es ist **langfristig**, wenn es länger als ein Jahr bleibt, sonst **kurzfristig**.
+> - **Eigenkapital** ist Geld, das Jakob gehört. **Fremdkapital** sind Schulden. Es ist **langfristig**, wenn es länger als ein Jahr bleibt, zum Beispiel ein Darlehen über 5 Jahre. Sonst ist es **kurzfristig**, zum Beispiel ein überzogenes Konto.
 >
-> 3. Jakob hat zwei Möglichkeiten: Er bezahlt vom Konto oder er nimmt ein Darlehen über 5 Jahre auf (80.000,00 €). **(Hilfe)**
+> 3. Saitgig hat zwei Möglichkeiten: Es bezahlt die CNC-Fräse vom Konto oder es nimmt dafür ein Darlehen über 5 Jahre auf (80.000,00 €). **(Hilfe)**
 >    <div class="bz"><b>a)</b> Trage ein, wie hoch die Beträge nach dem Kauf sind.</div>
 >
 >    | in € | vor dem Kauf | Konto überzogen | Darlehen 5 Jahre |
@@ -51,7 +51,7 @@
 >
 >    Spalte: [[Konto überzogen|48mm]]\
 >    Es fehlen [[860.000,00 – 832.000,00|56mm]] = [[28.000,00|32mm]] €
-> 4. Schreibe die Regel fertig, die du aus Aufgabe 3.1.2 und 3.1.3 ablesen kannst: „Was Saitgig lange nutzt, …“ **(Hilfe)**
+> 4. Wie lange muss das Geld bleiben, mit dem Saitgig eine Maschine bezahlt? Schreibe die Regel fertig: „Was Saitgig lange nutzt, …“ **(Hilfe)**
 >
 >    [[linien 2]]
 >    Lösung: … muss mit Geld bezahlt werden, das auch lange bleibt.
@@ -59,7 +59,7 @@
 > [!MERKE|zusammen] Goldene Finanzierungsregel
 > **Geld muss mindestens so lange bleiben, wie es gebunden ist.** Die CNC-Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.
 >
-> <div style="display:flex;gap:3mm;align-items:center"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>
+> <div style="display:flex;gap:3mm;align-items:center;margin-bottom:3mm"><p class="formel" style="margin:0">Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital</p><div style="flex:1;border:.8pt dashed #000;padding:1mm 2mm;font-size:9pt;line-height:1.3">Daraus folgt: Umlaufvermögen ≥ kurzfristiges Fremdkapital, weil beide Seiten der Bilanz gleich groß sind.</div></div>
 >
 > So sieht das bei Saitgig vor dem Kauf aus. Das Zeichen ≤ heißt „höchstens so groß wie“:
 >

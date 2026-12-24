@@ -21,7 +21,7 @@
 
 ### Lösung 3.4.1 Schritt für Schritt
 
-Jakob leiht 24.000,00 € zu 6 % im Jahr.
+Saitgig leiht 24.000,00 € zu 6 % im Jahr.
 
 > [!RECHNUNG|zusammen]
 > | Dauer | Rechnung | Zinsen in € |
@@ -31,7 +31,7 @@ Jakob leiht 24.000,00 € zu 6 % im Jahr.
 > | 1 Tag | [[120,00 : 30]] | [[4,00]] |
 > | **75 Tage** | [[4,00 · 75]] | [[300,00]] |
 
-Jakob muss 300,00 € Zinsen zahlen. Beim Tag ist auch 1.440,00 : 360 = 4,00 € richtig.
+Saitgig muss 300,00 € Zinsen zahlen. Beim Tag ist auch 1.440,00 : 360 = 4,00 € richtig.
 
 **Typischer Fehler:** 1.440,00 € als Ergebnis. So viel kostet das ganze Jahr. „6 %“ gilt immer für ein Jahr, auch wenn der Kredit kürzer läuft.
 
