@@ -7,7 +7,7 @@
 > [!LÖSUNG|zusammen|klasse=liste]
 > | Text | Führungsstil | daran erkennbar |
 > |---|---|---|
-> | A Chef | [[autoritativ]] | [[„Keine Diskussion“, „ich sehe nachher nach“]] |
+> | A Chef | [[autoritativ]] | [[„Keine Diskussion“, „so, wie ich es sage“]] |
 > | B Anzeige | [[kooperativ]] | [[„gestaltest du mit“, „gemeinsam“]] |
 > | C Aushang | [[autoritativ]] | [[„Ab sofort gilt“]] |
 > | D Notiz | [[kooperativ]] | [[„um Vorschläge“, „alle zusammen“]] |

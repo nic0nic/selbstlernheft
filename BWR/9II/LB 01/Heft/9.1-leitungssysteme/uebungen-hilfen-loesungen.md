@@ -55,7 +55,7 @@ Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparature
 
 **Prüfe dein Bild:**
 
-- Stehen auf Ebene 1 eine, auf Ebene 2 zwei und auf Ebene 3 drei Personen?
+- Stehen auf Ebene 1 eine (ohne die Beraterin), auf Ebene 2 zwei und auf Ebene 3 drei Personen?
 - Führt von jedem unterhalb der Leitung genau eine Linie nach oben?
 - Steht die Steuerberaterin neben Lea Roth, ohne Linie nach unten?
 

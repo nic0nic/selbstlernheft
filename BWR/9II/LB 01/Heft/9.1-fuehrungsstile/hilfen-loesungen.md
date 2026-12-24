@@ -61,4 +61,4 @@ In Protokoll C riecht es stark nach Lösemittel, und Goran ruft: „Alle raus, s
 
 Ob A oder C weiter außen steht, ist egal.
 
-B steht nicht ganz außen, da Jakob selbst auch mitentscheidet.
+Auch richtig ist B ganz rechts. Hier steht es etwas weiter innen, da Jakob selbst mitentscheidet.
