@@ -416,6 +416,8 @@ Stammdaten und Fräse bleiben unverändert. Ergänzt oder abweichend:
 - **Isarwerk Automation AG:** 500.000 Aktien, junge Aktien zu 24,00 €. Passt zum Kurs von 25,00 € in LB 04.
 
 ## 9. Entscheidungen der Lehrkraft (23.12.2026) und Prüfpunkte
+
+- **Goldene Finanzierungsregel (24.12.2026):** Eine Ungleichung reicht: Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital. In einem Kasten daneben steht der Hinweis, dass sich daraus die andere ableitet (Umlaufvermögen ≥ kurzfristiges Fremdkapital).
 **Reihenfolge:** Kurzfristige Kredite stehen vor den Alternativen. Beide Reihenfolgen sind möglich, die im Unterricht hatte nur mit einer Ex zu tun.
 
 **Stiller Gesellschafter:** Einlagenfinanzierung = der Inhaber zahlt selbst, Beteiligungsfinanzierung = ein Gesellschafter oder Aktionär kommt dazu. Das passt zu 2023 NT 3.1 C (dort „falsch“). Die vorliegenden AP-Lösungen sind laut Lehrkraft nicht amtlich. AK9 nennt auch den stillen Gesellschafter Einlagenfinanzierung, deshalb der Kasten in 7.3 und der Eintrag in `BWR/9II/Abweichungen.md`.
