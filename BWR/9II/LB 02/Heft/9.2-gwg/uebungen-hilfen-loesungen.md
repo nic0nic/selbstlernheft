@@ -1,0 +1,72 @@
+# Hilfen
+
+### Hilfe 2.8.6 Rechnung
+
+Schau bei jedem Posten auf den Preis für ein Stück. Die Umsatzsteuer steht für alle zusammen in einer Zeile.
+
+### Hilfe 2.8.8 Kassenzettel
+
+1. Die 297,50 € sind 119 %.
+2. Entscheide das Konto erst mit dem Preis ohne Umsatzsteuer.
+
+### Hilfe 2.8.9 Acht Einkäufe
+
+Prüfe zuerst: Kann man das Gerät allein benutzen? Dann erst den Preis für ein Stück.
+
+# Lösungen
+
+### Lösung 2.8.6 Rechnung
+
+- Schreibtisch 1.040,00 € je Stück: über 800,00 €, also `0870 BGA`
+- zwei Bürostühle zu 320,00 €: `0890 GWG`, zusammen 640,00 €
+- Aktenvernichter 210,00 €: `6800 BMK`
+
+```buchung
+0870 BGA | 1.040,00
+0890 GWG | 640,00
+6800 BMK | 210,00
+2600 VORST | 359,10
+an 4400 VE | 2.249,10
+```
+
+**Typischer Fehler:** Die 640,00 € für beide Stühle auf `0870 BGA`, weil 640,00 nahe an der Grenze wirkt. Es zählt der Preis für **einen** Stuhl.
+
+### Lösung 2.8.7 Schreibtisch
+
+1.040,00 : 13 = 80,00 € im Jahr
+
+Oktober bis Dezember: 80,00 · 3 : 12 = [[20,00]] €
+
+### Lösung 2.8.8 Werkzeugwagen
+
+297,50 : 119 · 100 = [[250,00]] € netto, also noch ein Kleingut.
+
+```buchung
+6800 BMK | 250,00
+2600 VORST | 47,50
+an 2800 BK | 297,50
+```
+
+**Typischer Fehler:** `0890 GWG`, weil 297,50 € über 250,00 € liegen. Es zählt der Preis ohne Umsatzsteuer.
+
+### Lösung 2.8.9 Acht Einkäufe
+
+| Einkauf | Konto | Grund |
+|---|---|---|
+| A | [[6800 BMK]] | bis 250,00 € |
+| B | [[0890 GWG]] | über 250,00 €, bis 800,00 € |
+| C | [[0860 BM]] | läuft nur am Computer |
+| D | [[0860 BM]] | über 800,00 € |
+| E | [[6800 BMK]] | 220,00 € je Lampe |
+| F | [[0890 GWG]] | 880,00 – 88,00 = 792,00 € |
+| G | [[0870 BGA]] | über 800,00 € |
+| H | [[6800 BMK]] | genau 250,00 € |
+
+### Lösung 2.8.10 Abschluss
+
+640,00 + 468,00 + 312,00 = [[1.420,00]] €
+
+```buchung
+6540 ABGWG | 1.420,00
+an 0890 GWG | 1.420,00
+```
