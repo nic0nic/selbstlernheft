@@ -1,0 +1,36 @@
+# Hilfen
+
+# Lösungen
+
+### Lösung 1.3.6 Vier Texte
+
+> [!LÖSUNG|zusammen|klasse=liste]
+> | Text | Führungsstil | daran erkennbar |
+> |---|---|---|
+> | A Chef | [[autoritativ]] | [[„Keine Diskussion“, „ich sehe nachher nach“]] |
+> | B Anzeige | [[kooperativ]] | [[„gestaltest du mit“, „gemeinsam“]] |
+> | C Aushang | [[autoritativ]] | [[„Ab sofort gilt“]] |
+> | D Notiz | [[kooperativ]] | [[„um Vorschläge“, „alle zusammen“]] |
+
+Andere Wörter aus demselben Text sind richtig, wenn sie zeigen, **wer entscheidet**.
+
+### Lösung 1.3.7 Vorteil und Nachteil
+
+Text B (Stellenanzeige, Planen im Team) zeigt den kooperativen Stil, Text A („Keine Diskussion“) den autoritativen.
+
+Vorteil zu B, zum Beispiel: [[Die Mitarbeiter sind motiviert.]]\
+Nachteil zu A, zum Beispiel: [[Das Wissen der Mitarbeiter bleibt ungenutzt.]]
+
+Auch richtig sind als **Vorteil** des kooperativen Stils: mehr Fachwissen und bessere Ideen, die Mitarbeiter stehen hinter der Entscheidung. Als **Nachteil** des autoritativen Stils: Die Mitarbeiter sind unzufrieden.
+
+**Reicht nicht:** „Das ist besser“ ohne zu sagen, was sich für Betrieb oder Mitarbeiter ändert.
+
+### Lösung 1.3.8 Passender Stil
+
+**a)** Neuer Auszubildender an der Bandsäge: [[autoritativ]]. Merkmal: Es ist [[gefährlich]], und er hat noch keine Erfahrung.
+
+**b)** Ideen für ein neues Modell: [[kooperativ]]. Merkmal: Man braucht [[das Wissen und die Ideen vieler]].
+
+**c)** Lieferung in einer Stunde: [[autoritativ]]. Merkmal: [[Zeitdruck]].
+
+**Das muss drinstehen:** der Stil und eine Eigenschaft der Lage. „Weil es besser ist“ reicht nicht.
