@@ -63,4 +63,6 @@ Zurzeit nichts.
 
 **AP-Nachtermine geklärt (Volltext im Skill `bwr-ap-lehrplan-mapping`, keine PDFs nötig):** 2023 NT 3.2.5 rechnet laut Lösungsvorschlag mit 77.610,00 € (Auszahlungsbetrag), 7 Jahren und 7 Monaten = 6.467,50 €. 2024 NT 2.4: 500 Aktien zu 8,00 € + 1 % Spesen, 1500 WP an 2800 BK 4.040,00 €. 2024 NT 2.5: Belegauszug „Wertpapierabrechnung“, 2800 BK 5.073,75 € an 1500 WP 4.040,00 € und 5650 EAWP 1.033,75 €.
 
-**HTML-Auswahl:** neue Vorgabe „Seitenumbrüche von Hand“ in `CLAUDE.md`. Sobald ein Platz frei ist, baut Nils eine erste Fassung mit LB 01 (dafür ist auch zu klären, was in der Zusammenfassung bei abgewählten Abschnitten entfällt).
+**HTML-Auswahl:** neue Vorgabe „Seitenumbrüche von Hand“ in `CLAUDE.md`. **Läuft:** Nils baut eine erste Fassung mit LB 01. Merkkästen der Zusammenfassung entfallen, wenn alle ihre Abschnitte abgewählt sind.
+
+**LB 03, 3.1 bis 3.7:** Viktor: 0 Muss, 4 Sollte, 5 Kann, alle Zahlen richtig (`LB 03/Notes/Kritik Heft 3.1 bis 3.7 fachlich.md`). Umbrüche in der Lösungsdatei macht Nils, den Rest arbeitet Paula ein (neue Übung 3.7.9 zum Festdarlehen), sobald ein Platz frei ist. Danach Emma.
