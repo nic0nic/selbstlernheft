@@ -62,7 +62,7 @@
 >    [x] auf 3000 EK, da 3001 P ein Unterkonto davon ist
 >    [ ] direkt auf 8010 SBK, da jedes Konto dort abgeschlossen wird
 >    ```
-> 5. Schließe jetzt das Konto in Aufgabe 1.7.2 ab: Trage rechts in die freie Zeile den Saldo ④ ein, davor das Konto aus Aufgabe 1.7.4. Schreibe unter beide Seiten die Summe. Bilde dann den Buchungssatz. **(Hilfe)**
+> 5. Schließe jetzt das Konto in Aufgabe 1.7.2 ab: Trage rechts in die freie Zeile den Saldo ④ ein, davor das Konto aus Aufgabe 1.7.4. Zähle dann jede Seite zusammen. Beide Summen müssen gleich sein. Bilde zum Schluss den Buchungssatz. **(Hilfe)**
 >
 >    ```buchung luecke
 >    3000 EK | 35.000,00
@@ -75,7 +75,7 @@
 > Die Entnahmen sind um 35.000,00 € größer als die Einlagen. Der Saldo steht auf der **kleineren** Seite von `3001 P`, hier im Haben. Das Privatkonto **verringert** das Eigenkapital um diesen Saldo. Jetzt kann Miriam das Konto `3000 EK` abschließen.
 
 > [!AUFGABEN|nr=1.7] Teil 2: Das Eigenkapital
-> 6. Vervollständige das Konto (**AB** heißt Anfangsbestand): Trage den Gewinn (Gegenkonto `8020 GUV`) und den Saldo ④ aus dem Privatkonto (Gegenkonto `3001 P`) ein. Berechne dann den Schlussbestand. Er geht an `8010 SBK`. **(Hilfe)**
+> 6. Vervollständige das Konto (**AB** heißt Anfangsbestand): Trage den Gewinn (Gegenkonto `8020 GUV`) und den Saldo ④ aus dem Privatkonto (Gegenkonto `3001 P`) ein. Berechne dann den Schlussbestand. Er geht an `8010 SBK`. Schreibe unter beide Seiten die Summe. **(Hilfe)**
 >    ```tkonto
 >    titel: 3000 EK
 >    soll: ?3001 P | ?35.000,00
@@ -162,11 +162,11 @@
 >     | + | Einlagen | 30.000,00 |
 >     | **=** | **Eigenkapital am 31.12.** | 195.000,00 |
 >
+>     **Probe:** Rechne das Schema mit deinem Gewinn von oben nach unten. Es müssen 195.000,00 € herauskommen.
+>
 >     Platz zum Rechnen:
 >     [[linien 3]]
 >     Lösung: 195.000,00 – 30.000,00 + 40.000,00 – 180.000,00 = 25.000,00 €
->
->     **Probe:** Rechne das Schema mit deinem Gewinn von oben nach unten. Es müssen 195.000,00 € herauskommen.
 
 > [!MERKE|zusammen] Privatkonto abschließen und Eigenkapital berechnen
 > <div class="faelle"><div><b>Fall 1: Entnahmen größer als Einlagen</b><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2">Entnahmen</td><td colspan="2" class="m">Einlagen</td></tr><tr><td colspan="2"></td><td colspan="2" class="m sal"><b>Saldo</b></td></tr></table><p><code>3000 EK</code> <b>an</b> <code>3001 P</code><br>Das Privatkonto <b>verringert</b> das Eigenkapital um den Saldo.</p></div><div><b>Fall 2: Einlagen größer als Entnahmen</b><table class="tk"><tr class="tt"><td>Soll</td><th colspan="2">3001 P</th><td class="r">Haben</td></tr><tr><td colspan="2">Entnahmen</td><td colspan="2" class="m">Einlagen</td></tr><tr><td colspan="2" class="sal"><b>Saldo</b></td><td colspan="2" class="m"></td></tr></table><p><code>3001 P</code> <b>an</b> <code>3000 EK</code><br>Das Privatkonto <b>erhöht</b> das Eigenkapital um den Saldo.</p></div></div>

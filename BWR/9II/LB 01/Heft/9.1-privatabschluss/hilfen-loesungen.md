@@ -55,8 +55,6 @@ Frage bei jeder Zeile: Wird das Eigenkapital dadurch größer (+) oder kleiner (
 
 ### Lösung 1.7.2 Das Privatkonto
 
-So sieht das Konto aus, wenn du auch Aufgabe 1.7.5 erledigt hast. Die Zeile `3000 EK` und die Summen kommen erst dort dazu.
-
 ```tkonto luecke
 titel: 3001 P
 soll: 2800 BK | 27.000,00
@@ -66,7 +64,6 @@ soll: 2800 BK | 500,00
 soll: 2880 KA | 200,00
 haben: 2800 BK | 20.000,00
 haben: 0840 FP | 4.500,00
-saldo: 3000 EK
 ```
 
 Die Reihenfolge der Zeilen ist egal. Wichtig ist die Seite.
@@ -100,7 +97,19 @@ Richtig ist die **zweite** Antwort: [[auf 3000 EK, da 3001 P ein Unterkonto davo
 an 3001 P | 35.000,00
 ```
 
-Im Konto steht der Saldo mit `3000 EK` in der freien Zeile im Haben. Auf beiden Seiten ist die Summe 59.500,00 €.
+So sieht das abgeschlossene Konto aus. Der Saldo steht im Haben, weil dort 35.000,00 € fehlen. Danach haben beide Seiten dieselbe Summe.
+
+```tkonto luecke
+titel: 3001 P
+soll: 2800 BK | 27.000,00
+soll: 2800 BK | 21.000,00
+soll: 2800 BK | 10.800,00
+soll: 2800 BK | 500,00
+soll: 2880 KA | 200,00
+haben: 2800 BK | 20.000,00
+haben: 0840 FP | 4.500,00
+saldo: 3000 EK
+```
 
 **Typischer Fehler:** Buchungssatz umgedreht. Mach die Probe: Jakob hat mehr entnommen als eingelegt. Das Privatkonto verringert sein Eigenkapital. Eine Minderung steht bei `3000 EK` im Soll.
 

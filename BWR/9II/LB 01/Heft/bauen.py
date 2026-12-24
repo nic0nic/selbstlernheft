@@ -7,9 +7,13 @@
   python3 bauen.py --nur 9.1-privatkonto            nur diese Abschnitte (Komma trennt)
   python3 bauen.py --ohne uebungen                  Teile weglassen: erarbeitung, uebungen, zusammenfassung
   python3 bauen.py --lehrkraft                      zusätzlich das Heft mit ausgefüllten Lücken
+  python3 bauen.py --ohne-qr                        ohne QR-Codes zu den Online-Lösungen
+
+„Beta“ in der Fußzeile und die Adresse der Online-Lösungen stehen in werkzeuge/einstellungen.py.
 
 Bausteine je Abschnitt im Ordner <ID>/: erarbeitung.md, uebungen.md, dazu hilfen-loesungen.md (zur Erarbeitung)
 und uebungen-hilfen-loesungen.md (zu den Übungen). Je Bereich: bereich-<name>.md, zusammenfassung-<name>.md.
+vorspann.md (Vorstellung von Saitgig, „So arbeitest du“) steht immer nach der ersten Überschrift, egal was gewählt ist.
 In den Lösungsdateien trennt die Zeile „# Lösungen“ die Hilfen von den Lösungen.
 Aufgabennummern stehen fest in den Quellen und werden hier nur geprüft.
 """
@@ -18,13 +22,16 @@ from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
 AUS = HIER / 'Ausgabe'
+sys.path.insert(0, str(HIER.parents[3] / 'werkzeuge'))
+import einstellungen, qr
+
 NAME = 'LB 01 Heft'
-FUSS = 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
+FUSS = ('Beta · ' if einstellungen.BETA else '') + 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
 
 # Empfohlene Reihenfolge: Bereich → [(ID, Nummer, AP-Verweis)]
 BEREICHE = [
-    ('fuehrung', [('9.1-fuehrungsaufgaben', '1.1', ''), ('9.1-leitungssysteme', '1.2', ''),
-                  ('9.1-fuehrungsstile', '1.3', ''), ('9.1-fuehrungstechniken', '1.4', '')]),
+    ('fuehrung', [('9.1-fuehrungsaufgaben', '1.1', ''), ('9.1-leitungssysteme', '1.2', 'AP 2023 NT 2.2, AP 2024 NT 6.1.1 bis 6.1.3'),
+                  ('9.1-fuehrungsstile', '1.3', 'AP 2023 HT 3.4.3, AP 2023 NT 2.1, AP 2024 HT 2.1.3, AP 2024 NT 6.2, AP 2025 HT 3.3.1'), ('9.1-fuehrungstechniken', '1.4', '')]),
     ('geld', [('9.1-unternehmerlohn', '1.5', ''),
               ('9.1-privatkonto', '1.6', 'AP 2024 NT 6.3.1 und 6.3.2'),
               ('9.1-privatabschluss', '1.7', 'AP 2023 HT 5.2.1, AP 2024 NT 6.3.3, AP 2025 HT 5.2.1')]),
@@ -57,6 +64,7 @@ def main():
     a.add_argument('--nur', default='')
     a.add_argument('--ohne', default='')
     a.add_argument('--lehrkraft', action='store_true')
+    a.add_argument('--ohne-qr', action='store_true')
     a.add_argument('--vorschau', action='store_true')
     a.add_argument('-o', default=str(AUS))
     o = a.parse_args()
@@ -94,9 +102,12 @@ def main():
     # Beginnt die Auswahl nicht mit Abschnitt 1, sagt der Kopf, dass nichts fehlt
     erste = re.search(r'^## <span class="nr">([\d.]+)', '\n'.join(heft), flags=re.M)
     start = f'Dieses Heft beginnt mit Abschnitt {erste[1]}. Es fehlt nichts. ' if erste and not erste[1].endswith('.1') else ''
-    heft = [t.replace('{{START}}', start) for t in heft]
+    beispiel = f'{erste[1]}.2' if erste else '1.5.2'
+    heft[0] += '\n\n' + lies(HIER / 'vorspann.md', o.gj).replace('{{START}}', start).replace('{{BEISPIEL}}', beispiel)
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
     fehler = pruefen(heft, hilfen, loesungen)
+    if not o.ohne_qr:
+        heft = qr.einsetzen(heft, o.gj)
 
     vor = f'---\nfach: BwR 9 II · Lernbereich 1\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB 1, %s · {FUSS}\n---\n\n'
     dateien = {NAME: (vor % 'Heft' + heft, 'schueler'),
