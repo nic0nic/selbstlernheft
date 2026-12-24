@@ -18,7 +18,7 @@ Grundlage ist `assets/unternehmen.json` im Skill `bwr-ressourcen` (Adressen, IBA
 | Laufendes Geschäftsjahr | `{{GJ}}`, Abschlussarbeiten zum 31.12.{{GJ}}. Nie eine feste Jahreszahl schreiben (Regel in `CLAUDE.md`) |
 | Hausbank | Donau-Kreditbank AG (`donaubank`), Kreditlinie auf dem Geschäftskonto 70.000,00 € |
 
-**Rolle der Schüler:** Jakob ist ein Freund der Familie und fragt „dich“ um Rat, weil du BwR in der Schule hast. Anrede ist immer „du“.
+**Rolle der Schüler:** Sie arbeiten als Mitarbeiterin oder Mitarbeiter bei Saitgig und bearbeiten Aufgaben für Jakob, wie in der AP. In der Zahl der Beschäftigten und im Organigramm sind sie nicht mitgezählt. Anrede ist immer „du“.
 
 ## Personen
 

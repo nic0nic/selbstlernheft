@@ -43,6 +43,13 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
 - Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
 
+## Rückmeldung der Lehrkraft zu LB 01 (24.12.2026, gilt für alle Lernbereiche)
+
+- **Rolle:** Die Schüler sind Mitarbeiterin oder Mitarbeiter bei Saitgig, wie in der AP („Als Mitarbeiterin bzw. Mitarbeiter im Unternehmen …“). Jakob ist der Chef, kein Freund der Familie, der um Rat fragt.
+- **Hilfen sind ein Angebot:** Jede Aufgabe muss allein mit dem Heft lösbar sein, ohne QR-Code und ohne Hilfe. Alles, was man dafür wissen muss, steht vor der Aufgabe im Heft. Die Hilfe gibt nur einen zusätzlichen Tipp.
+- **Stabsstelle:** Ihre Linie zweigt im Organigramm von der senkrechten Linie unter der Unternehmensleitung ab, nicht direkt vom Kasten der Leitung.
+- **Seitenumbrüche:** Überschrift und Fall eines Abschnitts stehen nicht allein am Seitenende, wenn das Material oder die erste Aufgabe erst auf der nächsten Seite kommt. Wenn es passt, wandern sie mit auf die nächste Seite, notfalls dort etwas kürzen.
+
 ## Rückmeldung der Lehrkraft zum ersten gebauten Bereich (24.12.2026)
 
 - **Lückentexte nur, wo sie wirklich etwas bringen.** Sie sind erlaubt, aber oft die bequeme Lösung. Vor jeder Lücke fragen: Kann der Schüler sie mit dem füllen, was bis dahin im Heft steht? Weiß er, was gemeint ist? Lernt er dabei etwas? Sonst geht es besser: eindeutige Aufgabe mit Operator, Infotext ohne Lücke, oder ein Wortspeicher dazu. Nicht zu viele Lücken auf einmal.
