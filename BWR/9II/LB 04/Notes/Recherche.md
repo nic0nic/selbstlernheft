@@ -99,3 +99,13 @@ Die Websuche nach Alpenquell Energie AG, Isarwerk Automation AG und Donautal Med
 - Orderbuch (Kurs 18,00 €), Mini-Index (+1 %), Streuung (12.600,00 €), –20 % und +25 %
 - Zinsen, Geldentwertung (30,00 €), Gold (Schwelle rund 11,6 %), Wohnung (3,00 % und 1,98 %), Mieten (119,00; 142,80; 357,00 €), Kette in 6 (–365,00 €)
 - Rückblick: 1.314,00 – 1.486,00 + 396,00 – 72,00 = 152,00 €; Festgeld 715,08 €; Variante 1.538,00 €
+
+## Nachprüfung beim Bau von Bereich A (24.12.2026)
+
+| Aussage im Heft | Quelle | Ergebnis |
+|---|---|---|
+| 4.1: Einlagen bis 100.000 € je Kunde und Bank gesetzlich geschützt | [§ 8 Abs. 1 EinSiG](https://www.gesetze-im-internet.de/einsig/__8.html) (Höhe), [BaFin, Einlagensicherung](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html) (je Kunde und Bank, nur Suchauszug gelesen) | stimmt, im Heft mit „Stand Dezember 2026“ |
+| gilt auch für ein Unternehmen wie Saitgig | [§ 6 EinSiG](https://www.gesetze-im-internet.de/einsig/__6.html): ausgeschlossen sind u. a. Banken, Versicherungen, Fonds, staatliche Stellen, nicht aber gewöhnliche Unternehmen | stimmt |
+| 4.1: Warnzeichen Garantie bei hohem Gewinn und Zeitdruck | [BaFin, unseriöse Angebote](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/finanzbetrug-erkennen/anlagebetrug/unserioese-anbieter/unserioese-anbieter.html) (nur Suchauszug gelesen) | stimmt |
+| 4.3: Vermietung von Stellplätzen nicht steuerfrei | [§ 4 Nr. 12 Satz 2 UStG](https://www.gesetze-im-internet.de/ustg_1980/__4.html) | stimmt. „Meistens“ im Heft, weil ein Stellplatz zusammen mit einer Wohnung steuerfrei sein kann (nicht eigens nachgeschlagen) |
+| 4.3: Gold bringt keine Zinsen, Rückkaufpreis liegt unter dem Verkaufspreis, Schließfach kostet | [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/in-gold-investieren-ist-gold-eine-sinnvolle-geldanlage-5904) (nur Suchauszug gelesen): Abstand bei einer Unze meist 5 bis 6 % | passt zum erfundenen Beispiel (3.000,00 € und 2.850,00 €, also 5 %) |

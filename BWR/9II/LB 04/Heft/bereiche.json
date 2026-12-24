@@ -1,0 +1,49 @@
+{
+  "lernbereich": 4,
+  "titel": "Kapitalanlage",
+  "bereiche": [
+    {
+      "name": "anlegen",
+      "titel": "Geld anlegen",
+      "abschnitte": [
+        {
+          "id": "9.4-magisches-dreieck",
+          "nr": "4.1",
+          "titel": "30.000,00 € übrig: Gibt es die perfekte Geldanlage?",
+          "thema": "Anlagearten und magisches Dreieck",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": ["AP 2023 HT 2.2.1", "AP 2024 NT 2.1"]
+        },
+        {
+          "id": "9.4-zinsertraege",
+          "nr": "4.2",
+          "titel": "Was bringen neun Monate Festgeld?",
+          "thema": "Zinserträge berechnen und buchen",
+          "voraussetzungen": [],
+          "hilfreich": ["9.3-zinsrechnung", "9.4-magisches-dreieck"],
+          "ap": ["AP 2025 HT 2.4"]
+        },
+        {
+          "id": "9.4-sachwerte",
+          "nr": "4.3",
+          "titel": "Gold verliert nie?",
+          "thema": "Gold, Immobilien und Mieterträge",
+          "voraussetzungen": [],
+          "hilfreich": ["9.4-magisches-dreieck", "9.2-immobilie"],
+          "ap": ["AP 2023 HT 2.1"]
+        }
+      ]
+    },
+    {
+      "name": "boerse",
+      "titel": "Börse und Streuung",
+      "abschnitte": []
+    },
+    {
+      "name": "aktien",
+      "titel": "Aktien rechnen und buchen",
+      "abschnitte": []
+    }
+  ]
+}

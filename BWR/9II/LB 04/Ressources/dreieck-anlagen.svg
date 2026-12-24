@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Arial, Helvetica, sans-serif" font-size="17">
+  <path d="M320 58 L120 278 L520 278 Z" fill="none" stroke="#000" stroke-width="2.5"/>
+  <g fill="#fff" stroke="#000" stroke-width="1.8">
+    <rect x="240" y="14" width="160" height="44" rx="5"/>
+    <rect x="30" y="262" width="160" height="44" rx="5"/>
+    <rect x="450" y="262" width="160" height="44" rx="5"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold">
+    <text x="320" y="42">Liquidität</text>
+    <text x="110" y="290">Sicherheit</text>
+    <text x="530" y="290">Rendite</text>
+  </g>
+  <g fill="#fff" stroke="#000" stroke-width="1.3" stroke-dasharray="5 4">
+    <rect x="135" y="146" width="150" height="40"/>
+    <rect x="355" y="146" width="150" height="40"/>
+    <rect x="245" y="258" width="150" height="40"/>
+  </g>
+  <g text-anchor="middle" class="lsg" fill="#1560bd">
+    <text class="lsg" x="210" y="172">Tagesgeld</text>
+    <text class="lsg" x="430" y="172">Aktien</text>
+    <text class="lsg" x="320" y="284">Festgeld</text>
+  </g>
+</svg>

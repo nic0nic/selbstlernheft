@@ -1,0 +1,80 @@
+## 4.3 Gold verliert nie?
+
+> [!DAS IST DER FALL|zusammen]
+> Geld muss nicht auf einem Konto liegen. Man kann auch **Sachwerte** kaufen, zum Beispiel Gold oder eine Wohnung. In einem Video hat Ben, der Azubi, zwei Sprüche gehört: „Gold verliert nie!“ und „Mit einer Wohnung verdienst du im Schlaf!“ Du rechnest beide nach.
+
+> [!AUFGABEN|nr=4.3|zusammen] Spruch 1: Gold verliert nie
+> Jemand kauft heute einen Goldbarren und verkauft ihn nach drei Jahren dem Händler zurück:
+>
+> <div class="karten k3"><div><b>Preise des Händlers heute</b><p>Verkauf: 3.000,00 €<br>Rückkauf: 2.850,00 €</p></div><div><b>Preise in drei Jahren</b><p>Beim Rückkauf zahlt der Händler 8 % mehr als heute.</p></div><div><b>Schließfach</b><p>Dort liegt der Barren.<br>Kosten: 60,00 € im Jahr</p></div></div>
+> 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Rechne untereinander und schreibe zu jedem Betrag, was er bedeutet. **(Hilfe)**
+>
+>    [[linien 7]]
+>    Lösung: siehe Lösung 4.3.1
+> 2. Der Goldpreis ist gestiegen. Nenne zwei Gründe, warum das Ergebnis trotzdem so ausfällt.
+>
+>    [[linien 2]]
+>    Lösung: Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt. Das Schließfach kostet jedes Jahr Geld.
+
+> [!AUFGABEN|nr=4.3|zusammen] Spruch 2: Mit einer Wohnung verdienst du im Schlaf
+> Eine Wohnung zum Vermieten wird angeboten:
+>
+> | Kauf | | Vermietung | |
+> |---|---|---|---|
+> | Kaufpreis | 200.000,00 € | Miete im Jahr | 9.000,00 € |
+> | Notar, Grunderwerbsteuer, Makler | 10 % vom Kaufpreis | Reparaturen, Verwaltung, Versicherung im Jahr | 2.400,00 € |
+>
+> Die **Rendite** sagt, wie viel Prozent des eingesetzten Geldes man in einem Jahr verdient.
+> 3. Prüfe das Angebot. **(Hilfe)**
+>    <div class="bz"><b>a)</b> Wie viel Geld muss man für den Kauf insgesamt einsetzen?</div>
+>
+>    [[200.000,00 + 20.000,00|64mm]] = [[220.000,00|30mm]] €
+>
+>    <div class="bz"><b>b)</b> Wie viel bleibt in einem Jahr von der Miete übrig?</div>
+>
+>    [[9.000,00 – 2.400,00|64mm]] = [[6.600,00|30mm]] €
+>
+>    <div class="bz"><b>c)</b> Berechne die Rendite.</div>
+>
+>    [[6.600,00 · 100 : 220.000,00|64mm]] = [[3|30mm]] %
+
+> [!AUFGABEN|nr=4.3|zusammen] Gold und Immobilien im Vergleich
+> Grundstücke, Häuser und Wohnungen heißen zusammen **Immobilien**.
+>
+> - **A** Man braucht einen sicheren Platz, der Geld kostet.
+> - **B** Es kommt regelmäßig Miete herein.
+> - **C** Man kann schon mit wenig Geld anfangen.
+> - **D** Man muss sehr viel Geld auf einmal ausgeben.
+> - **E** Es gibt keine Zinsen und keine Miete.
+> - **F** Der Verkauf dauert oft mehrere Monate.
+> - **G** Man bekommt schnell wieder Geld dafür.
+> - **H** Steigen alle Preise, wird oft auch diese Anlage mehr wert.
+> 4. Trage die Buchstaben in die Tabelle ein. Ein Buchstabe gehört in zwei Felder.
+>
+>    | | Vorteile | Nachteile |
+>    |---|---|---|
+>    | **Gold** | [[C, G, H|50mm]] | [[A, E|50mm]] |
+>    | **Immobilien** | [[B, H|50mm]] | [[D, F|50mm]] |
+>
+> <p class="klein">Für andere Edelmetalle wie Silber und Platin gilt Ähnliches wie für Gold.</p>
+
+> [!AUFGABEN|nr=4.3|zusammen] Vermieten, was schon da ist
+> Eine Wohnung ist für Saitgig zu teuer. Angenommen, im Hof wäre aber ein **Stellplatz** für ein Auto frei. Die Inhaberin von „Klecks & Klammer“, einem Laden für Bürobedarf, möchte ihn mieten. Im Vertrag steht: 100,00 € im Monat, dazu 19 % Umsatzsteuer. Die Miete kommt jeden Monat auf das Bankkonto.
+> 5. Bearbeite die Miete für einen Monat. **(Hilfe)**
+>    <div class="bz"><b>a)</b> Berechne, wie viel die Mieterin überweist.</div>
+>
+>    [[100,00 + 19,00|64mm]] = [[119,00|30mm]] €
+>
+>    <div class="bz"><b>b)</b> Suche im Kontenplan das Konto für Erlöse aus Vermietung. Bilde den Buchungssatz für die Überweisung.</div>
+>
+>    ```buchung luecke
+>    2800 BK | 119,00
+>    an 5400 EMP | 100,00
+>    4800 UST | 19,00
+>    ```
+>
+>    <div class="bz"><b>c)</b> Wie viel verdient Saitgig in diesem Monat an der Miete? <span class="a" style="min-width:30mm">100,00</span> €</div>
+>    <div class="bz">Begründe: <span class="a" style="min-width:120mm">Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.</span></div>
+
+> [!GUT ZU WISSEN]
+> Viele Vermietungen sind von der Umsatzsteuer befreit, vor allem die von Wohnungen. Stellplätze für Fahrzeuge sind es meistens nicht. In diesem Heft buchst du Mieten mit 19 % Umsatzsteuer, wenn nichts anderes dabeisteht.
