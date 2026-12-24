@@ -53,9 +53,8 @@
 > [!MERKE|zusammen] Investitionsziele und Investitionsarten
 > **Es gibt keinen Wunsch, der immer Vorrang hat. Es kommt auf das Ziel an.**
 >
-> - Das **Ziel** sagt, wozu ein Betrieb investiert. Eine Investition kann mehrere Ziele zugleich verfolgen.
-> - Die **Art** sagt, was sich im Betrieb ändert.
-> - Lerne die Ziele aus Aufgabe 2.1.2 und die Arten aus 2.1.5. Sie stehen auch in der Zusammenfassung.
+> - **Ziele:** ökonomisch (mehr Geld), sozial (Menschen schützen), ökologisch (Umwelt schonen).
+> - **Arten:** Ersatz (neu für alt), Erweiterung (mehr herstellen), Rationalisierung (sparsamer arbeiten).
 
 > [!VERKNÜPFUNG|klasse=vk]
 > Woher ein Unternehmen das Geld für eine Investition bekommt, lernst du bei der Finanzierung.

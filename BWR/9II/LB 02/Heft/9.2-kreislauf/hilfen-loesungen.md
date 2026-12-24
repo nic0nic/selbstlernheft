@@ -1,0 +1,64 @@
+# Hilfen
+
+### Hilfe 2.10.1 Zwei Spalten
+
+1. Werkstoffe bezahlt Saitgig beim Lieferer, Löhne bei den Mitarbeitern. An wen müsste Jakob die Abschreibung überweisen?
+2. Ziehe in jeder Spalte alle Zeilen mit – von den Umsatzerlösen ab.
+
+### Hilfe 2.10.3 Vier Stationen
+
+Was muss vorher passiert sein? Bezahlen kann der Kunde erst, wenn der Preis feststeht.
+
+### Hilfe 2.10.5 Steuer
+
+Wie oft stecken 100,00 € in 16.000,00 €? So oft spart Jakob 30,00 €.
+
+# Lösungen
+
+### Lösung 2.10.1 Zwei Spalten
+
+> [!RECHNUNG|zusammen|klasse=rechne]
+> | | in € | Aufwand und Ertrag | Geld auf dem Bankkonto |
+> |---|---|---|---|
+> | | Umsatzerlöse | 1.334.000,00 | 1.334.000,00 |
+> | – | Werkstoffe | 470.000,00 | 470.000,00 |
+> | – | Löhne und Gehälter | 480.000,00 | 480.000,00 |
+> | – | Zinsen | 28.000,00 | 28.000,00 |
+> | – | übrige Aufwendungen | 166.000,00 | 166.000,00 |
+> | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00]] |
+> | **=** | **Das bleibt übrig** | [[100.000,00]] | [[190.000,00]] |
+
+**Warum 0,00 €?** Die Anlagen hat Saitgig schon beim Kauf bezahlt. Die Abschreibung zeigt nur, dass sie an Wert verlieren. Niemand bekommt dafür Geld.
+
+Der linke Betrag ist der Gewinn.
+
+### Lösung 2.10.2 Der Unterschied
+
+[[190.000,00 – 100.000,00 = 90.000,00]] €
+
+Schuld ist die Zeile [[Abschreibungen]]. In allen anderen Zeilen stehen links und rechts dieselben Beträge.
+
+### Lösung 2.10.3 Vier Stationen
+
+1. [[Die Maschinen bauen die Gitarre und verlieren dabei 37,50 € an Wert.]]
+2. [[Jakob rechnet die 37,50 € in den Verkaufspreis der Gitarre ein.]]
+3. [[Ein Kunde bezahlt die Gitarre. Die 37,50 € landen auf dem Bankkonto.]]
+4. [[Saitgig legt das Geld zurück. Ist genug beisammen, wird eine alte Maschine ersetzt.]]
+
+In den Karten von oben links nach unten rechts stehen also: 3, 1, 4, 2.
+
+### Lösung 2.10.4 Antwort für Jakob
+
+**a)** 88.000,00 – 80.000,00 = [[8.000,00]] €
+
+**b)** [[Das meiste Geld ist schon im Betrieb, nur für die fehlenden 8.000,00 € braucht Jakob Gewinn oder einen kleinen Kredit.]]
+
+**Das muss drinstehen:** Der größte Teil ist schon da, und 8.000,00 € fehlen noch.
+
+**Aufgepasst:** Das gilt nur, wenn Jakob das Geld auch zurückgelegt hat. Hat er es für etwas anderes ausgegeben, muss er doch zur Bank.
+
+### Lösung 2.10.5 Steuer
+
+[[16.000,00 · 30 : 100]] = [[4.800,00]] €
+
+**Typischer Fehler:** 16.000,00 € als Ersparnis. Gespart wird nur die Steuer auf diesen Betrag, nicht der Betrag selbst.

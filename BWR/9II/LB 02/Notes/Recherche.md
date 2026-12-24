@@ -117,8 +117,30 @@ Die Adressen stehen in Abschnitt 5. Der Onlinetext des EStG war beim Lesen auf d
 
 Das Heft nennt das Wahlrecht nicht: Lehrplan und AP kennen nur die Buchung auf 0890 GWG mit voller Abschreibung.
 
+### Nachprüfung für 2.9 bis 2.12 (Simon, 24.12.2026)
+
+Gesetze auf gesetze-im-internet.de selbst gelesen, dazu das BayernPortal und das Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408): Es ändert weder GrEStG noch VersStG und in § 4 UStG nur Nr. 8 und Nr. 27.
+
+| Stelle im Heft | Amtlicher Text |
+|---|---|
+| 2.9: Grunderwerbsteuer in Bayern 3,5 % vom Kaufpreis | § 11 Abs. 1 GrEStG: 3,5 vom Hundert. BayernPortal (Stand 25.06.2026): „in Bayern 3,5 %“. Bemessung nach dem Kaufpreis: § 9 Abs. 1 Nr. 1 GrEStG |
+| 2.9: Käufer zahlt die Steuer | § 13 Nr. 1 GrEStG: Schuldner sind beide Vertragsteile. Dass der Käufer zahlt, ist die übliche Vereinbarung im Vertrag |
+| 2.9: Gebäude 3 % im Jahr | § 7 Abs. 4 Satz 1 Nr. 1 EStG: Betriebsvermögen, kein Wohnzweck, Bauantrag nach dem 31.03.1985. Das Heft nennt diese Bedingungen nicht |
+| 2.9: in der Regel keine Umsatzsteuer | § 4 Nr. 9 Buchst. a UStG. „In der Regel“, weil ein Verzicht auf die Befreiung möglich ist |
+| 2.11: Versicherung ohne Umsatzsteuer | § 4 Nr. 10 Buchst. a UStG. Stattdessen Versicherungsteuer, meist 19 % (§ 6 Abs. 1 VersStG), nicht als Vorsteuer abziehbar |
+| 2.12: Absauganlage 6 Jahre | BMF, AfA-Tabelle „Holzverarbeitende Industrie“, Nr. 5.4.1 Absauge- und Entstaubungsanlagen: 6 Jahre, 17 v. H. (allgemeine Tabelle AV 3.10.5: 14 Jahre) |
+
+**Nicht im Heft:** Grundsteuer (7020 GRST) und Kfz-Steuer (7030 KFZST). Der Lehrplan nennt für 9.2 nur Reparaturen, Miete und Versicherungen. Deshalb keine Sätze festgelegt, § 15 GrStG und § 9 KraftStG nur angesehen.
+
+**Annahme:** 30,00 € weniger Einkommensteuer je 100,00 € weniger Gewinn (2.10) ist frei gewählt und im Heft als Annahme gekennzeichnet.
+
+**AP 2023 HT 6.4:** Der Beleg fehlt im Skill, ein Original-PDF war nicht auffindbar. Laut Lösungsvorschlag 6160 FRI 200,00 und 2600 VORST 38,00 an 2880 KA 238,00, also mit dem Stoff aus 2.11 lösbar.
+
 ## 5. Quellen
 
+- GrEStG §§ 9, 11, 13: <https://www.gesetze-im-internet.de/grestg_1983/__11.html>
+- UStG § 4: <https://www.gesetze-im-internet.de/ustg_1980/__4.html>
+- VersStG § 6: <https://www.gesetze-im-internet.de/versstg/__6.html>
 - EStG §§ 6, 7: <https://www.gesetze-im-internet.de/estg/__6.html>, <https://www.gesetze-im-internet.de/estg/__7.html>
 - BMF, AfA-Tabellen (Übersicht): <https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerverwaltungu-Steuerrecht/Betriebspruefung/AfA_Tabellen/afa_tabellen.html>
 - BMF, Holzverarbeitende Industrie: <https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/Betriebspruefung/AfA-Tabellen/AfA-Tabelle_Holzverarbeitende-Industrie.html>

@@ -87,6 +87,48 @@
           "ap_mit": [{"ap": "AP 2023 HT 4.5", "braucht": ["9.2-kauf-buchen"]}]
         }
       ]
+    },
+    {
+      "name": "anlagen",
+      "titel": "Rund um die Anlagen",
+      "abschnitte": [
+        {
+          "id": "9.2-immobilie",
+          "nr": "2.9",
+          "titel": "Ein Holzlager in Musterau",
+          "thema": "Grundstück und Gebäude",
+          "voraussetzungen": [],
+          "hilfreich": ["9.2-anschaffungskosten", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen"],
+          "ap": ["AP 2024 HT 8.2.1 und 8.2.2"]
+        },
+        {
+          "id": "9.2-kreislauf",
+          "nr": "2.10",
+          "titel": "Woher kommt das Geld für die nächste Fräse?",
+          "thema": "Abschreibungskreislauf",
+          "voraussetzungen": [],
+          "hilfreich": ["9.2-abschreibung-linear"],
+          "ap": []
+        },
+        {
+          "id": "9.2-laufende-kosten",
+          "nr": "2.11",
+          "titel": "Drei Belege, drei neue Konten",
+          "thema": "Reparatur, Miete, Versicherung",
+          "voraussetzungen": [],
+          "hilfreich": ["9.2-kauf-buchen"],
+          "ap": ["AP 2023 HT 6.4"]
+        },
+        {
+          "id": "9.2-gemischt",
+          "nr": "2.12",
+          "titel": "Die Absauganlage kommt doch",
+          "thema": "Gemischte Aufgaben",
+          "voraussetzungen": ["9.2-investition", "9.2-anschaffungskosten", "9.2-investitionsrechnung", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen"],
+          "hilfreich": [],
+          "ap": []
+        }
+      ]
     }
   ]
 }

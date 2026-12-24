@@ -68,6 +68,8 @@
 > [!MERKE|zusammen] Kleine Anschaffungen
 > **Für einen Akkuschrauber rechnet niemand fünf Jahre.** Was wenig kostet, wird im Jahr des Kaufs ganz zu Aufwand.
 >
-> - Lerne die Grenzen und Konten aus Aufgabe 2.8.2. Sie stehen auch in der Zusammenfassung.
+> - **bis 250,00 €:** Kleingüter, `6800 BMK`
+> - **über 250,00 € bis 800,00 €:** GWG, `0890 GWG`
+> - **über 800,00 €:** normales Konto der Anlage
 > - Prüfe immer: ohne Umsatzsteuer? Rabatt abgezogen? Preis für **ein** Stück?
 > - Die Grenzen folgen aus dem Einkommensteuergesetz (Stand 12/2026). Der Staat kann sie ändern.
