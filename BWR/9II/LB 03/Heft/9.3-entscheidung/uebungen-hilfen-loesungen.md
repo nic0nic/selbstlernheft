@@ -38,4 +38,4 @@ Nettoskonto [[60,00]] €, Ersparnis [[42,51]] €
 
 [[48 · 720,00 = 34.560,00]] €
 
-Grund, zum Beispiel: [[Man muss nicht den ganzen Kaufpreis auf einmal aufbringen.]] Auch richtig: gleiche Raten, Umstieg auf neue Technik.
+Vorteil, zum Beispiel: [[Man muss nicht den ganzen Kaufpreis auf einmal aufbringen.]] Auch richtig: gleiche Raten, Umstieg auf neue Technik.
