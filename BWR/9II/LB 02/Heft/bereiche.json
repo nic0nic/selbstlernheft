@@ -1,0 +1,48 @@
+{
+  "lernbereich": 2,
+  "titel": "Anlagenbereich",
+  "bereiche": [
+    {
+      "name": "kauf",
+      "titel": "Vor dem Kauf",
+      "abschnitte": [
+        {
+          "id": "9.2-investition",
+          "nr": "2.1",
+          "titel": "Vier Wünsche, ein Konto",
+          "thema": "Investitionsziele und Investitionsarten",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": ["AP 2023 HT 4.1", "AP 2024 HT 4.1", "AP 2024 NT 5.1", "AP 2025 HT 4.1.1, 4.1.2 und 4.2"]
+        },
+        {
+          "id": "9.2-anschaffungskosten",
+          "nr": "2.2",
+          "titel": "Was kostet die Fräse wirklich?",
+          "thema": "Anschaffungskosten",
+          "voraussetzungen": [],
+          "hilfreich": [],
+          "ap": ["AP 2025 NT 2.2.1"]
+        },
+        {
+          "id": "9.2-abschreibung-linear",
+          "nr": "2.3",
+          "titel": "Die Fräse verliert Wert",
+          "thema": "Lineare Abschreibung",
+          "voraussetzungen": [],
+          "hilfreich": ["9.2-anschaffungskosten"],
+          "ap": ["AP 2024 NT 5.3.2"]
+        },
+        {
+          "id": "9.2-investitionsrechnung",
+          "nr": "2.4",
+          "titel": "Billiger gekauft, teurer betrieben?",
+          "thema": "Kostenvergleich und Amortisation",
+          "voraussetzungen": ["9.2-abschreibung-linear"],
+          "hilfreich": ["9.2-investition"],
+          "ap": ["AP 2023 HT 4.4.1 und 4.4.2", "AP 2024 NT 5.2.1 und 5.2.2", "AP 2025 HT 4.3"]
+        }
+      ]
+    }
+  ]
+}
