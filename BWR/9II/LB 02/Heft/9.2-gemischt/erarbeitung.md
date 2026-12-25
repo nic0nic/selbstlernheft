@@ -13,7 +13,7 @@
 > pos: 1 | Absauganlage | 25.000,00
 > rabatt: 10
 > zusatz: Montage | 1.500,00
-> info: Auf Wunsch: Wartungsvertrag für 300,00 € im Jahr
+> info: Alle Preise ohne Umsatzsteuer. Auf Wunsch: Wartungsvertrag für 300,00 € im Jahr
 > ohne: netto, ust, brutto
 > ```
 

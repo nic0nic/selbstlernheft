@@ -124,7 +124,7 @@ Bei 2.400 Instrumenten sind das 14.400,00 : 2.400 = 6,00 € je Stück. Oft ist 
 - **Abschreibung:** Niemand bekommt dieses Geld. Sie zeigt nur den Wertverlust. Bezahlt hat Jakob die Fräse schon beim Kauf.
 - **Wartung und Versicherung:** Das Geld bekommen die Werkstatt und die Versicherung.
 - **Kalkulatorische Zinsen:** Niemand bekommt dieses Geld. Jakob rechnet nur mit ihnen.
-- **Zusätzlicher Gewinn:** Er gehört Saitgig.
+- **Zusätzlicher Gewinn:** Er bleibt übrig, wenn alle Kosten gedeckt sind. Saitgig schuldet ihn niemandem.
 
 ### Lösung 2.4.7 Zeit für Angebot 1
 

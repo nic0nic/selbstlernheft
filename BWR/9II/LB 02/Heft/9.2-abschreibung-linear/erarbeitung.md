@@ -50,7 +50,7 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >    Lösung: Die 100 % verteilen sich auf mehr Jahre, also ist der Teil für ein Jahr kleiner.
 
 > [!AUFGABEN|nr=2.3|zusammen] Es geht auch anders
-> Viele Maschinen verlieren am Anfang mehr Wert als später. Dazu passt die **degressive Abschreibung**. Man zieht jedes Jahr denselben **Prozentsatz vom Restbuchwert** ab, hier 30 %. Die Zahlen an den Linien sind die Abschreibungen der ersten drei Jahre.
+> Viele Maschinen verlieren am Anfang mehr Wert als später. Dazu passt die **degressive Abschreibung**. Man zieht jedes Jahr denselben **Prozentsatz vom Restbuchwert** ab, hier 30 %. Jahr 1: 30 % von 80.000 € = 24.000 €. Jahr 2: 30 % von 56.000 € = 16.800 €. Die Zahlen an den Linien sind die Abschreibungen der ersten drei Jahre.
 >
 > ![Zwei Linien: linear sinkt der Restbuchwert jedes Jahr um 16.000 Euro, degressiv um 24.000, 16.800 und 11.760 Euro|74%](../../Ressources/linear-degressiv.svg)
 >

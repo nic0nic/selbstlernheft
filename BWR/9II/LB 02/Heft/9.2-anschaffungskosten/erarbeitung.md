@@ -17,7 +17,7 @@
 > ohne: netto
 > ```
 >
-> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **95.200,00 €**.“ Ben, der Auszubildende, hat selbst gerechnet: „Nein, **80.000,00 €**.“ Wer hat recht?
+> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **95.200,00 €**.“ Ben, der Auszubildende, hat selbst gerechnet: „Nein, **80.000,00 €**.“ Einer von beiden hat recht. Wer?
 
 > [!AUFGABEN|nr=2.2|zusammen] Jakobs Zahl
 > 1. In den 95.200,00 € stecken 15.200,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
@@ -56,9 +56,9 @@
 >    | + | Fracht | [[800,00]] | [[800,00]] |
 >    | + | Montage | [[1.300,00]] | [[1.300,00]] |
 >    | **=** | **Anschaffungskosten** | [[80.000,00]] | [[75.900,00]] |
+>
+>    <div class="bz">Gib an, wer recht hat, Jakob oder Ben: <span class="a" style="min-width:34mm">Ben</span></div>
 > 4. Angenommen, Jakob bekommt 10 % Rabatt. Berechne die Anschaffungskosten in der letzten Spalte.
-
-**Einer von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3.
 
 > [!MERKE|zusammen] Anschaffungskosten berechnen
 > Rechne immer mit dem ganzen Schema:

@@ -50,8 +50,10 @@ teile=[('Strom, Werkzeug,','Handarbeit',28800,''),('Abschreibung','',16000,'①'
 assert sum(t[2] for t in teile)==63200
 W=600; x=10; s=L(10,30,10,22,1.4)+L(610,30,610,22,1.4)+L(10,22,610,22,1.4)+'<rect x="95" y="10" width="430" height="22" fill="#fff"/>'+T(310,27,'So viel zahlen die Kunden im Jahr für das Fräsen: 63.200,00 €',13,'middle',True)
 ziel={2:372,3:482}
+# Die beiden schmalen Teile sind zum Ausmalen breiter gezeichnet, als es ihrem Betrag entspricht
+SCHMAL=36; rest=sum(t[2] for i,t in enumerate(teile) if i not in ziel)
 for i,(a,b,v,k) in enumerate(teile):
-    w=W*v/63200; m=x+w/2
+    w=SCHMAL if i in ziel else (W-2*SCHMAL)*v/rest; m=x+w/2
     s+=f'<rect x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="#fff" stroke="#000" stroke-width="1.6"/>'
     if k: s+=f'<rect class="nur-lsg" x="{x:.1f}" y="36" width="{w:.1f}" height="42" fill="{BLAU}" fill-opacity=".3" stroke="#000" stroke-width="1.6"/>'
     betr=''  # Beträge berechnen die Schüler in 2.4.3 und 2.4.6
@@ -62,6 +64,7 @@ for i,(a,b,v,k) in enumerate(teile):
         z=ziel[i]; s+=f'<path d="M{m:.1f},78 V88 L{z},98" fill="none" stroke="#000"/>'
         s+=T(z,111,a,12,'middle',True)+T(z,125,b,12,'middle',True)+T(z,139,betr,12)
     x+=w
+s+=T(610,139,'Breiten nicht maßstäblich',10,'end')
 svg('erloes-balken.svg',620,146,s)
 # 5 Monatsfelder zum Ausmalen, Lösung ab September
 s=''

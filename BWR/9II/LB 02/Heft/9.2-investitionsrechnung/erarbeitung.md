@@ -29,7 +29,7 @@
 > [!AUFGABEN|nr=2.4|zusammen] Zinsen, die niemand bezahlt
 > <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank brächte es Zinsen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist: <b>kalkulatorische Zinsen</b>.<br>Man berechnet sie vom <b>durchschnittlich gebundenen Kapital</b>. Bei linearer Abschreibung ist das der Wert der Fräse nach der Hälfte der Nutzungsdauer.</p><img style="width:60mm;max-width:60mm" src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
 >
-> durchschnittlich gebundenes Kapital = \frac{Anschaffungskosten}{2}
+> durchschnittlich gebundenes Kapital = \frac{Anschaffungskosten}{2} &emsp; (Anfang: 80.000,00 €, Ende: 0,00 €)
 >
 > 2. Berechne die kalkulatorischen Zinsen für Angebot 1. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne das durchschnittlich gebundene Kapital: <span class="a" style="min-width:32mm">40.000,00</span> €</div>
@@ -76,30 +76,29 @@
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Stell dir ein Jahr nach dem Kauf vor. Die Fräse ist schon bezahlt, und zwar mit eigenem Geld. Einen Teil des Geldes der Kunden gibt Saitgig in diesem Jahr wieder aus, zum Beispiel für Strom. Male alle Teile an, für die in diesem Jahr <b>kein</b> Geld abfließt.</div>
+>    <div class="bz"><b>b)</b> Stell dir ein Jahr nach dem Kauf vor. Die Fräse ist schon bezahlt, und zwar mit eigenem Geld. Frage dich bei jedem Teil: Muss Saitgig dafür in diesem Jahr jemandem Geld geben? Für Strom ja. Male alle Teile an, für die <b>kein</b> Geld abfließt.</div>
 
 > [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Wie lange dauert es?
-> Die Kunden bezahlen alle Teile. Diese drei bleiben im Betrieb, weil dafür im Jahr kein Geld abfließt:
->
-> - **Abschreibung:** Das Geld für die Fräse ist schon beim Kauf geflossen. Jetzt kommt es nach und nach zurück.
-> - **Kalkulatorische Zinsen:** Jakob rechnet sie in den Preis ein, überweist sie aber niemandem.
-> - **Zusätzlicher Gewinn:** Er gehört Saitgig.
->
-> Zusammen heißen sie **Rückfluss**. Er bringt Jakob die Anschaffungskosten zurück.
+> Was du angemalt hast, heißt zusammen **Rückfluss**. Er bringt Jakob die Anschaffungskosten zurück.
 > 7. Berechne die Zeit für **Angebot 1**. **(Hilfe)**
->    <div class="bz"><b>a)</b> Die drei Teile hast du in Aufgabe 2.4.6 b) angemalt. Trage ihre Beträge für Angebot 1 ein. Du kennst sie aus 2.4.3 und 2.4.6 a). Berechne die Summe.</div>
+>    <div class="bz"><b>a)</b> Trage die drei Teile ein, die du in Aufgabe 2.4.6 b) angemalt hast. Ihre Beträge für Angebot 1 kennst du aus 2.4.3 und 2.4.6 a). Berechne die Summe.</div>
 >
 >    | | im Jahr in € | Angebot 1 | Angebot 2 |
 >    |---|---|---|---|
->    | | Abschreibung | [[16.000,00]] | [[12.000,00]] |
->    | + | kalkulatorische Zinsen | [[1.600,00]] | [[1.200,00]] |
->    | + | zusätzlicher Gewinn ② | [[14.400,00]] | [[9.200,00]] |
+>    | | [[Abschreibung]] | [[16.000,00]] | [[12.000,00]] |
+>    | + | [[kalkulatorische Zinsen]] | [[1.600,00]] | [[1.200,00]] |
+>    | + | [[zusätzlicher Gewinn ②]] | [[14.400,00]] | [[9.200,00]] |
 >    | **=** | **Rückfluss** | [[32.000,00]] | [[22.400,00]] |
 >
 >    <div class="bz"><b>b)</b> Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr dazukommt. Berechne genauso, nach wie vielen Jahren die 80.000,00 € wieder da sind (<b>Amortisationszeit</b>).</div>
 >
 >    [[karo 3]]
 >    Lösung: 80.000,00 : 32.000,00 = 2,50 Jahre
+
+> [!GUT ZU WISSEN|zusammen] Warum bleibt dieses Geld im Betrieb?
+> - **Abschreibung:** Die Fräse ist schon beim Kauf bezahlt. Die Kunden zahlen den Betrag im Preis mit, Saitgig muss ihn an niemanden weitergeben.
+> - **Kalkulatorische Zinsen:** Jakob rechnet sie in den Preis ein, überweist sie aber niemandem.
+> - **Zusätzlicher Gewinn:** Er bleibt übrig, wenn alle Kosten gedeckt sind. Saitgig schuldet ihn niemandem.
 
 > [!AUFGABEN|nr=2.4|zusammen] Und Angebot 2?
 > 8. Berechne die Amortisationszeit für **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.

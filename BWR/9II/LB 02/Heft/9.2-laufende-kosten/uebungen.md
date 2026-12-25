@@ -23,4 +23,4 @@
 > [!AUFGABEN|nr=2.11|zusammen] Welches Konto steht im Soll?
 > 5. Gib zu jedem Vorgang das Konto an, das im Soll steht.
 >
->    <div class="vorg"><p><b>A</b> Fracht beim Kauf einer Hobelmaschine für 14.000,00 €</p><p><b>B</b> Ölwechsel beim Lieferwagen im Autohaus</p><p><b>C</b> Hebebühne für einen Tag gemietet</p><p><b>D</b> Montage der neuen Lackierkabine</p><p><b>E</b> Feuerversicherung für das Holzlager</p><p><b>F</b> Überführung des neuen Lieferwagens</p></div>
+>    <div class="vorg"><p><b>A</b> Fracht beim Kauf einer Hobelmaschine für 14.000,00 €</p><p><b>B</b> Ölwechsel beim Lieferwagen im Autohaus</p><p><b>C</b> Hebebühne für einen Tag gemietet</p><p><b>D</b> Montage der neuen Schleifmaschine</p><p><b>E</b> Feuerversicherung für das Holzlager</p><p><b>F</b> Überführung des neuen Lieferwagens</p></div>

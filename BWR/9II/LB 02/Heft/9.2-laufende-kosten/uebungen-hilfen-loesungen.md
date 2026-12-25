@@ -33,6 +33,6 @@ an 4400 VE | 1.071,00
 | A | [[0700 MA]] | einmalig beim Kauf, gehört zu den Anschaffungskosten der Maschine |
 | B | [[6160 FRI]] | Aufwand, erhält den Lieferwagen nur |
 | C | [[6700 AWMP]] | Aufwand, die Hebebühne gehört weiter dem Vermieter |
-| D | [[0700 MA]] | gehört zu den Anschaffungskosten der neuen Kabine |
+| D | [[0700 MA]] | gehört zu den Anschaffungskosten der neuen Maschine |
 | E | [[6900 VBEI]] | Aufwand, es kommt keine Anlage dazu |
 | F | [[0840 FP]] | einmalig beim Kauf, gehört zu den Anschaffungskosten des Fahrzeugs |

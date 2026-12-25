@@ -40,7 +40,7 @@ Saitgig bezahlt die 15.200,00 € zwar an Kolbinger, bekommt sie aber wieder. Di
 > | + | Montage | [[1.300,00]] |
 > | **=** | **Anschaffungskosten** | [[80.000,00]] |
 
-Ben hat also recht. Jakob hat die Umsatzsteuer mitgezählt.
+[[Ben]] hat recht. Jakob hat die Umsatzsteuer mitgezählt.
 
 **Typische Fehler:** Hast du 80.900,00 €? Dann hast du Versicherung und Schmieröl mitgezählt. Hast du 79.895,00 €? Dann hast du den Rabatt auch von Fracht und Montage berechnet. Er gilt nur für den Listenpreis. Hast du 77.900,00 €? Dann fehlen Fracht und Montage.
 
