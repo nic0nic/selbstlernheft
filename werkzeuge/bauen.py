@@ -46,7 +46,7 @@ HEFTE = HIER.parent / 'BWR/9II'
 sys.path.insert(0, str(HIER))
 import einstellungen, qr
 
-FUSS = ('Beta · ' if einstellungen.BETA else '') + 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
+FUSS = 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
 
 
 def standard_gj():
@@ -160,7 +160,7 @@ def main():
         heft = qr.hilfe(qr.einsetzen(teile[0], o.gj), o.gj) + ''.join(teile[1:])
     heft = qr.hilfe(heft)                   # ohne QR-Codes: Knopf ohne Link
 
-    vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {FUSS}\n---\n\n'
+    vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {'' if o.lb in einstellungen.FREI else 'Beta · '}{FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),
                f'{name} Hilfen und Lösungen': (vor % 'Hilfen und Lösungen' + ('# Hilfen\n\n' + zusammenhalten(hilfen) + '\n\n' if hilfen else '') + '# Lösungen {neue-seite}\n\n' + zusammenhalten(loesungen), 'loesung')}
     if o.lehrkraft:

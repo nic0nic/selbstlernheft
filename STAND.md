@@ -6,7 +6,7 @@
 
 | LB | Heft (mit „Kurz erinnert“) | Prüfung | Stand |
 |---|---|---|---|
-| 01 Unternehmensführung | 28 S., 62 Aufgaben | 1.8, 56 P | nach Feedback vom 25.12. überarbeitet, geprüft, wartet auf zweiten Blick der Lehrkraft |
+| 01 Unternehmensführung | 28 S., 62 Aufgaben | 1.8, 56 P | **freigegeben 25.12.2026**, auf `main` |
 | 02 Anlagenbereich | 40 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
 | 03 Finanzierung | 37 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
 | 04 Kapitalanlage | 32 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
@@ -16,7 +16,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 
 **25.12.2026:** Schlussprüfung aller Aufgaben (Viktor, Ines), Lernsicht mit wenig Vorwissen (Emma, Noah), fünf Prüfungen (Jonas LB 03 bis 05, Greta LB 01 und 02), alle gegengelesen und korrigiert. Berichte in `BWR/9II/Notes Gesamt/`. HTML-Auswahl mit Zahnrad, Merkblättern (A4/A5), Kästchen, Prüfungen.
 
-**Feedback LB 01 (25.12.2026):** 42 Kommentare eingearbeitet (Mara 1.1 bis 1.4, Simon 1.5 bis 1.7 und Prüfung, Otto Technik), geprüft von Viktor und Emma. Allgemeine Regeln daraus in `CLAUDE.md`. Technik (graue Linien, Hilfe-Knopf, Buchungssätze in voller Breite) gilt schon in allen Lernbereichen, Inhalte von LB 02 bis 05 am 25.12. ebenfalls an die Regeln angepasst (Paula, Lukas, Nele, Timo), geprüft von Viktor (02), Ines (03, 04) und Konrad (05). Offen: „So antwortest du in der Prüfung: …“ in Merkkästen als Musterantwort behalten? LB 01 liegt mit Zusatzseiten etwa eine Seite über der Obergrenze von 25.
+**Feedback LB 01 (25.12.2026):** 42 Kommentare eingearbeitet (Mara 1.1 bis 1.4, Simon 1.5 bis 1.7 und Prüfung, Otto Technik), geprüft von Viktor und Emma. Allgemeine Regeln daraus in `CLAUDE.md`. Technik (graue Linien, Hilfe-Knopf, Buchungssätze in voller Breite) gilt schon in allen Lernbereichen, Inhalte von LB 02 bis 05 am 25.12. ebenfalls an die Regeln angepasst (Paula, Lukas, Nele, Timo), geprüft von Viktor (02), Ines (03, 04) und Konrad (05). Musterantworten („So antwortest du in der Prüfung: …“) bleiben (Lehrkraft, 25.12.). LB 01 liegt mit Zusatzseiten etwa eine Seite über der Obergrenze von 25.
 
 **Klasse 10 II (25.12.2026):** Stoffsammlungen und Konzepte für LB 01 bis 04 fertig, je von einem zweiten Agenten kritisiert, überarbeitet und gemeinsam abgeglichen (`BWR/10II/Abgleich.md`). Kein Heft gebaut.
 
@@ -37,7 +37,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 - Prüfungen: Die Lösungen stehen auch online. Wer eine Prüfung als echten Leistungsnachweis nutzen will, nimmt die Nummer vorher aus `ONLINE` in `einstellungen.py`.
 - AP 2024 NT 2.3: Ist das Kursdiagramm in der Prüfung abgedruckt und der Kurs 8,00 € am 16. Februar ablesbar? Wenn nicht, entfallen die Verweise auf 2.4 (bei 4.5) und 2.5 (bei 4.6).
 - Pushen: `git -C /home/claude/selbstlernheft push` und `git -C /home/claude/vibe-learning push origin main main:live`.
-- Alle fünf Hefte durchsehen, danach kommt der Stand von `beta` auf `main`.
+- LB 02 bis 05 durchsehen, danach kommt jeder Lernbereich einzeln von `beta` auf `main`.
 - Zwei Empfehlungen aus dem Abgleich sind umgesetzt, bei Bedarf widersprechen: AP 2023 NT 3.2.5 steht in keinem Heft (Lösungsvorschlag schreibt vom Auszahlungsbetrag des Darlehens ab), die Factoring-Gebühr wird in 3.10.5 und 5.5.1 gerechnet.
 - QR-Code von einem Ausdruck mit dem Handy testen.
 - WR-Heft: eigenes Heft oder Zusatzteil (`WR/Inhalte aus BwR.md`)?
@@ -54,7 +54,7 @@ Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schri
 - **Kennzeichnung:** `> [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel`, wenn eine Aufgabe den Merkkasten davor braucht. Feld `lehrplan` in `bereiche.json` für die Lehrplan-Reihenfolge.
 - **Online-Lösungen:** Adresse `https://vl.nimals.de/heft/bwr9/#1.5.3-26`, steht auf Papier: nie ändern, veröffentlichte Nummern nicht neu vergeben (in der Beta noch erlaubt). Geprüfte Abschnitte unter `ONLINE` eintragen, committen, dann aus einem sauberen Klon von `beta` `werkzeuge/nach-vibe-learning.sh /home/claude/vibe-learning` laufen lassen und dort nur `pb_public/heft` committen. Andere Dateien dort (z. B. `access_aufgaben`) gehören der Lehrkraft.
 - **AP-Volltexte:** Skill `bwr-ap-lehrplan-mapping`, `scripts/show_ap.py 2023/NT 3 --ganz --loesung`.
-- **Branches:** gearbeitet wird auf `beta`, nur Freigegebenes auf `main`. Commits ohne Nachfrage, Pushen macht die Lehrkraft.
+- **Branches:** gearbeitet wird auf `beta`, nur Freigegebenes auf `main`. Übernahme je Lernbereich: LB-Ordner, `werkzeuge/` und gemeinsame Dateien mit `git checkout beta -- <Pfade>` auf `main` holen und committen, **kein Merge** (sonst gelten die übrigen Lernbereiche als übernommen). Vorher Nummer in `FREI` eintragen. Erst wenn alles frei ist: `git merge -X theirs beta`. Commits ohne Nachfrage, Pushen macht die Lehrkraft.
 
 ## Entscheidungen der Lehrkraft (23.12.2026)
 - **LB 05:** Eine Forderung gilt nach wiederholter Mahnung als zweifelhaft (wie AK9). Umsatzsteuerkorrektur bei Insolvenz wie in der AP, ohne Hinweis auf das abweichende Steuerrecht. Dass Saitgig selbst zu spät zahlt, kommt nur als Randkasten vor.

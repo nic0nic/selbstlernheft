@@ -418,7 +418,7 @@ input[type=number]{width:92px}
     doc.body.innerHTML = `<div id="quelle">${jahre(quelle.outerHTML)}</div>`;
     doc.title = dateiname();
     if (!els.length) { ergebnis = {seiten: 0, zuGross: []}; return; }
-    ergebnis = fenster.umbrechen(`BwR 9 II, LB ${lbListe()}, ${NAME[ansicht]} · ${a5 ? D.fuss.replace(/ · https?:.*/, '') : D.fuss}`);
+    ergebnis = fenster.umbrechen(`BwR 9 II, LB ${lbListe()}, ${NAME[ansicht]} · ${dabei().every(i => D.frei.includes(+AB[i].bereich.lb)) ? '' : 'Beta · '}${a5 ? D.fuss.replace(/ · https?:.*/, '') : D.fuss}`);
     // Rutscht „Jetzt lösbar“ allein auf die nächste Seite, sagt es dazu, zu welchem Abschnitt es gehört
     seitenListe().forEach(p => { const c = p.querySelector('.pc').firstElementChild; if (c && c.dataset.ap) c.querySelector('.ap').firstChild.data = `Nach ${c.dataset.ap} lösbar: `; });
     ergebnis.zuGross = ergebnis.zuGross.map(i => wer[i] || '');

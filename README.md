@@ -2,6 +2,13 @@
 
 Arbeitshefte, mit denen Schülerinnen und Schüler der bayerischen Realschule den Stoff selbstständig und ohne Lehrkraft lernen. Im Aufbau: Betriebswirtschaftslehre/Rechnungswesen, Jahrgangsstufe 9 (Wahlpflichtfächergruppe II).
 
+| Lernbereich | Stand |
+|---|---|
+| 1 Unternehmensführung | freigegeben (Branch `main`) |
+| 2 Anlagenbereich, 3 Finanzierung, 4 Kapitalanlage, 5 Forderungen | Beta (Branch `beta`) |
+
+Gebaut wird mit `werkzeuge/bauen.py` (Heft und Lösungen als HTML und PDF) und `werkzeuge/auswahl.py` (Seite zum Zusammenstellen).
+
 ## Lizenz
 
 Copyright (c) 2026 nic0nic

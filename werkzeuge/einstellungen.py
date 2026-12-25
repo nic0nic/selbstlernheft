@@ -1,8 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Einstellungen für alle Hefte (bauen.py), die Online-Lösungen (loesungen-web.py) und die HTML-Auswahl (auswahl.py)."""
 
-# True, solange das Heft nicht freigegeben ist: „Beta“ in den Fußzeilen und Hinweis auf der Lösungsseite.
-BETA = True
+from pathlib import Path
+
+HEFTE = Path(__file__).resolve().parent.parent / 'BWR/9II'
+
+# Von der Lehrkraft freigegebene Lernbereiche: ohne „Beta“ in der Fußzeile, Aufgabennummern ändern sich nicht mehr.
+FREI = [1]
 
 # Steht gedruckt auf Papier: nie ändern. Veröffentlichte Aufgabennummern nicht neu vergeben.
 ADRESSE = 'https://vl.nimals.de/heft/bwr9/'
@@ -14,5 +18,11 @@ ONLINE = ['1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7', '1.8',
           '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8',
           '5.1', '5.2', '5.3', '5.4', '5.5', '5.6', '5.7']
 
-# Diese Lernbereiche stehen in der HTML-Auswahl „Heft zusammenstellen“.
-AUSWAHL = [1, 2, 3, 4, 5]
+# Diese Lernbereiche stehen in der HTML-Auswahl „Heft zusammenstellen“: alle, die es auf diesem Branch als Heft gibt.
+AUSWAHL = [n for n in range(1, 6) if (HEFTE / f'LB {n:02d}/Heft/bereiche.json').exists()]
+
+
+def beta_hinweis():
+    """Hinweis für HTML-Auswahl und Lösungsseite, leer, wenn alles freigegeben ist."""
+    offen = [str(n) for n in AUSWAHL if n not in FREI]
+    return f'<p class="beta">Beta: Im Lernbereich {", ".join(offen)} können sich Nummern und Inhalte noch ändern.</p>' if offen else ''

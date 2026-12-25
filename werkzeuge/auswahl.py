@@ -172,9 +172,9 @@ def main():
     if laengste > 42:
         sys.exit(f'Adresse mit {laengste} Zeichen passt nicht in den QR-Code (höchstens 42).')
 
-    daten = {'lbs': lbs, 'teile': fertig, 'platz': plaetze, 'block': BLOCK, 'adresse': einstellungen.ADRESSE, 'fuss': bauen.FUSS, **huelle()}
+    daten = {'lbs': lbs, 'teile': fertig, 'platz': plaetze, 'block': BLOCK, 'adresse': einstellungen.ADRESSE, 'fuss': bauen.FUSS, 'frei': einstellungen.FREI, **huelle()}
     vorlage = (HIER / 'auswahl.html').read_text(encoding='utf-8')
-    beta = '<p class="beta">Beta: Nummern und Inhalte können sich noch ändern.</p>' if einstellungen.BETA else ''
+    beta = einstellungen.beta_hinweis()
     ZIEL.parent.mkdir(parents=True, exist_ok=True)
     ZIEL.write_text(vorlage.replace('%%BETA%%', beta).replace('%%DATEN%%', json.dumps(daten, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')), encoding='utf-8')
     print(f'{ZIEL} ({ZIEL.stat().st_size // 1024} KB)')

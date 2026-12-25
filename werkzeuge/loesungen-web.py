@@ -103,7 +103,7 @@ def main():
         l['stand'] = hashlib.sha256(js.encode()).hexdigest()[:8]      # neue Fassung statt der im Browser gemerkten laden
     vorlage = (HIER / 'loesungen-web.html').read_text(encoding='utf-8')
     json_lbs = json.dumps(lbs, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    beta = '<p class="beta">Beta: Nummern und Inhalte können sich noch ändern.</p>' if einstellungen.BETA else ''
+    beta = einstellungen.beta_hinweis()
     (ZIEL / 'index.html').write_text(vorlage.replace('%%BETA%%', beta).replace('%%LBS%%', json_lbs), encoding='utf-8')
     print(f"{len(alle)} Aufgaben, {sum(a == 'Hilfe' for _, a in texte)} Hilfen → {ZIEL}")
 
