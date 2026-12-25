@@ -1,6 +1,6 @@
 # BwR 10 II: Was wichtig ist
 
-Stand 25.12.2026. Stoffsammlung, noch **kein** Konzept und kein Heft. Je Lernbereich eine Datei `LB 0N/Sammlung.md`.
+Stand 25.12.2026. Je Lernbereich eine Stoffsammlung (`LB 0N/Sammlung.md`) und ein geprüftes Konzept (`LB 0N/Konzept.md`), dazu `Saitgig.md` (Zahlen) und `Abgleich.md`. Noch **kein** Heft, die Freigabe steht aus.
 
 Quellen: Lehrplan (`BWR/Lehrplan/BwR 10II.md`), alle sechs Abschlussprüfungen 2023 bis 2025 (Angaben und Lösungsvorschläge, nicht amtlich), ISB-Handreichung zur Leistungsbewertung 2025, `kontenplan.md`. Dazu das Material der Lehrkraft (AK10 mit Stoffverteilungsplan), WiKo 10 und das JoJo-Arbeitsheft, nur in eigenen Worten ausgewertet. Welches Blatt wozu taugt und welche Fehler darin stecken, steht in jeder Sammlung am Ende.
 
@@ -76,26 +76,41 @@ Die Zahlen passen über LB 01 bis 04 zusammen, verbindlich stehen sie in `Saitgi
 - „Riff One“: 640,00 € Preis, 617,50 € Selbstkosten, 340,00 € variable Kosten.
 - Emils Idee mit 560,00 € verbindet LB 03 und LB 04: für alle Stücke ein Verlust, als Zusatzauftrag ein Gewinn.
 
-## Offene Fragen an die Lehrkraft
+## Zur Freigabe: Entscheidungen der Lehrkraft
 
-In Klammern steht, was ohne Antwort gilt. Die Konzepte (seit 25.12.2026) rechnen mit diesen Vorschlägen, Widerspruch ist jederzeit möglich.
+Die Konzepte rechnen überall mit dem Vorschlag. Wer einverstanden ist, muss nur „passt“ sagen.
 
-1. **LB 04:** Welches Produkt wird gestrichen? AK10 streicht die mit dem niedrigsten Stückdeckungsbeitrag. (Nur bei negativem Deckungsbeitrag streichen.)
-2. **LB 04:** Kritische Menge bei Eigenfertigung oder Fremdbezug: Reicht das Diagramm oder auch die Formel? (Diagramm, Rechnung kurz.)
-3. **LB 03:** Ergebnistabelle klein oder ganz mit Korrekturspalten? (Klein, etwa sechs Konten.)
-4. **LB 03:** Rückwärtskalkulation bis zum Fertigungsmaterial? Lehrplan und AP verlangen sie nicht. (Nur freiwilliges Training.)
-5. **LB 03:** Zählen Fremdbauteile zum Fertigungsmaterial? (Ja.)
+**Das würde viel ändern, deshalb vor dem Bau klären**
 
-Geklärt durch AK10: Schema der aufbereiteten GUV-Rechnung, Zuordnung von ARA, PRA und Rückstellungen. Die Engpassrechnung entfällt, sie steht in keiner Quelle.
+| Nr. | LB | Frage | Vorschlag |
+|---:|---|---|---|
+| 1 | 04 | Produkt streichen: AK10 streicht den niedrigsten Stückdeckungsbeitrag, auch wenn er positiv ist | nur bei negativem Deckungsbeitrag |
+| 2 | 02 | Vorsteuer und Umsatzsteuer vor der Bilanz verrechnen? | nein, beide stehen lassen wie im AK10-Schema |
+| 3 | 02 | Reicht ein Geschäftsgang über die letzten Tage des Jahres (acht Buchungen, vier T-Konten)? | ja |
+| 4 | 03 | Rechnungskreise und Grundbegriffe erst am Ende statt am Anfang? | ja, in der Auswahl umstellbar |
+
+**Kleinere Punkte**
+
+| Nr. | LB | Frage | Vorschlag |
+|---:|---|---|---|
+| 5 | 01 | Miete auf dem Kontoauszug mit 19 % rechnen, wenn nichts dabeisteht? | ja, wie AP 2025 HT, mit Randzeile |
+| 6 | 01 | Rechnung kommt im Januar, Betrag steht schon fest | weglassen, nicht im Lehrplan |
+| 7 | 02 | Zwei Seiten zur Eigenkapitalquote, obwohl sie zu 9.3 gehört? | ja, Einstieg ins Vergleichen |
+| 8 | 03 | Im BAB nur zwei Zeilen und die Summen selbst rechnen? | ja, die AP verlangt nur das Lesen |
+| 9 | 03 | Zählen Fremdbauteile zum Fertigungsmaterial? | ja |
+| 10 | 03 | Rückwärtskalkulation bis zum Fertigungsmaterial | nicht verlangt, höchstens Training |
+| 11 | 04 | Kritische Menge | am Diagramm ablesen, Rechnung einmal geführt |
+| 12 | alle | Acht AP-Teilaufgaben stehen auch in Klasse 9 | lassen und kennzeichnen |
+| 13 | alle | „Kurz erinnert“ für Klasse 10 als eigene Datei | ja, Liste in `Abgleich.md` |
 
 ## Umfang der Hefte (Vorschlag)
 
 Etwa zwei Seiten je Unterrichtsstunde wie in Klasse 9, in LB 03 weniger. Gedruckt, ohne Prüfung, „Kurz erinnert“ und Lösungen.
 
-| LB | Stunden | Obergrenze |
-|---|---:|---:|
-| 01 | 10 | 20 |
-| 02 | 17 | 32 |
-| 03 | 30 | 48 |
-| 04 | 15 | 28 |
-| Summe | 72 | 128 |
+| LB | Stunden | Obergrenze | Konzept |
+|---|---:|---:|---:|
+| 01 | 10 | 20 | 19 |
+| 02 | 17 | 32 | 31 |
+| 03 | 30 | 48 | 42 |
+| 04 | 15 | 28 | 27 |
+| Summe | 72 | 128 | 119 |

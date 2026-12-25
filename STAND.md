@@ -16,10 +16,17 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 
 **25.12.2026:** Schlussprüfung aller Aufgaben (Viktor, Ines), Lernsicht mit wenig Vorwissen (Emma, Noah), fünf Prüfungen (Jonas LB 03 bis 05, Greta LB 01 und 02), alle gegengelesen und korrigiert. Berichte in `BWR/9II/Notes Gesamt/`. HTML-Auswahl mit Zahnrad, Merkblättern (A4/A5), Kästchen, Prüfungen.
 
-**Klasse 10 II (25.12.2026):** Stoffsammlung je Lernbereich fertig (`BWR/10II/Überblick.md`, `LB 0N/Sammlung.md`). Autoren: Nele LB 01, Oskar LB 02, Tilda LB 03, Anton LB 04. Es gibt noch kein Konzept und kein Heft. Offene Fragen mit Vorgabe stehen im Überblick.
+**Klasse 10 II (25.12.2026):** Stoffsammlungen und Konzepte für LB 01 bis 04 fertig, je von einem zweiten Agenten kritisiert, überarbeitet und gemeinsam abgeglichen (`BWR/10II/Abgleich.md`). Kein Heft gebaut.
+
+| LB | Konzept | Kritik | Seiten | Pflichtzeit |
+|---|---|---|---:|---:|
+| 01 | Luisa | Edda | 19 | 409 von 450 Min. |
+| 02 | Moritz | Bruno | 31 | 662 von 765 Min. |
+| 03 | Hanna | Marlene | 42 | 940 von 1.350 Min. |
+| 04 | Karl | Till | 27 | 607 von 675 Min. |
 
 ## Als Nächstes (zurzeit läuft kein Agent)
-0. Klasse 10: Lehrkraft sieht die Sammlungen durch und beantwortet die fünf Fragen. Danach je Lernbereich ein Konzept (`PROMPT.md`), Hefte erst nach Freigabe.
+0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.
 1. Rückmeldungen der Lehrkraft einarbeiten, dann den Stand von `beta` auf `main` bringen.
 2. Edge und Safari für die HTML-Auswahl testen (Chromium und Firefox sind getestet).
 3. Prüfungen mit echten Schülern erproben: Reicht die Zeit (60 bis 65 Minuten)?
