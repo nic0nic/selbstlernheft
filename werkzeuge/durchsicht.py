@@ -346,7 +346,8 @@ def heft(p, dok, loesung=False):
     k = re.sub(r'<(h2 class="kap")>(.*?)</h2>' if not loesung else r'<(h1)>(.*?)</h1>', f, k, flags=re.S)
     if len(nav) < 2:
         nav = []
-    return k, nav
+    # Eigene Hülle: Regeln wie „.s .a“ (Lücken unsichtbar) greifen nur unterhalb von .heft
+    return f'<div class="{"l" if loesung else "s"}">{k}</div>', nav
 
 
 doks, inhalt = [], {}
