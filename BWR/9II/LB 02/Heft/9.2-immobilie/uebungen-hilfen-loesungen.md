@@ -2,7 +2,7 @@
 
 ### Hilfe 2.9.6 Notar
 
-Im Soll stehen drei Zeilen: die beiden Anlagekonten und die Vorsteuer.
+**a)** Im Soll stehen drei Zeilen: die beiden Anlagekonten und die Vorsteuer.
 
 ### Hilfe 2.9.7 Neuer Fall
 
@@ -21,13 +21,15 @@ Berechne zuerst, wie viel Prozent vom Kaufpreis auf das Grundstück entfallen. G
 an 4400 VE | 2.380,00
 ```
 
-**b)**
+**z1)**
 
 ```buchung
 0500 GR | 200,00
 0530 BVG | 800,00
 an 2800 BK | 1.000,00
 ```
+
+[[/z]]
 
 **Typischer Fehler:** ein Aufwandskonto. Notar und Grundbuch fallen einmal beim Kauf an und gehören deshalb zu den Anschaffungskosten.
 

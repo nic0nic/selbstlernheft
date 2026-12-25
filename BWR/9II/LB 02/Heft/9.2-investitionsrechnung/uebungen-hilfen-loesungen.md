@@ -1,26 +1,24 @@
 # Hilfen
 
-### Hilfe 2.4.10 Weniger Stück
+### Hilfe Z 2.4.10 Weniger Stück
 
 Die fixen Kosten ändern sich nicht. Die variablen Kosten rechnest du neu: Stück mal Kosten je Stück.
 
-### Hilfe 2.4.11 Zwei Hobelmaschinen
-
-1. Abschreibung: Anschaffungskosten : Nutzungsdauer.
-2. Kalkulatorische Zinsen: \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}.
-3. Fixe Kosten sind die drei Zeilen Abschreibung, Zinsen sowie Wartung und Versicherung.
-
-### Hilfe 2.4.12 Bandsäge
+### Hilfe 2.4.11 Bandsäge
 
 Berechne zuerst die drei Teile des Rückflusses: Abschreibung, kalkulatorische Zinsen, zusätzlicher Gewinn.
 
-### Hilfe 2.4.13 Welche Zahlen?
+### Hilfe 2.4.12 Welche Zahlen?
 
-Zum Rückfluss gehört nur, was im Betrieb bleibt. Schau in Aufgabe 2.4.7 nach, welche drei Teile das waren.
+Zum Rückfluss gehört nur, was im Betrieb bleibt. Schau in Aufgabe 2.4.8 nach, welche drei Teile das waren.
+
+### Hilfe Z 2.4.12 Bens Rechnung
+
+Zähle nach, wie viele Teile der Rückfluss hat, und vergleiche mit Bens Klammer.
 
 # Lösungen
 
-### Lösung 2.4.10 Weniger Stück
+### Lösung Z 2.4.10 Weniger Stück
 
 > [!RECHNUNG|zusammen|klasse=geld doppelt]
 > | | bei 1.000 Stück | Angebot 1 | Angebot 2 |
@@ -31,28 +29,7 @@ Zum Rückfluss gehört nur, was im Betrieb bleibt. Schau in Aufgabe 2.4.7 nach, 
 
 Jetzt ist [[Angebot 2 um 400,00 € günstiger]]. Bei wenigen Stücken zählen die niedrigen fixen Kosten mehr, bei vielen Stücken die niedrigen Kosten je Stück.
 
-### Lösung 2.4.11 Zwei Hobelmaschinen
-
-> [!RECHNUNG|zusammen|klasse=geld doppelt]
-> | | Kosten im Jahr | Angebot A | Angebot B |
-> |---|---|---|---|
-> | | Abschreibung | [[7.500,00]] | 6.000,00 |
-> | + | kalkulatorische Zinsen | [[1.500,00]] | [[1.200,00]] |
-> | + | Wartung und Versicherung | 1.900,00 | 1.500,00 |
-> | **=** | **fixe Kosten** | [[10.900,00]] | [[8.700,00]] |
-> | + | variable Kosten | 38.350,00 | 40.800,00 |
-> | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
-
-Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 €
-
-**b)** Diese zwei Gründe sprechen für A:
-
-- [[A ist leiser. Das schont das Gehör der Mitarbeiter.]]
-- [[Der Kundendienst kommt schon nach 1 Tag. Die Maschine steht bei einem Schaden nur kurz still.]]
-
-**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt. Gefragt sind aber Gründe aus der unteren Tabelle, und dort stehen keine Kosten.
-
-### Lösung 2.4.12 Bandsäge
+### Lösung 2.4.11 Bandsäge
 
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | Bandsäge, im Jahr | € |
@@ -66,7 +43,7 @@ Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 
 
 [[Der Kauf lohnt sich]], denn das Geld ist nach 4 Jahren wieder da, also früher als nach den 6 Jahren Nutzungsdauer.
 
-### Lösung 2.4.13 Welche Zahlen?
+### Lösung 2.4.12 Welche Zahlen?
 
 3.000,00 + 420,00 + 3.580,00 = [[7.000,00]] € Rückfluss
 
@@ -74,7 +51,7 @@ Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 
 
 Die fixen und variablen Kosten brauchst du nicht. Sie gehören zur Kostenvergleichsrechnung.
 
-### Lösung 2.4.14 Bens Fehler
+### Lösung Z 2.4.12 Bens Fehler
 
 [[Ben hat die kalkulatorischen Zinsen vergessen. Auch sie bleiben im Betrieb.]]
 

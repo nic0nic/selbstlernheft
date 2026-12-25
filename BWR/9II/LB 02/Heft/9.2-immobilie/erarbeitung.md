@@ -71,9 +71,9 @@
 >    ```
 
 > [!MERKE|zusammen] Grundstück und Gebäude kaufen
-> **Nebenkosten verteilst du im selben Verhältnis wie den Kaufpreis.** Alles kommt auf die beiden Anlagekonten (Aktivierung), nichts auf ein Aufwandskonto.
+> **Verteile Nebenkosten im selben Verhältnis wie den Kaufpreis.** Buche sie auf die Anlagekonten.
 >
 > Anteil am Kaufpreis = \frac{Preis des Grundstücks (oder Gebäudes) · 100 %}{gesamter Kaufpreis}
 >
-> - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar, denn nur seine Rechnung enthält Umsatzsteuer.
-> - Abgeschrieben wird nur das Gebäude, und zwar von den Anschaffungskosten **mit** Nebenkosten. Buchung: `6520 ABSA` an `0530 BVG`.
+> - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar.
+> - Abgeschrieben wird nur das Gebäude, **mit** Nebenkosten: `6520 ABSA` an `0530 BVG`.

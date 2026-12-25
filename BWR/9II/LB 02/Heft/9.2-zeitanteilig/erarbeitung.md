@@ -36,8 +36,8 @@
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 
-> [!AUFGABEN|nr=2.6|zusammen] Die Anlagenkarte weiterführen
-> Auf der Anlagenkarte steht, was eine Anlage am Ende jedes Jahres noch wert ist. Dieser Wert heißt **Restbuchwert**.
+> [!AUFGABEN|nr=2.6] Die Anlagenkarte weiterführen
+> Auf der Karte steht auch, was die Anlage am Jahresende noch wert ist: der **Restbuchwert**.
 > 5. Führe die Karte bis {{GJ+4}}. Im ersten Jahr nimmst du ①, danach volle Jahre. **(Hilfe)**
 >
 >    | Datum | Abschreibung in € | Restbuchwert in € |
@@ -48,17 +48,12 @@
 >    | 31.12.{{GJ+2}} | [[16.000,00|34mm]] | [[36.000,00|36mm]] |
 >    | 31.12.{{GJ+3}} | [[16.000,00|34mm]] | [[20.000,00|36mm]] |
 >    | 31.12.{{GJ+4}} | [[16.000,00|34mm]] | [[4.000,00|36mm]] |
-> 6. Fünf Kalenderjahre sind vorbei und es ist noch etwas übrig. Finde heraus, warum. **(Hilfe)**
->    <div class="bz"><b>a)</b> 5 Jahre Nutzungsdauer sind 60 Monate. Berechne, wie viele davon bis zum 31.12.{{GJ+4}} gezählt wurden.</div>
+> 6. Fünf Kalenderjahre sind vorbei und es ist noch etwas übrig. Berechne, wie viele der 60 Monate Nutzungsdauer noch fehlen und wie viel Abschreibung dafür in das Jahr {{GJ+5}} gehört. **(Hilfe)**
 >
->    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
->
->    <div class="bz"><b>b)</b> Berechne die Abschreibung für die Monate, die noch fehlen. Sie gehört in das Jahr {{GJ+5}}.</div>
->
->    [[karo 3]]
->    Lösung: 16.000,00 · 3 : 12 = 4.000,00 €
+>    [[karo 4]]
+>    Lösung: 60 – 9 – 4 · 12 = 3 Monate<br>16.000,00 · 3 : 12 = 4.000,00 €
 
-> [!MERKE|zusammen|braucht=2.6.7, 2.6.8, 2.6.9, 2.6.10] Zeitanteilige Abschreibung
+> [!MERKE|zusammen|braucht=2.6.7, 2.6.8, 2.6.9] Zeitanteilige Abschreibung
 > **Im ersten Jahr zählen nur die Monate, in denen die Anlage da ist. Der Monat des Kaufs zählt ganz, egal an welchem Tag gekauft wurde.** So schreibt es das Steuerrecht vor.
 >
 > Abschreibung im ersten Jahr = \frac{Abschreibung im vollen Jahr · Monate}{12}

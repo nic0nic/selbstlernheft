@@ -5,6 +5,10 @@
 1. Die fette Zahl über jeder Säule ist die Summe des Jahres. Die Zahlen in der Säule sind die Teile. Die Legende rechts sagt, welches Muster wofür steht.
 2. Bei d) ist die ganze Säule „dieses Jahr“ der Wert, durch den du teilst.
 
+### Hilfe Z 2.1.8 Ohne Anlagen keine Gitarren
+
+Die Namen verraten viel: Was passiert, wenn etwas trocknet, wenn man sägt und wenn man lackiert?
+
 # Lösungen
 
 ### Lösung 2.1.7 Vier Lücken
@@ -24,7 +28,7 @@
 
 **Typischer Fehler:** 20 %. Dann hast du durch den neuen Wert 300 geteilt statt durch den alten Wert 240.
 
-### Lösung 2.1.9 Ohne Anlagen keine Gitarren
+### Lösung Z 2.1.8 Ohne Anlagen keine Gitarren
 
 | Sachanlage | Das leistet sie |
 |---|---|
@@ -32,7 +36,7 @@
 | Bandsäge | [[Sie schneidet den Körper der Gitarre grob aus.]] |
 | Lackierkabine | [[Sie hält Staub vom frischen Lack fern.]] |
 
-### Lösung 2.1.10 Ziele
+### Lösung 2.1.9 Ziele
 
 - **A:** [[Saitgig verfolgt ein ökologisches Ziel, da das Elektroauto ohne Abgase fährt.]]
 - **B:** [[Saitgig verfolgt ein soziales Ziel, da niemand mehr gebückt arbeiten muss.]]
@@ -40,7 +44,7 @@
 
 **Prüfe:** Steht bei jedem Satz ein „da“ mit einem Grund aus dem Text?
 
-### Lösung 2.1.11 Arten
+### Lösung 2.1.10 Arten
 
 - **D:** [[Ersatzinvestition]]. Ein altes Gerät wird durch ein gleichartiges abgelöst.
 - **E:** [[Erweiterungsinvestition]]. Die alte Kabine bleibt, Saitgig kann mehr schaffen.

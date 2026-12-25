@@ -45,20 +45,28 @@
 > [!NEUES WORT|zusammen] Anschaffungskosten
 > **Anschaffungskosten (AK)** sind alle Kosten, die **einmal** anfallen, bis eine Anlage gekauft, geliefert und betriebsbereit aufgestellt ist. Gerechnet wird **ohne Umsatzsteuer**. Laufende Kosten gehören nicht dazu.
 
-> [!AUFGABEN|nr=2.2|zusammen|klasse=geld doppelt] Jetzt richtig gerechnet
+> [!AUFGABEN|nr=2.2|klasse=geld] Jetzt richtig gerechnet
 > Den Rabatt gibt der Verkäufer nur auf den Listenpreis, nicht auf Fracht und Montage.
-> 3. Berechne die Anschaffungskosten aus dem Angebot. Fülle nur die Spalte „5 % Rabatt“ aus. **(Hilfe)**
+> 3. Berechne die Anschaffungskosten aus dem Angebot. **(Hilfe)**
 >
->    | | € | 5 % Rabatt | 10 % Rabatt |
->    |---|---|---|---|
->    | | Listenpreis | 82.000,00 | 82.000,00 |
->    | – | Rabatt | [[4.100,00]] | [[8.200,00]] |
->    | + | Fracht | [[800,00]] | [[800,00]] |
->    | + | Montage | [[1.300,00]] | [[1.300,00]] |
->    | **=** | **Anschaffungskosten** | [[80.000,00]] | [[75.900,00]] |
+>    | | mit 5 % Rabatt | € |
+>    |---|---|---|
+>    | | Listenpreis | 82.000,00 |
+>    | – | Rabatt | [[4.100,00]] |
+>    | + | Fracht | [[800,00]] |
+>    | + | Montage | [[1.300,00]] |
+>    | **=** | **Anschaffungskosten** | [[80.000,00]] |
 >
 >    <div class="bz">Gib an, wer recht hat, Jakob oder Ben: <span class="a" style="min-width:34mm">Ben</span></div>
-> 4. Angenommen, Jakob bekommt 10 % Rabatt. Berechne die Anschaffungskosten in der letzten Spalte.
+> Z3. Angenommen, Jakob bekommt 10 % Rabatt auf den Listenpreis. Berechne die Anschaffungskosten. **(Hilfe)**
+>
+>    | | mit 10 % Rabatt | € |
+>    |---|---|---|
+>    | | Listenpreis | 82.000,00 |
+>    | – | Rabatt | [[8.200,00]] |
+>    | + | Fracht | [[800,00]] |
+>    | + | Montage | [[1.300,00]] |
+>    | **=** | **Anschaffungskosten** | [[75.900,00]] |
 
 > [!MERKE|zusammen] Anschaffungskosten berechnen
 > Rechne immer mit dem ganzen Schema:
@@ -66,6 +74,5 @@
 > <table class="sch"><tr><td></td><td>Anschaffungspreis</td><td>Listenpreis ohne Umsatzsteuer</td></tr><tr><td>–</td><td>Anschaffungspreisminderungen</td><td>Rabatt, Skonto (Nachlass für schnelles Zahlen)</td></tr><tr><td>+</td><td>Anschaffungsnebenkosten</td><td>einmalig: Fracht, Montage, Einbau, Anmeldung</td></tr><tr class="e"><td>=</td><td>Anschaffungskosten (AK)</td><td></td></tr></table>
 >
 > **Nicht dabei:** Umsatzsteuer und laufende Kosten wie Versicherung, Strom, Schmieröl oder Wartung.
-
-> [!VERKNÜPFUNG|klasse=vk]
-> Genauso rechnest du beim Einkauf von Werkstoffen: Preis – Nachlässe + Bezugskosten = Einstandspreis.
+>
+> **Verknüpfung:** Wie beim Einkauf von Werkstoffen: Preis – Nachlässe + Bezugskosten = Einstandspreis.

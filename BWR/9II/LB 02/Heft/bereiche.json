@@ -1,6 +1,8 @@
 {
   "lernbereich": 2,
   "titel": "Anlagenbereich",
+  "merkblaetter": true,
+  "bereich_im_vorspann": true,
   "lehrplan": ["9.2-abschreibung-linear", "9.2-kreislauf", "9.2-investition", "9.2-investitionsrechnung", "9.2-anschaffungskosten", "9.2-kauf-buchen", "9.2-zeitanteilig", "9.2-abschreibung-buchen", "9.2-immobilie", "9.2-gwg", "9.2-laufende-kosten", "9.2-gemischt", "9.2-pruefung"],
   "bereiche": [
     {

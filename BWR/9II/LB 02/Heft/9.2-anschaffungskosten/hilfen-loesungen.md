@@ -6,8 +6,12 @@ Frage dich bei jedem Betrag: Müsste Jakob ihn nächsten Monat oder nächstes Ja
 
 ### Hilfe 2.2.3 Mit den Zahlen aus dem Angebot
 
-1. Rabatt, Fracht und Montage stehen im Angebot. Den Rabatt kannst du nachrechnen: \frac{82.000,00 · 5}{100}. Bei 10 % rechnest du genauso.
+1. Rabatt, Fracht und Montage stehen im Angebot. Den Rabatt kannst du nachrechnen: \frac{82.000,00 · 5}{100}.
 2. Achte auf die Zeichen vor den Zeilen. Den Rabatt ziehst du ab, Fracht und Montage zählst du dazu.
+
+### Hilfe Z 2.2.3 Mit 10 % Rabatt
+
+Nur der Rabatt ändert sich. Fracht und Montage bleiben wie in Aufgabe 2.2.3.
 
 # Lösungen
 
@@ -44,7 +48,7 @@ Saitgig bezahlt die 15.200,00 € zwar an Kolbinger, bekommt sie aber wieder. Di
 
 **Typische Fehler:** Hast du 80.900,00 €? Dann hast du Versicherung und Schmieröl mitgezählt. Hast du 79.895,00 €? Dann hast du den Rabatt auch von Fracht und Montage berechnet. Er gilt nur für den Listenpreis. Hast du 77.900,00 €? Dann fehlen Fracht und Montage.
 
-### Lösung 2.2.4 Mit 10 % Rabatt
+### Lösung Z 2.2.3 Mit 10 % Rabatt
 
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | mit 10 % Rabatt | € |

@@ -28,7 +28,7 @@
 >    |---|---|---|
 >    | [[ökonomisch]] | [[sozial]] | [[ökologisch]] |
 
-> [!AUFGABEN|nr=2.1|zusammen] So antwortest du in der Prüfung
+> [!AUFGABEN|nr=2.1] So antwortest du in der Prüfung
 > Dort sollst du oft ein Ziel aus einem Text **ableiten**. Das heißt: das Ziel nennen und es mit dem Text begründen. Ein Beispiel: „Saitgig verfolgt mit der Solaranlage ein ökologisches Ziel, **da** sie Strom ohne Abgase erzeugt.“
 > 3. Leite das Ziel ab, das Saitgig mit der **Absauganlage** (Zettel B) verfolgt.
 >
@@ -60,6 +60,5 @@
 >
 > - **Ziele:** ökonomisch (mehr Geld), sozial (Menschen schützen), ökologisch (Umwelt schonen).
 > - **Arten:** Ersatz (neu für alt), Erweiterung (mehr herstellen), Rationalisierung (sparsamer arbeiten).
-
-> [!VERKNÜPFUNG|klasse=vk]
-> Woher ein Unternehmen das Geld für eine Investition bekommt, lernst du bei der Finanzierung.
+>
+> **Verknüpfung:** Woher ein Unternehmen das Geld für eine Investition bekommt, lernst du bei der Finanzierung.

@@ -1,10 +1,10 @@
 # Hilfen
 
-### Hilfe 2.6.8 Rückwärts
+### Hilfe Z 2.6.7 Rückwärts
 
 Wie viel Abschreibung gehört zu einem Monat? Wie oft steckt das in 2.000,00 €? Zähle dann vom Dezember rückwärts.
 
-### Hilfe 2.6.9 Kombi
+### Hilfe 2.6.8 Kombi
 
 Zu c): Zähle wie in Aufgabe 2.6.6, wie viele Monate bis zum Ende des sechsten Kalenderjahrs schon gezählt wurden. Insgesamt sind es 6 · 12 Monate.
 
@@ -16,7 +16,7 @@ Zu c): Zähle wie in Aufgabe 2.6.6, wie viele Monate bis zum Ende des sechsten K
 
 Der Kaufmonat zählt immer ganz, auch beim 30.06.
 
-### Lösung 2.6.8 Rückwärts
+### Lösung Z 2.6.7 Rückwärts
 
 Ein Monat: 6.000,00 : 12 = 500,00 €
 
@@ -24,7 +24,7 @@ Monate: 2.000,00 : 500,00 = [[4]]
 
 Vier Monate bis Dezember sind September, Oktober, November, Dezember. Gekauft wurde im [[September]].
 
-### Lösung 2.6.9 Kombi
+### Lösung 2.6.8 Kombi
 
 **a)** Volles Jahr: 36.000,00 : 6 = 6.000,00 €
 
@@ -47,7 +47,7 @@ August bis Dezember sind 5 Monate: \frac{6.000,00 · 5}{12} = [[2.500,00]] €
 
 **Probe:** 5 + 5 · 12 + 7 = 72 Monate, das sind genau 6 Jahre.
 
-### Lösung 2.6.10 Schleifautomat
+### Lösung 2.6.9 Schleifautomat
 
 Volles Jahr: 24.000,00 : 8 = 3.000,00 €
 

@@ -4,6 +4,10 @@
 
 Der Satz sagt, wie viel von 100 % in einem Jahr weg sind. Wie oft passt der Satz in 100 %?
 
+### Hilfe Z 2.3.10 Linear oder degressiv
+
+Berechne für jede Maschine, wie viel Wert sie im ersten und wie viel sie im zweiten Jahr verliert. Vergleiche die beiden Beträge.
+
 # Lösungen
 
 ### Lösung 2.3.6 Ein Kompressor
@@ -39,7 +43,7 @@ Abschreibung: 32.000,00 : 16 = [[2.000,00]] €
 
 Grundstücke werden nicht planmäßig abgeschrieben. Das Gebäude darauf aber schon, denn Dach und Wände altern.
 
-### Lösung 2.3.11 Linear oder degressiv
+### Lösung Z 2.3.10 Linear oder degressiv
 
 **A** wird [[linear]] abgeschrieben: in beiden Jahren derselbe Betrag, 4.000,00 €.
 

@@ -16,6 +16,8 @@ steht in seiner Kopfzeile braucht= mit den Nummern dieser Aufgaben: > [!MERKE|zu
 Er bleibt dann bei der Gesamteinstellung stehen. Wer ihn einzeln verschiebt, bekommt eine Warnung. bauen.py ignoriert braucht=.
 Ein Bereich mit "optional": true (Prüfung am Ende des Lernbereichs) ist zuerst nicht gewählt und bekommt keine QR-Codes.
 Z-Aufgaben (zwischen.py) sind alle enthalten und markiert, der Browser nimmt heraus, was nicht gewählt ist.
+"merkblaetter": true: Die Zusammenfassungen des Lernbereichs sind zuerst ein eigener Ausdruck statt im Heft (wie bei bauen.py).
+"bereich_im_vorspann": true: „Für diesen Bereich“ steht in „So arbeitest du“, wenn das Heft mit diesem Bereich beginnt.
 Schreibplatz bei Übungen: Die Zahl der Zeilen wird aus dem Umfang der Lösung geschätzt (platz).
 """
 import json, re, subprocess, sys

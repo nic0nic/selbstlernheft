@@ -1,6 +1,6 @@
 ### Übungen: Bearbeite sie auf einem Block
 
-> [!AUFGABEN|nr=2.5|zusammen] Ein Lieferwagen auf Ziel
+> [!AUFGABEN|nr=2.5] Rechnungen buchen
 > 6. Du sollst diese Rechnung buchen.
 >
 >    ```beleg rechnung
@@ -17,13 +17,8 @@
 >
 >    **a)** Berechne die Anschaffungskosten.\
 >    **b)** Bilde den Buchungssatz.
-
-> [!AUFGABEN|nr=2.5|zusammen] Bank oder Kasse?
-> Bilde die Buchungssätze. Die Umsatzsteuer von 19 % kommt zu jedem Betrag noch dazu.
-> 7. Für die Lieferung eines neuen Kompressors (Konto `0700 MA`) stellt die Spedition Fernweg eine eigene Rechnung über 400,00 € netto. Du bezahlst sie sofort per Überweisung. **(Hilfe)**
-> 8. Auf den Lieferwagen kommt eine Werbefolie für 280,00 € netto, die du bar bezahlst. Werbung gehört nicht zu den AK, auch wenn sie auf dem Auto klebt. Ihr Aufwandskonto heißt `6870 WER`.
-
-> [!AUFGABEN|nr=2.5|zusammen] Von der Karte zur Buchung
+> 7. Für die Lieferung eines neuen Kompressors (Konto `0700 MA`) stellt die Spedition Fernweg eine eigene Rechnung über 400,00 € netto, dazu 19 % Umsatzsteuer. Du bezahlst sie sofort per Überweisung. Bilde den Buchungssatz. **(Hilfe)**
+> 8. Auf den Lieferwagen kommt eine Werbefolie für 280,00 € netto, dazu 19 % Umsatzsteuer. Du bezahlst sie bar. Werbung gehört nicht zu den AK, auch wenn sie auf dem Auto klebt. Ihr Aufwandskonto heißt `6870 WER`. Bilde den Buchungssatz.
 > 9. Saitgig hat ein Regalsystem für das Holzlager auf Ziel gekauft. Bilde den Buchungssatz zur Rechnung, die zu dieser Anlagenkarte gehört. Das Konto fehlt noch auf der Karte. **(Hilfe)**
 >
 >    | Anlagenkarte | Inventar-Nr. 63 |

@@ -1,26 +1,21 @@
 ## 2.10 Woher kommt das Geld für die nächste Fräse?
 
 > [!DAS IST DER FALL|zusammen]
-> Eine Fräse für 80.000,00 € ist nach fünf Jahren abgenutzt. Dann braucht Saitgig eine neue. Jakob gibt dir einen Auftrag: „Finde heraus, ob ich dann wieder zur Bank muss oder ob das Geld bis dahin schon im Betrieb ist.“
+> Eine Fräse für 80.000,00 € ist nach fünf Jahren abgenutzt. Dann braucht Saitgig eine neue. Jakob fragt dich: „Muss ich dann wieder zur Bank, oder ist das Geld bis dahin schon im Betrieb?“
 
 > [!AUFGABEN|nr=2.10|zusammen|klasse=rechne] Gewinn und Bankkonto im Vergleich
-> Die Tabelle zeigt ein Jahr, in dem Saitgig keine neue Anlage kauft. Vereinfacht nehmen wir an: Alles wird sofort bezahlt. Jakobs Entnahmen und die Tilgung von Krediten lassen wir weg.
-> 1. Vergleiche die beiden Spalten. **(Hilfe)**
->    <div class="bz"><b>a)</b> Trage bei der Abschreibung ein, wie viel Geld Saitgig dafür in diesem Jahr überweist.</div>
->    <div class="bz"><b>b)</b> Berechne beide Ergebnisse in der letzten Zeile.</div>
+> Die Tabelle zeigt ein Jahr ohne neue Anlage. Vereinfacht nehmen wir an: Alles wird sofort bezahlt. Jakobs Entnahmen und die Tilgung von Krediten lassen wir weg.
+> 1. Trage ein, wie viel Geld Saitgig für die Abschreibung überweist. Berechne dann die letzte Zeile. **(Hilfe)**
 >
 >    | | in € | Aufwand und Ertrag | Geld auf dem Bankkonto |
 >    |---|---|---|---|
 >    | | Umsatzerlöse | 1.334.000,00 | 1.334.000,00 |
->    | – | Werkstoffe | 470.000,00 | 470.000,00 |
->    | – | Löhne und Gehälter | 480.000,00 | 480.000,00 |
->    | – | Zinsen | 28.000,00 | 28.000,00 |
->    | – | übrige Aufwendungen | 166.000,00 | 166.000,00 |
+>    | – | Werkstoffe, Löhne, Zinsen und Übriges | 1.144.000,00 | 1.144.000,00 |
 >    | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00|34mm]] |
 >    | **=** | **Das bleibt übrig** | [[100.000,00|34mm]] | [[190.000,00|34mm]] |
-> 2. Auf dem Bankkonto bleibt mehr übrig, als der Gewinn beträgt. Berechne, wie viel mehr, und nenne die Zeile, die daran schuld ist: [[Abschreibungen|60mm]]
+> 2. Nenne die Zeile, durch die auf dem Bankkonto mehr übrig bleibt. Berechne, wie viel mehr es ist.
 >
->    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>    <div class="paar"><div>Zeile: <span class="a">Abschreibungen</span></div><div>mehr Geld: <span class="a">90.000,00</span> €</div></div>
 
 > [!AUFGABEN|nr=2.10|zusammen] Der Weg durch eine Gitarre
 > Saitgig baut 2.400 Instrumente im Jahr. Auf jedes entfallen also 90.000,00 : 2.400 = 37,50 € Abschreibung.
@@ -33,10 +28,9 @@
 > - **Substanzerhaltung:** Die Anlagen des Betriebs (seine Substanz) werden ersetzt und bleiben erhalten.
 > - **Selbstfinanzierung:** Das Geld für den Ersatz kommt hier aus dem eigenen Verkauf. Bei der Eigenfinanzierung meint dasselbe Wort den Gewinn, der im Unternehmen bleibt.
 
-> [!AUFGABEN|nr=2.10|zusammen] Reicht das Geld?
-> 4. In den fünf Jahren sind über die Verkaufspreise 80.000,00 € für die Fräse zurückgekommen. Eine neue kostet dann aber 88.000,00 €. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel Geld noch fehlt: <span class="a" style="min-width:34mm">8.000,00</span> €</div>
->    <div class="bz"><b>b)</b> Angenommen, die Geschäfte laufen schlecht: Saitgig verkauft in den fünf Jahren nur drei Viertel der Gitarren. Berechne, wie viel Geld dann für die Fräse zurückkommt und wie viel für die neue fehlt.</div>
+> [!AUFGABEN|nr=2.10] Reicht das Geld?
+> 4. In den fünf Jahren sind über die Verkaufspreise 80.000,00 € für die Fräse zurückgekommen. Eine neue kostet dann aber 88.000,00 €. Berechne, wie viel Geld noch fehlt: <span class="a" style="min-width:34mm">8.000,00</span> €
+> Z4. Angenommen, die Geschäfte laufen schlecht: Saitgig verkauft in den fünf Jahren nur drei Viertel der Gitarren. Berechne, wie viel Geld dann für die Fräse zurückkommt und wie viel für die neue fehlt. **(Hilfe)**
 >
 >    <div class="paar"><div>zurück: <span class="a">60.000,00</span> €</div><div>es fehlen: <span class="a">28.000,00</span> €</div></div>
 

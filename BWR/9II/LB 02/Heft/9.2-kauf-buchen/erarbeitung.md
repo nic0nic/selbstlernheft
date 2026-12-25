@@ -43,7 +43,7 @@
 > |---|---|---|---|
 > | `0700 MA` | `0840 FP` | `0860 BM` | `0870 BGA` |
 
-> [!AUFGABEN|nr=2.5|zusammen] Buchen wie beim Einkauf
+> [!AUFGABEN|nr=2.5] Buchen wie beim Einkauf
 > **Auf Ziel** heißt: Saitgig bezahlt erst später und hat bis dahin Verbindlichkeiten (`4400 VE`). So buchst du Holz für 100,00 € netto: `6000 AWR` 100,00 und `2600 VORST` 19,00 an `4400 VE` 119,00. Bei einer Anlage steht statt des Aufwandskontos das Konto der Anlage.
 > 3. Im Buchungsprogramm steht schon ein Entwurf: `0700 MA` an `4400 VE` 95.200,00 €. Erkläre den Fehler.
 >
@@ -82,6 +82,3 @@
 > ```
 >
 > Zahlt Saitgig sofort, steht im Haben `2800 BK` oder `2880 KA`.
-
-> [!VERKNÜPFUNG|klasse=vk]
-> Den Einkauf von Werkstoffen auf Ziel kennst du aus der 8. Klasse.

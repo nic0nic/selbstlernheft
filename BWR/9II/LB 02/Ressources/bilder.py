@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Erzeugt Grafiken für „Vor dem Kauf“ (vier SVG) und „Kauf und Jahresende“ (monate-september.svg). Aufruf ohne Optionen."""
+"""Erzeugt Grafiken für „Vor dem Kauf“ (fünf SVG) und „Kauf und Jahresende“ (monate-september.svg). Aufruf ohne Optionen."""
 from pathlib import Path
 Z=Path(__file__).resolve().parent
 F='font-family="Arial,Helvetica,sans-serif"'
@@ -74,3 +74,12 @@ for i,m in enumerate(['Jan','Feb','März','Apr','Mai','Juni','Juli','Aug','Sept'
     if i>=8: s+=f'<rect class="nur-lsg" x="{x}" y="4" width="52" height="30" fill="{BLAU}" fill-opacity=".3" stroke="#000" stroke-width="1.4"/>'
     s+=T(x+26,24,m,13)
 svg('monate-september.svg',632,38,s)
+# Lackierkabine: Diagramm zum Ablesen, schmal neben den Fragen
+x0,y0,dx,dy=58,158,24,14
+X=lambda j:x0+dx*j; Y=lambda v:y0-dy*v/5000
+s=''.join(L(x0,Y(v),X(9),Y(v),.6,'#bbb')+T(x0-7,Y(v)+4,de(v),11,'end') for v in range(0,45001,5000))
+s+=''.join(L(X(j),y0,X(j),Y(45000),.6,'#bbb')+T(X(j),y0+14,j,11) for j in range(10))
+s+=L(x0,y0,X(9)+9,y0,1.4)+L(x0,y0,x0,Y(45000)-9,1.4)+L(x0,Y(45000),X(9),y0,2)
+s+=''.join(f'<circle cx="{X(j):.1f}" cy="{Y(45000-5000*j):.1f}" r="3.2" fill="#000"/>' for j in range(10))
+s+=T(4,14,'Restbuchwert in €',12,'start',True)+T(X(9)+9,y0+30,'Ende des Jahres',12,'end',True)
+svg('restbuchwert-lackierkabine.svg',290,192,s)

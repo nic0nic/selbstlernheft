@@ -58,7 +58,7 @@ Jedes Paket spart 2 Seiten, einzeln und zusammen gemessen. **Innerhalb** eines P
 
 ## Alte und neue Nummern
 
-Die übrigen Aufgaben **müssen neu nummeriert werden**, sonst entstehen Lücken. LB 02 ist noch nicht freigegeben, deshalb ist das erlaubt. **Unverändert** bleiben 2.3, 2.5, 2.10, 2.11 und 2.13.
+Die übrigen Aufgaben **müssen neu nummeriert werden**, sonst entstehen Lücken. LB 02 ist noch nicht freigegeben, deshalb ist das erlaubt. **Unverändert** bleiben 2.3, 2.5, 2.9, 2.10, 2.11 und 2.13.
 
 | Abschnitt | Normale Aufgaben: heute → neu | Z-Aufgaben: heute → neu |
 |---|---|---|
@@ -68,9 +68,9 @@ Die übrigen Aufgaben **müssen neu nummeriert werden**, sonst entstehen Lücken
 | 2.4 | 11 a) → 5, 5 → 6, 6 → 7, 7 → 8, 8 → 9, 9 → 10, 12 → 11, 13 → 12 | 2.4.11 b) → **Z 2.4.5**, 2.4.10 → **Z 2.4.10**, 2.4.14 → **Z 2.4.12** |
 | 2.6 | 9 → 8, 10 → 9 | 2.6.8 → **Z 2.6.7** |
 | 2.7 | 6 → 5, 8 → 6, 9 → 7 | 2.7.5 → **Z 2.7.4**, 2.7.7 → **Z 2.7.5**, 2.7.10 → **Z 2.7.7** |
-| 2.8 | 9 → 7 | 2.8.8 → **Z 2.8.5**, 2.8.7 → **Z 2.8.6**, 2.8.10 → **Z 2.8.7** |
+| 2.8 | 9 → 7, 10 → 8 | 2.8.8 → **Z 2.8.5**, 2.8.7 → **Z 2.8.6** |
 | | | Einkäufe B und E aus 2.8.9 → **z1)** und **z3)** in 2.8.7 |
-| 2.9 | 7 → 6, 8 → 7 | 2.9.6 → **Z 2.9.5** |
+| 2.9 | keine Änderung | 2.9.6 b) → **z1)** in 2.9.6 |
 | 2.10 | keine Änderung | 2.10.4 b) → **Z 2.10.4**, Aussage E → **z4)** in 2.10.6, 2.10.7 → **Z 2.10.6** |
 | 2.12 | 5 → 4, 6 → 5, 7 → 6 | 2.12.4 → **Z 2.12.3**, 2.12.8 → **Z 2.12.6** |
 
@@ -95,13 +95,13 @@ Die übrigen Aufgaben **müssen neu nummeriert werden**, sonst entstehen Lücken
 | Kostenvergleich, Amortisation, weitere Gründe | 2.4.3 bis 2.4.12, 2.12.3 | 23 HT 4.4, 24 NT 5.2, 25 HT 4.3 |
 | Kauf buchen | 2.5.4, 2.5.6 bis 2.5.9, 2.12.4 | 23 HT 4.4.3, 24 HT 4.5, 24 NT 5.3.1, 25 HT 4.4 |
 | Monatsregel, Restbuchwert | 2.6.4 bis 2.6.9, 2.12.5 | 23 NT 3.2.5, 24 NT 5.3.3, 25 HT 4.5.1 |
-| Abschreibung buchen | 2.7.2, 2.7.6, 2.7.7, 2.9.6, 2.12.6 | 25 HT 4.5.2 |
-| GWG kaufen und abschreiben | 2.8.1 bis 2.8.7 | 23 HT 4.5 und 5.1.2, 24 NT 7.1.4, 25 NT 2.3 |
-| Grundstück und Gebäude | 2.9.1 bis 2.9.7 | 24 HT 8.2 |
+| Abschreibung buchen | 2.7.2, 2.7.6, 2.7.7, 2.9.7, 2.12.6 | 25 HT 4.5.2 |
+| GWG kaufen und abschreiben | 2.8.1 bis 2.8.8 | 23 HT 4.5 und 5.1.2, 24 NT 7.1.4, 25 NT 2.3 |
+| Grundstück und Gebäude | 2.9.1 bis 2.9.8 | 24 HT 8.2 |
 | Reparatur, Miete, Versicherung | 2.11.1 bis 2.11.5 | 23 HT 6.4 |
 | Kreislauf, Steuerersparnis | 2.10.1 bis 2.10.6 | nicht geprüft, aber Lehrplan |
 
-**Schwachstelle GWG:** Die Abschreibung der GWG kam dreimal in der AP vor. Ohne die alte 2.8.10 würde sie nur einmal gebucht (2.8.4). Deshalb die neue Teilaufgabe b) in 2.8.6.
+**Schwachstelle GWG:** Die Abschreibung der GWG kam dreimal in der AP vor. Deshalb bleibt die alte 2.8.10 als 2.8.8 im Pflichtweg (Entscheidung der Lehrkraft), zusammen mit 2.8.4 wird sie zweimal gebucht. Die Teilaufgabe b) in 2.8.6 entfällt.
 
 **Zweite Schwachstelle, weitere Gründe für ein Angebot:** Im Standardheft übt das nur noch 2.4.10 b) (heute 2.4.9 b). Wem das zu wenig ist, lässt 2.12.4 normal und plant mit 34 Seiten.
 

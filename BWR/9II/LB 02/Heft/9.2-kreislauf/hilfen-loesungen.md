@@ -2,14 +2,14 @@
 
 ### Hilfe 2.10.1 Zwei Spalten
 
-1. Werkstoffe bezahlt Saitgig beim Lieferer, Löhne bei den Mitarbeitern. An wen müsste Jakob die Abschreibung überweisen?
+1. Die Lieferer bekommen Geld für die Werkstoffe, die Mitarbeiter bekommen ihren Lohn. An wen müsste Jakob die Abschreibung überweisen?
 2. Ziehe in jeder Spalte alle Zeilen mit – von den Umsatzerlösen ab.
 
 ### Hilfe 2.10.3 Vier Stationen
 
 Was muss vorher passiert sein? Bezahlen kann der Kunde erst, wenn der Preis feststeht.
 
-### Hilfe 2.10.4 Reicht das Geld?
+### Hilfe Z 2.10.4 Schlechte Geschäfte
 
 Mit jeder Gitarre, die nicht verkauft wird, fehlt ihr Anteil. Drei Viertel verkauft heißt: Drei Viertel des Geldes kommen zurück.
 
@@ -25,10 +25,7 @@ Wie oft stecken 100,00 € in 16.000,00 €? So oft spart Jakob 30,00 €.
 > | | in € | Aufwand und Ertrag | Geld auf dem Bankkonto |
 > |---|---|---|---|
 > | | Umsatzerlöse | 1.334.000,00 | 1.334.000,00 |
-> | – | Werkstoffe | 470.000,00 | 470.000,00 |
-> | – | Löhne und Gehälter | 480.000,00 | 480.000,00 |
-> | – | Zinsen | 28.000,00 | 28.000,00 |
-> | – | übrige Aufwendungen | 166.000,00 | 166.000,00 |
+> | – | Werkstoffe, Löhne, Zinsen und Übriges | 1.144.000,00 | 1.144.000,00 |
 > | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00]] |
 > | **=** | **Das bleibt übrig** | [[100.000,00]] | [[190.000,00]] |
 
@@ -40,7 +37,7 @@ Der Betrag in der Spalte „Aufwand und Ertrag“ ist der Gewinn.
 
 [[190.000,00 – 100.000,00 = 90.000,00]] €
 
-Schuld ist die Zeile [[Abschreibungen]]. In allen anderen Zeilen steht in beiden Spalten derselbe Betrag.
+Der Grund ist die Zeile [[Abschreibungen auf alle Anlagen]]. In allen anderen Zeilen steht in beiden Spalten derselbe Betrag.
 
 ### Lösung 2.10.3 Vier Stationen
 
@@ -53,15 +50,17 @@ In den Karten von oben links nach unten rechts stehen also: 3, 1, 4, 2.
 
 ### Lösung 2.10.4 Reicht das Geld?
 
-**a)** 88.000,00 – 80.000,00 = [[8.000,00]] €
+88.000,00 – 80.000,00 = [[8.000,00]] €
 
-**b)** Zurück kommen \frac{80.000,00 · 3}{4} = [[60.000,00]] €
+**Antwort für Jakob:** Das meiste Geld ist schon im Betrieb, wenn er es zurückgelegt hat. Nur für den fehlenden Teil braucht er Gewinn oder einen Kredit.
+
+### Lösung Z 2.10.4 Schlechte Geschäfte
+
+Zurück kommen \frac{80.000,00 · 3}{4} = [[60.000,00]] €
 
 Es fehlen 88.000,00 – 60.000,00 = [[28.000,00]] €
 
 **Typischer Fehler:** 20.000,00 €. Das fehlt nur gegenüber dem alten Preis. Die neue Fräse kostet aber 88.000,00 €.
-
-**Antwort für Jakob:** Das meiste Geld ist schon im Betrieb, wenn er es zurückgelegt hat. Nur für den fehlenden Teil braucht er Gewinn oder einen Kredit.
 
 ### Lösung 2.10.5 Steuer
 

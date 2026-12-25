@@ -341,7 +341,7 @@ def kapitel_md(p, dok):
     return re.sub(r'<h([1-3])>(.*?)</h\1>', f, h, flags=re.S), nav
 
 
-def heft(p, dok, loesung=False):
+def heft(p, dok, loesung=False, merkblatt=False):
     h = kennzeichnen(lies(p))
     k = h[re.search(r'<body[^>]*>', h).end():h.index('</body>')]
     k = re.sub(r'<svg([^>]*crispEdges[^>]*)>.*?</svg>', r'<svg\1><rect width="29" height="29" fill="#ddd"/></svg>', k, flags=re.S)
@@ -351,7 +351,7 @@ def heft(p, dok, loesung=False):
         i = f'{dok}-u{len(nav)}'
         nav.append(dict(id=i, ebene=2, text=html.unescape(re.sub('<.*?>', '', re.sub(r'<span class="kn".*?</span>', '', m[2]))).strip()))
         return f'<{m[1]} id="{i}">{m[2]}</{m[1].split()[0]}>'
-    k = re.sub(r'<(h2 class="kap")>(.*?)</h2>' if not loesung else r'<(h1)>(.*?)</h1>', f, k, flags=re.S)
+    k = re.sub(r'<(h2 class="kap")>(.*?)</h2>' if not (loesung or merkblatt) else r'<(h1)>(.*?)</h1>', f, k, flags=re.S)
     if len(nav) < 2:
         nav = []
     # Eigene Hülle: Regeln wie „.s .a“ (Lücken unsichtbar) greifen nur unterhalb von .heft
@@ -391,6 +391,8 @@ for lb, t in LB10.items():
 for lb, t in LB9.items():
     a, n, az = K9 / f'LB 0{lb}/Heft/Ausgabe', f'LB 0{lb}', ausgabe(lb)
     dazu(f'h9-{lb}', '9 II', f'LB {lb} {t}', 'Heft', 's', heft(az / f'html/{n} Heft.html', f'h9-{lb}'))
+    if json.loads(lies(K9 / f'LB 0{lb}/Heft/bereiche.json')).get('merkblaetter'):
+        dazu(f'h9-{lb}-m', '9 II', f'LB {lb} {t}', 'Merkblätter', 's', heft(az / f'html/{n} Merkblätter.html', f'h9-{lb}-m', merkblatt=True))
     dazu(f'h9-{lb}-l', '9 II', f'LB {lb} {t}', 'Hilfen und Lösungen', 'l', heft(az / f'html/{n} Hilfen und Lösungen.html', f'h9-{lb}-l', True))
     dazu(f'h9-{lb}-p', '9 II', f'LB {lb} {t}', 'Prüfung', 's', heft(a / f'Prüfung/html/{n} Heft.html', f'h9-{lb}-p'))
     dazu(f'h9-{lb}-pl', '9 II', f'LB {lb} {t}', 'Prüfung: Lösungen', 'l', heft(a / f'Prüfung/html/{n} Hilfen und Lösungen.html', f'h9-{lb}-pl', True))

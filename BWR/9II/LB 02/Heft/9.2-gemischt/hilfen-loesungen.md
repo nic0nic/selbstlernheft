@@ -14,17 +14,17 @@ Frage dich bei jedem Betrag: Fällt er einmal an, bis die Anlage läuft, oder je
 2. Die kalkulatorischen Zinsen rechnest du nur von den halben Anschaffungskosten.
 3. Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3.
 
-### Hilfe 2.12.5 Kauf buchen
+### Hilfe 2.12.4 Kauf buchen
 
 Im Soll stehen zwei Konten: die Anlage und die Vorsteuer. Bezahlt ist noch nichts.
 
-### Hilfe 2.12.6 Anlagenkarte
+### Hilfe 2.12.5 Anlagenkarte
 
 Im ersten Jahr zählen nur die Monate Oktober bis Dezember. Im zweiten Jahr ist es ein volles Jahr.
 
-### Hilfe 2.12.7 Jahresende
+### Hilfe 2.12.6 Jahresende
 
-Aufwandskonto an Anlagekonto. Der Betrag steht in der Anlagenkarte.
+Aufwandskonto an Anlagekonto. Der Betrag ① steht in der Anlagenkarte aus Aufgabe 2.12.5.
 
 # Lösungen
 
@@ -65,14 +65,14 @@ Nach 3 Jahren ist das Geld wieder da. Genutzt wird die Anlage 6 Jahre. Der Kauf 
 
 **Typische Fehler:** Hast du 6,59 Jahre? Dann hast du nur durch den Gewinn geteilt. Hast du 2,87 Jahre? Dann hast du die Zinsen von den vollen 24.000,00 € berechnet. Nachlesen: 2.3 und 2.4
 
-### Lösung 2.12.4 Zwei Gründe
+### Lösung Z 2.12.3 Zwei Gründe
 
 - [[Die Anlage ist leiser. Das schont das Gehör der Mitarbeiter.]]
 - [[Sie saugt mehr Staub ab. Das ist gesünder und hält den Lack sauber.]]
 
 **Typischer Fehler:** Lieferzeit oder Stromverbrauch. Dort ist die andere Anlage besser.
 
-### Lösung 2.12.5 Kauf buchen
+### Lösung 2.12.4 Kauf buchen
 
 Anschaffungskosten aus Aufgabe 2.12.2: 24.000,00 €. Umsatzsteuer: \frac{24.000,00 · 19}{100} = [[4.560,00]] €
 
@@ -84,7 +84,7 @@ an 4400 VE | 28.560,00
 
 Nachlesen: 2.5
 
-### Lösung 2.12.6 Anlagenkarte
+### Lösung 2.12.5 Anlagenkarte
 
 Volles Jahr: 24.000,00 : 6 = 4.000,00 €
 
@@ -98,7 +98,7 @@ Im Jahr {{GJ}}, 3 Monate: \frac{4.000,00 · 3}{12} = 1.000,00 € ①
 
 **Typischer Fehler:** zwei Monate, also 666,67 €. Der Oktober zählt ganz mit. Nachlesen: 2.6
 
-### Lösung 2.12.7 Jahresende
+### Lösung 2.12.6 Jahresende
 
 ```buchung
 6520 ABSA | 1.000,00
@@ -109,7 +109,7 @@ an 0700 MA | 1.000,00
 
 Nachlesen: 2.7
 
-### Lösung 2.12.8 Selbsttest
+### Lösung Z 2.12.6 Selbsttest
 
 | Satz | Antwort | Grund | Nachlesen |
 |---|---|---|---|

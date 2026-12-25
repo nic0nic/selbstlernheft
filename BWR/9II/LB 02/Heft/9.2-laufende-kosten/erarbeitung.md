@@ -1,11 +1,11 @@
 ## 2.11 Drei Belege, drei neue Konten
 
 > [!DAS IST DER FALL|zusammen]
-> Drei Belege liegen in deinem Postfach. Bei allen geht es um Maschinen. Jakob meint: „Dann kommt das wohl alles auf `0700 MA`.“
+> In deinem Postfach liegen drei Belege zu Maschinen. Jakob meint: „Das kommt wohl alles auf `0700 MA`.“
 >
-> <div class="karten k3"><div><b>A: Reparatur</b><p>Maschinenbau Kolbinger GmbH<br>Bandsäge repariert</p><p>netto: 650,00 €<br>19 % USt: 123,50 €<br><b>gesamt: 773,50 €</b></p><p>zahlbar in 30 Tagen</p></div><div><b>B: Miete</b><p>Mietpark Hubinger GmbH<br>Gabelstapler, 3 Tage gemietet</p><p>netto: 400,00 €<br>19 % USt: 76,00 €<br><b>gesamt: 476,00 €</b></p><p>vom Bankkonto bezahlt</p></div><div><b>C: Versicherung</b><p>Isarschild Versicherung AG<br>Maschinen, 01.01. bis 31.12.{{GJ}}</p><p>Beitrag für das Jahr<br><b>gesamt: 1.200,00 €</b></p><p>vom Bankkonto abgebucht</p></div></div>
+> <div class="karten k3"><div><b>A: Reparatur</b><p>Kolbinger GmbH<br>Bandsäge repariert</p><p>netto: 650,00 €<br>19 % USt: 123,50 €<br><b>gesamt: 773,50 €</b></p><p>zahlbar in 30 Tagen</p></div><div><b>B: Miete</b><p>Mietpark Hubinger GmbH<br>Gabelstapler für 3 Tage</p><p>netto: 400,00 €<br>19 % USt: 76,00 €<br><b>gesamt: 476,00 €</b></p><p>vom Bankkonto bezahlt</p></div><div><b>C: Versicherung</b><p>Isarschild Versicherung AG<br>alle Maschinen</p><p>Beitrag für das Jahr {{GJ}}<br><b>gesamt: 1.200,00 €</b></p><p>vom Bankkonto abgebucht</p></div></div>
 
-> [!AUFGABEN|nr=2.11|zusammen|stil=--spalte:'Vorgang'] Anlage oder Aufwand?
+> [!AUFGABEN|nr=2.11|stil=--spalte:'Vorgang'] Anlage oder Aufwand?
 > Aylin hat eine Prüffrage: „Besitzt Saitgig danach eine Anlage mehr als vorher, oder gehört die Ausgabe zum Kauf einer Anlage? Nur dann kommt sie auf das Anlagekonto. Sonst ist sie Aufwand.“
 > 1. Gib für jeden Vorgang an, ob er auf ein Anlagekonto kommt oder Aufwand ist.
 >

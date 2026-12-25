@@ -7,7 +7,7 @@
 > **Aktive Konten** (Maschinen, Bank): Zugang im Soll, Abgang im Haben. **Aufwand** steht im Soll.\
 > **Buchungssatz: Soll an Haben.**
 
-> [!AUFGABEN|nr=2.7|zusammen|stil=--spalte:'Das passiert'] Soll oder Haben?
+> [!AUFGABEN|nr=2.7|stil=--spalte:'Das passiert'] Soll oder Haben?
 > 1. Der Wertverlust einer Anlage ist für den Betrieb ein **Aufwand**. Kreuze an, auf welcher Seite gebucht wird. **(Hilfe)**
 >
 >    ```richtigfalsch werte="Soll/Haben"
@@ -73,7 +73,7 @@
 
 > [!AUFGABEN|nr=2.7|zusammen] Eine Fräse für 1,00 €
 > In der Werkstatt steht noch die alte Fräse. Ihre Nutzungsdauer ist längst vorbei, aber Goran nutzt sie noch für kleine Arbeiten. In den Büchern steht sie mit 1,00 €.
-> 5. Kreuze an, warum sie nicht mit 0,00 € in den Büchern steht.
+> Z4. Kreuze an, warum sie nicht mit 0,00 € in den Büchern steht.
 >
 >    ```ankreuzen
 >    [ ] Für 1,00 € könnte Saitgig sie verkaufen.
@@ -82,10 +82,10 @@
 >    ```
 
 > [!NEUES WORT|zusammen] Erinnerungswert
-> Nutzt der Betrieb eine Anlage nach der Nutzungsdauer weiter, bleibt sie mit **1,00 €** in den Büchern stehen. Dieser Euro heißt **Erinnerungswert**. Die letzte Abschreibung ist dann um 1,00 € kleiner. Nutzt er die Anlage nicht mehr, wird sie bis auf 0,00 € abgeschrieben.
+> Nutzt der Betrieb eine Anlage nach der Nutzungsdauer weiter, bleibt **1,00 €** in den Büchern stehen: der **Erinnerungswert**. Er zeigt, dass die Anlage noch da ist. Die letzte Abschreibung ist dann um 1,00 € kleiner. Nutzt er die Anlage nicht mehr, wird sie bis auf 0,00 € abgeschrieben.
 
 > [!AUFGABEN|nr=2.7|zusammen|klasse=werte] Das letzte Jahr der CNC-Fräse
-> 6. In ihrem letzten Jahr steht die CNC-Fräse noch mit 4.000,00 € in den Büchern. Berechne für beide Fälle die letzte Abschreibung. **(Hilfe)**
+> 5. In ihrem letzten Jahr steht die CNC-Fräse noch mit 4.000,00 € in den Büchern. Berechne für beide Fälle die letzte Abschreibung. **(Hilfe)**
 >
 >    | | Saitgig nutzt sie weiter | Saitgig nutzt sie nicht mehr |
 >    |---|---|---|

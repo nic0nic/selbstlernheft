@@ -14,7 +14,7 @@ Schreibe zuerst das Konto auf, das du im Soll angekreuzt hast. Nach „an“ kom
 2. Saldo von `0700 MA`: Zähle das Soll zusammen und ziehe beide Abschreibungen ab.
 3. Der Saldo steht auf dem Konto selbst auf der kleineren Seite. Auf `8010 SBK` oder `8020 GUV` steht er auf der anderen Seite.
 
-### Hilfe 2.7.6 Letzte Abschreibung
+### Hilfe 2.7.5 Letzte Abschreibung
 
 Überlege zuerst, welcher Wert danach noch in den Büchern stehen soll: 1,00 € oder 0,00 €?
 
@@ -95,13 +95,13 @@ an 0700 MA | 280.000,00
 
 **Typische Fehler:** bei a) 12.000,00 € oder bei b) 68.000,00 €. Das sind nur die Beträge der CNC-Fräse. Ein Konto schließt du immer mit seinem ganzen Saldo ab.
 
-### Lösung 2.7.5 Eine Fräse für 1,00 €
+### Lösung Z 2.7.4 Eine Fräse für 1,00 €
 
 Richtig ist die **zweite** Antwort: [[So sieht man in den Büchern, dass Saitgig sie noch besitzt und nutzt.]]
 
 Mit dem echten Verkaufspreis hat der eine Euro nichts zu tun. Er bleibt so lange stehen, bis Saitgig die Fräse abgibt.
 
-### Lösung 2.7.6 Letzte Abschreibung
+### Lösung 2.7.5 Letzte Abschreibung
 
 | | Saitgig nutzt sie weiter | Saitgig nutzt sie nicht mehr |
 |---|---|---|

@@ -17,12 +17,12 @@
 > ohne: netto, ust, brutto
 > ```
 
-> [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf
-> Hier läuft alles so ab wie in der Abschlussprüfung. Schreibe auf ein Blockblatt oder ins Heft, nur die Anlagenkarte und den Selbsttest füllst du hier aus. Plane bis zum Selbsttest ungefähr 45 Minuten ein, am besten an einem neuen Tag.
+> [!AUFGABEN|nr=2.12] Vor dem Kauf
+> Hier läuft alles so ab wie in der Abschlussprüfung. Schreibe auf ein Blockblatt oder ins Heft, nur die Anlagenkarte füllst du hier aus. Plane ungefähr 45 Minuten ein, am besten an einem neuen Tag.
 > 1. Leite aus dem Fall ein **soziales** und ein **ökonomisches** Investitionsziel ab. **(Hilfe)**
 > 2. Berechne die Anschaffungskosten der Absauganlage. **(Hilfe)**
 > 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. **(Hilfe)**
-> 4. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Tabelle unten, trotzdem die Anlage von Kolbinger zu nehmen.
+> Z3. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Tabelle unten, trotzdem die Anlage von Kolbinger zu nehmen.
 >
 >    | | Lautstärke | Lieferzeit | saugt ab | Stromverbrauch |
 >    |---|---|---|---|---|
@@ -30,8 +30,8 @@
 >    | andere Anlage | 85 Dezibel | 2 Wochen | 90 % des Staubs | niedrig |
 
 > [!AUFGABEN|nr=2.12] Kauf und Jahresende
-> 5. Die Anlage wird am 06.10.{{GJ}} geliefert und montiert. Die Rechnung lautet über die Anschaffungskosten aus Aufgabe 2.12.2, dazu 19 % Umsatzsteuer. Sie ist in 30 Tagen fällig. Das Konto ist `0700 MA`. Bilde den Buchungssatz. **(Hilfe)**
-> 6. Führe die Anlagenkarte bis zum 31.12.{{GJ+1}}. **(Hilfe)**
+> 4. Die Anlage wird am 06.10.{{GJ}} geliefert und montiert. Die Rechnung lautet über die Anschaffungskosten aus Aufgabe 2.12.2, dazu 19 % Umsatzsteuer. Sie ist in 30 Tagen fällig. Das Konto ist `0700 MA`. Bilde den Buchungssatz. **(Hilfe)**
+> 5. Führe die Anlagenkarte bis zum 31.12.{{GJ+1}}. **(Hilfe)**
 >
 >    | Anlagenkarte | Inventar-Nr. 71 | |
 >    |---|---|---|
@@ -40,10 +40,10 @@
 >    | 06.10.{{GJ}} (Kauf) | – | [[24.000,00|36mm]] |
 >    | 31.12.{{GJ}} | ① [[1.000,00|34mm!important]] | [[23.000,00|36mm]] |
 >    | 31.12.{{GJ+1}} | [[4.000,00|34mm]] | [[19.000,00|36mm]] |
-> 7. Bilde den Buchungssatz für die Abschreibung ① am 31.12.{{GJ}}. **(Hilfe)**
+> 6. Bilde den Buchungssatz für die Abschreibung ① am 31.12.{{GJ}}. **(Hilfe)**
 
-> [!AUFGABEN|nr=2.12|zusammen] Selbsttest: Sitzt alles?
-> 8. Kreuze für jede Aussage richtig oder falsch an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
+> [!AUFGABEN|nr=2.12] Selbsttest: Sitzt alles?
+> Z6. Kreuze hier im Heft für jede Aussage richtig oder falsch an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
 >
 >    ```richtigfalsch
 >    [x] A: Eine Ersatzinvestition löst eine alte Anlage ab.

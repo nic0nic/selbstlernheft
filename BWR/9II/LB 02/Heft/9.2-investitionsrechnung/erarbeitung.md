@@ -55,11 +55,35 @@
 >    [[karo 3]]
 >    Lösung: 54.000,00 – 48.800,00 = 5.200,00 €
 
-> [!MERKE|zusammen|braucht=2.4.10, 2.4.11] Kostenvergleichsrechnung
+> [!MERKE|zusammen|braucht=2.4.5] Kostenvergleichsrechnung
 > <table class="sch"><tr><td></td><td>fixe Kosten</td><td>Abschreibung + kalkulatorische Zinsen + Wartung und Versicherung</td></tr><tr><td>+</td><td>variable Kosten</td><td>Stückzahl · Kosten je Stück</td></tr><tr class="e"><td>=</td><td>Gesamtkosten im Jahr</td><td>Die Anlage mit den niedrigeren Gesamtkosten ist günstiger.</td></tr></table>
 
+> [!AUFGABEN|nr=2.4|klasse=geld doppelt] Ein halb fertiger Kostenvergleich
+> Für zwei Hobelmaschinen gilt: Nutzungsdauer 8 Jahre, Zinssatz 5 %. Anschaffungskosten: 60.000,00 € bei A, 48.000,00 € bei B.
+> 5. Ergänze die Tabelle. **(Hilfe)**
+>
+>    | | Kosten im Jahr in € | Angebot A | Angebot B |
+>    |---|---|---|---|
+>    | | Abschreibung | [[7.500,00]] | 6.000,00 |
+>    | + | kalkulatorische Zinsen | [[1.500,00]] | [[1.200,00]] |
+>    | + | Wartung und Versicherung | 1.900,00 | 1.500,00 |
+>    | **=** | **fixe Kosten** | [[10.900,00]] | [[8.700,00]] |
+>    | + | variable Kosten | 38.350,00 | 40.800,00 |
+>    | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
+
+> [!AUFGABEN|nr=2.4] Was sonst noch zählt
+> Z5. Bei den Hobelmaschinen liegen die Kosten nah beieinander. Jakob nimmt Maschine A. Wähle dafür zwei Gründe aus der Tabelle und erkläre jeweils kurz, was Saitgig davon hat. **(Hilfe)**
+>
+>    | Maschine | Lautstärke | Farbe | Lieferzeit | Kundendienst kommt |
+>    |---|---|---|---|---|
+>    | A | 72 Dezibel | grau | 3 Wochen | nach 1 Tag |
+>    | B | 88 Dezibel | blau | 1 Woche | nach 1 Woche |
+>
+>    [[linien 4]]
+>    Lösung: A ist leiser, das schont das Gehör der Mitarbeiter. Der Kundendienst kommt schon nach 1 Tag, die Maschine steht bei einem Schaden nur kurz still.
+
 > [!AUFGABEN|nr=2.4|zusammen] Teil B: Wann ist das Geld wieder da?
-> 5. Ein Beispiel von zu Hause: Du kaufst für 300,00 € einen Hochdruckreiniger und putzt damit Fahrräder. Jedes Jahr hast du dadurch 100,00 € mehr. Berechne, nach wie vielen Jahren du deine 300,00 € wieder hast.
+> 6. Ein Beispiel von zu Hause: Du kaufst für 300,00 € einen Hochdruckreiniger und putzt damit Fahrräder. Jedes Jahr hast du dadurch 100,00 € mehr. Berechne, nach wie vielen Jahren du deine 300,00 € wieder hast.
 >
 >    [[karo 3]]
 >    Lösung: 300,00 : 100,00 = 3 Jahre
@@ -71,7 +95,7 @@
 >
 > <div class="karten"><div><b>Alle fünf Teile sind in den Verkaufspreis einkalkuliert! Die Kunden bezahlen sie alle!</b></div></div>
 >
-> 6. Finde heraus, wie viel davon jedes Jahr im Betrieb bleibt. **(Hilfe)**
+> 7. Finde heraus, wie viel davon jedes Jahr im Betrieb bleibt. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Was die Kunden mehr bezahlen als die Gesamtkosten aus Aufgabe 2.4.3, ist der <b>zusätzliche Gewinn</b> ②. Berechne ihn.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
@@ -80,8 +104,8 @@
 
 > [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Wie lange dauert es?
 > Was du angemalt hast, heißt zusammen **Rückfluss**. Er bringt Jakob die Anschaffungskosten zurück.
-> 7. Berechne die Zeit für **Angebot 1**. **(Hilfe)**
->    <div class="bz"><b>a)</b> Trage die drei Teile ein, die du in Aufgabe 2.4.6 b) angemalt hast. Ihre Beträge für Angebot 1 kennst du aus 2.4.3 und 2.4.6 a). Berechne die Summe.</div>
+> 8. Berechne die Zeit für **Angebot 1**. **(Hilfe)**
+>    <div class="bz"><b>a)</b> Trage die drei Teile ein, die du in Aufgabe 2.4.7 b) angemalt hast. Ihre Beträge für Angebot 1 kennst du aus 2.4.3 und 2.4.7 a). Berechne die Summe.</div>
 >
 >    | | im Jahr in € | Angebot 1 | Angebot 2 |
 >    |---|---|---|---|
@@ -101,28 +125,25 @@
 > - **Zusätzlicher Gewinn:** Er bleibt übrig, wenn alle Kosten gedeckt sind. Saitgig schuldet ihn niemandem.
 
 > [!AUFGABEN|nr=2.4|zusammen] Und Angebot 2?
-> 8. Berechne die Amortisationszeit für **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.
->    <div class="bz"><b>a)</b> Berechne den zusätzlichen Gewinn wie in Aufgabe 2.4.6.</div>
+> 9. Berechne die Amortisationszeit für **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.
+>    <div class="bz"><b>a)</b> Berechne den zusätzlichen Gewinn wie in Aufgabe 2.4.7.</div>
+>    <div class="bz"><b>b)</b> Fülle in Aufgabe 2.4.8 die Spalte „Angebot 2“ aus. Berechne die Zeit auf zwei Stellen nach dem Komma.</div>
 >
->    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
->
->    <div class="bz"><b>b)</b> Fülle in Aufgabe 2.4.7 die Spalte „Angebot 2“ aus. Berechne die Zeit, gerundet auf zwei Stellen nach dem Komma.</div>
->
->    [[karo 3]]
->    Lösung: 60.000,00 : 22.400,00 = 2,68 Jahre
+>    [[karo 4]]
+>    Lösung: 63.200,00 – 54.000,00 = 9.200,00 €<br>60.000,00 : 22.400,00 = 2,68 Jahre
 
 > [!AUFGABEN|nr=2.4|zusammen] Deine Entscheidung
-> 9. Jakob will heute bestellen. **(Hilfe)**
->    <div class="bz"><b>a)</b> Entscheide dich für ein Angebot. Begründe mit den Gesamtkosten (2.4.3 und 2.4.4) und der Amortisationszeit (2.4.7 und 2.4.8).</div>
+> 10. Jakob will heute bestellen. **(Hilfe)**
+>    <div class="bz"><b>a)</b> Entscheide dich und begründe mit Gesamtkosten (2.4.3, 2.4.4) und Amortisationszeit (2.4.8, 2.4.9).</div>
 >
 >    <div class="ab" data-n="2" style="height:15mm;--h:15mm"><div class="at">Angebot 1. Es kostet im Jahr 5.200,00 € weniger und das Geld ist schneller wieder da (2,50 statt 2,68 Jahre).</div></div>
 >
->    <div class="bz"><b>b)</b> Die Tabelle mit den beiden Angeboten steht am Anfang von 2.4. Mit den letzten drei Zeilen hast du nicht gerechnet: Stromverbrauch, Staubabsaugung und Kundendienst. Nenne daraus zwei Vorteile deines Angebots.</div>
+>    <div class="bz"><b>b)</b> Vergleiche in der Tabelle am Anfang von 2.4 Stromverbrauch, Staubabsaugung und Kundendienst. Nenne daraus zwei Vorteile deines Angebots.</div>
 >
 >    [[linien 2]]
 >    Lösung: Bei Angebot 1 ist die Staubabsaugung eingebaut und der Kundendienst kommt aus Augsburg.
 
-> [!MERKE|zusammen|braucht=2.4.12] Zwei Rechnungen vor dem Kauf
+> [!MERKE|zusammen|braucht=2.4.11] Zwei Rechnungen vor dem Kauf
 > **Der Kaufpreis allein entscheidet nicht.** Auch Gründe zählen, die man nicht ausrechnen kann.
 >
 > kalkulatorische Zinsen = \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}
@@ -133,6 +154,3 @@
 >
 > - Die **Kostenvergleichsrechnung** zeigt, welche Anlage im Jahr weniger kostet.
 > - Die **Amortisationszeit** sagt, nach wie vielen Jahren die Anschaffungskosten wieder im Betrieb sind. Kürzer ist besser. Sie muss auf jeden Fall kürzer sein als die Nutzungsdauer.
-
-> [!VERKNÜPFUNG|klasse=vk]
-> Mit fixen und variablen Kosten rechnest du in der 10. Klasse weiter. Zinsen begegnen dir wieder bei der Finanzierung.

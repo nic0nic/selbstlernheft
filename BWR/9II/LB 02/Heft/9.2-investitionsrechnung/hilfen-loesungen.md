@@ -34,16 +34,26 @@ Beides ist genau die Hälfte der Anschaffungskosten. So viel Geld ist im Durchsc
 3. Zähle die ersten drei Zeilen zusammen. Das sind die fixen Kosten.
 4. Variable Kosten: Saitgig baut 2.400 Instrumente, bei Angebot 1 kostet jedes 12,00 €.
 
-### Hilfe 2.4.6 An wen wird bezahlt?
+### Hilfe 2.4.5 Zwei Hobelmaschinen
+
+1. Abschreibung: Anschaffungskosten : Nutzungsdauer.
+2. Kalkulatorische Zinsen: \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}.
+3. Fixe Kosten sind die drei Zeilen Abschreibung, Zinsen sowie Wartung und Versicherung.
+
+### Hilfe Z 2.4.5 Was sonst noch zählt
+
+Gehe die Spalten der Reihe nach durch. Wo ist A besser als B, und wem in der Werkstatt hilft das?
+
+### Hilfe 2.4.7 An wen wird bezahlt?
 
 Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungsgesellschaft. Frage dich bei den anderen Teilen: An wen müsste Saitgig sie im Jahr nach dem Kauf überweisen? Fällt dir niemand ein, dann male den Teil an.
 
-### Hilfe 2.4.7 Zeit für Angebot 1
+### Hilfe 2.4.8 Zeit für Angebot 1
 
-1. Schau auf deinen Balken: Du brauchst genau die Teile, die du angemalt hast. Es sind drei. Ihre Beträge stehen in der Tabelle von 2.4.3 und in deiner Rechnung 2.4.6 a).
+1. Schau auf deinen Balken: Du brauchst genau die Teile, die du angemalt hast. Es sind drei. Ihre Beträge stehen in der Tabelle von 2.4.3 und in deiner Rechnung 2.4.7 a).
 2. Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr zurückkommt. Mach es hier genauso.
 
-### Hilfe 2.4.9 Deine Entscheidung
+### Hilfe 2.4.10 Deine Entscheidung
 
 1. Welches Angebot hat die niedrigeren Gesamtkosten? Bei welchem ist das Geld schneller wieder da?
 2. Bei b): Blättere zur Tabelle im ersten Kasten von 2.4. Vergleiche in den Zeilen Stromverbrauch, Staubabsaugung und Kundendienst, was für Saitgig besser ist.
@@ -104,13 +114,36 @@ Versicherung und Abschreibung fallen auch an, wenn die Fräse stillsteht. Strom 
 
 Hast du auf Angebot 1 getippt, lagst du richtig. Bei den fixen Kosten ist Angebot 2 zwar um 4.400,00 € günstiger. Die 4,00 € mehr je Instrument machen bei 2.400 Stück aber 9.600,00 € aus. Das ist viel mehr.
 
-### Lösung 2.4.5 Der Hochdruckreiniger
+### Lösung 2.4.5 Zwei Hobelmaschinen
+
+> [!RECHNUNG|zusammen|klasse=geld doppelt]
+> | | Kosten im Jahr | Angebot A | Angebot B |
+> |---|---|---|---|
+> | | Abschreibung | [[7.500,00]] | 6.000,00 |
+> | + | kalkulatorische Zinsen | [[1.500,00]] | [[1.200,00]] |
+> | + | Wartung und Versicherung | 1.900,00 | 1.500,00 |
+> | **=** | **fixe Kosten** | [[10.900,00]] | [[8.700,00]] |
+> | + | variable Kosten | 38.350,00 | 40.800,00 |
+> | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
+
+Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 €
+
+### Lösung Z 2.4.5 Was sonst noch zählt
+
+Diese zwei Gründe sprechen für A:
+
+- [[A ist leiser. Das schont das Gehör der Mitarbeiter.]]
+- [[Der Kundendienst kommt schon nach 1 Tag. Die Maschine steht bei einem Schaden nur kurz still.]]
+
+**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt. Gefragt sind aber Gründe aus der Tabelle in der Aufgabe, und dort stehen keine Kosten.
+
+### Lösung 2.4.6 Der Hochdruckreiniger
 
 [[300,00]] : [[100,00]] = [[3]] Jahre
 
-Du teilst das, was du ausgegeben hast, durch das, was jedes Jahr zurückkommt. Merk dir diesen Weg, du brauchst ihn in Aufgabe 2.4.7 noch einmal.
+Du teilst das, was du ausgegeben hast, durch das, was jedes Jahr zurückkommt. Merk dir diesen Weg, du brauchst ihn in Aufgabe 2.4.8 noch einmal.
 
-### Lösung 2.4.6 An wen wird bezahlt?
+### Lösung 2.4.7 An wen wird bezahlt?
 
 **a)** 63.200,00 – [[48.800,00]] = [[14.400,00]] € ②
 
@@ -126,14 +159,14 @@ Bei 2.400 Instrumenten sind das 14.400,00 : 2.400 = 6,00 € je Stück. Oft ist 
 - **Kalkulatorische Zinsen:** Niemand bekommt dieses Geld. Jakob rechnet nur mit ihnen.
 - **Zusätzlicher Gewinn:** Er bleibt übrig, wenn alle Kosten gedeckt sind. Saitgig schuldet ihn niemandem.
 
-### Lösung 2.4.7 Zeit für Angebot 1
+### Lösung 2.4.8 Zeit für Angebot 1
 
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | a) Angebot 1, im Jahr | € |
 > |---|---|---|
 > | | Abschreibung aus Aufgabe 2.4.3 | [[16.000,00]] |
 > | + | kalkulatorische Zinsen aus Aufgabe 2.4.3 | [[1.600,00]] |
-> | + | zusätzlicher Gewinn ② aus Aufgabe 2.4.6 | [[14.400,00]] |
+> | + | zusätzlicher Gewinn ② aus Aufgabe 2.4.7 | [[14.400,00]] |
 > | **=** | **Rückfluss** | [[32.000,00]] |
 
 **b)** [[80.000,00]] : [[32.000,00]] = [[2,50]] Jahre
@@ -142,7 +175,7 @@ Nach zweieinhalb Jahren hat die Fräse ihre Anschaffungskosten wieder hereingeho
 
 **Typische Fehler:** Hast du 5,56 Jahre? Dann hast du nur durch den Gewinn geteilt. Hast du 5 Jahre? Dann hast du nur durch die Abschreibung geteilt. Alle drei Teile kommen zurück.
 
-### Lösung 2.4.8 Zeit für Angebot 2
+### Lösung 2.4.9 Zeit für Angebot 2
 
 **a)** 63.200,00 – [[54.000,00]] = [[9.200,00]] €
 
@@ -158,7 +191,7 @@ Nach zweieinhalb Jahren hat die Fräse ihre Anschaffungskosten wieder hereingeho
 
 **Probe:** Angebot 2 kostet im Jahr 5.200,00 € mehr als Angebot 1 (Aufgabe 2.4.4). Also bleiben 5.200,00 € weniger Gewinn: 14.400,00 – 5.200,00 = 9.200,00 €.
 
-### Lösung 2.4.9 Deine Entscheidung
+### Lösung 2.4.10 Deine Entscheidung
 
 **a)** [[Angebot 1. Es kostet im Jahr 5.200,00 € weniger als Angebot 2. Außerdem ist das Geld schneller wieder da, nämlich nach 2,50 statt 2,68 Jahren.]]
 
