@@ -30,6 +30,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 ## Als Nächstes
 **Stand 25.12.2026, 22:30:** 37 Kommentare zu LB 02 eingearbeitet, geprüft (Viktor, Emma) und committet, Regeln auf LB 03 bis 05 übertragen (Lukas, geprüft von Ines). Durchsicht-Seite neu gebaut, Online-Lösungen in vibe-learning committet, nicht gepusht.
 **Z-Aufgaben fertig (Nils):** in allen Werkzeugen, LB 01 1.5 umgestellt und neu nummeriert (1.5.3 bis 1.5.10 rücken eins vor).
+LB 01 mit Z-Aufgaben ist auf `main` (4157bcd), Online-Lösungen in vibe-learning committet (e66ad56), beides nicht gepusht.
 **Wartet auf die Lehrkraft:** `BWR/9II/LB 02/Notes/Kürzungsplan.md` (Clara): 40 → 33 Seiten, mit Zusammenfassungen als Merkblätter 30. Vier Entscheidungen am Ende des Plans. **Vorher nicht kürzen.** Danach umsetzen (Simon, Lukas), Fach- und Schülerprüfung, neu nummerieren.
 **Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 

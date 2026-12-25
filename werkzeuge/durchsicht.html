@@ -202,13 +202,16 @@ function ankerNotiz(n){
   kand.forEach((b,k)=>{let s=0;for(const w of such)if(texte[k].has(w))s+=gew[w];s/=Math.pow(Math.max(texte[k].size,8)/8,.35);if(s>wert){wert=s;best=b}});
   return best;
 }
+// 25.12.2026 wurde 1.5 neu nummeriert: 1.5.2 ist jetzt Z 1.5.1, 1.5.3 bis 1.5.10 rücken eins vor. Gilt für ältere Kommentare.
+const alteNummer=n=>n==='1.5.2'?'Z 1.5.1':n.replace(/^1\.5\.(\d+)$/,(m,z)=>z>2?'1.5.'+(z-1):m);
 function ankerKomm(k){
   if(k.zu){const n=D.notizen.find(n=>n.id===k.zu&&n.titel===k.zuTitel)||D.notizen.find(n=>n.titel===k.zuTitel);if(n)return ankerNotiz(n)}
   const b=blocks(),t=e=>norm(e.textContent).slice(0,90);
   if(b[k.nr]&&t(b[k.nr])===k.block)return b[k.nr];
   const ohneNr=x=>x.replace(/^(?:Z )?\d+(?:\.\d+)+ /,''),alt=ohneNr(k.block); // neu nummerierte Aufgabe: am Text wiederfinden
   if(alt!==k.block&&alt.length>20){const e=[...b].find(e=>ohneNr(norm(e.textContent)).startsWith(alt));if(e)return e}
-  const nr=(k.stelle||'').match(/^Aufgabe ((?:Z )?[\d.]+)/),tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
+  const nr=(k.stelle||'').match(/^Aufgabe ((?:Z )?[\d.]+)/);if(nr&&k.dok.startsWith('h9-1')&&k.zeit<'2026-12-25T21:42:25Z')nr[1]=alteNummer(nr[1]);
+  const tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
   return [...b].find(e=>t(e)===k.block)||(tn&&(tn.closest('.task')||tn.parentElement))||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
 }
 function bereich(e,zitat){
