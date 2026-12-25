@@ -1,5 +1,11 @@
 # Kürzungsplan Heft LB 02 (Anlagenbereich)
 
+> **Freigabe der Lehrkraft (25.12.2026, geht dem Rest des Plans vor):** Stufe A und B werden umgesetzt, mit zwei Ausnahmen:
+> - **2.8.10** (Konto `0890 GWG` am Jahresende) bleibt normale Aufgabe. Die neue Teilaufgabe 2.8.6 b) entfällt dafür.
+> - **2.9.6 a)** (Rechnung des Notars mit Vorsteuer) bleibt normal, **2.9.6 b)** (Grundbuch) wird Z-Teilaufgabe. 2.9 wird dadurch nicht neu nummeriert.
+> - 2.1.9, 2.12.4 und der Selbsttest 2.12.8 werden Z-Aufgaben. Die drei Zusammenfassungen kommen als eigene Merkblätter aus dem Heft.
+> - Die Tabelle alt → neu ist an diese Ausnahmen anzupassen. Etwa 30 bis 32 Seiten sind in Ordnung, Lesbarkeit und Schreibplatz gehen vor.
+
 Clara, 25.12.2026, zweite Fassung mit Z-Aufgaben (Regeln: `CLAUDE.md`). Grundlage: Heft nach Einarbeitung der Rückmeldung (Commit e68768d), **40 Seiten** mit „Kurz erinnert“, ohne Prüfung. Am Heft ist noch nichts geändert.
 
 - **Standardheft: 33 Seiten**, mit etwas Reserve 34. Aus 111 Aufgaben werden 94, der Rest wird zur Z-Aufgabe.
