@@ -1,0 +1,5 @@
+# Gebaute Hefte (PDF und HTML), entstehen mit bauen.py
+**/Heft/Ausgabe/
+__pycache__/
+# Online-Lösungen, entstehen mit werkzeuge/loesungen-web.py
+werkzeuge/ausgabe/

@@ -10,6 +10,8 @@ Rolle und Ablauf einer Sitzung stehen in `PROMPT.md`, der aktuelle Stand in `STA
 
 ```
 Fach/Jgst+Zweig/Lernbereich      z. B. BWR/9II/LB 03/
+WR/                              Sammelstelle für Inhalte aus Wirtschaft und Recht, die in BwR auffallen
+BWR/10II/                        Klasse 10 II: Überblick.md, Saitgig.md, Abgleich.md, je Lernbereich Sammlung.md und Konzept.md (Freigabe offen)
 BWR/Lehrplan/                    Lehrpläne als Markdown (7–10 II, 7–8 IIIa), README.md mitlesen
 BWR/9II/Saitgig.md               Stammdaten des Unternehmens (gilt für alle LB)
 BWR/9II/LB 0N/Konzept.md         Analyse und Bauplan des Lernbereichs
@@ -25,7 +27,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Das Repo ist **öffentlich**: nur eigene Inhalte, keine Seiten, Texte, Bilder oder Cliparts von Verlagen oder Kollegen. Verlagsmaterial nur in eigenen Worten auswerten, Kapitelnummern nennen ist erlaubt.
 - Lizenzen: Hefte und Inhalte **CC BY-SA 4.0**, Code **GPL-3.0-or-later**, Lehrplantexte ausgenommen (Einzelheiten in `README.md`). Jedes Heft trägt auf der Titelseite oder am Ende „CC BY-SA 4.0 · nic0nic“ mit Repo-Adresse. Fremder Code oder fremde Schriften nur mit passender Lizenz und Nennung.
 - Keine echten Firmen, keine personenbezogenen Daten.
-- Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`.
+- Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`. Für die 10. Klasse: `ak bikes/AK10 - *.docx`, `WiKo_10.pdf` (viele Rechenfehler, jede Zahl prüfen), `JoJo-Print BwR 10 *.pdf` (Scan ohne Text), `Wiederholung AK 10 Anfangsseiten.pdf`.
 - Die AP-Lösungen im Skill `bwr-ap-lehrplan-mapping` sind Lösungsvorschläge von Lehrkräften, **nicht amtlich**. Sie zeigen, was üblich ist, können aber falsch oder zu eng sein. Bei Zweifeln fachlich prüfen und den Widerspruch in `Notes/` festhalten.
 - Maßgeblich ist der Lehrplan. „z. B.“ leitet eine Auswahl ein: wenige Beispiele nehmen und notieren, was wegfällt.
 
@@ -41,6 +43,44 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Nur Stoff des Lernbereichs.** Keine Wiederholungskapitel aus 7/8. Verknüpfungen mit anderem Stoff in Übungen und als kleiner Kasten am Rand („Verknüpfung: …“).
 - Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
 - Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
+
+## Rückmeldung der Lehrkraft zu LB 01 (24.12.2026, gilt für alle Lernbereiche)
+
+- **Rolle:** Die Schüler sind Mitarbeiterin oder Mitarbeiter bei Saitgig, wie in der AP („Als Mitarbeiterin bzw. Mitarbeiter im Unternehmen …“). Jakob ist der Chef, kein Freund der Familie, der um Rat fragt.
+- **Hilfen sind ein Angebot:** Jede Aufgabe muss allein mit dem Heft lösbar sein, ohne QR-Code und ohne Hilfe. Alles, was man dafür wissen muss, steht vor der Aufgabe im Heft. Die Hilfe gibt nur einen zusätzlichen Tipp.
+- **Stabsstelle:** Ihre Linie zweigt im Organigramm von der senkrechten Linie unter der Unternehmensleitung ab, nicht direkt vom Kasten der Leitung.
+- **Seitenumbrüche:** Überschrift und Fall eines Abschnitts stehen nicht allein am Seitenende, wenn das Material oder die erste Aufgabe erst auf der nächsten Seite kommt. Wenn es passt, wandern sie mit auf die nächste Seite, notfalls dort etwas kürzen.
+
+## Rückmeldung der Lehrkraft zum ersten gebauten Bereich (24.12.2026)
+
+- **Lückentexte nur, wo sie wirklich etwas bringen.** Sie sind erlaubt, aber oft die bequeme Lösung. Vor jeder Lücke fragen: Kann der Schüler sie mit dem füllen, was bis dahin im Heft steht? Weiß er, was gemeint ist? Lernt er dabei etwas? Sonst geht es besser: eindeutige Aufgabe mit Operator, Infotext ohne Lücke, oder ein Wortspeicher dazu. Nicht zu viele Lücken auf einmal.
+- Platz für Ergebnisse gibt es weiter: Rechenfelder, Tabellen, T-Konten, Buchungssätze. Der Schüler muss vorher wissen, was dort hineingehört.
+- Gehört ein Wert im Text zu einer Stelle in einer Rechnung oder Tabelle, bekommen beide dieselbe **Zahl im Kreis** (①, ②).
+- **Saitgig nicht immer wieder vorstellen.** Das ganze Heft spielt dort. Wer Jakob ist und was der Betrieb macht, steht einmal vorn.
+- **T-Konten symmetrisch:** Soll und Haben gleich breit, die Mittellinie in der Mitte.
+- Summen und Differenzen so anlegen, dass man wirklich **untereinander** rechnet.
+- **Ein Schema statt mehrerer:** Rückwärts oder in der Mitte rechnen die Schüler mit demselben Schema. Keine eigenen Schemata zum Auswendiglernen.
+
+## Rückmeldung der Lehrkraft zum Heft LB 01 (25.12.2026, gilt für alle Lernbereiche)
+
+- **Rechnungen nicht vorgeben:** Statt vorgedruckter Rechnung mit Lücken (`12 · 5.500,00 = …`) ein kariertes Feld mit 3 bis 4 Reihen.
+- **Operator statt Schreibanweisung:** Die Klasse soll sich an Operatoren gewöhnen. Keine Zusätze wie „Schreibe einen ganzen Satz nach diesem Muster“, keine vorformulierten Satzanfänge, dafür leere Zeilen. „Entscheide“ verlangt eine Begründung (beim ersten Mal darauf hinweisen). Aussagen: „Beurteile …“ bzw. „Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist.“ Teilaufgaben mit verschiedenen Anforderungen bekommen verschiedene Operatoren.
+- **Nichts Falsches ausrechnen lassen:** Eine falsche Buchung oder Rechnung wird nicht durchgerechnet, sonst wirkt sie wie ein Verfahren.
+- **Begriffe vor der Aufgabe:** Merkkasten zuerst, wenn die Aufgabe seine Begriffe benutzt.
+- **Fälle eindeutig machen:** Der Fall enthält so viel Zusammenhang, dass nur eine Lösung passt.
+- **Platz nutzen:** Lücken und Buchungssätze über die ganze Breite, auch große Schrift muss hineinpassen. Alle Schreiblinien sehen gleich aus (grau).
+- **Summen** in Konten mit Summenstrich wie beim Kontoabschluss.
+- **Hilfe** erscheint als Knopf an der Aufgabe, nicht als „(Hilfe)“ im Text. In der Quelle bleibt `**(Hilfe)**` stehen, die Werkzeuge machen daraus den Knopf.
+- **Unternehmerlohn** umfasst Arbeitsentgelt, Verzinsung des Eigenkapitals und Risikoprämie (wie AK9). Ersetzt die frühere Entscheidung, sie zu trennen. In 10.3 ist der *kalkulatorische* Unternehmerlohn nur das Entgelt für die Arbeit.
+- **Führungskräfte** tragen Namen mit Anspielung auf Gitarristen oder Bassistinnen (Jimmy Page → Jakob Seite, Carol Kaye → Carola Kain). Liste in `BWR/9II/Saitgig.md`.
+- „autoritär“ und „autoritativ“ werden gleichbedeutend verwendet, beide Wörter nennen.
+
+## Wünsche der Lehrkraft vom 25.12.2026
+
+- **Eingeschränktes Vorwissen:** Die Hefte müssen auch mit lückenhaftem Stoff aus 7 und 8 machbar sein. Vorn steht deshalb „Kurz erinnert“ (`werkzeuge/kurz-erinnert.md`: Buchen, Umsatzsteuer, Ziel, Abschluss), in der HTML-Auswahl abwählbar. Beim ersten Buchungssatz eines Lernbereichs steht zusätzlich ein Dreizeiler (`klasse=vor` hält ihn bei der Aufgabe dahinter). Fachwörter beim ersten Vorkommen kurz erklären.
+- **Motivation und roter Faden:** Jeder Bereich sagt am Anfang, worum es geht. Fragen aus dem Fall werden beantwortet. Wiederholende Übungen als freiwilliges Training kennzeichnen.
+- **Prüfungen auf AP-Niveau** am Ende jedes Lernbereichs, wahlweise (`"optional": true`, Ordner `9.N-pruefung`). Für sie gelten eigene Regeln: Punkte, Vorwissen aus 7, 8 und früheren Lernbereichen, Operatoren und Anspruch wie in der AP, keine Hilfen, kein QR-Code. Format und Belege: `BWR/9II/Notes Gesamt/Konzept Prüfungen.md`.
+- **HTML-Auswahl:** Einstellungen hinter dem Zahnrad. Merkblätter als eigener Ausdruck, A4 oder A5 (zwei nebeneinander auf A4 quer).
 
 ## Bausteine je Abschnitt
 
@@ -84,6 +124,8 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 - Reihenfolge: **empfohlen**, **Lehrplan** oder **eigene**. Die eigene warnt, wenn ein Abschnitt vor seiner Voraussetzung steht oder diese fehlt.
 - Hilfen und Lösungen werden als eigene Datei erzeugt, passend zur Auswahl. Mitdrucken ist eine Option, Standard ist aus.
 - Gewählte Teile fließen ineinander: Nur Bereiche und Zusammenfassungen beginnen auf einer neuen Seite, nicht jeder Teil. Der Umbruch wird deshalb im Browser nach der Auswahl berechnet.
+- **Seitenumbrüche von Hand (Lehrkraft, 24.12.2026):** Beim Zusammenstellen kann man in der Vorschau vor jedem Kasten einen Seitenumbruch einfügen oder einen vorhandenen entfernen. Danach wird neu umbrochen. Ohne Eingriff gilt die Regel aus `werkzeuge/umbruch-regel.js`. Ein entfernter Umbruch kann nur wirken, wenn der Inhalt noch auf die Seite passt, sonst sagt die Seite das. Die Einstellungen gehören zur Auswahl und lassen sich zurücksetzen.
+- **Merkkästen verschieben (Lehrkraft, 24.12.2026):** Option mit drei Stellungen: an ihrem Platz (Standard), ans Ende des Abschnitts (hinter die Übungen) oder ans Ende des Bereichs. Zusätzlich ist jeder Merkkasten einzeln entscheidbar. An der alten Stelle steht ein Verweis mit Seitenzahl. Merkkästen, die man für eine Aufgabe braucht, sind in der Quelle gekennzeichnet: Sie bleiben bei der Gesamteinstellung stehen, lassen sich einzeln verschieben und zeigen dann eine Warnung.
 - Seitenzahlen, Inhaltsverzeichnis und Verweise passen sich der Auswahl an.
 - Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
 
@@ -103,5 +145,7 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 ## Git
 
 - Der Ordner gehört `nico`. Claude braucht deshalb bei jedem Git-Befehl `-c safe.directory=/home/claude/selbstlernheft`.
-- Commits: `git -c safe.directory=/home/claude/selbstlernheft -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, nur wenn die Lehrkraft es will. Pushen macht die Lehrkraft.
+- Commits: `git -c safe.directory=/home/claude/selbstlernheft -c user.name=Claude -c user.email=noreply@anthropic.com commit …`, selbstständig nach jedem sinnvollen Arbeitsschritt, **ohne nachzufragen**. Pushen macht die Lehrkraft.
+- **Branches:** Gearbeitet und committet wird auf `beta`. Auf `main` kommt nur, was die Lehrkraft freigegeben hat, je Lernbereich. Freigegebene stehen unter `FREI` in `werkzeuge/einstellungen.py`: Fußzeile ohne „Beta“, Aufgabennummern bleiben fest.
+- Gebaute Dateien (`Heft/Ausgabe/`, PDF und HTML) stehen in `.gitignore` und werden mit `bauen.py` erzeugt. Ins Repo kommen sie erst, wenn ein Heft fertig ist.
 - Nach dem Anlegen von Dateien: `find . -user claude -not -path './.git/*' -exec chmod g+rwX {} +`

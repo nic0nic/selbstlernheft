@@ -18,19 +18,21 @@ Grundlage ist `assets/unternehmen.json` im Skill `bwr-ressourcen` (Adressen, IBA
 | Laufendes Geschäftsjahr | `{{GJ}}`, Abschlussarbeiten zum 31.12.{{GJ}}. Nie eine feste Jahreszahl schreiben (Regel in `CLAUDE.md`) |
 | Hausbank | Donau-Kreditbank AG (`donaubank`), Kreditlinie auf dem Geschäftskonto 70.000,00 € |
 
-**Rolle der Schüler:** Jakob ist ein Freund der Familie und fragt „dich“ um Rat, weil du BwR in der Schule hast. Anrede ist immer „du“.
+**Rolle der Schüler:** Sie arbeiten als Mitarbeiterin oder Mitarbeiter bei Saitgig und bearbeiten Aufgaben für Jakob, wie in der AP. In der Zahl der Beschäftigten und im Organigramm sind sie nicht mitgezählt. Anrede ist immer „du“.
 
 ## Personen
 
 | Name | Aufgabe |
 |---|---|
 | Jakob Seite | Inhaber und Unternehmensleitung |
-| Miriam Achatz | Leitung Verwaltung (Buchhaltung, Personal) |
-| Goran Babić | Leitung Fertigung |
-| Theresa Lugner | Leitung Einkauf und Lager |
-| Emil Sandner | Leitung Verkauf und Marketing |
+| Miriam Furt | Leitung Verwaltung (Buchhaltung, Personal) |
+| Goran Moor | Leitung Fertigung |
+| Theresa Weimut | Leitung Einkauf und Lager |
+| Emil Klapp | Leitung Verkauf und Marketing |
 | Aylin Kurt | Buchhaltung |
 | Ben Hierl | Auszubildender |
+
+Namen von Führungskräften spielen auf Musikerinnen und Musiker an Gitarre oder Bass an: Jakob Seite (Jimmy Page), Miriam Furt (Mary Ford), Goran Moor (Gary Moore), Theresa Weimut (Tina Weymouth), Emil Klapp (Eric Clapton), Carola Kain (Carol Kaye, Leiterin eines Musikladens in LB 01), dazu Paul Kartner (Paul McCartney), Susi Vierer (Suzi Quatro) Abteilungsleiter Hendrich (Jimi Hendrix) der Gründer Markus Knopf (Mark Knopfler) in Übungen und Talia Wilkens (Tal Wilkenfeld, stellvertretende Leitung Fertigung) in der Prüfung von LB 01.
 
 Die übrigen sechs arbeiten in der Fertigung und bleiben namenlos („eine Gitarrenbauerin“). Jakobs Familie: Ehefrau Nora, Tochter Lotte (14).
 
@@ -103,6 +105,11 @@ Neu für dieses Heft (nicht im Skill, im Beleg als freier Name angeben):
 | Eulenried Factoring GmbH | Eulenried 1, 85049 Ingolstadt | Factor |
 | Autohaus Reginger GmbH | Ringstraße 77, 93053 Regensburg | Fuhrpark |
 | Isarschild Versicherung AG | Isarufer 12, 84034 Landshut | Versicherungen |
+| Pressenbau Zwingenbichler GmbH | Schmiedgasse 21, 84453 Mühldorf | Lieferer der Leimpresse (nur Prüfung LB 02) |
+| Plektrum Zwiesler GmbH | Kornweg 3, 94315 Straubing | Kunde, wird insolvent (nur Prüfung LB 05) |
+| Holzhandel Ferchlinger GmbH | Sägmühlweg 14, 94234 Viechtach | Lieferer für Ahornholz (nur Prüfung LB 03) |
+| Werbewerkstatt Loderhofer GmbH | Färbergasse 6, 93047 Regensburg | Werbeagentur (nur Prüfung LB 04) |
+| Naabtal Solar AG | | Aktiengesellschaft, Aktien bei Saitgig (nur Prüfung LB 04) |
 | Helga Brandner | | mögliche stille Gesellschafterin |
 
 Aktiengesellschaften für die Kapitalanlage: Alpenquell Energie AG (Ökostrom), Isarwerk Automation AG (Maschinenbau), Donautal Medizintechnik AG. Kurse legt LB 04 fest.

@@ -1,0 +1,71 @@
+/* Zusätze zum Standardlayout von html-arbeitsblatt, gelten für alle Hefte. Kein eigener Skin. */
+.info{border-left:0;padding-left:0;font-size:10.5pt;line-height:1.38}
+.alltag{font-size:10.5pt}.avor{margin-bottom:1.5mm}.avor p:last-child{margin-bottom:0}
+.titel{margin-bottom:3mm}
+.kap .nr{background:#000;color:#fff;border-radius:2mm;padding:.6mm 2.2mm;font-size:14pt;white-space:nowrap}
+.tn{min-width:11mm}
+.aufgaben{margin-bottom:3.5mm}.aufgaben .task:last-child{margin-bottom:0}
+.task p{margin:0 0 1.6mm}
+.task>p .a,.task>.a{margin-top:1.6mm}
+/* Rechenschemata: Vorzeichen, Text, Betrag */
+.geld .t{width:150mm}.geld .t td{padding:.8mm 2mm;vertical-align:middle}.geld .t td:has(.a){height:7.2mm}
+.geld .t td:first-child{width:11mm;text-align:center;font-weight:bold}.geld .t td:last-child,.geld .t th:last-child{width:34mm;text-align:right;white-space:nowrap}
+.liste .t{width:auto}.liste .t td,.liste .t th{padding:.5mm 2.5mm}.liste .t td:last-child,.liste .t th:last-child{text-align:right;white-space:nowrap}
+.zahlen .t td:nth-last-child(2),.zahlen .t th:nth-last-child(2){text-align:right;white-space:nowrap}
+/* Buchungen und T-Konten. Soll und Haben sind gleich breit: feste Spalten, je 25 % */
+/* Übungen auf dem Block: Konten nur zum Lesen, deshalb niedrige Zeilen */
+.s .liste .task .tk tr:not(.tt) td{height:5.6mm}
+.bz{margin:1mm 0 .5mm}.task .buchungen{margin-left:11mm}
+.tk{table-layout:fixed}.tk tr td:nth-child(n){width:25%}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}.tk .a{font-size:8pt}
+.seiten .tk td{white-space:normal}.seiten.breit .tk tr:not(.tt) td{vertical-align:top}.seiten.breit{grid-template-columns:1fr}
+.s .task .tk tr:not(.tt,.ts) td{border-bottom:calc(var(--linie-dicke,.26)*1mm) solid var(--linie,#7a7a7a)}
+/* Summenstrich wie beim Kontoabschluss (tkonto mit saldo: oder summe: ?) */
+.tk .ts td{border-top:1.5pt solid #000;border-bottom:3pt double #000}
+/* Buchungssatz zum Ausfüllen: ganze Breite, damit auch große Schrift hineinpasst. Feste Spalten, die Lücke füllt ihre Zelle */
+.buchungen:has(.lin){margin-left:0!important}.bs:has(.lin){width:100%;table-layout:fixed}.bs:has(.lin) tr:first-child>td:has(+.an),.bs:has(.lin) tr:first-child>.an~.r{width:21%}.bs:has(.lin) td.an{width:10mm}.bs:has(.lin) .bnr{width:9mm}
+.bs:has(.lin) td .a{display:block;min-width:0!important}
+.summen{display:grid;grid-template-columns:1fr 1fr;max-width:none;margin:0 0 2mm;font-size:9.5pt}.summen>span{text-align:right;padding-right:1mm}
+.vorg{columns:2;column-gap:7mm;margin:1.5mm 0 2mm}.vorg p{break-inside:avoid;padding-left:4mm;text-indent:-4mm;margin-bottom:1.2mm}
+.raster{display:grid;grid-template-columns:26mm 1fr 1fr;border:1pt solid #000;margin:0 0 2mm}.raster>*{padding:1.4mm 2.5mm;border:.6pt solid #000}.raster>b{background:#e6e6e6}.raster p{margin:1mm 0 1.6mm}
+.faelle{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin:0 0 2.5mm}.faelle .tk{margin:1mm 0 1.5mm}.faelle .sal{background:#ddd}.faelle.ein{grid-template-columns:62mm 1fr;align-items:center}.ueb .faelle p{line-height:1.5;margin:0}
+.sch td{padding:.2mm 1.5mm}.sch .e td{border-top:1pt solid #000;font-weight:bold}.sch td:first-child{font-weight:bold;width:7mm;text-align:center}
+.ueb{margin-top:6mm}.fig{margin:1mm auto 2mm}.fig svg{display:block;margin:0 auto}
+.ueb p{line-height:1.45;margin-bottom:2mm}.ueb ul{margin-bottom:1.5mm}
+code{font-family:inherit;font-size:inherit;font-weight:bold;white-space:nowrap}
+.pause{border-top:1.2pt dashed #000;border-bottom:1.2pt dashed #000;padding:2mm 0;margin:4mm 0;text-align:center}
+.vk{background:none;border:.8pt solid #888;font-size:9.5pt}.ap{text-align:right;font-size:10pt;margin:0 0 3mm}.ap{line-height:1.8}.ap b{border:1pt solid #000;padding:.5mm 2mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Zusammenfassung: eng gesetzt, damit sie auf eine Seite passt */
+.zf{font-size:10pt;line-height:1.3;margin-bottom:2.5mm}.zf .t td,.zf .t th{padding:.45mm 2mm}.zf p,.zf ul,.zf .faelle{margin-bottom:1mm}.zf{padding-top:3.5mm;margin-top:4.5mm}.zf .fig{margin:.5mm auto 1mm}.zf .tkonten{margin:0 0 2mm}.zf .faelle{margin-top:2mm}.zf .sch{font-size:9.5pt}
+/* QR-Code zur Online-Lösung: rechts neben Überschrift und Aufgabentext, davor in der Zeile der Überschrift der Link zum Abtippen */
+.qr{float:right;padding:0 0 1.5mm 2mm;position:relative;background:#fff}.qr svg{display:block;width:13mm;height:13mm}
+.qrlink{float:right;font:7pt/1 Arial,sans-serif;margin-top:2.2mm;white-space:nowrap}
+/* Schreiblinien direkt unter einer Lücke: gleicher Abstand wie zwischen den Linien */
+.task:has(>.a)>.ab,.task:has(>p:nth-last-child(2) .a)>p+.ab{margin-top:1.1mm}
+/* Knopf „Hilfe“ am rechten Rand der ersten Zeile einer Aufgabe, neben dem QR-Code. Nicht höher als eine Zeile und so breit wie
+   „(Hilfe)“ im Text, sonst brauchen Aufgaben eine Zeile mehr. hier = im Fließtext */
+.hk{float:right;box-sizing:border-box;height:4.6mm;margin:.1mm 0 0 .8mm;padding:0 1.1mm 0 .4mm;border:1pt solid #000;border-radius:2.3mm;background:#fff;color:#000;font:bold 8pt/4mm Arial,"Liberation Sans",sans-serif;text-decoration:none;text-indent:0;white-space:nowrap}
+.hk::before{content:"?";display:inline-block;width:2.9mm;height:2.9mm;margin-right:.6mm;border-radius:50%;background:#000;color:#fff;font-size:7pt;line-height:3mm;text-align:center;vertical-align:.1mm}
+.hk.hier{float:none;display:inline-block;margin:0 .5mm;vertical-align:-1mm}
+.ak,.aufgaben,.box,.kap,.h3{clear:right}
+/* Zettel, Protokolle, Abmachungen nebeneinander: k1 bis k3 Spalten */
+.karten{display:grid;gap:4mm;margin:1mm 0 2.5mm}.karten.k2{grid-template-columns:1fr 1fr}.karten.k3{grid-template-columns:repeat(3,1fr)}.karten>div{border:1pt solid #000;border-radius:1.5mm;padding:2mm 3mm;background:#fff}.karten p{margin:1mm 0 0}
+/* Lösungstexte in Schaubildern (class="lsg"): im Heft für Schüler unsichtbar */
+.s svg .lsg{visibility:hidden}
+.drittel .t{table-layout:fixed;width:100%}.drittel .t td{vertical-align:top}
+/* Rechenschema mit zwei Betragsspalten: klasse=geld doppelt (vor der Lücke darf eine Kreiszahl stehen). Der Name „zwei“ ist im Standardlayout schon vergeben */
+.geld.doppelt .t{width:160mm}.geld.doppelt .t td:nth-last-child(2),.geld.doppelt .t th:nth-last-child(2){width:36mm;text-align:right;white-space:nowrap}.geld.doppelt .t td:last-child,.geld.doppelt .t th:last-child{width:36mm}
+/* Tabelle links, Diagramm rechts */
+.tabbild{display:grid;grid-template-columns:80mm 1fr;gap:6mm;align-items:center;margin:1mm 0 2mm}.tabbild svg,.tabbild img{display:block;width:100%}.tabbild .t td{height:7mm;padding:.6mm 2mm;vertical-align:middle;text-align:right}.tabbild .t td:first-child{text-align:left;white-space:nowrap}
+/* Text links, Bild oder kleine Tabelle rechts (halb: rechts breiter) */
+.textbild{display:grid;grid-template-columns:1fr 68mm;gap:6mm;align-items:center;margin:0 0 1.5mm}.textbild.halb{grid-template-columns:1fr 88mm}.textbild svg,.textbild img{display:block;width:100%}.textbild .t{width:auto;margin:0}.textbild .t td,.textbild .t th{padding:.5mm 2mm}
+/* Schema mit einer Spalte für Beispiele */
+.sch td:nth-child(3){padding-left:8mm}.sch:has(td:nth-child(3)){margin-bottom:1.5mm}
+/* Feste Wörter der Bausteine ersetzen, je Kasten: stil=--spalte:'Kosten' (statt „Aussage“ bei richtigfalsch), stil=--summe:'Angebotspreis' (statt „Rechnungsbetrag“) */
+[style*="--spalte"] .rf tr>th:first-child,[style*="--summe"] .end>td:first-child{font-size:0}
+[style*="--spalte"] .rf tr>th:first-child::before{content:var(--spalte);font-size:10.5pt}[style*="--summe"] .end>td:first-child::before{content:var(--summe);font-size:9.5pt}
+/* Tabellen mit mehreren Betragsspalten: werte = Text, Beträge …; rechne = Vorzeichen, Text, Beträge … */
+.werte .t td:nth-child(n+2),.werte .t th:nth-child(n+2),.rechne .t td:nth-child(n+3),.rechne .t th:nth-child(n+3){text-align:right;white-space:nowrap}
+.rechne .t td:first-child{width:11mm;text-align:center;font-weight:bold}
+.werte .t td:has(.a),.rechne .t td:has(.a){height:7.2mm}
+/* Bruch: <span class="bruch"><span>oben</span><span>unten</span></span> */
+.bruch{display:inline-block;vertical-align:middle;text-align:center;line-height:1.3;margin:0 1mm}.bruch>span{display:block;padding:.4mm 1.5mm}.bruch>span:first-child{border-bottom:1pt solid currentColor}

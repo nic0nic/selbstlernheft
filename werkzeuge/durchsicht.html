@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selbstlernhefte BwR durchsehen</title>
+<style>
+:root{--tinte:#1d2733;--leise:#5d6b7a;--rahmen:#d5dbe1;--grund:#eef1f4;--karte:#fff;--akz:#0b5c8a;--akz-h:#e2eff7;--offen:#a34a00;--offen-h:#fdf0e3;--ich:#6a4bb0;--ich-h:#f0ebfa;--ok:#2c6e49}
+.app,.app *{box-sizing:border-box}
+html,body{height:100%;margin:0}
+.app{display:grid;grid-template:auto 1fr/280px minmax(0,1fr);height:100%;font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--tinte);background:var(--grund)}
+.app button{font:inherit;color:inherit;background:var(--karte);border:1px solid var(--rahmen);border-radius:6px;padding:5px 11px;cursor:pointer}
+.app button:hover{border-color:var(--akz)}
+.app button:focus-visible,.app textarea:focus-visible,.app a:focus-visible,.app summary:focus-visible{outline:2px solid var(--akz);outline-offset:1px}
+.app button.voll{background:var(--akz);border-color:var(--akz);color:#fff}
+.app button[disabled]{opacity:.4;cursor:default}
+.oben{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;background:var(--karte);border-bottom:1px solid var(--rahmen);z-index:5}
+.oben .wo{flex:1 1 220px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.oben .wo small{display:block;font-weight:400;color:var(--leise);overflow:hidden;text-overflow:ellipsis}
+#passt.an{background:var(--ok);border-color:var(--ok);color:#fff}
+#menue{display:none}
+.nav{overflow:auto;background:var(--karte);border-right:1px solid var(--rahmen);padding:10px 8px 40px;font-size:14px}
+.nav details{margin:0 0 2px}.nav summary{cursor:pointer;padding:5px 6px;border-radius:5px;font-weight:600}
+.nav summary:hover,.nav a:hover{background:var(--grund)}
+.nav h2{font-size:15px;margin:14px 6px 4px}
+.nav a{display:flex;gap:6px;align-items:baseline;color:inherit;text-decoration:none;padding:4px 6px 4px 14px;border-radius:5px}
+.nav a.dok{font-weight:600;padding-left:12px}.nav a.e2{padding-left:20px}.nav a.e3{padding-left:32px}
+.nav a.hier{background:var(--akz-h);color:var(--akz)}
+.nav a span:first-child{flex:1;min-width:0}
+.nav .z{font-size:12px;border-radius:9px;padding:0 6px;background:var(--ich-h);color:var(--ich)}.nav .z.o{background:var(--offen-h);color:var(--offen)}.nav .h{color:var(--ok);font-weight:700}
+.filter{padding:6px;color:var(--leise);border-bottom:1px solid var(--rahmen);margin-bottom:4px}.filter label{display:block;padding:2px 0;cursor:pointer;color:var(--tinte)}
+#rolle{overflow:auto;position:relative}
+#flaeche{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;max-width:1240px;margin:0 auto;padding:18px 18px 60vh}
+#inhalt{min-width:0;position:relative}
+#karten{position:relative}
+.karte{position:absolute;left:0;right:0;background:var(--karte);border:1px solid var(--rahmen);border-radius:8px;padding:7px 10px;font-size:13.5px;line-height:1.4;cursor:pointer;overflow-wrap:anywhere}
+.karte.offen{background:var(--offen-h);border-color:#e8c39c}.karte.ich{background:var(--ich-h);border-color:#c9b9ea}
+.karte.aktiv{border-color:var(--akz);box-shadow:0 3px 14px #1d273333;z-index:2;cursor:default}
+.karte .k{display:flex;gap:6px;justify-content:space-between;font-size:12px;color:var(--leise)}
+.karte .k b{white-space:nowrap}.karte.offen .k b{color:var(--offen)}.karte.ich .k b{color:var(--ich)}.karte .k b.ok{color:var(--ok)}
+.karte .t{font-weight:600}.karte:not(.aktiv) .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.karte.fertig:not(.aktiv){padding:4px 10px}.karte.fertig:not(.aktiv) .t{font-weight:400;-webkit-line-clamp:1}.karte.fertig:not(.aktiv) .k span{display:none}
+.karte .zu{display:none}
+.karte .mehr{display:none}.karte.aktiv .mehr{display:block;max-height:58vh;overflow:auto;overflow-wrap:anywhere}
+.karte .mehr p,.karte .mehr ul{margin:6px 0}.karte .mehr ul,.karte .mehr ol{padding-left:18px}
+.karte .mehr table{border-collapse:collapse;font-size:12px;margin:6px 0}.karte .mehr td,.karte .mehr th{border:1px solid var(--rahmen);padding:2px 5px;text-align:left;vertical-align:top}
+.karte .mehr blockquote{margin:6px 0;padding-left:8px;border-left:2px solid var(--rahmen)}
+.karte.ich.erledigt{background:#f3f7f1;border-color:#bcd3b4}.karte.ich .k b.ok{color:var(--ok)}
+.karte .antwort{border-top:1px solid var(--rahmen);margin-top:6px}
+.karte .text{white-space:pre-wrap;overflow-wrap:anywhere}.karte .zitat{color:var(--leise);font-style:italic;overflow-wrap:anywhere}
+.karte .kn{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.karte .kn button{padding:3px 9px;font-size:13px}
+.karte textarea{width:100%;min-height:84px;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rahmen);border-radius:6px;resize:vertical;margin-top:6px;background:#fff;color:var(--tinte)}
+#plus{position:absolute;z-index:4;width:30px;height:30px;padding:0!important;border-radius:50%!important;font-size:19px!important;line-height:1;background:var(--ich)!important;color:#fff!important;border:0!important}
+#blase{position:fixed;z-index:11;background:var(--ich)!important;color:#fff!important;border:0!important;box-shadow:0 3px 12px #0005}
+[hidden]{display:none!important}
+.m-ich{box-shadow:inset 3px 0 0 var(--ich)}.m-offen{box-shadow:inset 3px 0 0 #d9822b}.m-aktiv{outline:2px solid var(--akz);outline-offset:2px}.m-hover{background-color:#6a4bb014}
+::highlight(ich){background:#ddd0f7}
+#melde{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--tinte);color:#fff;padding:9px 16px;border-radius:7px;z-index:20;max-width:90vw}
+.text10{background:var(--karte);border:1px solid var(--rahmen);border-radius:8px;padding:26px 34px;line-height:1.55}
+.text10 h1{font-size:25px;line-height:1.25;margin:0 0 12px}.text10 h2{font-size:20px;margin:36px 0 10px;border-bottom:1px solid var(--rahmen);padding-bottom:4px}.text10 h3{font-size:17px;margin:28px 0 8px}
+.text10 table{border-collapse:collapse;margin:10px 0;font-size:14px;display:block;overflow-x:auto}.text10 td,.text10 th{border:1px solid var(--rahmen);padding:4px 8px;vertical-align:top;text-align:left}.text10 th{background:var(--grund)}
+.text10 pre,.karte pre{overflow-x:auto;max-width:100%;font-size:13px;line-height:1.35}
+.text10 code,.karte code{background:#e9edf1;border-radius:3px;padding:0 3px;font-size:.92em}.text10 li{margin:3px 0}
+.app dialog{border:1px solid var(--rahmen);border-radius:10px;max-width:520px;padding:20px 24px;color:var(--tinte)}
+@media(max-width:1180px){.app{grid-template-columns:minmax(0,1fr)}#menue{display:inline-block}.nav{position:fixed;inset:0 auto 0 0;width:300px;max-width:88vw;z-index:12;transform:translateX(-102%);visibility:hidden}.nav.auf{transform:none;visibility:visible;box-shadow:0 0 40px #0006}}
+@media(max-width:860px){#flaeche{display:block;padding:10px 8px 50vh}.text10{padding:14px}
+#karten{position:static}.karte{display:none}.karte.aktiv{display:block;position:fixed;top:auto!important;bottom:0;left:0;right:0;border-radius:12px 12px 0 0;z-index:10;padding:12px 14px 16px}
+.karte.aktiv .mehr{max-height:46vh}
+.karte.aktiv .k{padding-right:40px}.app .karte.aktiv .zu{display:block;position:absolute;top:4px;right:6px;padding:1px 10px;font-size:18px}}
+@media(max-width:520px){.oben{gap:5px;padding:6px 8px}.app .oben button{padding:3px 8px;font-size:13px}.oben .wo{flex-basis:130px;font-size:14px}}
+.heft{
+/*HEFTCSS*/
+}
+.heft{background:none!important}.heft .page{margin:0 auto 6mm!important;border:1px solid #c4ccd4}
+</style></head>
+<body><div class="app">
+<header class="oben">
+<button id="menue">Kapitel</button>
+<button id="zurueck" aria-label="Voriger Abschnitt">‹</button><button id="weiter" aria-label="Nächster Abschnitt">›</button>
+<div class="wo" id="wo"></div>
+<button id="passt">Abschnitt passt</button>
+<button id="hilfe">So geht’s</button>
+<button id="laden">Laden</button><button id="kopieren">Kopieren</button><button id="sichern" class="voll">Feedback speichern</button>
+<input type="file" id="datei" accept=".md,.json,.txt" hidden>
+</header>
+<nav class="nav" id="nav" aria-label="Kapitel"></nav>
+<main id="rolle" tabindex="-1"><div id="flaeche"><div id="inhalt"></div><div id="karten"></div></div></main>
+<button id="plus" hidden aria-label="Diese Stelle kommentieren">+</button>
+<button id="blase" hidden>Kommentieren</button>
+<div id="melde" role="status" hidden></div>
+<dialog id="dlg"><h2 style="margin-top:0">So geht’s</h2>
+<ul style="padding-left:18px"><li><b>Kommentieren:</b> Text markieren und „Kommentieren“ drücken. Oder über eine Stelle fahren (am Tablet: antippen) und auf <b>+</b> klicken.</li>
+<li><b>Fragen an dich</b> sind orange. „Vorschlag passt“ genügt als Antwort.</li>
+<li><b>Frühere Kritik</b> steht weiß daneben. Ein Klick zeigt den ganzen Text und was daraus wurde. „Eingearbeitet“ stammt aus den Berichten und wurde nicht Punkt für Punkt neu geprüft.</li>
+<li><b>Abschnitt passt</b> hakt den Abschnitt links ab.</li>
+<li><b>Feedback speichern:</b> Lege die Datei in den Austausch und sag Claude Bescheid. Oder „Kopieren“ und in den Chat einfügen.</li></ul>
+<p>Deine Kommentare bleiben in diesem Browser erhalten. Auf einem anderen Gerät holst du sie mit „Laden“ aus der gespeicherten Datei.</p>
+<form method="dialog"><button class="voll">Alles klar</button></form></dialog>
+</div>
+<!--VORLAGEN-->
+<script type="application/json" id="daten">/*DATEN*/</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s),D=JSON.parse($('daten').textContent),KEY='selbstlernheft-durchsicht-1';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let S={komm:[],passt:{},wo:null,filter:{fertig:true,abgelehnt:true},gesehen:false};
+try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+let gespeichertOk=true;
+const sichere=()=>{S.entwurf=entwurf;try{localStorage.setItem(KEY,JSON.stringify(S));gespeichertOk=true}catch(e){if(gespeichertOk)melde('Der Browser speichert hier nichts. Bitte „Feedback speichern“ nutzen, bevor du die Seite schließt.');gespeichertOk=false}};
+let dok=null,aktiv=null,entwurf=S.entwurf||null,stellen=[],meldeT,fest=null;
+const melde=t=>{const m=$('melde');m.textContent=t;m.hidden=false;clearTimeout(meldeT);meldeT=setTimeout(()=>m.hidden=true,4500)};
+const norm=t=>t.replace(/[\s\u00a0]+/g,' ').trim();
+const dokVon=i=>D.doks.find(d=>d.id===i);
+const BLOCK='.task,.bz,h1,h2,h3,p,li,tr,.fig,.beleg,.tsub,.allt,.uebt';
+const inh=$('inhalt'),rolle=$('rolle'),blocks=()=>inh.querySelectorAll(BLOCK);
+const antwortZu=id=>S.komm.filter(k=>k.zu===id);
+const antwortAn=c=>{const a=D.antworten[c.id];return a&&(!c.zeit||c.zeit<=a[2])?a:null}; // nach einer Änderung gilt die alte Antwort nicht mehr
+const notizOffen=n=>n.status==='offen'&&!antwortZu(n.id).length;
+
+/* ---------- Navigation ---------- */
+function baueNav(){
+  const nav=$('nav'),offenVorher=new Set([...nav.querySelectorAll('details[open]')].map(d=>d.dataset.k)),y=nav.scrollTop;nav.textContent='';
+  const f=el('div','filter');
+  for(const [k,t] of [['fertig','Eingearbeitete Kritik zeigen'],['abgelehnt','Abgelehnte und teilweise umgesetzte zeigen']]){
+    const l=el('label'),c=el('input');c.type='checkbox';c.checked=S.filter[k];c.onchange=()=>{S.filter[k]=c.checked;sichere();karten()};l.append(c,' '+t);f.append(l)}
+  nav.append(f);
+  let kl='',lb='',box=nav;
+  for(const d of D.doks){
+    if(d.klasse!==kl){kl=d.klasse;nav.append(el('h2','',kl==='10 II'?'Klasse 10 II: Konzepte':'Klasse 9 II: fertige Hefte'))}
+    if(d.klasse+d.lb!==lb){lb=d.klasse+d.lb;const de=el('details');de.dataset.k=lb;de.append(el('summary','',d.lb));nav.append(de);box=de;
+      de.open=offenVorher.has(lb)||(dok&&dok.klasse+dok.lb===lb)}
+    const a=el('a','dok');a.href='#'+d.id;a.dataset.i=d.id;a.append(el('span','',d.titel));
+    const o=D.notizen.filter(n=>n.dok===d.id&&notizOffen(n)).length,m=S.komm.filter(k=>k.dok===d.id&&!antwortAn(k)).length;
+    if(o){const z=el('span','z o',o);z.title=o+' offene Fragen oder Hinweise';a.append(z)}
+    if(m){const z=el('span','z',m);z.title=m+' eigene Kommentare ohne Antwort';a.append(z)}
+    if(S.passt[d.id])a.append(el('span','h','✓'));
+    box.append(a);
+    for(const n of d.nav){if(n.ebene===1&&d.art==='md')continue;
+      const b=el('a','e'+n.ebene);b.href='#'+n.id;b.dataset.i=n.id;b.append(el('span','',n.text));if(S.passt[n.id])b.append(el('span','h','✓'));box.append(b)}
+  }
+  nav.scrollTop=y;hier();
+}
+const folge=D.doks.flatMap(d=>[{id:d.id,d,t:d.titel},...d.nav.filter(n=>!(n.ebene===1&&d.art==='md')).map(n=>({id:n.id,d,t:n.text}))]);
+function jetzt(){
+  if(!dok)return folge[0];
+  if(fest&&fest.x.d===dok&&Math.abs(rolle.scrollTop-fest.top)<2)return fest.x; // gewählter Abschnitt, auch wenn man nicht bis oben scrollen kann
+  fest=null;
+  const oben=rolle.getBoundingClientRect().top+70;let r=folge.find(x=>x.id===dok.id);
+  for(const n of dok.nav){const e=$(n.id);if(e&&e.getBoundingClientRect().top<=oben){const x=folge.find(x=>x.id===n.id);if(x)r=x}}
+  return r;
+}
+let hierId='';
+function hier(){
+  if(!dok)return; // sonst überschreibt der erste Aufruf beim Start die gemerkte Stelle
+  const j=jetzt();
+  $('wo').textContent=j.id===j.d.id?j.d.titel:j.t;$('wo').append(el('small','','Klasse '+j.d.klasse+' · '+j.d.lb+(j.id===j.d.id?'':' · '+j.d.titel)));
+  const an=!!S.passt[j.id];$('passt').className=an?'an':'';$('passt').textContent=an?'✓ Passt':(j.id===j.d.id?'Kapitel passt':'Abschnitt passt');$('passt').setAttribute('aria-pressed',an);
+  const i=folge.indexOf(j);$('zurueck').disabled=i<1;$('weiter').disabled=i>=folge.length-1;
+  for(const a of $('nav').querySelectorAll('a')){const h=a.dataset.i===j.id;a.classList.toggle('hier',h);if(h&&hierId!==j.id)a.scrollIntoView({block:'nearest'})}
+  hierId=j.id;if(S.wo!==j.id){S.wo=j.id;sichere()}
+}
+function geh(id){
+  const d=D.doks.find(d=>d.id===id||d.nav.some(n=>n.id===id));if(!d)return;
+  zeige(d);const e=id===d.id?null:$(id);
+  rolle.scrollTop=e?e.getBoundingClientRect().top-rolle.getBoundingClientRect().top+rolle.scrollTop-14:0;
+  fest={x:folge.find(x=>x.id===id),top:rolle.scrollTop};if(!fest.x)fest=null;
+  $('nav').classList.remove('auf');hier();
+}
+function zeige(d){
+  if(dok===d)return;dok=d;aktiv=null;$('plus').hidden=true;
+  inh.className=d.art==='md'?'text10':'heft '+d.art;inh.replaceChildren($('t-'+d.id).content.cloneNode(true));
+  passeBreite();for(const x of $('nav').querySelectorAll('details'))if(x.dataset.k===d.klasse+d.lb)x.open=true;
+  karten();
+}
+function passeBreite(){
+  inh.style.zoom='';if(!dok||dok.art==='md')return;
+  const p=inh.querySelector('.page');if(p)inh.style.zoom=Math.min(1,inh.clientWidth/(p.offsetWidth+4)).toFixed(3);
+}
+
+/* ---------- Stellen finden ---------- */
+const woerter=t=>new Set((t.toLowerCase().match(/[a-zäöüß]{4,}|\d[\d.,]*\d/g)||[]));
+function abschnittVon(e){let r=null;for(const n of dok.nav){const h=$(n.id);if(h&&(h===e||h.compareDocumentPosition(e)&4))r=n}return r}
+function ankerNotiz(n){
+  if(dok.art!=='md'){
+    const tn=[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===n.anker);
+    if(tn)return tn.closest('.task')||tn.parentElement;
+    const ab=n.anker.split('.').slice(0,2).join('.');
+    const h=[...inh.querySelectorAll('h2.kap .nr')].find(t=>norm(t.textContent)===ab);
+    if(h)return h.parentElement;
+    const nah=[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent).startsWith(ab+'.'));
+    return nah?nah.closest('.task')||nah.parentElement:inh.querySelector('h1');
+  }
+  const passt=t=>n.anker.startsWith('10.')?t.split(' ').includes(n.anker):t.includes(n.anker);
+  const i=dok.nav.findIndex(x=>passt(x.text));if(i<0)return inh.querySelector('h1');
+  const start=$(dok.nav[i].id),ende=dok.nav.slice(i+1).find(x=>x.ebene<=dok.nav[i].ebene),bis=ende&&$(ende.id);
+  if(n.art==='hinweis')return start;
+  const kand=[...blocks()].filter(b=>(start.compareDocumentPosition(b)&4)&&!(bis&&(bis===b||bis.compareDocumentPosition(b)&4))&&!b.querySelector(BLOCK));
+  const texte=kand.map(b=>woerter(b.textContent)),such=[...woerter(n.suche||n.titel)];
+  const gew={};for(const w of such){const c=texte.filter(t=>t.has(w)).length;gew[w]=c?Math.log(1+kand.length/c):0}
+  let best=start,wert=4.5;
+  kand.forEach((b,k)=>{let s=0;for(const w of such)if(texte[k].has(w))s+=gew[w];s/=Math.pow(Math.max(texte[k].size,8)/8,.35);if(s>wert){wert=s;best=b}});
+  return best;
+}
+function ankerKomm(k){
+  if(k.zu){const n=D.notizen.find(n=>n.id===k.zu&&n.titel===k.zuTitel)||D.notizen.find(n=>n.titel===k.zuTitel);if(n)return ankerNotiz(n)}
+  const b=blocks(),t=e=>norm(e.textContent).slice(0,90);
+  if(b[k.nr]&&t(b[k.nr])===k.block)return b[k.nr];
+  const nr=(k.stelle||'').match(/^Aufgabe ([\d.]+)/),tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
+  return [...b].find(e=>t(e)===k.block)||(tn&&(tn.closest('.task')||tn.parentElement))||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
+}
+function bereich(e,zitat){
+  if(!zitat)return null;const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let s='',pos=[],n;
+  while(n=w.nextNode())for(let i=0;i<n.data.length;i++){const c=/[\s\u00a0]/.test(n.data[i])?' ':n.data[i];if(c===' '&&s.endsWith(' '))continue;s+=c;pos.push([n,i])}
+  const i=s.indexOf(zitat);if(i<0)return null;const r=document.createRange(),a=pos[i],z=pos[i+zitat.length-1];r.setStart(a[0],a[1]);r.setEnd(z[0],z[1]+1);return r;
+}
+
+/* ---------- Karten ---------- */
+const NAME={offen:'offen',umgesetzt:'eingearbeitet',teilweise:'teilweise umgesetzt',abgelehnt:'abgelehnt'};
+const knopf=(t,f,c)=>{const b=el('button',c,t);b.onclick=e=>{e.stopPropagation();f()};return b};
+function karten(){
+  if(!dok)return;const box=$('karten');box.textContent='';stellen=[];
+  for(const e of inh.querySelectorAll('.m-ich,.m-offen,.m-aktiv'))e.classList.remove('m-ich','m-offen','m-aktiv');
+  const hl=[];
+  for(const n of D.notizen){
+    if(n.dok!==dok.id)continue;const off=notizOffen(n);
+    if(n.status==='umgesetzt'&&!S.filter.fertig||(n.status==='abgelehnt'||n.status==='teilweise')&&!S.filter.abgelehnt)continue;
+    const e=ankerNotiz(n),k=el('article','karte '+(off?'offen':n.status==='umgesetzt'?'fertig':''));
+    const kz=el('div','k');kz.append(el('span','',n.quelle),el('b',n.status==='umgesetzt'?'ok':'',n.status==='offen'&&!off?'beantwortet':NAME[n.status]));
+    const m=el('div','mehr');m.innerHTML=n.html;if(n.antwort){const a=el('div','antwort');a.innerHTML=n.antwort;m.append(a)}
+    const kn=el('div','kn');
+    if(n.art==='frage'&&!antwortZu(n.id).length)kn.append(knopf('Vorschlag passt',()=>neu({zu:n.id,zuTitel:n.titel,text:'Vorschlag passt.'},true),'voll'));
+    kn.append(knopf(n.art==='frage'?'Anders …':'Antworten',()=>neu({zu:n.id,zuTitel:n.titel,text:''})));m.append(kn);
+    k.append(kz,el('div','t',n.titel),m);setze(k,n.id,e);if(off)e.classList.add('m-offen');
+  }
+  for(const c of [...S.komm.filter(c=>c.dok===dok.id),...(entwurf&&entwurf.dok===dok.id?[entwurf]:[])]){
+    const e=ankerKomm(c),k=el('article','karte ich'),kz=el('div','k');const re=antwortAn(c);
+    kz.append(el('span','',c.zu?'Antwort auf „'+c.zuTitel+'“':c.stelle),el('b',re&&re[0]==='umgesetzt'?'ok':'',re?NAME[re[0]]:'du'));k.append(kz);if(re)k.classList.add('erledigt');
+    if(c.zitat)k.append(el('div','zitat','„'+(c.zitat.length>140?c.zitat.slice(0,140)+' …':c.zitat)+'“'));
+    if(c.offen){
+      const t=el('textarea');t.value=c.text;t.placeholder='Was soll anders werden? Was gefällt dir?';t.setAttribute('aria-label','Kommentar');t.oninput=()=>{c.neuText=t.value;sichere()};
+      const fertig=()=>{const x=t.value.trim();if(!x){t.focus();return}c.text=x;delete c.neuText;delete c.offen;c.zeit=new Date().toISOString();if(c===entwurf){S.komm.push(c);entwurf=null}sichere();baueNav();karten()};
+      t.onkeydown=ev=>{if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey))fertig();if(ev.key==='Escape'){if(t.value.trim()&&t.value!==c.text)melde('Zum Verwerfen „Abbrechen“ drücken.');else ab()}};
+      const ab=()=>{if(c===entwurf)entwurf=null;delete c.offen;delete c.neuText;aktiv=null;sichere();karten()};
+      if(c.neuText!=null)t.value=c.neuText;const kn=el('div','kn');kn.append(knopf('Fertig',fertig,'voll'),knopf('Abbrechen',ab));k.append(t,kn);
+      requestAnimationFrame(()=>t.focus({preventScroll:true}));
+    }else{
+      k.append(el('div','text',c.text));if(re){const a=el('div','antwort');a.append(el('b','','Claude: '),re[1]);k.append(a)}const m=el('div','mehr'),kn=el('div','kn');
+      kn.append(knopf('Ändern',()=>{c.offen=true;karten()}),knopf('Löschen',()=>{const i=S.komm.indexOf(c);S.komm.splice(i,1);sichere();aktiv=null;baueNav();karten();melde('Kommentar gelöscht.')}));m.append(kn);k.append(m);
+    }
+    setze(k,c.id,e);e.classList.add('m-ich');const r=bereich(e,c.zitat);if(r)hl.push(r);
+  }
+  if(window.CSS&&CSS.highlights){CSS.highlights.delete('ich');if(hl.length)CSS.highlights.set('ich',new Highlight(...hl))}
+  stellen.forEach((s,i)=>s.i=i);ordne();
+}
+function setze(k,id,e){k.dataset.id=id;k.tabIndex=0;k.onclick=ev=>{if(aktiv!==id)waehle(id)};k.onkeydown=ev=>{if(ev.target===k&&ev.key==='Enter')waehle(id)};const zu=knopf('×',()=>{aktiv=null;ordne()},'zu');zu.setAttribute('aria-label','Karte schließen');k.append(zu);$('karten').append(k);stellen.push({k,id,e})}
+function waehle(id,hin){aktiv=id;ordne();const s=stellen.find(s=>s.id===id);if(!s)return;
+  const r=s.e.getBoundingClientRect(),o=rolle.getBoundingClientRect();if(hin||r.bottom<o.top+10||r.top>o.bottom-90)rolle.scrollTop+=r.top-o.top-120}
+function ordne(){
+  const o=$('karten').getBoundingClientRect().top;
+  for(const s of stellen){s.y=Math.max(0,s.e.getBoundingClientRect().top-o);s.k.classList.toggle('aktiv',s.id===aktiv);s.e.classList.remove('m-aktiv')}
+  stellen.sort((a,b)=>a.y-b.y||a.i-b.i);const h=stellen.map(s=>s.k.offsetHeight),a=stellen.findIndex(s=>s.id===aktiv);
+  let u=0;stellen.forEach((s,i)=>{s.top=i===a?s.y:Math.max(s.y,u);u=s.top+h[i]+6});
+  if(a>=0){stellen[a].e.classList.add('m-aktiv');let ob=stellen[a].top;for(let i=a-1;i>=0;i--){if(stellen[i].top+h[i]+6<=ob)break;stellen[i].top=ob-h[i]-6;ob=stellen[i].top}}
+  for(const s of stellen)s.k.style.top=s.top+'px';
+}
+function neu(x,sofort){
+  if(entwurf&&(entwurf.neuText||'').trim()&&!sofort){if(entwurf.dok!==dok.id)geh(entwurf.dok);waehle(entwurf.id,true);melde('Schließe zuerst den angefangenen Kommentar ab.');return}
+  const c={id:'k'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),dok:dok.id,...x};
+  if(c.zu){const n=D.notizen.find(n=>n.id===c.zu),ab=abschnittVon(ankerNotiz(n));c.abschnitt=ab?ab.text:'';c.stelle=''}
+  if(sofort){c.zeit=new Date().toISOString();S.komm.push(c);sichere();baueNav();aktiv=null;karten();return}
+  c.offen=true;entwurf=c;aktiv=c.id;sichere();karten();
+  if(matchMedia('(max-width:860px)').matches)waehle(c.id,true); // Stelle über das Blatt am unteren Rand holen
+}
+function neuAn(e,zitat){
+  const ab=abschnittVon(e),tn=e.closest('.task')?.querySelector('.tn'),s=e.closest('.page');
+  const seite=s?[...inh.querySelectorAll('.page')].indexOf(s)+1:0;
+  neu({nr:[...blocks()].indexOf(e),block:norm(e.textContent).slice(0,90),abschnitt:ab?ab.text:'',zitat:zitat||'',text:'',
+    stelle:tn?'Aufgabe '+norm(tn.textContent):seite?'Seite '+seite:(ab?ab.text:dok.titel)});
+}
+
+/* ---------- Auswählen ---------- */
+let ziel=null;
+const blockVon=n=>{const e=(n.nodeType===1?n:n.parentElement),b=e&&e.closest(BLOCK);return b&&inh.contains(b)?b:null};
+function plusAn(b){
+  if(ziel)ziel.classList.remove('m-hover');ziel=b;if(!b){$('plus').hidden=true;return}
+  b.classList.add('m-hover');const r=b.getBoundingClientRect(),o=rolle.getBoundingClientRect(),i=inh.getBoundingClientRect();
+  $('plus').hidden=false;$('plus').style.position='fixed';$('plus').style.left=Math.min(i.right-15,innerWidth-36)+'px';$('plus').style.top=Math.max(o.top+4,Math.min(r.top,o.bottom-40))+'px';
+}
+inh.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'){const b=blockVon(e.target);if(!b||b===ziel)return;
+  if(ziel&&b.contains(ziel)){const r=ziel.getBoundingClientRect();if(e.clientY>=r.top&&e.clientY<=r.bottom)return} // auf dem Weg zum „+“ nicht zum umgebenden Block springen
+  plusAn(b)}});
+inh.addEventListener('click',e=>{const a=e.target.closest('a[href]');
+  if(a&&!a.getAttribute('href').startsWith('#')){e.preventDefault(); // relative Links führen sonst von der Seite weg
+    const h=a.getAttribute('href'),m=h.match(/^LB(?:%20| )0(\d)\//);if(/^https?:/.test(h))open(h,'_blank','noopener');else if(m&&dokVon('k10-'+m[1]))geh('k10-'+m[1]);else melde('Diese Datei ist nicht Teil der Seite.');return}
+  const b=blockVon(e.target);if(!b)return;plusAn(b);if(!getSelection().isCollapsed)return;
+  const s=stellen.filter(s=>s.e===b||s.e.contains(b)&&s.e.matches('.task,li,tr'));const offen=entwurf&&aktiv===entwurf.id;if(s.length&&!offen){const f=s.find(x=>x.k.matches('.ich'))||s.find(x=>x.k.matches('.offen'))||s[0];waehle(f.id)}else if(!offen&&aktiv){aktiv=null;ordne()}});
+$('plus').onclick=()=>{if(ziel){const b=ziel;neuAn(b,'')}};
+document.addEventListener('selectionchange',()=>{
+  const s=getSelection(),b=$('blase');if(s.isCollapsed||!s.rangeCount||!norm(s.toString())||!inh.contains(s.anchorNode)||!inh.contains(s.focusNode)){b.hidden=true;return}
+  const r=s.getRangeAt(0).getBoundingClientRect();b.hidden=false;b.style.left=Math.max(8,Math.min(r.left+r.width/2-60,innerWidth-140))+'px';b.style.top=Math.min(r.bottom+8,innerHeight-50)+'px'});
+$('blase').onpointerdown=e=>e.preventDefault();
+$('blase').onclick=()=>{const s=getSelection();if(!s.rangeCount)return;const r=s.getRangeAt(0),b=blockVon(r.startContainer)||blockVon(r.endContainer)||blockVon(r.commonAncestorContainer);
+  const z=norm(s.toString()).slice(0,600);if(!b)return;s.removeAllRanges();$('blase').hidden=true;neuAn(b,z)};
+
+/* ---------- Ausgabe ---------- */
+function bericht(mitDaten){
+  let t='# Feedback zu den Selbstlernheften\n\nSeite vom '+D.stand+', gespeichert am '+new Date().toLocaleString('de-DE')+'\n';
+  for(const d of D.doks){
+    const k=S.komm.filter(k=>k.dok===d.id&&!antwortAn(k)),p=[d,...d.nav].filter(x=>S.passt[x.id]).map(x=>x===d?'ganzes Kapitel':x.text);
+    if(!k.length&&!p.length)continue;t+='\n## '+d.klasse+' · '+d.lb+' · '+d.titel+'\n';
+    if(p.length)t+='\n**Passt:** '+p.join('; ')+'\n';
+    const pos=x=>{const i=d.nav.findIndex(n=>n.text===x.abschnitt);return i*1e5+(x.nr||0)};
+    for(const c of k.sort((a,b)=>pos(a)-pos(b))){t+='\n### '+(c.abschnitt||d.titel)+(c.stelle&&c.stelle!==c.abschnitt?' · '+c.stelle:'')+'\n';
+      if(c.zu){const n=D.notizen.find(n=>n.titel===c.zuTitel);t+='Antwort auf „'+c.zuTitel+'“'+(n?' ('+n.quelle+')':'')+'\n'}
+      else t+='> '+(c.zitat||c.block)+'\n';
+      t+='\n'+c.text+'\n'}
+  }
+  if(mitDaten)t+='\n---\nDaten zum Wiedereinlesen:\n\n```json\n'+JSON.stringify({komm:S.komm.map(({offen,neuText,...r})=>r),passt:S.passt})+'\n```\n';
+  return t;
+}
+const leer=()=>{if(entwurf||S.komm.some(k=>k.offen))melde('Ein Kommentar ist noch offen und fehlt in der Ausgabe. Drücke dort „Fertig“.');
+  if(S.komm.some(k=>!antwortAn(k))||Object.values(S.passt).some(Boolean))return false;melde('Kein neues Feedback vorhanden.');return true};
+$('sichern').onclick=()=>{if(leer())return;const a=el('a');a.href=URL.createObjectURL(new Blob([bericht(true)],{type:'text/markdown'}));a.download='Feedback Selbstlernhefte '+new Date().toLocaleDateString('sv')+'.md';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+$('kopieren').onclick=async()=>{if(leer())return;const t=bericht(false);
+  try{await navigator.clipboard.writeText(t)}catch(e){const x=el('textarea');x.value=t;document.body.append(x);x.select();const ok=document.execCommand('copy');x.remove();if(!ok){melde('Kopieren geht hier nicht. Nutze „Feedback speichern“.');return}}
+  melde('Feedback kopiert. Du kannst es jetzt in den Chat einfügen.')};
+$('laden').onclick=()=>$('datei').click();
+$('datei').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{const t=(await f.text()).replace(/\r/g,''),m=t.match(/```json\n([^\n]*)\n```\s*$/) // nur der Datenblock am Ende, nicht ``` aus einem Kommentar
+,x=JSON.parse(m?m[1]:t);if(!Array.isArray(x.komm))throw 0;let n=0;
+    for(const k of x.komm)if(k&&typeof k.text==='string'&&dokVon(k.dok)&&!S.komm.some(s=>s.id===k.id)){S.komm.push(k);n++}
+    Object.assign(S.passt,x.passt||{});sichere();baueNav();karten();melde(n+(n===1?' Kommentar':' Kommentare')+' geladen.')}
+  catch(e){melde('In dieser Datei steckt kein gespeichertes Feedback.')}};
+$('passt').onclick=()=>{const j=jetzt();if(S.passt[j.id])delete S.passt[j.id];else S.passt[j.id]=true;sichere();baueNav()};
+$('zurueck').onclick=()=>geh(folge[folge.indexOf(jetzt())-1].id);
+$('weiter').onclick=()=>geh(folge[folge.indexOf(jetzt())+1].id);
+$('menue').onclick=e=>{e.stopPropagation();$('nav').classList.toggle('auf')};
+rolle.addEventListener('pointerdown',()=>$('nav').classList.remove('auf'));
+$('hilfe').onclick=()=>$('dlg').showModal();
+$('nav').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();geh(a.dataset.i)}};
+let rs;rolle.addEventListener('scroll',()=>{$('plus').hidden=true;if(ziel){ziel.classList.remove('m-hover');ziel=null}cancelAnimationFrame(rs);rs=requestAnimationFrame(hier)});
+addEventListener('resize',()=>{passeBreite();ordne()});
+if(entwurf&&!dokVon(entwurf.dok))entwurf=null;
+baueNav();geh(S.wo&&folge.some(x=>x.id===S.wo)?S.wo:'k10-ue');baueNav();
+document.fonts&&document.fonts.ready.then(ordne);
+if(!S.gesehen){S.gesehen=true;sichere();$('dlg').showModal()}
+</script></body></html>

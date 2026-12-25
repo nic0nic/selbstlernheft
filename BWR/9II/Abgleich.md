@@ -1,78 +1,187 @@
 # Abgleich der fünf Konzepte (Helene)
 
-**ZWISCHENSTAND, 23.12.2026.** Wegen des Token-Kontingents abgebrochen. Alle Quelldateien (CLAUDE, PROMPT, STAND, Saitgig, Lehrplan, fünf Konzepte) sind vollständig gelesen. **Noch keine Datei außer dieser geändert.** Kein Skript ist gelaufen: Summen und Zahlen sind bisher nur im Kopf geprüft.
+Stand 24.12.2026, abgeschlossen. Geprüft: CLAUDE, PROMPT, STAND, Saitgig, Lehrplan und alle fünf Konzepte. Summen, Reihenfolgen, IDs und Konten liefen per Skript, dazu über 100 Fallzahlen aus allen LB. AP-Aufgaben wurden im Skill nachgelesen: für LB 01 alle, für LB 02 bis 05 die ganzen Aufgaben und eine Auswahl der Teilaufgaben.
 
-## Stand der 8 Prüfpunkte
+**Nachtrag 24.12.2026:** LB 02 bis 05 sind an die erste Rückmeldung der Lehrkraft angepasst, die Kann-Punkte sind dabei erledigt.
 
-| Nr. | Punkt | Stand |
-|---:|---|---|
-| 1 | Saitgig-Fakten, Zeitleiste | weitgehend geprüft, Zeitleiste unten in Kurzform |
-| 2 | Voraussetzungen, IDs | gelesen und durchdacht, ID-Abgleich per Skript offen, Gesamttabelle offen |
-| 3 | Doppelungen, Lücken | weitgehend geprüft |
-| 4 | Schreibweisen, Methoden | angefangen, Konten gegen `kontenplan.md` offen |
-| 5 | AP-Verweise | angefangen, Abgleich mit dem Skill `bwr-ap-lehrplan-mapping` und den Originalen offen |
-| 6 | Zahlen | Isarwerk, Zupfinger und Seitensummen im Kopf geprüft, python3 offen |
-| 7 | Entscheidungen der Lehrkraft | geprüft, ein Befund (S1) |
-| 8 | Abwechslung | grob gezählt |
+**Ergebnis:** Kein offener Befund „muss“, 1 „sollte“, 0 „kann“. Alle 43 IDs existieren, es gibt keine Zirkel.
 
-## Befunde (vorläufig)
+## 1. Gesamttabelle der Abschnitte
+
+E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht“ löst eine Warnung aus, „hilfreich“ nicht.
+
+| ID | Bereich | E | Ü | gedruckt | Min. | Pflichtvoraussetzungen | hilfreich |
+|---|---|---:|---:|---:|---:|---|---|
+| **LB 01** | | | | | | | |
+| `9.1-fuehrungsaufgaben` | Führung | 1,25 | 0,5 | 1,75 | 40 | – | – |
+| `9.1-leitungssysteme` | Führung | 2,75 | 1,5 | 4,25 | 90 | – | – |
+| `9.1-fuehrungsstile` | Führung | 2 | 1 | 3 | 55 | – | – |
+| `9.1-fuehrungstechniken` | Führung | 1 | 0,5 | 1,5 | 35 | – | `9.1-fuehrungsstile` |
+| `9.1-unternehmerlohn` | Geld des Unternehmers | 2 | 1 | 3 | 60 | – | – |
+| `9.1-privatkonto` | Geld des Unternehmers | 2,5 | 1,5 | 4 | 80 | – | `9.1-unternehmerlohn` |
+| `9.1-privatabschluss` | Geld des Unternehmers | 3,5 | 2 | 5,5 | 110 | `9.1-privatkonto` | – |
+| **LB 02** | | | | | | | |
+| `9.2-investition` | Vor dem Kauf | 2 | 1 | 3 | 50 | – | – |
+| `9.2-anschaffungskosten` | Vor dem Kauf | 1,5 | 1,5 | 3 | 60 | – | – |
+| `9.2-abschreibung-linear` | Vor dem Kauf | 2 | 1 | 3 | 65 | – | `9.2-anschaffungskosten` |
+| `9.2-investitionsrechnung` | Vor dem Kauf | 3 | 2 | 5 | 115 | `9.2-abschreibung-linear` | `9.2-investition` |
+| `9.2-kauf-buchen` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 60 | `9.2-anschaffungskosten` | – |
+| `9.2-zeitanteilig` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2-abschreibung-linear` | – |
+| `9.2-abschreibung-buchen` | Kauf und Jahresende | 2 | 1 | 3 | 65 | `9.2-kauf-buchen`, `9.2-zeitanteilig` | – |
+| `9.2-gwg` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2-kauf-buchen`, `9.2-abschreibung-buchen` | – |
+| `9.2-immobilie` | Rund um die Anlagen | 2,5 | 1,5 | 4 | 85 | `9.2-anschaffungskosten`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
+| `9.2-kreislauf` | Rund um die Anlagen | 1,5 | 0,5 | 2 | 45 | `9.2-abschreibung-linear` | – |
+| `9.2-laufende-kosten` | Rund um die Anlagen | 1 | 1 | 2 | 40 | `9.2-kauf-buchen` | – |
+| `9.2-gemischt` | Rund um die Anlagen | 0 | 2 | 2 | 60 | `9.2-investition`, `9.2-anschaffungskosten`, `9.2-investitionsrechnung`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
+| **LB 03** | | | | | | | |
+| `9.3-finanzierungsregel` | A Kapital und Eigenfinanzierung | 2,5 | 0,5 | 3 | 70 | – | `9.2-anschaffungskosten` |
+| `9.3-eigenkapitalquote` | A Kapital und Eigenfinanzierung | 1,5 | 0,5 | 2 | 40 | – | `9.3-finanzierungsregel` |
+| `9.3-eigenfinanzierung` | A Kapital und Eigenfinanzierung | 2 | 1 | 3 | 60 | – | `9.3-eigenkapitalquote`, `9.1-privatkonto` |
+| `9.3-zinsrechnung` | B Bankkredit | 2 | 1,5 | 3,5 | 90 | – | – |
+| `9.3-darlehensarten` | B Bankkredit | 2,5 | 1 | 3,5 | 75 | – | `9.3-zinsrechnung` |
+| `9.3-effektivzins` | B Bankkredit | 3 | 2 | 5 | 110 | `9.3-zinsrechnung` | `9.3-darlehensarten` |
+| `9.3-kredite-buchen` | B Bankkredit | 1,5 | 1,5 | 3 | 70 | `9.3-darlehensarten` | `9.3-effektivzins` |
+| `9.3-kontokorrent` | C Kurzfristige Kredite | 2 | 1 | 3 | 65 | – | `9.3-zinsrechnung`, `9.3-kredite-buchen` |
+| `9.3-lieferantenkredit` | C Kurzfristige Kredite | 2 | 2 | 4 | 80 | `9.3-zinsrechnung`, `9.3-kontokorrent` | – |
+| `9.3-alternativen` | D Alternativen und Entscheidung | 2 | 1 | 3 | 55 | – | `9.3-darlehensarten`, `9.3-kontokorrent` |
+| `9.3-entscheidung` | D Alternativen und Entscheidung | 2 | 2 | 4 | 80 | `9.3-finanzierungsregel`, `9.3-eigenfinanzierung`, `9.3-darlehensarten`, `9.3-alternativen` | `9.3-eigenkapitalquote`, `9.3-kontokorrent`, `9.3-effektivzins`, `9.3-kredite-buchen`, `9.3-lieferantenkredit` |
+| **LB 04** | | | | | | | |
+| `9.4-magisches-dreieck` | A Geld anlegen | 4 | 1,5 | 5,5 | 100 | – | – |
+| `9.4-zinsertraege` | A Geld anlegen | 2 | 1,5 | 3,5 | 75 | – | `9.3-zinsrechnung`, `9.4-magisches-dreieck` |
+| `9.4-sachwerte` | A Geld anlegen | 2 | 1 | 3 | 50 | – | `9.4-magisches-dreieck`, `9.2-immobilie` |
+| `9.4-boerse` | B Börse und Streuung | 4 | 2 | 6 | 105 | – | `9.4-magisches-dreieck`, `9.3-eigenfinanzierung` |
+| `9.4-aktienkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 115 | – | `9.4-boerse`, `9.2-kauf-buchen` |
+| `9.4-aktienverkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 125 | `9.4-aktienkauf` | – |
+| `9.4-entscheidung` | C Aktien rechnen und buchen | 1,5 | 1,5 | 3 | 90 | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | `9.4-sachwerte` |
+| **LB 05** | | | | | | | |
+| `9.5-zahlungsverzug` | A Vom Verzug zum Ausfall | 2,5 | 1 | 3,5 | 80 | `9.3-zinsrechnung` | – |
+| `9.5-zweifelhaft` | A Vom Verzug zum Ausfall | 4,5 | 1,5 | 6 | 115 | – | `9.5-zahlungsverzug` |
+| `9.5-ausfall` | A Vom Verzug zum Ausfall | 4,5 | 2 | 6,5 | 135 | `9.5-zweifelhaft` | – |
+| `9.5-wertberichtigung` | B Jahresende und Vorsorge | 3,5 | 2 | 5,5 | 105 | `9.5-zweifelhaft`, `9.5-ausfall` | – |
+| `9.5-factoring` | B Jahresende und Vorsorge | 1 | 0,5 | 1,5 | 35 | – | `9.5-ausfall`, `9.3-alternativen` |
+| `9.5-kompass` | B Jahresende und Vorsorge | 1,5 | 1,5 | 3 | 60 | `9.5-zahlungsverzug`, `9.5-zweifelhaft`, `9.5-ausfall`, `9.5-wertberichtigung` | `9.5-factoring` |
+
+**Summen**
+
+| LB | E | Ü | Z | gedruckt | Obergrenze | Min. Abschnitte | Min. Zusammenfassungen | gesamt |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 01 | 15 | 8 | 2 | 25 | 25 | 470 | 20 | 490 |
+| 02 | 20 | 16 | 3 | 39 | 39 | 775 | 45 | 820 |
+| 03 | 23 | 14 | 4 | 41 | 41 | 795 | 40 | 835 |
+| 04 | 22,5 | 11,5 | 3 | 37 | 39 | 660 | 30 | 690 |
+| 05 | 17,5 | 8,5 | 2 | 28 | 28 | 530 | 20 | 550 |
+| **Summe** | **98** | **58** | **14** | **170** | **172** | **3.230** | **155** | **3.385** |
+
+**Reihenfolgen, per Skript geprüft (beide ohne Warnung)**
+- Empfohlen: LB 01 bis 05, in jedem LB wie in der Tabelle.
+- Lehrplan: LB 01 wie empfohlen · LB 02 abschreibung-linear, kreislauf, investition, investitionsrechnung, anschaffungskosten, kauf-buchen, zeitanteilig, abschreibung-buchen, immobilie, gwg, laufende-kosten, gemischt · LB 03 Nr. 2, 1, 3, 5, 4, 10, 6, 7, 8, 9, 11 · LB 04 Nr. 1, 3, 2, 4, 5, 6, 7 · LB 05 Nr. 2, 1, 3, 4, 5, 6.
+- Einzige Pflicht über LB-Grenzen: `9.3-zinsrechnung` für `9.5-zahlungsverzug`.
+
+## 2. Zeitleiste
+
+| Zeit | Vorgang | LB |
+|---|---|---|
+| 01.01.{{GJ}} | Bilanz: EK 312.000,00 €, BK 39.000,00 €, Forderungen 119.000,00 € | Saitgig |
+| monatlich, vierteljährlich | Entnahmen, private Absicherung, Steuern | 01 |
+| 01.01. bis 31.12. | Maschinenversicherung 1.200,00 € | 02 |
+| 01.04. bis 25.04. | Konto 12.000,00 → –28.000,00 → –12.000,00 → 18.000,00 €, nach Zinsen und Gebühr 17.887,10 € | 03 |
+| 10.04. | Lieferung der CNC-Fräse, 80.000,00 € netto auf Ziel | 02 |
+| 25.04. | Rechnung Dreiklinger fällig, 14.280,00 € | 05 |
+| 10.06. | Mahnung Dreiklinger, +236,35 € | 05 |
+| 15.06. | Wiesgruber und Ottenhofer werden zweifelhaft (Insolvenzantrag Ottenhofer 12.06.) | 05 |
+| Ende Juni | Dreiklinger zahlt | 05 |
+| 20.07. | Ottenhofer fällt ganz aus, 8.000,00 € netto | 05 |
+| 01.08. | Insolvenzverfahren Wiesgruber eröffnet | 05 |
+| August | Kombi 36.000,00 € | 02 |
+| September | 30.000,00 € frei, drei Töpfe; Festgeld für neun Monate | 04 |
+| September, „Angenommen“ | Holzlager 200.000,00 € | 02 |
+| Oktober | Aktienkauf 11.918,00 €; Büromöbel; Absauganlage 24.000,00 € | 04, 02 |
+| 10.12. / 20.12. | Quote Wiesgruber 40 % / Ottenhofer-Inhaber zahlt 3.570,00 € | 05 |
+| 31.12.{{GJ}} | EK 377.000,00 € (01) · Restbuchwert Fräse 68.000,00 € (02) · Forderungen 171.360,00 €, EWB 9.700,00 €, PWB 1.200,00 € (05) | 01, 02, 05 |
+| Mai / Juni {{GJ+1}} | Dividenden 258,00 € / Festgeld fällig, Lackierkabine | 04 |
+| Mai / Oktober {{GJ+2}} | Dividenden 138,00 € / Verkauf Alpenquell und Isarwerk | 04 |
+
+Ohne Datum: Finanzierung der Fräse mit 39.000,00 € auf dem Konto (LB 03, 7.1), Zupfinger 47.600,00 € mit 90 Tagen Ziel (LB 03, LB 05).
+
+**Bewertung:** Der knappe April und das freie Geld im September widersprechen sich nicht. EK 377.000,00 € rechnet mit dem Gewinn eines normalen Jahres, ohne Ausfälle aus LB 05 und ohne Fräse. Das deckt die Regel in Saitgig.md, dass die Bilanz nicht fortgeschrieben wird.
+
+## 3. LB 01 (für den Bau von „Geld des Unternehmers“)
+
+- Personen, Preise, Absatz, Gewinn und EK stimmen mit Saitgig.md überein. Alle Beträge in Kapitel 5 und 6.3 bis 6.7 sind nachgerechnet.
+- Innere Probe: 2.250,00 + 1.750,00 + 900,00 = 4.900,00 € im Monat. Die Entnahmen passen also genau zur Existenzsicherung.
+- Alle 14 AP-Verweise und die Punkte (25) stimmen. Jede Aufgabe ist mit dem Stoff ihres Abschnitts lösbar.
+- **Kein Hindernis für den Bau.** Geändert wurde nur die Zeile zur Reihenfolge „Lehrplan“.
+
+## 4. Offene Befunde
 
 ### Muss
-- **M1 Wiesgruber, LB 04 gegen LB 05: ERLEDIGT am 23.12.2026** (Organisation, „Ein Musikladen“ statt des Namens). LB 04, 6.2, Aufgabe „zuerst tilgen?“: Die Gitarrenstube Wiesgruber hat 5.000,00 € Tagesgeld und ein überzogenes Konto. Der Fall spielt im September {{GJ}}. In LB 05 ist Wiesgruber seit 15.06. zweifelhaft und seit 01.08. im Insolvenzverfahren. Vorschlag: in LB 04 „ein Musikladen“ ohne Namen, Zahlen bleiben.
+Keiner. (M1 Wiesgruber wurde am 23.12. von der Organisation behoben.)
 
 ### Sollte
-- **S1 Prototyp, LB 03 (Helene, noch nicht geändert).** Überschrift 7.8 trägt „Vorschlag für den Prototyp“. Laut STAND.md gibt es keinen Prototyp vor einem freigegebenen Lernbereich. Zusatz streichen.
-- **S2 „Selbstfinanzierung“ in zwei Bedeutungen (Greta, Felix).** LB 02, 7.10: Geld aus Abschreibungen (so auch der Lehrplan LB 2). LB 03, 7.3: einbehaltener Gewinn (Thesaurierung). Vorschlag: je ein Satz, der die andere Verwendung nennt.
-- **S3 Stellplatz, LB 02 gegen LB 04 (Greta).** LB 02, 7.11, Übung nennt „Stellplatzmiete“ als Aufwand. In LB 04, 6.3 hat Saitgig selbst einen Stellplatz frei und vermietet ihn. Vorschlag: anderes Beispiel, z. B. Standmiete auf einer Messe.
-- **S4 Holzlager im September, LB 02 gegen LB 04 (Greta).** LB 02, 7.9: Kauf für 200.000,00 € im September {{GJ}}, Finanzierung bleibt offen. LB 04: im selben Monat sind 30.000,00 € übrig und alles ist eingeplant. Vorschlag: „Angenommen, …“ davorsetzen oder einen anderen Zeitpunkt wählen (dann Monatszahl 4 und Folgewerte neu rechnen).
-- **S5 Lehrplan-Reihenfolge LB 02 löst Warnungen aus (Greta).** `9.2-immobilie` steht vor `9.2-zeitanteilig` und `9.2-abschreibung-buchen`, die es voraussetzt. Vorschlag: immobilie hinter abschreibung-buchen.
-- **S6 Ganze AP-Aufgaben in LB 03, 7.11 ohne IDs aus LB 02 (Helene oder Felix).** 2023 NT 3 (3.2.5) und 2024 HT 4 brauchen LB 02, genannt ist nur „LB 02“. Die HTML-Auswahl braucht IDs. Vermutlich `9.2-zeitanteilig`, `9.2-abschreibung-buchen` bzw. `9.2-investition`, `9.2-kauf-buchen`. Vorher Originale ansehen.
-- **S7 Praxisorientierte Maßnahme fehlt überall.** Der Lehrplan verlangt für die Jahrgangsstufe eine, „z. B. Erkundung eines Kreditinstituts“. In den fünf Konzepten kommt sie nicht vor (gelesen, nicht per Suche geprüft). Siehe Fragen.
-- **S8 Zusammenfassungen bei abgewählten Abschnitten (Organisation).** Nur LB 01 regelt, dass ein Block entfällt. Vorschlag: eine Regel für alle.
+- **S8 Zusammenfassungen bei abgewählten Abschnitten (Organisation).** Nur LB 01 regelt, dass ein Block entfällt, wenn sein Abschnitt fehlt. Vorschlag: Regel für alle LB in CLAUDE.md, jeder Block der Zusammenfassung trägt die ID seines Abschnitts.
 
 ### Kann
-- **K1 Lernzeit der Zusammenfassungen:** LB 01 rechnet je 10 min, LB 02 je 15, LB 03 zusammen 40 gesondert. LB 04 und LB 05 weisen keine aus.
-- **K2 LB 01 nennt keine Reihenfolge „Lehrplan“.** Sie dürfte 1 bis 7 entsprechen. LB 01 ist freigegeben, also nur ergänzen, wenn die Organisation zustimmt.
-- **K3 Veraltete Hinweise in LB 04 (Helene, noch nicht geändert):** Abschnitt 4 „Der Entwurf LB 03 trägt es als Voraussetzung ein“ und Abschnitt 7 zum Wortlaut in STAND.md. Beides ist erledigt.
-- **K4 Bandsäge in LB 02 (Greta):** AK 9.800,00 € in 7.2, 36.000,00 € in 7.4. Vorschlag: eine der beiden anders benennen.
-- **K5 Bezeichnung nach der ersten Nennung:** LB 02 „CNC-Fräse“, LB 03 „Fräse“.
-- **K6 Wörter und Aufbau:** „empfohlen“ (LB 01, 02) gegen „hilfreich“ (LB 03 bis 05); „Erzwungener Platz“ gegen „Schreibplatz“; „Aufgaben“ (LB 04) gegen „Übungen“. Der Kasten „Das ist der Fall“ steht nur in LB 03 bis 05.
-- **K7 Nummern wie „Lösung 3.2“ sind mehrdeutig,** sobald Abschnitte mehrerer LB in einem Heft stehen. Auch „Abschnitte 1 bis 5“ in LB 05, 7.6 hängt an der Reihenfolge. In den Quellen besser ID plus Aufgabe.
-- **K8 `9.2-gemischt` gehört zu keinem Bereich.** Die HTML-Auswahl braucht dafür eine Regel.
-- **K9 Einstieg „jemand behauptet etwas Falsches oder zweifelt“** in grob 18 von 43 Abschnitten. „Hat sich … verrechnet/vertan?“ dreimal (LB 01 6.7, LB 03 7.7, LB 04 6.5). Ben irrt über alle LB etwa neunmal, begrenzt ist das nur in LB 02 und LB 04.
-- **K10 AP-Zahl in LB 02:** Tabelle nennt für 2023 HT 6 Teilaufgaben, der Bauplan verweist auf 7 (4.1, 4.4.1, 4.4.2, 4.4.3, 4.5, 5.1.2, 6.4). Für 2023 NT nennt die Tabelle 1, der Bauplan keine. Ursache noch nicht geklärt.
+Keiner mehr offen. Erledigt am 24.12.2026:
+- **K1** LB 04 und LB 05 rechnen 10 Minuten je Zusammenfassung. LB 02 bleibt bei 15.
+- **K4** In LB 02, 7.2 heißt das zweite Beispiel jetzt „Schleifmaschine“ statt „Bandsäge“.
+- **K5** LB 03 sagt überall „CNC-Fräse“, außer in Überschriften.
+- **K6** LB 02 bis 05 verwenden dieselben Wörter: hilfreich, Übungen, Schreibplatz, Kasten „Das ist der Fall“. Das Konzept LB 01 ist freigegeben und bleibt, wie es ist.
+- **K7** Aufgabennummern sind Lernbereich.Abschnitt.Aufgabe und werden nie neu vergeben.
+- **K8** `9.2-gemischt` gehört zum Bereich „Rund um die Anlagen“ und steht vor dessen Zusammenfassung.
+- **K9** Sechs Einstiege sind ausgetauscht. Mit Irrtum oder Zweifel beginnen noch 12 von 43 Abschnitten (LB 01 3, LB 02 3, LB 03 2, LB 04 3, LB 05 1).
+- **K10** Ben irrt noch sechsmal statt neunmal.
+- **K11** `9.4-sachwerte` ist für `9.4-entscheidung` nur noch hilfreich.
 
-## Geprüft, stimmt überein
-- `9.3-zinsrechnung`: LB 03 gibt sie für LB 04 als nur hilfreich an, für LB 05 als Voraussetzung. LB 04 und LB 05 sagen dasselbe.
-- Isarwerk: junge Aktien 24,00 € (LB 03), Kurs 25,00 € (LB 04).
-- Zupfinger: 47.600,00 €, 90 Tage, 3 %, Gebühr 1.428,00 €, Auszahlung 46.172,00 € in LB 03 und LB 05. Definition in LB 05 nur in zwei Sätzen wiederholt.
-- CNC-Fräse: 80.000,00 €, 5 Jahre in LB 02 und LB 03. Kreditlinie 70.000,00 €, Kontokorrentzins 9 % überall gleich.
-- Zinstage 30/360, Starttag zählt nicht: LB 03, 04 und 05 gleich.
-- Entscheidungen der Lehrkraft: bis auf S1 umgesetzt.
+## 5. Geprüft, stimmt überein
 
-**Zeitleiste {{GJ}}, Kurzform:** 05.04. Konto –28.000,00 € (LB 03) · 10.04. CNC-Fräse (LB 02) · 25.04. Konto rund 17.900,00 € (LB 03), Dreiklinger fällig · 10.06. Mahnung · 15.06. Wiesgruber und Ottenhofer zweifelhaft · 20.07. Ausfall Ottenhofer · 01.08. Verfahren Wiesgruber (LB 05) · August Kombi, September Holzlager (LB 02) · September 30.000,00 € frei, Oktober Aktienkauf (LB 04) · 10.12. Quote 40 %, 20.12. Zahlung Ottenhofer (LB 05). Danach LB 04: Mai und Juni {{GJ+1}}, Mai und Oktober {{GJ+2}}. Knapper April und freies Geld im September widersprechen sich nicht.
+- **Fakten:** CNC-Fräse 80.000,00 €, 5 Jahre · Kreditlinie 70.000,00 € · Kontokorrentzins 9 % · Isarwerk: junge Aktien 24,00 € (LB 03), Kurs 25,00 € (LB 04) · Zupfinger 47.600,00 €, 90 Tage, 3 %, 1.428,00 €, 46.172,00 € (LB 03, LB 05).
+- **Doppelungen:** Die Zinsrechnung wird nur in LB 03 entwickelt, LB 04 hat eine Werkzeugkarte, LB 05 einen Erinnerungskasten. Factoring ist wie entschieden geteilt. Zinstage überall 30/360, Starttag zählt nicht.
+- **Konten:** Alle Nummern und Kürzel stehen so in `kontenplan.md`.
+- **Lehrplan:** Zwischen den LB fällt nichts durch. Die praxisorientierte Maßnahme kommt auf Entscheidung der Lehrkraft nicht ins Heft (S7 geschlossen).
+- **AP doppelt:** Jede Teilaufgabe steht in genau einem Abschnitt. Gewollt doppelt sind nur ganze Aufgaben zum Training: 2023 NT 3, 2024 HT 4, 2025 NT 4 in `9.3-entscheidung` und 2023 HT 7, 2025 HT 6 in `9.5-kompass`. 2025 HT 2 steht ganz in `9.4-entscheidung`, davor nur 2.4 in `9.4-zinsertraege`.
+- **AP-Zahl in LB 02** (früher K10): 2023 HT 6.4 zählt im Skill zu einem anderen LB, 2023 NT 3.2.5 steht mit Absicht in keinem Heft (Entscheidung 24.12.2026): Der Lösungsvorschlag nimmt den Auszahlungsbetrag des Darlehens als Anschaffungskosten. Kein Fehler.
+- **Entscheidungen der Lehrkraft:** alle umgesetzt.
 
-**Summen (im Kopf)**
+## 6. Protokoll meiner Änderungen (24.12.2026)
 
-| LB | E | Ü | Z | gedruckt | Obergrenze | Minuten laut Konzept |
-|---|---:|---:|---:|---:|---:|---|
-| 01 | 15 | 8 | 2 | 25 | 25 | 490 mit Z |
-| 02 | 20 | 16 | 3 | 39 | 39 | 820 mit Z |
-| 03 | 23 | 14 | 4 | 41 | 41 | 795 + 40 für Z |
-| 04 | 22,5 | 11,5 | 3 | 37 | 39 | 660 ohne Z |
-| 05 | 17,5 | 8,5 | 2 | 28 | 28 | 530 ohne Z |
-| **Summe** | **98** | **58** | **14** | **170** | **172** | **3.335** |
+| Datei | Stelle | vorher | nachher |
+|---|---|---|---|
+| LB 01 | Kapitel 3 | – | Zeile: Reihenfolge „Lehrplan“ = 1 bis 7 (K2) |
+| LB 02 | Kapitel 4 | kauf-buchen → immobilie → zeitanteilig → abschreibung-buchen → gwg, „Warnungen bei immobilie“ | kauf-buchen → zeitanteilig → abschreibung-buchen → immobilie → gwg, „löst keine Warnung aus“ (S5) |
+| LB 02 | 7.9 | Saitgig kauft im September … | „Angenommen, Saitgig kauft im September …“ (S4) |
+| LB 02 | Kapitel 9 | Nur in diesem Abschnitt, Ausgangsbilanz unberührt | dazu „als Annahme“ und Hinweis auf LB 04 (S4) |
+| LB 02 | 7.10 | Begriffe Substanzerhaltung und Selbstfinanzierung. | dazu ein Satz zur anderen Bedeutung (S2) |
+| LB 02 | 7.11 | Stellplatzmiete | Standmiete auf einer Messe (S3) |
+| LB 03 | 7.8, Überschrift | „Vorschlag für den Prototyp“ | gestrichen (S1) |
+| LB 03 | 7.3 | – | ein Satz zu Selbstfinanzierung bei Abschreibungen (S2) |
+| LB 03 | 7.11, AP | „LB 02“, „Jgst. 8“ ohne IDs | genaue IDs je Teilaufgabe für 2023 NT 3, 2024 HT 4, 2025 NT 4 (S6) |
+| LB 03 | Kapitel 1 | stiller Gesellschafter „vorläufig festgelegt“ | „Entscheidung der Lehrkraft“, Verweis auf Abweichungen.md |
+| LB 03 | Kapitel 9 | Reihenfolge als offene Frage, Gesellschafter „noch änderbar“ | beides als entschieden, „Offene Fragen: keine“ |
+| LB 04 | Kapitel 4 | „Der Entwurf LB 03 trägt es als Voraussetzung ein …“ | „LB 03 gibt das ebenso an.“ (K3) |
+| LB 04 | Kapitel 7 | Hinweis zu veraltetem Wortlaut in STAND.md | gestrichen, erledigt (K3) |
 
-## Protokoll meiner Änderungen
-Keine. In keinem Konzept.md wurde etwas geändert.
+**Nach der Rückmeldung der Lehrkraft (24.12.2026)**
 
-## Fragen an die Lehrkraft
-1. Praxisorientierte Maßnahme (S7): Soll das Heft dafür etwas anbieten, das allein zu Hause geht, oder bleibt sie außerhalb?
-2. Weiter offen laut STAND.md: stiller Gesellschafter; kurzfristige Kredite vor den Alternativen.
+| LB | Art | Änderung |
+|---|---|---|
+| 02 bis 05 | Regeln | je ein Satz zu Aufgabennummern, Lücken, Kreiszahlen und „Saitgig nicht erneut vorstellen“; Wörter vereinheitlicht |
+| 02 | Lücken | Lückensatz zum Abschreibungssatz → Auftrag; Weg der 37,50 € → Stationen nummerieren; Textlücken nach AP-Form 2025 bleiben, die Antworten stehen in der Grafik |
+| 02 | Kreiszahlen | 7.4, 7.5, 7.7, 7.9 |
+| 02 | Einstiege | 7.5 und 7.9 ohne Irrtum von Ben |
+| 02 | Aufbau | 7.12 vor Zusammenfassung 3, Bereich 3 jetzt 5 + 5 + 1 Seiten, Schleifmaschine |
+| 03 | Lücken | Tilgungspläne: Jahr 1 vorgerechnet, Jahr 2 als Rechenauftrag; Wortspeicher zur Merkmalstabelle und zum Formelgerüst |
+| 03 | Ein Schema | Goldene Finanzierungsregel mit einer Ungleichung statt zwei; Effektivzins nur als Formel mit Tagen. Die drei Zinsformeln K, p, t bleiben |
+| 03 | Kreiszahlen | 7.6, 7.7, 7.9 |
+| 03 | Einstiege | 7.7 und 7.9 ohne Irrtum, „CNC-Fräse“ überall |
+| 04 | Ein Schema | Aktienkauf, Aktienverkauf und Rückwärtsrechnung mit demselben Schema; gesichert wird nur die Tageszinsformel |
+| 04 | Kreiszahlen | 6.5, 6.6 |
+| 04 | Einstiege | 6.2 und 6.5 ohne Irrtum, neue Überschrift „Woher kommen die 36,00 €?“ |
+| 04 | Auswahl, Zeit | `9.4-sachwerte` nur hilfreich, 30 min für Zusammenfassungen |
+| 05 | Lücken | Schaubild zur Insolvenz fertig beschriftet, dazu drei Wege einzeichnen; Entscheidungsbaum bleibt, die Antworten stehen direkt darüber |
+| 05 | Ein Schema | vollständiger und teilweiser Ausfall mit demselben Schema; Kurzfassung des Baums gestrichen |
+| 05 | Kreiszahlen | 7.1, 7.3 |
+| 05 | Figuren, Zeit | Emil statt Ben in 7.3 b, 20 min für Zusammenfassungen |
 
-## Nächste Schritte
-1. Per Skript: IDs, Konten gegen `kontenplan.md`, Summen und Fallzahlen.
-2. AP-Verweise mit dem Skill abgleichen, dabei K10 und S6 klären. Doppelt verwendete Teilaufgaben auflisten.
-3. Eigene kleine Änderungen ausführen und protokollieren: S1, K3, nach Prüfung S6.
-4. Gesamttabelle aller 43 Abschnitte (ID, Bereich, E/Ü/gedruckt, Zeit, Pflicht, hilfreich) und volle Zeitleiste ergänzen.
-5. K9 genau zählen, Befunde endgültig einstufen, „ZWISCHENSTAND“ entfernen.
+## 7. Fragen an die Lehrkraft
+
+Keine.
