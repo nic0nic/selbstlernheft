@@ -11,6 +11,9 @@
   python3 bauen.py --lb 2 --ohne-qr                 ohne QR-Codes zu den Online-Lösungen
   python3 bauen.py --lb 2 --ohne-vorspann           ohne Vorstellung von Saitgig und „So arbeitest du“
 
+  python3 bauen.py --lb 2 --z                       mit allen Z-Aufgaben (zwischen.py), nach Ausgabe/Z/
+  python3 bauen.py --lb 2 --z Z2.1.3,2.1.4z1        nur mit diesen
+
   python3 bauen.py --lb 2 --ohne-erinnert           ohne die Seite „Kurz erinnert“ (Grundwissen aus 7 und 8)
 
 Für alle Lernbereiche gelten vorspann.md und kurz-erinnert.md (einmal je Datei, nach der ersten Überschrift), heft.css und
@@ -44,7 +47,7 @@ from pathlib import Path
 HIER = Path(__file__).resolve().parent
 HEFTE = HIER.parent / 'BWR/9II'
 sys.path.insert(0, str(HIER))
-import einstellungen, qr
+import einstellungen, qr, zwischen
 
 FUSS = 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
 
@@ -71,8 +74,9 @@ UEBUNGEN = 'Übungen: Bearbeite sie auf einem Blockblatt oder im Heft'
 
 
 def fest(text):
-    """Festes Leerzeichen vor € und bei Zahlen vor %, Überschrift der Übungen."""
+    """Festes Leerzeichen vor € und bei Zahlen vor %, in „Z 1.5.1“, Überschrift der Übungen."""
     text = re.sub(r'^### Übungen: Bearbeite sie auf einem Block$', '### ' + UEBUNGEN, text, flags=re.M)
+    text = re.sub(r'\bZ (?=\d{1,2}\.\d{1,2}\.\d{1,2}(?![\d,]))', 'Z\u00a0', text)
     return re.sub(r'(?<=\d) %', '\u00a0%', text.replace(' €', '\u00a0€'))
 
 
@@ -94,6 +98,7 @@ def main():
     a.add_argument('--ohne-erinnert', action='store_true')
     a.add_argument('--ohne-qr', action='store_true')
     a.add_argument('--vorschau', action='store_true')
+    a.add_argument('--z', nargs='?', const='alle', default='')
     a.add_argument('-o', default='')
     o = a.parse_args()
     lb = HEFTE / f'LB {o.lb:02d}' / 'Heft'
@@ -159,18 +164,27 @@ def main():
         erinnert = '' if o.ohne_erinnert else lies(HIER / 'kurz-erinnert.md', o.gj)
         heft[0] = '\n\n'.join(x for x in (titel, vorspann, erinnert, rest.strip()) if x)
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
-    fehler = pruefen(heft, hilfen, loesungen)
+    fehler = pruefen(heft, hilfen, loesungen)              # mit allen Z-Aufgaben, auch wenn sie nicht gewählt sind
+    z = True if o.z == 'alle' else {zwischen.kompakt(x) for x in o.z.split(',') if x}
+    gibt = {x['k'] for x in zwischen.liste(heft, '')}
+    if z is not True and z - gibt:
+        sys.exit(f'Diese Z-Aufgaben gibt es hier nicht: {sorted(z - gibt)}. Vorhanden: {sorted(gibt)}')
+    heft, hilfen, loesungen = [zwischen.anwenden(t + '\n', z).strip() for t in (heft, hilfen, loesungen)]
+    if gibt and z is not True:
+        print(f'{len(z)} von {len(gibt)} Z-Aufgaben gewählt.')
+        fehler += pruefen(heft, hilfen, loesungen)
+    fehler += verweise(heft, loesungen + hilfen)
     if not o.ohne_qr:                       # nicht bei Prüfungen, sonst liegt die Lösung daneben
         teile = re.split(r'(?=^# Prüfung zu Lernbereich)', heft, maxsplit=1, flags=re.M)
         heft = qr.hilfe(qr.einsetzen(teile[0], o.gj), o.gj) + ''.join(teile[1:])
-    heft = qr.hilfe(heft)                   # ohne QR-Codes: Knopf ohne Link
+    heft = zwischen.fuer_blatt(qr.hilfe(heft))   # ohne QR-Codes: Knopf ohne Link
 
     vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {'' if o.lb in einstellungen.FREI else 'Beta · '}{FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),
                f'{name} Hilfen und Lösungen': (vor % 'Hilfen und Lösungen' + ('# Hilfen\n\n' + zusammenhalten(hilfen) + '\n\n' if hilfen else '') + '# Lösungen {neue-seite}\n\n' + zusammenhalten(loesungen), 'loesung')}
     if o.lehrkraft:
         dateien[f'{name} Heft ausgefüllt'] = (vor % 'Heft ausgefüllt' + heft, 'loesung')
-    aus = Path(o.o).resolve() if o.o else lb / 'Ausgabe'
+    aus = Path(o.o).resolve() if o.o else lb / 'Ausgabe' / ('Z' if o.z else '')
     aus.mkdir(parents=True, exist_ok=True)
     code = 1 if fehler else 0
     # Die Quelle liegt kurz neben den Bausteinen, damit ../../Ressources/ stimmt
@@ -213,16 +227,17 @@ def zusammenhalten(md):
 
 
 def aufgabennummern(md):
-    """Nummern so, wie blatt.js sie vergibt: nr=… des Kastens und die erste Ziffer der Liste, dann weiter."""
+    """Nummern so, wie sie gedruckt werden: nr=… des Kastens und die Ziffer der Aufgabe, bei Z-Aufgaben Z1.5.1."""
     out = []
     for m in re.finditer(r'^> \[!AUFGABEN\|([^\]]*)\].*\n((?:>.*\n?)*)', md, flags=re.M):
         p = re.search(r'nr=([\d.]+)', m[1])
         if not p:
             sys.exit('Aufgabenkasten ohne nr=…: ' + m[0][:80])
-        z = [int(x) for x in re.findall(r'^> (\d+)\. ', m[2], flags=re.M)]
-        if z != list(range(z[0], z[0] + len(z))):
+        alle = zwischen.punkte(f'|nr={p[1]}', m[2])[1]
+        z = [int(n) for n, _, _ in alle if not n.startswith('Z')]
+        if z and z != list(range(z[0], z[0] + len(z))):
             sys.exit(f'Nummern in einem Kasten müssen fortlaufen: {p[1]} {z}')
-        out += [(f'{p[1]}.{n}', '(Hilfe)' in t) for n, t in zip(z, re.split(r'^> \d+\. ', m[2], flags=re.M)[1:])]
+        out += [(k, '(Hilfe)' in t) for _, k, t in alle]
     return out
 
 
@@ -230,20 +245,29 @@ def verschluckt(md):
     """Aufgaben, bei denen nach „Lösung:“ eines Schreibfelds noch Inhalt kommt: Der ginge beim Umwandeln verloren."""
     out = []
     for m in re.finditer(r'^> \[!AUFGABEN\|([^\]]*)\].*\n((?:>.*\n?)*)', md, flags=re.M):
-        p, teile = re.search(r'nr=([\d.]+)', m[1]), re.split(r'^> (\d+)\. ', m[2], flags=re.M)
-        for n, t in zip(teile[1::2], teile[2::2]):
+        for _, n, t in zwischen.punkte('|' + m[1], m[2])[1]:
             if re.search(r'\[\[(?:karo|linien) [\d.]+\]\]\s*\n(?:>\s*\n)*>\s*Lösung:.*\n(?:>\s*\n)+>\s*(?!Lösung:)\S', t):
-                out.append(f'{p[1]}.{n}')
+                out.append(n)
     return out
+
+
+def verweise(heft, texte):
+    """Verweise auf Z-Aufgaben, die nicht gewählt sind"""
+    da = {k for k, _ in aufgabennummern(heft + '\n')}
+    weg = {zwischen.kompakt(n) for n in re.findall(r'\bZ[ \u00a0]\d{1,2}(?:\.\d{1,2}){2,3}(?![\d,])', heft + texte)} - da
+    if weg:
+        print(f'Verweis auf nicht gewählte Z-Aufgaben: {sorted(weg)}')
+    return sorted(weg)
 
 
 def pruefen(heft, hilfen, loesungen):
     nr = aufgabennummern(heft + '\n')
     alle = [n for n, _ in nr]
     f = [f'{n} doppelt' for n in set(alle) if alle.count(n) > 1]
-    H, L = re.findall(r'^### Hilfe ([\d.]+)', hilfen, flags=re.M), re.findall(r'^### Lösung ([\d.]+)', loesungen, flags=re.M)
+    H, L = [[zwischen.kompakt(n) for n in re.findall(rf'^### {art} ({zwischen.NUMMER})', t, flags=re.M)] for art, t in (('Hilfe', hilfen), ('Lösung', loesungen))]
+    f += zwischen.fehler(heft, hilfen + '\n' + loesungen)
     f += [f'Lösung {n} fehlt' for n in alle if n not in L] + [f'Lösung {n} ohne Aufgabe' for n in L if n not in alle]
-    f += [f'Text nach dem Schreibfeld in {n} geht verloren (mittleres Feld als <div class="karo"> bzw. "ab" schreiben)' for n in verschluckt(heft + '\n')]
+    f += [f'Text nach dem Schreibfeld in {n} geht verloren (mittleres Feld als <div class="karo"> bzw. "ab" schreiben)' for n in verschluckt(zwischen.anwenden(heft + '\n', True))]
     f += [f'Hilfe {n} fehlt' for n, h in nr if h and n not in H] + [f'Hilfe {n} ohne „(Hilfe)“ im Heft' for n in H if (n, True) not in nr]
     print(f'{len(alle)} Aufgaben, {len(H)} Hilfen, {len(L)} Lösungen' + (': ' + '; '.join(f) if f else ', Verweise stimmen'), flush=True)
     return f

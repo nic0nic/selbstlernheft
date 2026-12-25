@@ -3,7 +3,7 @@
 .alltag{font-size:10.5pt}.avor{margin-bottom:1.5mm}.avor p:last-child{margin-bottom:0}
 .titel{margin-bottom:3mm}
 .kap .nr{background:#000;color:#fff;border-radius:2mm;padding:.6mm 2.2mm;font-size:14pt;white-space:nowrap}
-.tn{min-width:11mm}
+.tn{min-width:11mm}.tn.z{margin-right:1.5mm}
 .aufgaben{margin-bottom:3.5mm}.aufgaben .task:last-child{margin-bottom:0}
 .task p{margin:0 0 1.6mm}
 .task>p .a,.task>.a{margin-top:1.6mm}

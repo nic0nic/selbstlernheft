@@ -6,7 +6,7 @@
 
   adresse('1.5.3', 2026)     https://vl.nimals.de/heft/bwr9/#1.5.3-26
   svg('1.5.3', 2026)         SVG-Text (ohne Ruhezone, die lässt das Heft rundherum frei)
-  einsetzen(md, 2026)        setzt in jeden Aufgabenkasten den Code zur ersten Aufgabe (Aussehen: .qr und .qrlink in heft.css)
+  einsetzen(md, 2026)        setzt in jeden Aufgabenkasten den Code zur ersten normalen Aufgabe (Aussehen: .qr und .qrlink in heft.css)
   hilfe(md, 2026)            macht aus **(Hilfe)** in einer Aufgabe den Knopf .hk am rechten Rand ihrer ersten Zeile (bei einer
                              Teilaufgabe „b)“: in deren Zeile), je Aufgabe einer, mit Link
                              zur Online-Hilfe dieser Aufgabe (ohne Jahr: nur der Knopf, z. B. ohne QR-Codes und in auswahl.py)
@@ -18,9 +18,10 @@ Datum, und ab August hätten Heft und Lösung verschiedene Jahreszahlen. Hinter 
 """
 import argparse, re, subprocess
 
+import zwischen
 from einstellungen import ADRESSE
 
-KASTEN = re.compile(r'^(> \[!AUFGABEN\|[^\]]*\])(.*)\n((?:>.*(?:\n|$))*)', re.M)
+KASTEN = zwischen.KASTEN
 
 
 def adresse(nummer, gj):
@@ -41,8 +42,14 @@ def svg(nummer, gj):
 
 
 def nummern(kopf, inhalt):
-    p = re.search(r'\bnr=([\d.]+)', kopf)
-    return [f'{p[1]}.{n}' for n in re.findall(r'^> (\d+)\. ', inhalt, flags=re.M)] if p else []
+    return [k for _, k, _ in zwischen.punkte(kopf, inhalt)[1]] if re.search(r'\bnr=[\d.]+', kopf) else []
+
+
+def fuer_code(nr):
+    """Welche Nummer steht im Code des Kastens? Die erste normale Aufgabe, damit der Code immer gleich bleibt, ob Z-Aufgaben
+    gewählt sind oder nicht. Nur in reinen Z-Kästen die erste Z-Aufgabe, bei zu langer Adresse (42 Zeichen) ihr Abschnitt."""
+    n = next((x for x in nr if not x.startswith('Z')), nr[0])
+    return '.'.join(n[1:].split('.')[:2]) if n.startswith('Z') and len(f'{ADRESSE}#{n}-26') > 42 else n
 
 
 def bloecke(md):
@@ -54,8 +61,9 @@ def einsetzen(md, gj):
         nr = nummern(m[1], m[3])
         if not nr:
             return m[0]
-        link = adresse(nr[0], gj).removeprefix('https://')
-        code = f'<span class="qr">{svg(nr[0], gj)}</span><span class="qrlink">{link}</span>'
+        erste = fuer_code(nr)
+        link = adresse(erste, gj).removeprefix('https://')
+        code = f'<span class="qr">{svg(erste, gj)}</span><span class="qrlink">{link}</span>'
         return f'{m[1]} {code}{m[2].strip()}\n{m[3]}'
     return KASTEN.sub(kasten, md)
 
@@ -64,18 +72,18 @@ def hilfe(md, gj=None):
     def kasten(m):
         p = re.search(r'\bnr=([\d.]+)', m[1])
         out = []
-        for t in re.split(r'^(?=> \d+\. )', m[3], flags=re.M):
-            n = re.match(r'> (\d+)\. ', t)
+        for t in re.split(rf'^(?=> {zwischen.PUNKT}\. )', m[3], flags=re.M):
+            n = re.match(rf'> ({zwischen.PUNKT})\. ', t)
             if n and '(Hilfe)' in t:
                 z = t.split('\n')
                 # Steht (Hilfe) bei einer Teilaufgabe („b)“), kommt der Knopf in deren Zeile, sonst in die erste
                 stelle = wo = next(i for i, x in enumerate(z) if '(Hilfe)' in x)
-                anfang = re.match(r'>\s+(?:<div class="bz">)?(?=(?:\*\*|<b>)[a-z]\))', z[wo])
+                anfang = re.match(r'>\s+(?:<div class="bz">)?(?=(?:\*\*|<b>)(?:[a-z]|z[\d.]+)\))', z[wo])
                 wo, anfang = (wo, anfang[0]) if anfang else (0, n[0])
                 # .hkp merkt sich die alte Stelle: Bräuchte die Aufgabe durch den Knopf eine Zeile mehr, rückt
                 # umbruch-regel.js ihn dorthin (rechter Rand der letzten Zeile)
                 z = [re.sub(r'[ \u00a0]*(?:\*\*\(Hilfe\)\*\*|<b>\(Hilfe\)</b>)', '<i class="hkp"></i>' if i == stelle else '', x) for i, x in enumerate(z)]
-                knopf = f'<a class="hk" href="{adresse(f"{p[1]}.{n[1]}", gj)}">Hilfe</a> ' if gj and p else '<span class="hk">Hilfe</span> '
+                knopf = f'<a class="hk" href="{adresse(zwischen.voll(p[1], n[1]), gj)}">Hilfe</a> ' if gj and p else '<span class="hk">Hilfe</span> '
                 z[wo] = anfang + knopf + z[wo][len(anfang):]
                 t = '\n'.join(z)
             out.append(t)

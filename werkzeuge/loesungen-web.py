@@ -8,13 +8,14 @@ Quellen sind dieselben wie beim Heft und beim Lösungs-PDF: BWR/9II/LB 0N/Heft/<
 und den Dateien *hilfen-loesungen.md. Online kommen nur die Abschnitte aus einstellungen.ONLINE.
 Aus den Aufgabenkästen des Hefts kommen Reihenfolge und Überschriften. Die Überschriften aus den Lösungen erscheinen
 erst nach dem Öffnen, weil sie etwas verraten könnten.
+Z-Aufgaben (zwischen.py) sind alle enthalten, auch wenn ein Heft sie nicht hat. Ihre Adresse ist #Z1.5.1.
 Ergebnis: index.html (Vorlage loesungen-web.html, dazu die Übersicht) und je Lernbereich lbN.js, das erst bei Bedarf lädt.
 {{GJ}} bleibt stehen und wird im Browser eingesetzt.
 """
 import hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
 
-import bauen, einstellungen, qr
+import bauen, einstellungen, qr, zwischen
 
 HIER = Path(__file__).resolve().parent
 QUELLE = HIER.parent / 'BWR/9II'
@@ -49,8 +50,8 @@ def saeubern(html, bekannt):
     html = re.sub(r'<table class="tk">.*?</table>', lambda m: re.sub(r'(<th colspan="2">.*?)</th>', r'\1 in €</th>', re.sub(r'[ \u00a0]€', '', m[0])), html, flags=re.S)
     html = re.sub(r'<svg\b.*?</svg>', r'<span class="breit bild" tabindex="0">\g<0></span>', html, flags=re.S)
     # „Aufgabe 1.5.2“ wird ein Link, wenn es die Aufgabe gibt
-    return re.sub(r'\b((?:Aufgabe|Lösung) )(\d+\.\d+\.\d+)\b',
-                  lambda m: f'<a href="#{m[2]}">{m[0]}</a>' if m[2] in bekannt else m[0], html)
+    return re.sub(r'\b((?:Aufgabe|Lösung) )((?:Z[ \u00a0]?)?\d+(?:\.\d+){2,3})\b',
+                  lambda m: f'<a href="#{zwischen.kompakt(m[2])}">{m[0]}</a>' if zwischen.kompakt(m[2]) in bekannt else m[0], html)
 
 
 def main():
@@ -71,10 +72,11 @@ def main():
             bl = [{'titel': klartext(t), 'nr': n} for t, n in qr.bloecke(quelle) if n]
             abschnitte.append({'nr': kap[1], 'titel': klartext(kap[2]), 'bloecke': bl})
             for datei in ('hilfen-loesungen.md', 'uebungen-hilfen-loesungen.md'):
-                for m in re.finditer(r'^### (Hilfe|Lösung) ([\d.]+) *(.*)\n((?:(?!^#{1,3} ).*(?:\n|$))*)', lies(d / datei), flags=re.M):
-                    if (m[2], m[1]) in texte:
+                for m in re.finditer(rf'^### (Hilfe|Lösung) ({zwischen.NUMMER}) *(.*)\n((?:(?!^#{{1,3}} ).*(?:\n|$))*)', zwischen.anwenden(lies(d / datei), True, True), flags=re.M):
+                    nr = zwischen.kompakt(m[2])
+                    if (nr, m[1]) in texte:
                         fehler.append(f'{m[1]} {m[2]} doppelt')
-                    texte[m[2], m[1]] = {'titel': klartext(m[3]), 'md': m[4].strip(), 'ordner': str(d)}
+                    texte[nr, m[1]] = {'titel': klartext(m[3]), 'md': m[4].strip(), 'ordner': str(d)}
         if abschnitte:
             lbs.append({'nr': lb, 'abschnitte': sorted(abschnitte, key=lambda a: schluessel(a['nr']))})
     alle = [n for l in lbs for a in l['abschnitte'] for b in a['bloecke'] for n in b['nr']]
@@ -84,7 +86,7 @@ def main():
     fehler += [f'Lösung {n} fehlt' for n in alle if (n, 'Lösung') not in texte]
     fehler += [f'{art} {n} ohne Aufgabe' for n, art in texte if n not in alle]
     fehler += [f'Aufgabe {n} steht im falschen Abschnitt oder Lernbereich' for l in lbs for a in l['abschnitte'] for b in a['bloecke']
-               for n in b['nr'] if not n.startswith(a['nr'] + '.') or not n.startswith(f"{l['nr']}.")]
+               for n in b['nr'] if not n.lstrip('Z').startswith(a['nr'] + '.') or not n.lstrip('Z').startswith(f"{l['nr']}.")]
     if fehler:
         sys.exit('Nicht gebaut: ' + '; '.join(fehler))
 
@@ -96,7 +98,7 @@ def main():
     for l in lbs:
         daten = {}
         for (n, art), t in texte.items():
-            if n.startswith(f"{l['nr']}."):
+            if n.lstrip('Z').startswith(f"{l['nr']}."):
                 daten.setdefault(n, {})['h' if art == 'Hilfe' else 'l'] = [t['titel'], t['html']]
         js = f"HEFT.laden({l['nr']},{json.dumps(daten, ensure_ascii=False, separators=(',', ':'))});\n"
         (ZIEL / f"lb{l['nr']}.js").write_text(js, encoding='utf-8')

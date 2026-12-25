@@ -15,12 +15,13 @@ Merkkästen lassen sich im Browser ans Ende des Abschnitts oder Bereichs verschi
 steht in seiner Kopfzeile braucht= mit den Nummern dieser Aufgaben: > [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel
 Er bleibt dann bei der Gesamteinstellung stehen. Wer ihn einzeln verschiebt, bekommt eine Warnung. bauen.py ignoriert braucht=.
 Ein Bereich mit "optional": true (Prüfung am Ende des Lernbereichs) ist zuerst nicht gewählt und bekommt keine QR-Codes.
+Z-Aufgaben (zwischen.py) sind alle enthalten und markiert, der Browser nimmt heraus, was nicht gewählt ist.
 Schreibplatz bei Übungen: Die Zahl der Zeilen wird aus dem Umfang der Lösung geschätzt (platz).
 """
 import json, re, subprocess, sys
 from pathlib import Path
 
-import bauen, einstellungen, qr
+import bauen, einstellungen, qr, zwischen
 
 HIER = Path(__file__).resolve().parent
 ZIEL = HIER / 'ausgabe/Heft zusammenstellen BwR 9 II.html'
@@ -88,7 +89,7 @@ def main():
 
     def teil(name, md, ordner, modus='s', fach=''):
         if md:
-            teile[name] = {'md': md, 'ordner': str(ordner), 'modus': modus, 'fach': fach}
+            teile[name] = {'md': zwischen.fuer_blatt(md), 'ordner': str(ordner), 'modus': modus, 'fach': fach}
         return bool(md)
 
     teil('vorspann', lies(HIER / 'vorspann.md'), HIER)
@@ -105,25 +106,27 @@ def main():
             kopf = lies(lb / f"bereich-{b['name']}.md") or f"# {b['titel']} {{neue-seite}}"
             b['key'] = f"{nr}/{b['name']}"
             teil(b['key'], kopf, lb / '_', fach=fach)
-            b['zf'] = teil(b['key'] + '/zf', lies(lb / f"zusammenfassung-{b['name']}.md"), lb / '_', fach=fach)
+            b['zf'] = teil(b['key'] + '/zf', zwischen.anwenden(lies(lb / f"zusammenfassung-{b['name']}.md"), True, True), lb / '_', fach=fach)
             for x in b['abschnitte']:
                 d = lb / x['id']
-                x['teile'] = ''
+                x['teile'], x['z'] = '', []
                 for art, datei, lsg in (('e', 'erarbeitung', 'hilfen-loesungen'), ('u', 'uebungen', 'uebungen-hilfen-loesungen')):
                     text = re.sub(r'^(## )(\d+\.\d+) ', r'\1<span class="nr">\2</span> ', lies(d / f'{datei}.md'), flags=re.M)
-                    if not teil(f"{x['id']}/{art}", qr.hilfe(text), d):
+                    if not teil(f"{x['id']}/{art}", qr.hilfe(zwischen.anwenden(text + '\n', True, True)).strip(), d):
                         continue
                     x['teile'] += art
                     h, _, l = lies(d / f'{lsg}.md').partition('# Lösungen')
                     h, l = h.replace('# Hilfen', '').strip(), l.strip()
                     fehler = bauen.pruefen(text, h, l)
+                    x['z'] += [{**z, 'a': art} for z in zwischen.liste(text + '\n', l)]
                     if fehler:
                         print(f"  Hinweis zu {x['id']}, {datei}: {'; '.join(fehler)}")
+                    h, l_roh, l = zwischen.anwenden(h + '\n', True, True).strip(), l, zwischen.anwenden(l + '\n', True, True).strip()
                     teil(f"{x['id']}/{art}h", bauen.zusammenhalten(h).strip() if h else '', d, 'l')
                     teil(f"{x['id']}/{art}l", bauen.zusammenhalten(l).strip() if l else '', d, 'l')
                     if art == 'u':
-                        for m in re.finditer(r'^### Lösung ([\d.]+).*\n((?:(?!^### ).*(?:\n|$))*)', l, flags=re.M):
-                            plaetze[m[1]] = platz(m[2])
+                        for m in re.finditer(rf'^### Lösung ({zwischen.NUMMER}).*\n((?:(?!^### ).*(?:\n|$))*)', l_roh, flags=re.M):
+                            plaetze[zwischen.kompakt(m[1])] = platz(m[2])
             b['abschnitte'] = [x for x in b['abschnitte'] if x['teile']]
         daten['bereiche'] = [b for b in daten['bereiche'] if b['abschnitte']]
         ids = [x['id'] for b in daten['bereiche'] for x in b['abschnitte']]
@@ -145,7 +148,7 @@ def main():
             sys.exit(f'{n}: Das Geschäftsjahr lässt sich in einer gemischten Aufgabe nicht eindeutig einsetzen.')
         fertig[n] = neu
     # Kennzeichnung braucht= der Merkkästen: arbeitsblatt.js überliest sie, hier kommt sie an den fertigen Kasten
-    nummern = {x for t in fertig.values() for x in re.findall(r'<b class="tn">([\d.]+)</b>', t)}
+    nummern = {zwischen.kompakt(x) for t in fertig.values() for x in re.findall(r'<b class="tn(?: z)?">([^<]+)</b>', t)}
     for n in namen:
         koepfe = re.findall(r'^> \[!MERKE([^\]]*)\]', teile[n]['md'], flags=re.M)
         if not any('braucht=' in k for k in koepfe):
@@ -154,7 +157,7 @@ def main():
         if len(koepfe) != len(stuecke) - 1:
             sys.exit(f'{n}: Die Merkkästen lassen sich der Kennzeichnung braucht= nicht zuordnen.')
         for i, k in enumerate(koepfe):
-            zu = re.findall(r'\d+\.\d+\.\d+', (re.search(r'braucht=([^|]*)', k) or ['', ''])[1])
+            zu = re.findall(r'Z?\d+(?:\.\d+){2,3}', zwischen.kompakt((re.search(r'braucht=([^|]*)', k) or ['', ''])[1]))
             if set(zu) - nummern:
                 sys.exit(f'{n}: braucht= nennt Aufgaben, die es nicht gibt: {sorted(set(zu) - nummern)}')
             if zu:
