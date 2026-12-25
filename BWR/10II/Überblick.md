@@ -37,7 +37,7 @@ Das sind 165 von 705 Punkten, knapp ein Viertel. Gezählt ist nach Inhalt: Besta
 1. **LB 01:** Was gehört in dieses Jahr? Erst danach stimmt der Gewinn.
 2. **LB 02:** Der Abschluss steht. Wie gesund ist Saitgig?
 3. **LB 03:** Der Gewinn stimmt, aber was kostet eine einzelne Gitarre?
-4. **LB 04:** Welche Entscheidungen folgen daraus, wenn die Miete oder die Maschine sowieso bezahlt werden muss?
+4. **LB 04:** Welche Entscheidungen folgen daraus, wenn Gehälter und Maschinen sowieso bezahlt werden müssen?
 
 LB 01 → 02 und LB 03 → 04 bauen aufeinander auf. Die beiden Paare sind weitgehend unabhängig.
 
