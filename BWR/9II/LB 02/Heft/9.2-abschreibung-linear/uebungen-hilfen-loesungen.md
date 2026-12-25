@@ -9,11 +9,11 @@ Der Satz sagt, wie viel von 100 % in einem Jahr weg sind. Wie oft passt der Satz
 ### Lösung 2.3.6 Ein Kompressor
 
 **a)** 8.400,00 : 14 = [[600,00]] €\
-**b)** 100 : 14 = 7,142… also [[7,14 %]]
+**b)** \frac{100 %}{14} = 7,142… %, also [[7,14 %]]
 
 ### Lösung 2.3.7 Trockenkammer
 
-Nutzungsdauer: 100 : 6,25 = [[16]] Jahre
+Nutzungsdauer: \frac{100 %}{6,25 %} = [[16]] Jahre
 
 Abschreibung: 32.000,00 : 16 = [[2.000,00]] €
 

@@ -153,3 +153,20 @@ Gesetze auf gesetze-im-internet.de selbst gelesen, dazu das BayernPortal und das
 
 - AK9 LB 3 (hoch und quer) ganz gelesen. Reihenfolge und Beurteilung im Konzept.
 - Conto 9 II, Kapitel II: Inhaltsverzeichnis und S. 28 f., 42 f., 46–49, 54–57 angesehen. Folge: Anschaffung → Wertminderung → Selbstfinanzierung → Investitionsrechnung → Buchungen → GWG → Laufendes. Auch hier Entscheidung nach Kauf und Abschreibung.
+
+### Nutzungsdauer von Gebäuden: 3 % oder 30 Jahre? (Lukas, 25.12.2026)
+
+Anlass: Rückmeldung der Lehrkraft zu 2.9 („nicht 30 Jahre, also 3,33 %?“).
+
+| Quelle | Was dort steht |
+|---|---|
+| AP 2023 bis 2025, HT und NT (alle sechs Volltexte durchsucht) | **Keine** Aufgabe zur Abschreibung eines Gebäudes, weder Satz noch Nutzungsdauer. Gebäude nur beim Kauf: 2024 HT 8.2.1 (`0500 GR` 295.000,00 und `0530 BVG` 95.000,00 an `4400 VE`) und 8.2.2 (Notar, Grundbuch, Grunderwerbsteuer) |
+| ISB-Handreichung 06/2025, S. 38 | „Der Abschreibungssatz für das Verwaltungsgebäude beträgt 3 %.“ AK 745.200,00, davon 3 % = 22.356,00 |
+| § 7 Abs. 4 Satz 1 Nr. 1 EStG (Wortlaut: Nachprüfung Simon, oben) | 3 % im Jahr für Betriebsgebäude, rechnerisch 33 1/3 Jahre |
+| AK9, LB 3, Blatt „Steuerersparnis“ | Gebäude 1.500.000,00, „durchschnittliche Nutzungsdauer 30 Jahre“, 50.000,00 im Jahr. Einzige Fundstelle für 30 Jahre |
+
+**Entscheidung:** Das Heft bleibt bei 3 % und nennt „gut 33 Jahre“ dazu. Die Lösung 2.9.4 erklärt, dass manche Bücher mit 30 Jahren (3,33 %) rechnen und dass immer die Angabe aus der Aufgabe gilt.
+
+### Wertgrenze bei GWG: mit Nebenkosten (Lukas, 25.12.2026)
+
+Für die Grenzen von 250,00 € und 800,00 € zählen die Anschaffungskosten ohne Vorsteuer je selbstständig nutzbarem Gut (§ 6 Abs. 2 EStG, § 255 Abs. 1 HGB): Preis netto minus Rabatt plus Nebenkosten. Eingearbeitet in 2.8 (Text, 2.8.3 C, 2.8.9 G, Merkkasten) und in die Zusammenfassung.

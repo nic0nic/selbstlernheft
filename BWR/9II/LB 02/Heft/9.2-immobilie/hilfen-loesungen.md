@@ -6,7 +6,7 @@ Aylin hat viermal so viel bestellt wie Ben. Teile die 5,00 € in fünf gleiche 
 
 ### Hilfe 2.9.3 Nebenkosten
 
-1. Anteil des Grundstücks: Preis des Grundstücks · 100 : gesamter Kaufpreis. Beide Prozentsätze ergeben zusammen 100 %.
+1. Anteil des Grundstücks: Preis des Grundstücks · 100 : gesamter Kaufpreis. Beispiel mit anderen Zahlen: 4,00 € von 80,00 € sind 4,00 · 100 : 80,00 = 5 %. Beide Prozentsätze ergeben zusammen 100 %.
 2. Grunderwerbsteuer für das Grundstück: 7.000,00 · Prozentsatz : 100. Den Rest bekommt das Gebäude.
 
 ### Hilfe 2.9.5 Buchungssätze
@@ -60,6 +60,8 @@ Beispiel Grunderwerbsteuer: 7.000,00 · 20 : 100 = 1.400,00 € für das Grundst
 5.040,00 · 4 : 12 = [[1.680,00]] €
 
 **Typische Fehler:** Hast du bei a) 4.800,00 €? Dann hast du die Nebenkosten vergessen. Hast du 6.300,00 €? Dann hast du das Grundstück mit abgeschrieben. Hast du bei b) 1.260,00 €? Dann hast du den September nicht mitgezählt.
+
+**Gut zu wissen:** Manche Bücher rechnen bei Gebäuden mit 30 Jahren, das sind 3,33 % im Jahr. Nimm immer die Angabe aus der Aufgabe. Ohne Angabe gilt für Betriebsgebäude der Satz aus dem Steuerrecht: 3 %.
 
 ### Lösung 2.9.5 Buchungssätze
 

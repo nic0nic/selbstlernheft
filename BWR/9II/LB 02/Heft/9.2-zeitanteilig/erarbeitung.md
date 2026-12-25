@@ -25,14 +25,14 @@
 >    [x] Der Monat des Kaufs zählt ganz mit, egal an welchem Tag gekauft wurde.
 >    [ ] Der Monat des Kaufs zählt nur mit, wenn man bis zum 15. kauft.
 >    ```
-> 3. Wende die Regel auf den Kauf am 05.09. an. Male die Monate aus, die zählen. Ergänze dann die letzte Zeile der Tabelle.
+> 3. Wende die Regel auf den Kauf am 05.09. an. Male die Monate aus, die zählen. Ergänze dann die letzte Zeile der Tabelle aus 2.6.1.
 >
 >    ![Zwölf leere Felder für die Monate Januar bis Dezember|100%](../../Ressources/monate-september.svg)
 
 > [!AUFGABEN|nr=2.6|zusammen] Acht oder neun?
 > 4. Berechne die Abschreibung der CNC-Fräse für das Jahr {{GJ}}. **(Hilfe)**
->    <div class="bz"><b>a)</b> Gib an, wer richtig gezählt hat: <span class="a" style="min-width:24mm">Ben</span></div>
->    <div class="bz"><b>b)</b> Berechne die Abschreibung ① mit den richtigen Monaten. Rechne zuerst mal die Monate und teile dann durch 12, sonst musst du runden.</div>
+>    <div class="bz"><b>a)</b> Gib die Anzahl der Monate an, die im ersten Jahr abgeschrieben werden: <span class="a" style="min-width:24mm">9</span></div>
+>    <div class="bz"><b>b)</b> Berechne die Abschreibung ① für diese Monate. Rechne zuerst mal die Monate und teile dann durch 12, sonst musst du runden.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 

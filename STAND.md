@@ -27,7 +27,9 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 | 03 | Hanna | Marlene | 42 | 940 von 1.350 Min. |
 | 04 | Karl | Till | 27 | 607 von 675 Min. |
 
-## Als Nächstes (zurzeit läuft kein Agent)
+## Als Nächstes
+**Läuft seit 25.12.2026 abends (nach Rechnerabsturz, nichts verloren):** 37 Kommentare der Lehrkraft zu LB 02 (`~/austausch/Feedback Selbstlernhefte 2026-12-25(1).md`). Simon 2.1 bis 2.4, Lukas 2.5 bis 2.13 und Technik, danach Gegenprüfung, dann Regeln auf LB 03 bis 05 übertragen. Clara schreibt `BWR/9II/LB 02/Notes/Kürzungsplan.md` (Ziel: möglichst 10 Seiten weniger, nichts Relevantes fällt weg). **Gekürzt wird erst nach Freigabe des Plans.**
+
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.
 1. Rückmeldungen der Lehrkraft einarbeiten, dann den Stand von `beta` auf `main` bringen.
 2. Edge und Safari für die HTML-Auswahl testen (Chromium und Firefox sind getestet).

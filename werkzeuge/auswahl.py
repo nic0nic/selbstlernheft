@@ -26,8 +26,8 @@ HIER = Path(__file__).resolve().parent
 ZIEL = HIER / 'ausgabe/Heft zusammenstellen BwR 9 II.html'
 
 # Sätze zum Block, die mit „Platz zum Schreiben“ nicht mehr stimmen: [im Heft, Ersatz]
-BLOCK = [['Übungen: Bearbeite sie auf einem Block', 'Übungen'],
-         ['Schreibe direkt auf diese Seiten. Nur die <b>Übungen</b> bearbeitest du auf einem Block.', 'Schreibe direkt auf diese Seiten.']]
+BLOCK = [[bauen.UEBUNGEN, 'Übungen'],
+         ['Schreibe direkt auf diese Seiten. Nur die <b>Übungen</b> bearbeitest du auf einem Blockblatt oder in deinem eigenen Heft.', 'Schreibe direkt auf diese Seiten.']]
 
 
 def lies(p):

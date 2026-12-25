@@ -4,7 +4,7 @@
 
 Frage dich bei jedem Zettel: Wer hätte etwas davon, die Kasse, die Mitarbeiter oder die Natur? Suche den Satz, in dem das steht.
 
-### Hilfe 2.1.2 Drei Fachwörter
+### Hilfe 2.1.2 Drei Arten von Zielen
 
 1. Worum geht es in jedem Feld der Tabelle: um Geld, um Menschen oder um die Natur? Suche das Wort, das dazu passt.
 2. Trage **ökologisch** und **sozial** zuerst ein. Das dritte Wort gehört in das Feld, das noch frei ist.
@@ -12,7 +12,7 @@ Frage dich bei jedem Zettel: Wer hätte etwas davon, die Kasse, die Mitarbeiter 
 ### Hilfe 2.1.5 Was ändert sich?
 
 1. Vergleiche vorher und nachher: Verschwindet eine alte Anlage? Wird der Betrieb größer? Geht eine Arbeit schneller?
-2. Die Namen verraten viel: „Ersatz“ und „Erweiterung“ kennst du aus dem Alltag. Das dritte Wort bleibt übrig.
+2. Die Wörter verraten viel: „Ersatz“ und „Erweiterung“ kennst du aus dem Alltag. Das dritte Wort bleibt übrig.
 
 # Lösungen
 
@@ -29,7 +29,7 @@ Hast du etwas mehr unterstrichen, zum Beispiel „in der halben Zeit“? Das ist
 
 **Hast du bei A „Menschen“?** Goran klagt zwar, aber sein Grund ist das Geld, das bei jedem Ausfall verloren geht.
 
-### Lösung 2.1.2 Drei Fachwörter
+### Lösung 2.1.2 Drei Arten von Zielen
 
 | Das will der Betrieb erreichen | Investitionsziel |
 |---|---|
@@ -60,7 +60,7 @@ Weniger Abfall spart übrigens auch Geld für Holz. Deshalb ist auch „ökonomi
 
 ### Lösung 2.1.5 Was ändert sich?
 
-| Das ändert sich | Zettel | Name |
+| Das ändert sich | Zettel | Investitionsart |
 |---|---|---|
 | Der Betrieb kann mehr herstellen als vorher. | [[C]] | [[Erweiterungsinvestition]] |
 | Dieselbe Arbeit braucht weniger Zeit oder Material. | [[D]] | [[Rationalisierungsinvestition]] |

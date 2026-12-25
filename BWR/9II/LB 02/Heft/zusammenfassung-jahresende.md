@@ -29,15 +29,15 @@
 > |---|---|
 > | Abschreibung | `6520 ABSA` an `0700 MA` 12.000,00 € |
 > | Abschluss Aufwand | `8020 GUV` an `6520 ABSA` 12.000,00 € |
-> | Abschluss Anlage | `8010 SBK` an `0700 MA` 68.000,00 € |
+> | Abschluss Anlagekonto | `8010 SBK` an `0700 MA` 68.000,00 € |
 >
-> **Erinnerungswert:** Wird eine Anlage nach der Nutzungsdauer weiter genutzt, bleibt 1,00 € stehen.
+> **Erinnerungswert:** Wird eine Anlage nach der Nutzungsdauer weiter genutzt, bleibt 1,00 € stehen. Im Beispiel steht nur die CNC-Fräse auf `0700 MA`. Abgeschlossen wird immer mit dem Saldo des ganzen Kontos.
 
 > [!MERKE|zusammen|klasse=zf] 2.8 Kleingüter und GWG
-> | Preis netto je Stück | Beim Kauf | Am 31.12. |
+> | AK je Stück | Beim Kauf | Am 31.12. |
 > |---|---|---|
 > | bis 250,00 € | `6800 BMK` | nichts, ist schon Aufwand |
 > | über 250,00 € bis 800,00 € | `0890 GWG` | `6540 ABGWG` an `0890 GWG`, voller Betrag |
 > | über 800,00 € | Konto der Anlage | `6520 ABSA`, nach Monaten |
 >
-> **Drei Fallen:** ohne Umsatzsteuer, nach Abzug des Rabatts, für **ein** Stück. Kleingüter und GWG müssen beweglich, abnutzbar und allein nutzbar sein (ein Monitor ist `0860 BM`).
+> **Vier Fallen:** ohne Umsatzsteuer, minus Rabatt, plus Nebenkosten (Fracht), für **ein** Stück. Kleingüter und GWG müssen beweglich, abnutzbar und allein nutzbar sein (ein Monitor ist `0860 BM`).

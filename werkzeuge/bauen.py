@@ -66,8 +66,13 @@ def finde_blatt():
     return max(treffer, key=os.path.getmtime)
 
 
+# Überschrift aller Übungen. In den Quellen steht noch die kurze Fassung „auf einem Block“, geändert wird nur hier.
+UEBUNGEN = 'Übungen: Bearbeite sie auf einem Blockblatt oder im Heft'
+
+
 def fest(text):
-    """Festes Leerzeichen vor € und bei Zahlen vor %."""
+    """Festes Leerzeichen vor € und bei Zahlen vor %, Überschrift der Übungen."""
+    text = re.sub(r'^### Übungen: Bearbeite sie auf einem Block$', '### ' + UEBUNGEN, text, flags=re.M)
     return re.sub(r'(?<=\d) %', '\u00a0%', text.replace(' €', '\u00a0€'))
 
 

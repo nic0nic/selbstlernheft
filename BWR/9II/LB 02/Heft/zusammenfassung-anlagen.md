@@ -13,7 +13,7 @@
 >
 > - Alle Nebenkosten bezahlt der Käufer und bucht sie auf `0500 GR` und `0530 BVG`, nicht als Aufwand. Vorsteuer nur beim Notar.
 > - Im Haben steht beim Kaufvertrag `4400 VE`, bei der Grunderwerbsteuer `4830 VFA`.
-> - **Grundstück: nie planmäßig abschreiben.** Gebäude: 3 % der AK im Jahr, im ersten Jahr nach Monaten. Buchung: `6520 ABSA` an `0530 BVG`.
+> - **Grundstück: nie planmäßig abschreiben.** Betriebsgebäude: 3 % der AK im Jahr (gut 33 Jahre), im ersten Jahr nach Monaten. Buchung: `6520 ABSA` an `0530 BVG`.
 
 > [!MERKE|zusammen|klasse=zf] 2.10 Abschreibungskreislauf
 > Am Beispiel: 90.000,00 € Abschreibung : 2.400 Instrumente = 37,50 € je Instrument.

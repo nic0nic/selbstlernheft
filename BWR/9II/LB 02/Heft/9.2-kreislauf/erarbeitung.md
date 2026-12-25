@@ -38,7 +38,7 @@
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld noch fehlt: <span class="a" style="min-width:34mm">8.000,00</span> €</div>
 >    <div class="bz"><b>b)</b> Angenommen, die Geschäfte laufen schlecht: Saitgig verkauft in den fünf Jahren nur drei Viertel der Gitarren. Berechne, wie viel Geld dann für die Fräse zurückkommt und wie viel für die neue fehlt.</div>
 >
->    zurück: [[60.000,00|34mm]] € &emsp; es fehlen: [[28.000,00|34mm]] €
+>    <div class="paar"><div>zurück: <span class="a">60.000,00</span> €</div><div>es fehlen: <span class="a">28.000,00</span> €</div></div>
 
 > [!AUFGABEN|nr=2.10|zusammen] Die Abschreibung spart Steuern
 > Jede Abschreibung ist Aufwand und macht den Gewinn kleiner. Auf den Gewinn zahlt Jakob Einkommensteuer. **Angenommen**, für je 100,00 € weniger Gewinn zahlt er 30,00 € weniger Steuer. Wie viel es wirklich ist, hängt von vielen anderen Dingen ab.

@@ -21,11 +21,11 @@
 > Ben und Aylin bestellen zusammen Pizza, Ben für 20,00 € und Aylin für 80,00 €. Die Lieferung kostet 5,00 €. „Jeder die Hälfte“, sagt Aylin. „Ungerecht!“, findet Ben. Sie einigen sich: Wer mehr bestellt, zahlt im selben Verhältnis mehr von der Lieferung.
 > 2. Teile die 5,00 € auf. **(Hilfe)**
 >
->    Ben: [[1,00|34mm]] € &emsp; Aylin: [[4,00|34mm]] €
+>    <div class="paar"><div>Ben: <span class="a">1,00</span> €</div><div>Aylin: <span class="a">4,00</span> €</div></div>
 
 > [!AUFGABEN|nr=2.9|zusammen|klasse=rechne] Die Nebenkosten verteilen
 > 3. Verteile die Nebenkosten des Holzlagers nach derselben Idee. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel Prozent vom Kaufpreis auf das Grundstück und auf das Gebäude entfallen. Beispiel: 4,00 € von 80,00 € sind 4,00 · 100 : 80,00 = 5 %.</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel Prozent vom Kaufpreis auf das Grundstück und auf das Gebäude entfallen.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
@@ -40,7 +40,7 @@
 >    | **=** | **Anschaffungskosten** | [[210.000,00|34mm]] | [[42.000,00|34mm]] | ⑤ [[168.000,00|28mm!important]] |
 
 > [!AUFGABEN|nr=2.9|zusammen] Das Gebäude abschreiben
-> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor, **hier 3 % der AK im Jahr**.
+> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor: **3 % der AK im Jahr**. Nach gut 33 Jahren ist das Gebäude also abgeschrieben.
 > 4. Berechne die Abschreibung des Gebäudes.
 >    <div class="bz"><b>a)</b> in einem vollen Jahr, mit den AK ⑤:</div>
 >

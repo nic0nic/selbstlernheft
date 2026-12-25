@@ -13,14 +13,14 @@
 > pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 80.000,00
 > rabatt: 5
 > zusatz: Fracht | 1.500,00
-> zusatz: Montage | 2.500,00
-> ohne: netto, rabatt
+> zusatz: Montage | 4.500,00
+> ohne: netto
 > ```
 >
-> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **95.200,00 €**.“ Ben, der Auszubildende, hat alles addiert, was ihm zur Fräse einfällt: „Nein, **84.900,00 €**.“ Wer hat recht?
+> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **97.580,00 €**.“ Ben, der Auszubildende, hat selbst gerechnet: „Nein, **82.000,00 €**.“ Wer hat recht?
 
 > [!AUFGABEN|nr=2.2|zusammen] Jakobs Zahl
-> 1. In den 95.200,00 € stecken 15.200,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
+> 1. In den 97.580,00 € stecken 15.580,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
 >
 >    ```ankreuzen
 >    [ ] Saitgig muss sie selbst tragen. Die Fräse wird dadurch teurer.
@@ -28,8 +28,8 @@
 >    [ ] Saitgig darf sie vom Rabatt abziehen.
 >    ```
 
-> [!AUFGABEN|nr=2.2|zusammen|stil=--spalte:'Kosten'] Bens Zahl
-> 2. Auf Bens Zettel stehen fünf Beträge, alle ohne Umsatzsteuer.
+> [!AUFGABEN|nr=2.2|zusammen|stil=--spalte:'Kosten'] Bens Zettel
+> 2. Bevor Ben gerechnet hat, hat er sich fünf Beträge notiert, alle ohne Umsatzsteuer.
 >    <div class="bz"><b>a)</b> Gib für jeden Betrag an, ob er nur <b>einmal</b> anfällt, bis die Fräse fertig aufgestellt ist, oder im Betrieb <b>laufend</b>, also immer wieder. <b>(Hilfe)</b></div>
 >
 >    ```richtigfalsch werte="einmal/laufend"
@@ -37,31 +37,31 @@
 >    [ ] Maschinenversicherung, in jedem Jahr 600,00 €
 >    [x] Fracht 1.500,00 €
 >    [ ] Schmieröl, in jedem Monat 300,00 €
->    [x] Montage 2.500,00 €
+>    [x] Montage 4.500,00 €
 >    ```
 >
->    <div class="bz"><b>b)</b> Vergleiche Bens Liste mit dem Angebot. Nenne den Posten, der fehlt: <span class="a" style="min-width:42mm">Rabatt (5 %)</span></div>
+>    <div class="bz"><b>b)</b> Vergleiche Bens Zettel mit dem Angebot. Nenne den Posten, der noch fehlt: <span class="a" style="min-width:42mm">Rabatt (5 %)</span></div>
 
 > [!NEUES WORT|zusammen] Anschaffungskosten
 > **Anschaffungskosten (AK)** sind alle Kosten, die **einmal** anfallen, bis eine Anlage gekauft, geliefert und betriebsbereit aufgestellt ist. Gerechnet wird **ohne Umsatzsteuer**. Laufende Kosten gehören nicht dazu.
 
 > [!AUFGABEN|nr=2.2|zusammen|klasse=geld doppelt] Jetzt richtig gerechnet
 > Den Rabatt gibt der Verkäufer nur auf den Listenpreis, nicht auf Fracht und Montage.
-> 3. Berechne die AK mit den Zahlen aus dem Angebot. Fülle nur die Spalte „5 % Rabatt“ aus. **(Hilfe)**
+> 3. Berechne die Anschaffungskosten aus dem Angebot. Fülle nur die Spalte „5 % Rabatt“ aus. **(Hilfe)**
 >
 >    | | € | 5 % Rabatt | 10 % Rabatt |
 >    |---|---|---|---|
 >    | | Listenpreis | 80.000,00 | 80.000,00 |
 >    | – | Rabatt | [[4.000,00]] | [[8.000,00]] |
 >    | + | Fracht | [[1.500,00]] | [[1.500,00]] |
->    | + | Montage | [[2.500,00]] | [[2.500,00]] |
->    | **=** | **Anschaffungskosten** | [[80.000,00]] | [[76.000,00]] |
-> 4. Angenommen, Jakob bekommt 10 % Rabatt.
->    <div class="bz"><b>a)</b> Fülle die letzte Spalte aus.</div>
->    <div class="bz"><b>b)</b> Gib mit Hilfe beider Spalten an, ob die AK immer so hoch wie der Listenpreis sind: <span class="a" style="min-width:34mm">nein</span></div>
+>    | + | Montage | [[4.500,00]] | [[4.500,00]] |
+>    | **=** | **Anschaffungskosten** | [[82.000,00]] | [[78.000,00]] |
+> 4. Angenommen, Jakob bekommt 10 % Rabatt. Berechne die Anschaffungskosten in der letzten Spalte.
+
+**Einer von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3.
 
 > [!MERKE|zusammen] Anschaffungskosten berechnen
-> **Keiner von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3. Rechne immer mit dem ganzen Schema:
+> Rechne immer mit dem ganzen Schema:
 >
 > <table class="sch"><tr><td></td><td>Anschaffungspreis</td><td>Listenpreis ohne Umsatzsteuer</td></tr><tr><td>–</td><td>Anschaffungspreisminderungen</td><td>Rabatt, Skonto (Nachlass für schnelles Zahlen)</td></tr><tr><td>+</td><td>Anschaffungsnebenkosten</td><td>einmalig: Fracht, Montage, Einbau, Anmeldung</td></tr><tr class="e"><td>=</td><td>Anschaffungskosten (AK)</td><td></td></tr></table>
 >

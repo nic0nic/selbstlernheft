@@ -4,10 +4,10 @@
 
 Die fixen Kosten ändern sich nicht. Die variablen Kosten rechnest du neu: Stück mal Kosten je Stück.
 
-### Hilfe 2.4.11 Übersicht
+### Hilfe 2.4.11 Zwei Hobelmaschinen
 
 1. Abschreibung: Anschaffungskosten : Nutzungsdauer.
-2. Kalkulatorische Zinsen: Anschaffungskosten : 2 · Zinssatz : 100.
+2. Kalkulatorische Zinsen: \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}.
 3. Fixe Kosten sind die drei Zeilen Abschreibung, Zinsen sowie Wartung und Versicherung.
 
 ### Hilfe 2.4.12 Bandsäge

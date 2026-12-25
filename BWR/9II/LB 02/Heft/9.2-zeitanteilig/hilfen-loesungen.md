@@ -48,7 +48,7 @@ September, Oktober, November, Dezember: [[4]] Monate
 
 ### Lösung 2.6.4 Abschreibung für {{GJ}}
 
-**a)** [[Ben]] hat recht. April bis Dezember sind neun Monate, denn der April zählt ganz.
+**a)** [[9]] Monate, von April bis Dezember. Ben hat also recht: Der April zählt ganz.
 
 **b)** 16.000,00 · [[9]] : 12 = [[12.000,00]] € ①
 

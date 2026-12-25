@@ -14,9 +14,9 @@
 >
 > Abschreibung im Jahr = \frac{Anschaffungskosten}{Nutzungsdauer in Jahren}
 >
-> Abschreibungssatz in % = \frac{100}{Nutzungsdauer in Jahren}
+> Abschreibungssatz = \frac{100 %}{Nutzungsdauer in Jahren}
 >
-> - **Linear:** jedes Jahr derselbe Betrag. **Degressiv:** jedes Jahr derselbe Prozentsatz vom Restbuchwert, also immer weniger.
+> - **Linear:** jedes Jahr derselbe Betrag. **Degressiv:** jedes Jahr derselbe Prozentsatz vom Restbuchwert, also immer weniger. Damit am Ende nichts übrig bleibt, wechselt man rechtzeitig zu linear.
 > - **Restbuchwert:** Wert, der nach den Abschreibungen noch übrig ist.
 > - Ursachen: Verschleiß, technischer Fortschritt, außergewöhnliche Umstände. **AfA** = Absetzung für Abnutzung. Die Nutzungsdauer steht in der **AfA-Tabelle**. Grundstücke werden nicht planmäßig abgeschrieben.
 
@@ -25,7 +25,7 @@
 >
 > **Fix:** bleibt gleich bei jeder Stückzahl. **Variabel:** steigt mit jedem Stück.
 >
-> kalkulatorische Zinsen = \frac{Anschaffungskosten · Zinssatz}{2 · 100}
+> kalkulatorische Zinsen = \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}
 >
 > Amortisationszeit = \frac{Anschaffungskosten}{Rückfluss}
 >

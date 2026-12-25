@@ -7,6 +7,10 @@
  * 4. Ein Kasten mit klasse=vor („Kurz erinnert“) bleibt bei der Aufgabe dahinter.
  * Dazu die Knöpfe „Hilfe“ (.hk, aus qr.py): Bräuchte eine Aufgabe durch den Knopf in der ersten Zeile eine Zeile
  * mehr, rückt er ans Ende des Satzes (.hkp), wieder an den rechten Rand.
+ * Schreibfelder (Rückmeldung der Lehrkraft zu LB 02):
+ * - In Tabellen ist die Zelle das Schreibfeld. Steht neben der Lücke nur eine Zahl im Kreis, € oder %, bekommt sie
+ *   keine Linie. Bei Wörtern in der Zelle („bekommt … €“) bleibt die Linie.
+ * - Lücken im Text unter einer anderen Zeile bekommen so viel Abstand wie Schreiblinien (luecken). Lösungen bleiben unverändert.
  * Passt so eine Gruppe nicht mehr auf die Seite, wandert alles auf die nächste. Ist die Gruppe höher als eine ganze
  * Seite, gilt der normale Umbruch. Umbrüche von Hand (auswahl.html) gehen vor: class="pb" beendet die Gruppe,
  * data-umbruch="aus" am ersten Block schaltet die Regel dort ab.
@@ -63,10 +67,34 @@
     });
   }
 
+  /** Lücken im Text brauchen Platz für Handschrift: Von der Schreiblinie bis zur Zeile darüber (Text im selben Absatz oder
+   *  eine Lücke im Absatz davor) sind es 7,5 mm wie bei den Schreiblinien. Läuft wie knoepfe einmal vorher, nur wo es zu eng ist. */
+  function luecken(bloecke, pc) {
+    const P = 7.5 * 96 / 25.4, im = '.aufgaben, .task, .avor, .ueb', absatz = 'p, .bz, li';
+    const imText = e => [...e.querySelectorAll('.a')].filter(a => !a.closest('table, .bruch, .frac'));
+    const unten = e => e.getBoundingClientRect().bottom;
+    bloecke.forEach(b => {
+      if (!b.matches(im) || !imText(b).length) return;
+      pc.appendChild(b);
+      b.querySelectorAll(absatz).forEach(p => {
+        const vor = p.previousElementSibling, davor = vor && vor.matches(absatz) ? imText(vor) : [];
+        imText(p).forEach(a => {
+          const r = a.getBoundingClientRect(), alles = document.createRange();
+          alles.selectNodeContents(p);
+          const zeilen = [...alles.getClientRects()].map(x => x.bottom).concat(davor.map(unten)).filter(u => u < r.bottom - 10);
+          const fehlt = zeilen.length ? P - (r.bottom - Math.max(...zeilen)) : 0;
+          if (fehlt > 1) a.style.setProperty('margin-top', parseFloat(getComputedStyle(a).marginTop) + fehlt + 'px', 'important');
+        });
+      });
+      b.remove();
+    });
+  }
+
   // Verbindung zu den Namen im Umbruch von arbeitsblatt.js (blocks, k, pc, pages, neu, over, flaechen, kopfteil, sec)
   const ANKER = "if (b.classList.contains('pb') && !leerSeite()) neu(sec);";
+  const ZELLE = 'if (c.textContent.trim()) td.';           // Lücke neben Text in einer Tabellenzelle bekommt eine Linie
   const AUFRUF = `
-        if (!k) (${knoepfe})(blocks, pc);
+        if (!k) { (${luecken})(blocks, pc); (${knoepfe})(blocks, pc); }
         { let alteSeite;
           (${abschnitt})(blocks, k, {
             hatInhalt: () => [...pc.children].some(c => !kopfteil(c) && !c.matches('.titel, .blattkopf')),
@@ -74,7 +102,8 @@
             neu: () => { alteSeite = pc; neu(sec); },
             zurueck: () => { pages.pop().remove(); pc = alteSeite; }
           }); }`;
-  const einsetzen = text => text.includes(ANKER) ? text.replace(ANKER, () => ANKER + AUFRUF) : null;
+  const einsetzen = text => text.includes(ANKER) && text.includes(ZELLE)
+    ? text.replace(ANKER, () => ANKER + AUFRUF).replace(ZELLE, () => "if (c.textContent.replace(/[①-⑳€%\\s]/g, '')) td.") : null;
 
   ziel.UmbruchRegel = {abschnitt, einsetzen};
 })(globalThis);

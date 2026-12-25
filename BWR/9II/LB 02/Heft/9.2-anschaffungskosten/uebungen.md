@@ -32,7 +32,7 @@ Alle Beträge sind netto, also ohne Umsatzsteuer, wenn nichts anderes dasteht.
 >    rabatt: 12
 >    zusatz: Fracht | 220,00
 >    zusatz: Montage | 360,00
->    ohne: netto, rabatt
+>    ohne: netto
 >    ```
 >
 >    Unter dem Angebot steht noch: „Auf Wunsch Wartungsvertrag, 240,00 € im Jahr.“

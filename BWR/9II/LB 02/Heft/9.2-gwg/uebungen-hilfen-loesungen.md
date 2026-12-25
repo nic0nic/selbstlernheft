@@ -11,7 +11,7 @@ Schau bei jedem Posten auf den Preis für ein Stück. Die Umsatzsteuer steht fü
 
 ### Hilfe 2.8.9 Acht Einkäufe
 
-Prüfe zuerst: Kann man das Gerät allein benutzen? Dann erst den Preis für ein Stück.
+Prüfe zuerst: Kann man das Gerät allein benutzen? Dann erst den Preis für ein Stück, mit Rabatt und Nebenkosten.
 
 # Lösungen
 
@@ -59,7 +59,7 @@ an 2800 BK | 297,50
 | D | [[0860 BM]] | über 800,00 € |
 | E | [[6800 BMK]] | 220,00 € je Lampe |
 | F | [[0890 GWG]] | 880,00 – 88,00 = 792,00 € |
-| G | [[0870 BGA]] | über 800,00 € |
+| G | [[0870 BGA]] | 790,00 + 25,00 = 815,00 € |
 | H | [[6800 BMK]] | genau 250,00 € |
 
 ### Lösung 2.8.10 Abschluss

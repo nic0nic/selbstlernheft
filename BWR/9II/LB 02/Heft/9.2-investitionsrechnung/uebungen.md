@@ -8,9 +8,9 @@
 >     | fixe Kosten im Jahr | 20.000,00 € | 15.600,00 € |
 >     | variable Kosten je Stück | 12,00 € | 16,00 € |
 
-> [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Eine halb fertige Übersicht
+> [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Ein halb fertiger Kostenvergleich
 > Für zwei Hobelmaschinen gilt: Nutzungsdauer 8 Jahre, Zinssatz 5 %. Anschaffungskosten: 60.000,00 € bei A, 48.000,00 € bei B.
-> 11. **a)** Ergänze die Übersicht. **(Hilfe)**
+> 11. **a)** Ergänze die Tabelle. **(Hilfe)**
 >
 >     | | Kosten im Jahr in € | Angebot A | Angebot B |
 >     |---|---|---|---|

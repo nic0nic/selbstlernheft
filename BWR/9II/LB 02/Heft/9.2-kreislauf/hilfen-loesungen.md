@@ -34,13 +34,13 @@ Wie oft stecken 100,00 € in 16.000,00 €? So oft spart Jakob 30,00 €.
 
 **Warum 0,00 €?** Die Anlagen hat Saitgig schon beim Kauf bezahlt. Die Abschreibung zeigt nur, dass sie an Wert verlieren. Niemand bekommt dafür Geld.
 
-Der linke Betrag ist der Gewinn.
+Der Betrag in der Spalte „Aufwand und Ertrag“ ist der Gewinn.
 
 ### Lösung 2.10.2 Der Unterschied
 
 [[190.000,00 – 100.000,00 = 90.000,00]] €
 
-Schuld ist die Zeile [[Abschreibungen]]. In allen anderen Zeilen stehen links und rechts dieselben Beträge.
+Schuld ist die Zeile [[Abschreibungen]]. In allen anderen Zeilen steht in beiden Spalten derselbe Betrag.
 
 ### Lösung 2.10.3 Vier Stationen
 

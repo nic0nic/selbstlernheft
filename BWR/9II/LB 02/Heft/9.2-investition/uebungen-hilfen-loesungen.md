@@ -12,7 +12,7 @@
 **a)** [[gestiegen]] (200, 240, 300)\
 **b)** [[Maschinen]]\
 **c)** [[gleich viel]] (beide Male 20)\
-**d)** 180 · 100 : 300 = [[60]] %
+**d)** \frac{180 · 100}{300} = [[60]] %
 
 **Typischer Fehler:** bei d) 180 % oder 1,67. Du teilst den Teil durch die ganze Säule, nicht umgekehrt.
 
@@ -20,23 +20,17 @@
 
 300 – 240 = [[60]] (Tausend Euro)
 
-60 · 100 : 240 = [[25]] %
+\frac{60 · 100}{240} = [[25]] %
 
 **Typischer Fehler:** 20 %. Dann hast du durch den neuen Wert 300 geteilt statt durch den alten Wert 240.
 
 ### Lösung 2.1.9 Ohne Anlagen keine Gitarren
-
-**a)**
 
 | Sachanlage | Das leistet sie |
 |---|---|
 | Trockenkammer | [[Sie entzieht dem Holz Feuchtigkeit.]] |
 | Bandsäge | [[Sie schneidet den Körper der Gitarre grob aus.]] |
 | Lackierkabine | [[Sie hält Staub vom frischen Lack fern.]] |
-
-**b)** [[Ohne trockenes Holz stockt die Fertigung, und Saitgig verkauft weniger Gitarren.]]
-
-**Das muss drinstehen:** Die Fertigung stockt **und** Saitgig verkauft weniger oder liefert später.
 
 ### Lösung 2.1.10 Ziele
 

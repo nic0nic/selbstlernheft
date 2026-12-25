@@ -18,7 +18,7 @@
 >    ```
 > 2. Vergleiche die Beträge auf den drei Belegen. Auf einem ist keine Umsatzsteuer ausgewiesen. Nenne den Beleg und das Konto, das du dort deshalb nicht brauchst.
 >
->    Beleg [[C|20mm]] &emsp; Konto: [[2600 VORST|55mm]]
+>    <div class="paar"><div>Beleg: <span class="a">C</span></div><div>Konto: <span class="a">2600 VORST</span></div></div>
 
 > [!AUFGABEN|nr=2.11|zusammen] Die Belege buchen
 > Die drei Aufwandskonten heißen `6160 FRI` (Fremdinstandhaltung), `6700 AWMP` (Mieten, Pachten) und `6900 VBEI` (Versicherungsbeiträge). „Fremd“ bedeutet: Eine andere Firma repariert.

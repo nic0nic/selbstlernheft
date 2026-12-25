@@ -3,14 +3,7 @@
 > [!AUFGABEN|nr=2.1|zusammen] Eine Grafik auswerten
 > Fünf erfundene Instrumentenbauer haben ihre Investitionen zusammengezählt.
 >
-> ![Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung|52%](../../Ressources/investitionen-balken.svg)
->
-> Das ist ein **Säulendiagramm**. Verbindet eine Linie die Werte, heißt es **Liniendiagramm**.
->
-> So rechnest du mit Prozent. Beispiele mit anderen Zahlen:
->
-> - **Anteil:** 30 von 120 sind 30 · 100 : 120 = 25 %.
-> - **Anstieg:** Von 50 auf 60 sind es 10 mehr. 10 · 100 : 50 = 20 %. Geteilt wird durch den **alten** Wert.
+> <div class="textbild halb"><div class="karten"><div><b>Säulendiagramm:</b> Säulen zeigen die Werte.<br><b>Liniendiagramm:</b> Eine Linie verbindet die Werte.<p><b>So rechnest du mit Prozent</b> (andere Zahlen):</p><p><b>Anteil:</b> 30 von 120 sind <span class="bruch"><span>30 · 100</span><span>120</span></span> = 25 %</p><p><b>Anstieg:</b> Von 50 auf 60 sind es 10 mehr: <span class="bruch"><span>10 · 100</span><span>50</span></span> = 20 %<br>Geteilt wird durch den <b>alten</b> Wert.</p></div></div><img src="../../Ressources/investitionen-balken.svg" alt="Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung"></div>
 >
 > 7. Ergänze die vier Lücken mit Hilfe der Grafik. **(Hilfe)**
 >
@@ -21,15 +14,13 @@
 > 8. Berechne den prozentualen Anstieg der gesamten Investitionen vom letzten auf dieses Jahr.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ohne Anlagen keine Gitarren
-> 9. **a)** Ordne jeder Sachanlage zu, was sie in der Fertigung leistet.
+> 9. Ordne jeder Sachanlage zu, was sie in der Fertigung leistet.
 >
 >    ```zuordnen
 >    Trockenkammer | Sie entzieht dem Holz Feuchtigkeit.
 >    Bandsäge | Sie schneidet den Körper der Gitarre grob aus.
 >    Lackierkabine | Sie hält Staub vom frischen Lack fern.
 >    ```
->
->    **b)** Die Trockenkammer fällt vier Wochen aus. Beschreibe die Folgen für Fertigung und Umsatz.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ziel und Art
 > 10. Leite zu jedem Fall ab, welches Investitionsziel Saitgig verfolgt.

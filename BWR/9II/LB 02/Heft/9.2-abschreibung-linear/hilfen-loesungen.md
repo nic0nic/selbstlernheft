@@ -34,7 +34,7 @@ Beim technischen Fortschritt ist die alte Fräse nicht kaputt. Sie ist trotzdem 
 
 **b)** 80.000,00 : [[5]] = [[16.000,00]] € ①
 
-In jedes der fünf Jahre gehört ein gleicher Teil der AK.
+In jedes der fünf Jahre gehört ein gleicher Teil der Anschaffungskosten.
 
 **Typische Fehler:** Hast du 13.333,33 € oder 11.428,57 €? Dann hast du die Zeile „Kopierfräsen“ oder „Tischfräsen“ genommen.
 
@@ -59,7 +59,7 @@ In jedes der fünf Jahre gehört ein gleicher Teil der AK.
 
 ### Lösung 2.3.4 Der Satz für 8 Jahre
 
-**a)** 100 : 8 = [[12,5 %]]
+**a)** \frac{100 %}{8} = [[12,5 %]]
 
 **b)** [[Die 100 % verteilen sich auf mehr Jahre, also ist der Teil für ein Jahr kleiner.]]
 
@@ -77,6 +77,6 @@ In jedes der fünf Jahre gehört ein gleicher Teil der AK.
 |---|---|---|
 | Im ersten Jahr ist die degressive Abschreibung höher als die lineare. | [[richtig]] | 24.000 € sind mehr als 16.000 €. |
 | Die degressive Abschreibung ist jedes Jahr gleich hoch. | [[falsch]] | Sie wird immer kleiner: 24.000 €, dann 16.800 €, dann 11.760 €. Gleich bleibt nur der Prozentsatz. |
-| Nach fünf Jahren ist der Restbuchwert bei beiden Methoden 0,00 €. | [[falsch]] | Das gilt nur für die lineare Methode. Die gestrichelte Linie liegt noch über 0. |
+| Auch im dritten Jahr ist die degressive Abschreibung höher als die lineare. | [[falsch]] | 11.760 € sind weniger als 16.000 €. |
 
-**Gut zu wissen:** Degressiv kommt man nie ganz auf null. Man nimmt ja immer nur 30 % von dem weg, was noch da ist.
+**Gut zu wissen:** Nimmt man immer nur 30 % von dem weg, was noch da ist, bleibt rechnerisch immer ein Rest. Deshalb wechselt man rechtzeitig zur linearen Abschreibung und verteilt den Rest gleichmäßig auf die Jahre, die noch übrig sind. Am Ende der Nutzungsdauer ist dann auch hier alles abgeschrieben.

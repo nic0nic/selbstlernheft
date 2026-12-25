@@ -12,6 +12,7 @@ Frage dich bei jedem Betrag: Fällt er einmal an, bis die Anlage läuft, oder je
 
 1. Rückfluss = Abschreibung + kalkulatorische Zinsen + zusätzlicher Gewinn.
 2. Die kalkulatorischen Zinsen rechnest du nur von den halben Anschaffungskosten.
+3. Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3.
 
 ### Hilfe 2.12.5 Kauf buchen
 
@@ -23,7 +24,7 @@ Im ersten Jahr zählen nur die Monate Oktober bis Dezember. Im zweiten Jahr ist 
 
 ### Hilfe 2.12.7 Jahresende
 
-a) Aufwandskonto an Anlagekonto. b) Bestandskonten schließt du über `8010 SBK` ab.
+Aufwandskonto an Anlagekonto. Der Betrag steht in der Anlagenkarte.
 
 # Lösungen
 
@@ -73,7 +74,7 @@ Nach 3 Jahren ist das Geld wieder da. Genutzt wird die Anlage 6 Jahre. Der Kauf 
 
 ### Lösung 2.12.5 Kauf buchen
 
-Umsatzsteuer: 24.000,00 · 19 : 100 = [[4.560,00]] €
+Anschaffungskosten aus Aufgabe 2.12.2: 24.000,00 €. Umsatzsteuer: 24.000,00 · 19 : 100 = [[4.560,00]] €
 
 ```buchung
 0700 MA | 24.000,00
@@ -92,26 +93,19 @@ Im Jahr {{GJ}}, 3 Monate: 4.000,00 · 3 : 12 = 1.000,00 € ①
 | Datum | Abschreibung in € | Restbuchwert in € |
 |---|---|---|
 | 06.10.{{GJ}} (Kauf) | – | [[24.000,00]] |
-| 31.12.{{GJ}} | ① [[1.000,00]] | ② [[23.000,00]] |
+| 31.12.{{GJ}} | ① [[1.000,00]] | [[23.000,00]] |
 | 31.12.{{GJ+1}} | [[4.000,00]] | [[19.000,00]] |
 
 **Typischer Fehler:** zwei Monate, also 666,67 €. Der Oktober zählt ganz mit. Nachlesen: 2.6
 
 ### Lösung 2.12.7 Jahresende
 
-**a)** Abschreibung ①
-
 ```buchung
 6520 ABSA | 1.000,00
 an 0700 MA | 1.000,00
 ```
 
-**b)** Abschluss mit dem Restbuchwert ②
-
-```buchung
-8010 SBK | 23.000,00
-an 0700 MA | 23.000,00
-```
+**Typischer Fehler:** 4.000,00 €. Gebucht wird nur der Teil für die drei Monate von {{GJ}}.
 
 Nachlesen: 2.7
 

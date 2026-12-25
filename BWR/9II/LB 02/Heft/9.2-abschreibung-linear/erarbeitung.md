@@ -1,7 +1,7 @@
 ## 2.3 Die Fräse verliert Wert
 
 > [!DAS IST DER FALL]
-> Saitgig kauft eine computergesteuerte Oberfräse (CNC-Fräse). Bis sie fertig in der Werkstatt steht, kostet sie 80.000,00 €. Das sind ihre **Anschaffungskosten (AK)**. Jakob will den ganzen Betrag sofort als Aufwand buchen. Aylin aus der Buchhaltung ist dagegen: „Dann sieht dieses Jahr schrecklich aus und die nächsten viel zu gut. Die Fräse arbeitet doch viele Jahre für uns.“ Wie verteilt man das Geld gerecht?
+> Jakob hat verhandelt: Die Montage der computergesteuerten Oberfräse (CNC-Fräse) wird 2.000,00 € billiger. Bis die Fräse fertig in der Werkstatt steht, kostet sie jetzt 80.000,00 €. Das sind ihre **Anschaffungskosten (AK)**. Jakob will den ganzen Betrag sofort als Aufwand buchen. Aylin aus der Buchhaltung ist dagegen: „Dann sieht dieses Jahr schrecklich aus und die nächsten viel zu gut. Die Fräse arbeitet doch viele Jahre für uns.“ Wie verteilt man das Geld gerecht?
 
 > [!AUFGABEN|nr=2.3|zusammen] Warum wird die Fräse weniger wert?
 > 1. Wertverlust hat drei mögliche Ursachen. Ordne jeder Ursache das passende Beispiel zu.
@@ -17,7 +17,7 @@
 >
 > <div class="textbild halb"><p><b>Angenommen, die Fräse kommt am 2. Januar.</b> Dann arbeitet sie schon im ersten Jahr zwölf Monate lang.</p><table class="t"><tr><th>AfA-Tabelle „Holzverarbeitende Industrie“ (Auszug)</th><th>Jahre</th></tr><tr><td>Kopierfräsen</td><td>6</td></tr><tr><td>Oberfräsen</td><td>5</td></tr><tr><td>Tischfräsen</td><td>7</td></tr></table></div>
 >
-> 2. Verteile die AK gleichmäßig auf die Jahre der Nutzungsdauer. **(Hilfe)**
+> 2. Verteile die Anschaffungskosten gleichmäßig auf die Jahre der Nutzungsdauer. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Lies aus der Tabelle ab, wie viele Jahre Saitgig die CNC-Fräse nutzen kann: <span class="a" style="min-width:16mm">5</span> Jahre</div>
 >    <div class="bz"><b>b)</b> Berechne den Betrag ① für ein Jahr.</div>
 >
@@ -36,7 +36,7 @@
 Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode **lineare Abschreibung**.
 
 > [!AUFGABEN|nr=2.3|zusammen] Vom Jahr zum Prozentsatz
-> Die Abschreibung kann man auch in Prozent der AK angeben. Das ist der **Abschreibungssatz**. Die ganzen AK sind 100 %. Jedes Jahr der Nutzungsdauer bekommt davon einen gleich großen Teil.
+> Die Abschreibung kann man auch in Prozent der Anschaffungskosten angeben. Das ist der **Abschreibungssatz**. Die ganzen Anschaffungskosten sind 100 %. Jedes Jahr der Nutzungsdauer bekommt davon einen gleich großen Teil.
 > 4. Finde heraus, wie der Satz mit der Nutzungsdauer zusammenhängt. **(Hilfe)**
 >
 >    | Nutzungsdauer in Jahren | 4 | 5 | 10 | 8 |
@@ -54,22 +54,23 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >
 > ![Zwei Linien: linear sinkt der Restbuchwert jedes Jahr um 16.000 Euro, degressiv um 24.000, 16.800 und 11.760 Euro|74%](../../Ressources/linear-degressiv.svg)
 >
-> 5. Beurteile die Aussagen mit Hilfe der beiden Linien.
+> Rechnerisch kommt man so nie ganz auf 0,00 €. In der Praxis wechselt man deshalb rechtzeitig zur linearen Abschreibung. So ist auch hier am Ende der Nutzungsdauer alles abgeschrieben.
+> 5. Gib mit Hilfe der beiden Linien an, ob die Aussagen richtig oder falsch sind.
 >
 >    ```richtigfalsch
 >    [x] Im ersten Jahr ist die degressive Abschreibung höher als die lineare.
 >    [ ] Die degressive Abschreibung ist jedes Jahr gleich hoch.
->    [ ] Nach fünf Jahren ist der Restbuchwert bei beiden Methoden 0,00 €.
+>    [ ] Auch im dritten Jahr ist die degressive Abschreibung höher als die lineare.
 >    ```
 
 > [!MERKE|zusammen|braucht=2.3.7, 2.3.10] Lineare Abschreibung
-> **Gerecht ist: Jedes Jahr, in dem die Fräse arbeitet, trägt den gleichen Teil der AK.**
+> **Gerecht ist: Jedes Jahr, in dem die Fräse arbeitet, trägt den gleichen Teil der Anschaffungskosten.**
 >
 > Abschreibung im Jahr = \frac{Anschaffungskosten}{Nutzungsdauer in Jahren}
 >
-> Abschreibungssatz in % = \frac{100}{Nutzungsdauer in Jahren}
+> Abschreibungssatz = \frac{100 %}{Nutzungsdauer in Jahren}
 >
-> - Kennst du den Satz, findest du genauso die Jahre: Bei 25 % sind es 100 : 25 = 4 Jahre.
+> - Kennst du den Satz, findest du genauso die Jahre: Bei 25 % sind es \frac{100 %}{25 %} = 4 Jahre.
 > - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** jedes Jahr der gleiche Prozentsatz vom Restbuchwert. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
 > - **AfA** heißt **Absetzung für Abnutzung**. So nennt das Steuerrecht die Abschreibung.
 > - Grundstücke nutzen sich nicht ab. Sie werden **nicht** planmäßig abgeschrieben.

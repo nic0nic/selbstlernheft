@@ -10,9 +10,9 @@ Suche in deiner Reihe zwei Nachbarn, die fast gleich viel kosten, aber auf versc
 
 ### Hilfe 2.8.3 Der Preis, der zählt
 
-1. Bei A sind 821,10 € genau 119 %. Gesucht sind 100 %.
+1. Bei A sind 821,10 € genau 119 %. Gesucht sind 100 %. Beispiel mit anderen Zahlen: 238,00 € : 119 · 100 = 200,00 €.
 2. Bei B teilst du durch die Zahl der Hocker.
-3. Bei C ziehst du 10 % von 850,00 € ab.
+3. Bei C ziehst du 10 % von 850,00 € ab. Erst danach kommt die Fracht dazu.
 
 ### Hilfe 2.8.4 GWG abschließen
 
@@ -46,9 +46,9 @@ Schau zuerst, welches Gerät unter der Grenze von 800,00 € liegt. Beim anderen
 |---|---|---|---|
 | **A** | 821,10 : 119 · 100 | [[690,00]] € | [[0890 GWG]] |
 | **B** | 920,00 : 4 | [[230,00]] € | [[6800 BMK]] |
-| **C** | 850,00 – 85,00 | [[765,00]] € | [[0890 GWG]] |
+| **C** | 850,00 – 85,00 + 45,00 | [[810,00]] € | [[0870 BGA]] |
 
-**Typische Fehler:** Hast du überall ein normales Anlagekonto? Dann hast du bei A die Umsatzsteuer nicht herausgerechnet, bei B alle vier Hocker zusammen genommen und bei C den Rabatt vergessen.
+**Typische Fehler:** Hast du bei A und B ein normales Anlagekonto? Dann hast du bei A die Umsatzsteuer nicht herausgerechnet und bei B alle vier Hocker zusammen genommen. Hast du bei C 765,00 € und `0890 GWG`? Dann fehlt die Fracht. Sie gehört zu den AK und hebt den Schrank über die Grenze.
 
 Hast du bei A 665,09 €? Dann hast du 19 % von 821,10 € abgezogen. Die 19 % beziehen sich aber auf den Preis ohne Umsatzsteuer.
 

@@ -10,7 +10,7 @@ Lies nach, worauf der Rabatt gegeben wird. Rechne dann Zeile für Zeile wie in A
 
 ### Hilfe 2.2.8 Aus einem Angebot
 
-1. Die Beträge ohne Umsatzsteuer findest du über der Zeile mit der Umsatzsteuer.
+1. Die Beträge ohne Umsatzsteuer findest du über der Zeile mit der Umsatzsteuer. Achte auf Plus und Minus.
 2. Der Wartungsvertrag kommt jedes Jahr. Gehört er in die Rechnung?
 
 # Lösungen

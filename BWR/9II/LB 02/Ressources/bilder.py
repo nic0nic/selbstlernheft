@@ -37,7 +37,7 @@ for j,(dx,dy) in enumerate([(-8,38),(-6,34),(-8,29)]):
     s+=tag((X(j)+X(j+1))/2+dx-4,Y((deg[j]+deg[j+1])/2)+dy,'– '+de(deg[j]-deg[j+1]))
 s+=tag(X(.5)+42,Y(72000)-8,'– 16.000')+tag(X(1.5)+42,Y(56000)-8,'– 16.000')+tag(X(2.5)+42,Y(40000)-8,'– 16.000')
 s+=L(515,96,551,96,2.4)+pkt(533,96)+T(557,100,'linear',14.5,'start',True)
-s+=L(515,122,551,122,2.4,d='8 5')+f'<rect x="528.5" y="117.5" width="9" height="9" fill="#fff" stroke="#000" stroke-width="1.8"/>'+T(557,126,'degressiv',14.5,'start',True)
+s+=L(515,122,551,122,2.4,d='8 5')+f'<rect x="528.5" y="117.5" width="9" height="9" fill="#fff" stroke="#000" stroke-width="1.8"/>'+T(557,126,'degressiv',14.5,'start',True)+T(557,142,'ohne Wechsel',12.5,'start')
 svg('linear-degressiv.svg',640,290,s)
 # 3 Geld, das in der Fräse steckt
 s,X,Y=achsen(76,206,276,152,None,'Jahre','Geld in der Fräse in €',g=16)

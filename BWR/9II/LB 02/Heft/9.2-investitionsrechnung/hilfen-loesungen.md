@@ -6,10 +6,26 @@ Stell dir vor, die Fräse steht eine ganze Woche still. Welche Kosten entstehen 
 
 ### Hilfe 2.4.2 Zinsen für ein Jahr
 
-1. Suche im Diagramm die gestrichelte Linie „halbe Zeit“. Gehe von ihrem Schnittpunkt mit der schrägen Linie waagrecht nach links.
-2. Am Anfang stecken 80.000,00 € in der Fräse, am Ende 0,00 €. Wie viel ist genau dazwischen?
-3. Bei b): 4 % von einem Betrag sind Betrag · 4 : 100.
-4. Bei c): Durch welche Zahl musst du 80.000,00 € teilen, damit du auf den Betrag aus a) kommst?
+1. Teile die Anschaffungskosten durch 2. Prüfe am Diagramm: Gehe von der gestrichelten Linie „halbe Zeit“ dort, wo sie die schräge Linie trifft, waagrecht nach links.
+2. Bei b): 4 % von einem Betrag sind \frac{Betrag · 4}{100}.
+
+**Warum die Hälfte?** Ein Beispiel mit anderen Zahlen: Eine Kreissäge kostet 30.000,00 € und wird in 5 Jahren linear abgeschrieben, also mit 6.000,00 € im Jahr.
+
+> [!RECHNUNG|zusammen|klasse=werte]
+> | Jahr | Wert am Anfang in € | Wert am Ende in € | im Durchschnitt in € |
+> |---|---|---|---|
+> | 1 | 30.000,00 | 24.000,00 | 27.000,00 |
+> | 2 | 24.000,00 | 18.000,00 | 21.000,00 |
+> | 3 | 18.000,00 | 12.000,00 | 15.000,00 |
+> | 4 | 12.000,00 | 6.000,00 | 9.000,00 |
+> | 5 | 6.000,00 | 0,00 | 3.000,00 |
+> | **Summe** | | | **75.000,00** |
+
+Durchschnitt aller fünf Jahre: \frac{75.000,00}{5} = 15.000,00 €
+
+Schneller geht es mit dem ersten und dem letzten Wert: \frac{30.000,00 + 0,00}{2} = 15.000,00 €
+
+Beides ist genau die Hälfte der Anschaffungskosten. So viel Geld ist im Durchschnitt in der Säge gebunden.
 
 ### Hilfe 2.4.3 Angebot 1 Zeile für Zeile
 
@@ -24,13 +40,13 @@ Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungs
 
 ### Hilfe 2.4.7 Zeit für Angebot 1
 
-1. Schau auf deinen Balken: Du brauchst genau die Teile, die du angemalt hast. Es sind drei.
+1. Schau auf deinen Balken: Du brauchst genau die Teile, die du angemalt hast. Es sind drei. Ihre Beträge stehen in der Tabelle von 2.4.3 und in deiner Rechnung 2.4.6 a).
 2. Beim Hochdruckreiniger hast du den Kaufpreis durch das geteilt, was jedes Jahr zurückkommt. Mach es hier genauso.
 
 ### Hilfe 2.4.9 Deine Entscheidung
 
 1. Welches Angebot hat die niedrigeren Gesamtkosten? Bei welchem ist das Geld schneller wieder da?
-2. Für die weiteren Gründe schau in die letzten drei Zeilen der Übersicht. Mit ihnen hast du noch nicht gerechnet.
+2. Bei b): Blättere zur Tabelle im ersten Kasten von 2.4. Vergleiche in den Zeilen Stromverbrauch, Staubabsaugung und Kundendienst, was für Saitgig besser ist.
 
 # Lösungen
 
@@ -46,19 +62,15 @@ Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungs
 
 Versicherung und Abschreibung fallen auch an, wenn die Fräse stillsteht. Strom braucht sie nur, wenn sie arbeitet.
 
-**Hast du bei der Abschreibung „sinkt“?** Dein Gedanke ist verständlich: Wer weniger fräst, nutzt die Maschine weniger ab. Bei der linearen Abschreibung zählt das aber nicht. Sie verteilt die AK nur auf die Jahre, jedes Jahr mit demselben Betrag.
+**Hast du bei der Abschreibung „sinkt“?** Dein Gedanke ist verständlich: Wer weniger fräst, nutzt die Maschine weniger ab. Bei der linearen Abschreibung zählt das aber nicht. Sie verteilt die Anschaffungskosten nur auf die Jahre, jedes Jahr mit demselben Betrag.
 
 ### Lösung 2.4.2 Zinsen für ein Jahr
 
-**a)** Nach der halben Zeit stecken noch [[40.000,00]] € in der Fräse, genau die Hälfte.
+**a)** \frac{80.000,00}{2} = [[40.000,00]] €. So viel ist die Fräse nach der Hälfte der Nutzungsdauer noch wert:
 
 ![Von der halben Zeit waagrecht nach links: 40.000 Euro|46%](../../Ressources/gebundenes-geld.svg)
 
-**b)** [[40.000,00]] · 4 : 100 = [[1.600,00]] € ①
-
-**c)** 80.000,00 : [[2]] · 4 : 100 = 1.600,00 € ①
-
-Du teilst die AK durch 2, weil im Durchschnitt nur die halben AK in der Fräse stecken.
+**b)** \frac{40.000,00 · 4}{100} = [[1.600,00]] € ①
 
 **Typischer Fehler:** 3.200,00 €. Dann hast du 4 % von den vollen 80.000,00 € berechnet. So viel Geld steckt aber nur am ersten Tag in der Fräse.
 
@@ -74,7 +86,7 @@ Du teilst die AK durch 2, weil im Durchschnitt nur die halben AK in der Fräse s
 > | + | variable Kosten (2.400 · 12,00) | [[28.800,00]] |
 > | **=** | **Gesamtkosten** | [[48.800,00]] |
 
-**Typische Fehler:** Hast du 100.000,00 € oder mehr? Dann hast du die ganzen AK als Kosten eines Jahres gerechnet. Hast du 20.012,00 €? Dann hast du die variablen Kosten nur für ein einziges Instrument genommen.
+**Typische Fehler:** Hast du 100.000,00 € oder mehr? Dann hast du die ganzen Anschaffungskosten als Kosten eines Jahres gerechnet. Hast du 20.012,00 €? Dann hast du die variablen Kosten nur für ein einziges Instrument genommen.
 
 ### Lösung 2.4.4 Angebot 2 und dein Tipp
 
@@ -104,7 +116,7 @@ Du teilst das, was du ausgegeben hast, durch das, was jedes Jahr zurückkommt. M
 
 Bei 2.400 Instrumenten sind das 14.400,00 : 2.400 = 6,00 € je Stück. Oft ist der Gewinn so angegeben. Dann rechnest du Stück mal Gewinn je Stück.
 
-**b)** Angemalt sind die drei Teile, die im Betrieb bleiben:
+**b)** Bezahlt wird der ganze Balken von den Kunden. Angemalt sind die drei Teile, die davon im Betrieb bleiben:
 
 ![Angemalt sind Abschreibung, kalkulatorische Zinsen und zusätzlicher Gewinn|100%](../../Ressources/erloes-balken.svg)
 
@@ -126,7 +138,7 @@ Bei 2.400 Instrumenten sind das 14.400,00 : 2.400 = 6,00 € je Stück. Oft ist 
 
 **b)** [[80.000,00]] : [[32.000,00]] = [[2,50]] Jahre
 
-Nach zweieinhalb Jahren hat die Fräse ihre AK wieder hereingeholt.
+Nach zweieinhalb Jahren hat die Fräse ihre Anschaffungskosten wieder hereingeholt.
 
 **Typische Fehler:** Hast du 5,56 Jahre? Dann hast du nur durch den Gewinn geteilt. Hast du 5 Jahre? Dann hast du nur durch die Abschreibung geteilt. Alle drei Teile kommen zurück.
 
@@ -148,12 +160,13 @@ Nach zweieinhalb Jahren hat die Fräse ihre AK wieder hereingeholt.
 
 ### Lösung 2.4.9 Deine Entscheidung
 
-[[Angebot 1. Es kostet im Jahr 5.200,00 € weniger als Angebot 2. Außerdem ist das Geld schneller wieder da, nämlich nach 2,50 statt 2,68 Jahren. Die Staubabsaugung ist eingebaut und der Kundendienst kommt aus Augsburg.]]
+**a)** [[Angebot 1. Es kostet im Jahr 5.200,00 € weniger als Angebot 2. Außerdem ist das Geld schneller wieder da, nämlich nach 2,50 statt 2,68 Jahren.]]
+
+**b)** [[Die Staubabsaugung ist eingebaut und der Kundendienst kommt aus Augsburg.]]
 
 **Das muss drinstehen:**
 
-- Angebot 1
-- die niedrigeren Gesamtkosten und die kürzere Zeit
-- zwei dieser Gründe: eingebaute Staubabsaugung (gut für die Gesundheit), Kundendienst aus der Nähe (schnell da, wenn etwas kaputt ist), niedriger Stromverbrauch (gut für die Umwelt)
+- bei a) Angebot 1 mit den niedrigeren Gesamtkosten und der kürzeren Amortisationszeit
+- bei b) zwei dieser Vorteile: eingebaute Staubabsaugung (gut für die Gesundheit), Kundendienst aus der Nähe (schnell da, wenn etwas kaputt ist), niedriger Stromverbrauch (gut für die Umwelt)
 
 **Typischer Fehler:** „weil die Wartung günstiger ist“. Wartung und Versicherung kosten bei beiden gleich viel. **Vorsicht auch bei „billigerer Strom“:** Die Stromkosten stecken schon in den Gesamtkosten. Als Umweltgrund zählt der niedrige Verbrauch trotzdem. Auch der **höhere Gewinn** ist kein weiterer Grund, er steckt schon in der Amortisationszeit.

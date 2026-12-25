@@ -17,20 +17,20 @@
 > ohne: netto, rabatt, ust, brutto
 > ```
 
-> [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf (auf dem Block)
-> Hier läuft alles so ab wie in der Abschlussprüfung. Plane bis zum Selbsttest ungefähr 45 Minuten ein, am besten an einem neuen Tag.
+> [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf
+> Hier läuft alles so ab wie in der Abschlussprüfung. Schreibe auf ein Blockblatt oder ins Heft, nur die Anlagenkarte und den Selbsttest füllst du hier aus. Plane bis zum Selbsttest ungefähr 45 Minuten ein, am besten an einem neuen Tag.
 > 1. Leite aus dem Fall ein **soziales** und ein **ökonomisches** Investitionsziel ab. **(Hilfe)**
-> 2. Berechne die Anschaffungskosten der Absauganlage. Zur Kontrolle: Es müssen 24.000,00 € herauskommen. **(Hilfe)**
-> 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. Zum Rückfluss gehören die Abschreibung, die kalkulatorischen Zinsen und der zusätzliche Gewinn. Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3. **(Hilfe)**
-> 4. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Übersicht, trotzdem die Anlage von Kolbinger zu nehmen.
+> 2. Berechne die Anschaffungskosten der Absauganlage. **(Hilfe)**
+> 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. **(Hilfe)**
+> 4. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Tabelle unten, trotzdem die Anlage von Kolbinger zu nehmen.
 >
 >    | | Lautstärke | Lieferzeit | saugt ab | Stromverbrauch |
 >    |---|---|---|---|---|
 >    | Kolbinger | 68 Dezibel | 4 Wochen | 99 % des Staubs | hoch |
 >    | andere Anlage | 85 Dezibel | 2 Wochen | 90 % des Staubs | niedrig |
 
-> [!AUFGABEN|nr=2.12|zusammen] Kauf und Jahresende
-> 5. Die Anlage wird am 06.10.{{GJ}} geliefert und montiert. Die Rechnung über 24.000,00 € zuzüglich 19 % Umsatzsteuer ist in 30 Tagen fällig. Das Konto ist `0700 MA`. Bilde den Buchungssatz auf dem Block. **(Hilfe)**
+> [!AUFGABEN|nr=2.12] Kauf und Jahresende
+> 5. Die Anlage wird am 06.10.{{GJ}} geliefert und montiert. Die Rechnung lautet über die Anschaffungskosten aus Aufgabe 2.12.2, dazu 19 % Umsatzsteuer. Sie ist in 30 Tagen fällig. Das Konto ist `0700 MA`. Bilde den Buchungssatz. **(Hilfe)**
 > 6. Führe die Anlagenkarte bis zum 31.12.{{GJ+1}}. **(Hilfe)**
 >
 >    | Anlagenkarte | Inventar-Nr. 71 | |
@@ -38,14 +38,12 @@
 >    | Bezeichnung: Absauganlage | Konto: `0700 MA` | Nutzungsdauer: 6 Jahre, linear |
 >    | **Datum** | **Abschreibung in €** | **Restbuchwert in €** |
 >    | 06.10.{{GJ}} (Kauf) | – | [[24.000,00|36mm]] |
->    | 31.12.{{GJ}} | ① [[1.000,00|34mm!important]] | ② [[23.000,00|34mm!important]] |
+>    | 31.12.{{GJ}} | ① [[1.000,00|34mm!important]] | [[23.000,00|36mm]] |
 >    | 31.12.{{GJ+1}} | [[4.000,00|34mm]] | [[19.000,00|36mm]] |
-> 7. Bilde auf dem Block die Buchungssätze zum 31.12.{{GJ}}. **(Hilfe)**
->    <div class="bz"><b>a)</b> die Abschreibung ①</div>
->    <div class="bz"><b>b)</b> den Abschluss des Kontos <code>0700 MA</code> mit dem Restbuchwert ② (nur diese Anlage)</div>
+> 7. Bilde den Buchungssatz für die Abschreibung ① am 31.12.{{GJ}}. **(Hilfe)**
 
 > [!AUFGABEN|nr=2.12|zusammen] Selbsttest: Sitzt alles?
-> 8. Beurteile die Aussagen A bis J: Kreuze richtig oder falsch an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
+> 8. Kreuze für jede Aussage richtig oder falsch an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
 >
 >    ```richtigfalsch
 >    [x] A: Eine Ersatzinvestition löst eine alte Anlage ab.

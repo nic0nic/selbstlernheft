@@ -15,22 +15,17 @@ Gesucht ist die Abschreibung für ein volles Jahr: Anschaffungskosten durch Nutz
 an 0840 FP | 2.500,00
 ```
 
-**b)** Restbuchwert: 36.000,00 – 2.500,00 = [[33.500,00]] €
-
-```tkonto
-titel: 0840 FP
-soll: 4400 VE | 36.000,00
-haben: 6520 ABSA | 2.500,00
-haben: 8010 SBK | 33.500,00
-summe: ja
-```
-
-**c)**
+**b)**
 
 ```buchung
-8010 SBK | 33.500,00
-an 0840 FP | 33.500,00
+8020 GUV | 90.000,00
+an 6520 ABSA | 90.000,00
+---
+8010 SBK | 60.000,00
+an 0840 FP | 60.000,00
 ```
+
+**Typischer Fehler:** 2.500,00 € oder 33.500,00 €. Das sind nur die Beträge für den Kombi. Ein Konto schließt du immer mit seinem ganzen Saldo ab.
 
 ### Lösung 2.7.8 Hobelmaschine
 
