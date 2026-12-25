@@ -7,7 +7,7 @@
 | LB | Heft (mit „Kurz erinnert“) | Prüfung | Stand |
 |---|---|---|---|
 | 01 Unternehmensführung | 28 S., 62 Aufgaben | 1.8, 56 P | **freigegeben 25.12.2026**, auf `main` |
-| 02 Anlagenbereich | 40 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
+| 02 Anlagenbereich | 30 S. + 3 Merkblätter, 96 Aufgaben und 17 Z-Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
 | 03 Finanzierung | 37 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
 | 04 Kapitalanlage | 32 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
 | 05 Forderungen | 25 S., 60 Aufgaben | 5.7, 60 P | fertig, geprüft, online vorbereitet |
@@ -31,7 +31,8 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 **Stand 25.12.2026, 22:30:** 37 Kommentare zu LB 02 eingearbeitet, geprüft (Viktor, Emma) und committet, Regeln auf LB 03 bis 05 übertragen (Lukas, geprüft von Ines). Durchsicht-Seite neu gebaut, Online-Lösungen in vibe-learning committet, nicht gepusht.
 **Z-Aufgaben fertig (Nils):** in allen Werkzeugen, LB 01 1.5 umgestellt und neu nummeriert (1.5.3 bis 1.5.10 rücken eins vor).
 LB 01 mit Z-Aufgaben ist auf `main` (4157bcd), Online-Lösungen in vibe-learning committet (e66ad56), beides nicht gepusht.
-**Läuft: Kürzung LB 02** nach `BWR/9II/LB 02/Notes/Kürzungsplan.md` (Freigabe mit Ausnahmen steht oben im Plan). Nils: Umbruchregel und Merkblätter. Mara: 2.1 bis 2.4. Paula: 2.5 bis 2.12. Danach Viktor und Noah, dann Durchsicht-Seite, Auswahl und Online-Lösungen neu bauen.
+**LB 02 gekürzt (25.12.2026, auf `beta`):** 30 statt 40 Seiten, Zusammenfassungen als eigene Merkblätter (3 Seiten), 17 Z-Aufgaben, neu nummeriert. Geprüft von Konrad (fachlich) und Noah (Schülersicht), Kritik eingearbeitet (Paula). Auswahl, Durchsicht-Seite und PDFs liegen im Austausch, Online-Lösungen in vibe-learning committet (2748d10), nicht gepusht.
+**Nächster Schritt:** Die Lehrkraft sieht das gekürzte LB 02 durch, danach Freigabe auf `main`. Bekannt: Mit allen Z-Aufgaben zählt die Auswahl 36 Seiten, `bauen.py` 35.
 **Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.

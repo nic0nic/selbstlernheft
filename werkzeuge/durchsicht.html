@@ -204,6 +204,12 @@ function ankerNotiz(n){
 }
 // 25.12.2026 wurde 1.5 neu nummeriert: 1.5.2 ist jetzt Z 1.5.1, 1.5.3 bis 1.5.10 rücken eins vor. Gilt für ältere Kommentare.
 const alteNummer=n=>n==='1.5.2'?'Z 1.5.1':n.replace(/^1\.5\.(\d+)$/,(m,z)=>z>2?'1.5.'+(z-1):m);
+// Ebenso LB 02 nach der Kürzung (Tabelle alt → neu im Kürzungsplan).
+const LB02={'1.9':'Z 2.1.8','1.10':'9','1.11':'10','2.4':'Z 2.2.3','2.5':'Z 2.2.4','2.6':'4','2.7':'5','2.8':'6','3.11':'Z 2.3.10',
+  '4.5':'6','4.6':'7','4.7':'8','4.8':'9','4.9':'10','4.10':'Z 2.4.10','4.11':'5','4.12':'11','4.13':'12','4.14':'Z 2.4.12',
+  '6.8':'Z 2.6.7','6.9':'8','6.10':'9','7.5':'Z 2.7.4','7.6':'5','7.7':'Z 2.7.5','7.8':'6','7.9':'7','7.10':'Z 2.7.7',
+  '8.7':'Z 2.8.6','8.8':'Z 2.8.5','8.9':'7','8.10':'8','10.7':'Z 2.10.6','12.4':'Z 2.12.3','12.5':'4','12.6':'5','12.7':'6','12.8':'Z 2.12.6'};
+const neueNummer=n=>{const z=n.startsWith('2.')&&LB02[n.slice(2)];return !z?n:z.startsWith('Z')?z:n.replace(/\d+$/,z)};
 function ankerKomm(k){
   if(k.zu){const n=D.notizen.find(n=>n.id===k.zu&&n.titel===k.zuTitel)||D.notizen.find(n=>n.titel===k.zuTitel);if(n)return ankerNotiz(n)}
   const b=blocks(),t=e=>norm(e.textContent).slice(0,90);
@@ -211,6 +217,7 @@ function ankerKomm(k){
   const ohneNr=x=>x.replace(/^(?:Z )?\d+(?:\.\d+)+ /,''),alt=ohneNr(k.block); // neu nummerierte Aufgabe: am Text wiederfinden
   if(alt!==k.block&&alt.length>20){const e=[...b].find(e=>ohneNr(norm(e.textContent)).startsWith(alt));if(e)return e}
   const nr=(k.stelle||'').match(/^Aufgabe ((?:Z )?[\d.]+)/);if(nr&&k.dok.startsWith('h9-1')&&k.zeit<'2026-12-25T21:42:25Z')nr[1]=alteNummer(nr[1]);
+  if(nr&&k.dok.startsWith('h9-2')&&k.zeit<'2026-12-25T22:09:40Z')nr[1]=neueNummer(nr[1]);
   const tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
   return [...b].find(e=>t(e)===k.block)||(tn&&(tn.closest('.task')||tn.parentElement))||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
 }
