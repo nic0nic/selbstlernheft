@@ -16,7 +16,10 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 
 **25.12.2026:** Schlussprüfung aller Aufgaben (Viktor, Ines), Lernsicht mit wenig Vorwissen (Emma, Noah), fünf Prüfungen (Jonas LB 03 bis 05, Greta LB 01 und 02), alle gegengelesen und korrigiert. Berichte in `BWR/9II/Notes Gesamt/`. HTML-Auswahl mit Zahnrad, Merkblättern (A4/A5), Kästchen, Prüfungen.
 
+**Klasse 10 II (25.12.2026):** Stoffsammlung je Lernbereich fertig (`BWR/10II/Überblick.md`, `LB 0N/Sammlung.md`). Autoren: Nele LB 01, Oskar LB 02, Tilda LB 03, Anton LB 04. Es gibt noch kein Konzept und kein Heft. Offene Fragen mit Vorgabe stehen im Überblick.
+
 ## Als Nächstes (zurzeit läuft kein Agent)
+0. Klasse 10: Lehrkraft sieht die Sammlungen durch und beantwortet die fünf Fragen. Danach je Lernbereich ein Konzept (`PROMPT.md`), Hefte erst nach Freigabe.
 1. Rückmeldungen der Lehrkraft einarbeiten, dann den Stand von `beta` auf `main` bringen.
 2. Edge und Safari für die HTML-Auswahl testen (Chromium und Firefox sind getestet).
 3. Prüfungen mit echten Schülern erproben: Reicht die Zeit (60 bis 65 Minuten)?

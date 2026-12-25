@@ -11,6 +11,7 @@ Rolle und Ablauf einer Sitzung stehen in `PROMPT.md`, der aktuelle Stand in `STA
 ```
 Fach/Jgst+Zweig/Lernbereich      z. B. BWR/9II/LB 03/
 WR/                              Sammelstelle für Inhalte aus Wirtschaft und Recht, die in BwR auffallen
+BWR/10II/                        Klasse 10 II: Überblick.md, je Lernbereich Sammlung.md (noch kein Konzept)
 BWR/Lehrplan/                    Lehrpläne als Markdown (7–10 II, 7–8 IIIa), README.md mitlesen
 BWR/9II/Saitgig.md               Stammdaten des Unternehmens (gilt für alle LB)
 BWR/9II/LB 0N/Konzept.md         Analyse und Bauplan des Lernbereichs
@@ -26,7 +27,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Das Repo ist **öffentlich**: nur eigene Inhalte, keine Seiten, Texte, Bilder oder Cliparts von Verlagen oder Kollegen. Verlagsmaterial nur in eigenen Worten auswerten, Kapitelnummern nennen ist erlaubt.
 - Lizenzen: Hefte und Inhalte **CC BY-SA 4.0**, Code **GPL-3.0-or-later**, Lehrplantexte ausgenommen (Einzelheiten in `README.md`). Jedes Heft trägt auf der Titelseite oder am Ende „CC BY-SA 4.0 · nic0nic“ mit Repo-Adresse. Fremder Code oder fremde Schriften nur mit passender Lizenz und Nennung.
 - Keine echten Firmen, keine personenbezogenen Daten.
-- Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`.
+- Quellen im Austausch (`~/austausch`, nur lesen): `AK9 - LB*.pdf`, `Stoff Schulaufgabe 1/Conto 9 II.pdf` (Scan ohne Textebene), `kontenplan.md`, `BwR Vokabelheft.md`, `BwR Operatorenkatalog.md`, `ISB_RS_BwR_Handreichung_2025-06.pdf`, Beispielhefte `01-03 Finanzierung_101/` und `04_05_Zinsrechnung Heft/`, `LB 03 Finanzierung Ergänzung/`. Für die 10. Klasse: `ak bikes/AK10 - *.docx`, `WiKo_10.pdf` (viele Rechenfehler, jede Zahl prüfen), `JoJo-Print BwR 10 *.pdf` (Scan ohne Text), `Wiederholung AK 10 Anfangsseiten.pdf`.
 - Die AP-Lösungen im Skill `bwr-ap-lehrplan-mapping` sind Lösungsvorschläge von Lehrkräften, **nicht amtlich**. Sie zeigen, was üblich ist, können aber falsch oder zu eng sein. Bei Zweifeln fachlich prüfen und den Widerspruch in `Notes/` festhalten.
 - Maßgeblich ist der Lehrplan. „z. B.“ leitet eine Auswahl ein: wenige Beispiele nehmen und notieren, was wegfällt.
 
