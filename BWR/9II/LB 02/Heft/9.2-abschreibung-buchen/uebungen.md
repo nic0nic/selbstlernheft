@@ -1,10 +1,10 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=2.7|zusammen] Der Kombi am Jahresende
-> 7. Der neue Kombi (AK 36.000,00 €) verliert {{GJ}} 2.500,00 € an Wert.
+> 7. Der neue Kombi (Anschaffungskosten 36.000,00 €) verliert {{GJ}} 2.500,00 € an Wert.
 >
 >    **a)** Bilde den Buchungssatz für seine Abschreibung.\
->    **b)** Nach allen Buchungen beträgt der Saldo auf `6520 ABSA` 90.000,00 € (alle Sachanlagen) und auf `0840 FP` 60.000,00 € (alle Fahrzeuge). Bilde die beiden Abschlussbuchungssätze.
+>    **b)** Nach allen Buchungen beträgt der Saldo auf `0840 FP` 78.000,00 € (alle Fahrzeuge). Bilde den Buchungssatz für den Abschluss dieses Kontos.
 
 > [!AUFGABEN|nr=2.7|zusammen] Aus der Anlagenkarte
 > 8. Bilde den Buchungssatz für die Abschreibung am 31.12.{{GJ}}. **(Hilfe)**

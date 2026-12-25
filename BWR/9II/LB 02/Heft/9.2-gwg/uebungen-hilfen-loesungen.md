@@ -35,11 +35,11 @@ an 4400 VE | 2.249,10
 
 1.040,00 : 13 = 80,00 € im Jahr
 
-Oktober bis Dezember: 80,00 · 3 : 12 = [[20,00]] €
+Oktober bis Dezember: \frac{80,00 · 3}{12} = [[20,00]] €
 
 ### Lösung 2.8.8 Werkzeugwagen
 
-297,50 : 119 · 100 = [[250,00]] € netto, also noch ein Kleingut.
+\frac{297,50 · 100}{119} = [[250,00]] € netto, also noch ein Kleingut.
 
 ```buchung
 6800 BMK | 250,00

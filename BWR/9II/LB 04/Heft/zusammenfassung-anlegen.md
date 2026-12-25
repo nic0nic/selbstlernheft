@@ -24,7 +24,7 @@
 > Zinsgutschrift: `2800 BK` an `5710 ZE`. Das zurückgezahlte Geld ist kein Ertrag.
 
 > [!MERKE|zusammen|klasse=zf] 4.3 Sachwerte und Mieterträge
-> Rendite in % = \frac{(Einnahmen – Kosten im Jahr) · 100}{eingesetztes Geld}
+> Rendite = \frac{(Einnahmen – Kosten im Jahr) · 100 %}{eingesetztes Geld}
 >
 > - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er verlangt. Gewinn nur, wenn der Preis deutlich steigt.
 > - **Miete** (mit 19 % Umsatzsteuer, wenn nichts anderes dabeisteht): `2800 BK` an `5400 EMP` und `4800 UST`.

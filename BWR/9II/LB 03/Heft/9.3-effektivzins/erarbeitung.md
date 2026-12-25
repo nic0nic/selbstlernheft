@@ -54,8 +54,6 @@
 >    | So viel Geld bekommt Saitgig wirklich ③. | [[80.000,00|34mm!important]] € | [[77.600,00|34mm!important]] € |
 >    | Kosten für je 100 € in 5 Jahren | [[22,50|34mm!important]] € | [[23,20|34mm!important]] € |
 >    | **Kosten für je 100 € in 1 Jahr** | [[4,50|34mm!important]] € | [[4,64|34mm!important]] € |
->
->    <p class="klein">Kommt bei beiden Banken 22,50 € heraus? Dann hast du bei Flussperle mit dem falschen Betrag gerechnet.</p>
 
 > [!AUFGABEN|nr=3.6|zusammen] Dein Weg als Formel
 > Kosten für je 100 € in einem Jahr sind Prozent im Jahr. Du hast also einen Zinssatz berechnet, in dem **alle** Kreditkosten stecken. Er heißt **effektiver** (tatsächlicher) **Zinssatz**.

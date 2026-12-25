@@ -15,7 +15,7 @@
 | B: Miete | [[Aufwand]] | Der Stapler gehört weiter der Mietfirma. |
 | C: Versicherung | [[Aufwand]] | Sie schützt die Maschinen, es kommt keine dazu. |
 | Kauf eines gebrauchten Staplers | [[Anlage]] | Er gehört danach Saitgig. „Gebraucht“ spielt keine Rolle. |
-| Fracht für den gekauften Stapler | [[Anlage]] | Sie fällt einmal beim Kauf an und zählt zu den AK. |
+| Fracht für den gekauften Stapler | [[Anlage]] | Sie fällt einmal beim Kauf an und zählt zu den Anschaffungskosten. |
 
 **Typischer Fehler:** die Fracht als Aufwand. Ohne die Lieferung könnte Saitgig den Stapler nicht benutzen.
 

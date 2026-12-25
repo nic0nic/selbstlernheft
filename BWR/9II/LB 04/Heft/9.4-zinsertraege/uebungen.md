@@ -24,5 +24,5 @@
 
 > [!AUFGABEN|nr=4.2|zusammen] Erst sparen oder erst Schulden zahlen?
 > Ein Musikladen hat 5.000,00 € auf dem Tagesgeldkonto zu 1,5 % p. a. Gleichzeitig ist sein Bankkonto um 5.000,00 € überzogen. Dafür verlangt die Bank 9 % p. a. Beides dauert 60 Tage.
-> 9. Ben rechnet für das Tagesgeld: **Zinsen = 5.000,00 · 1,5 : 100 = 75,00 €.** Und er bucht die Gutschrift der Zinsen so: `5710 ZE` an `2800 BK`. Finde seine **zwei** Fehler und berichtige sie. **(Hilfe)**
+> 9. Ben rechnet für das Tagesgeld: Zinsen = \frac{5.000,00 · 1,5}{100} = 75,00 €. Und er bucht die Gutschrift der Zinsen so: `5710 ZE` an `2800 BK`. Finde seine **zwei** Fehler und berichtige sie. **(Hilfe)**
 > 10. Berechne, wie viel Zinsen der Laden in den 60 Tagen für das überzogene Konto zahlt. Empfiehl dem Laden, was er mit seinem Tagesgeld tun soll, und begründe mit beiden Beträgen.

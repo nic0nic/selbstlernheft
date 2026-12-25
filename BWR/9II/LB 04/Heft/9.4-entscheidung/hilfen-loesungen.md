@@ -19,7 +19,7 @@
 
 ### Lösung 4.7.1 Zwei Jahre Aktien
 
-Kursgewinn 1.314,00 €, Kursverlust 1.486,00 €, Dividenden 258,00 € und 138,00 €, Depotgebühr 36,00 € im Jahr.
+Kursgewinn 1.314,00 €, Kursverlust 1.486,00 €, Dividenden 258,00 € und 138,00 €, Depotgebühr 30,00 € im Jahr.
 
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | | € |
@@ -27,10 +27,10 @@ Kursgewinn 1.314,00 €, Kursverlust 1.486,00 €, Dividenden 258,00 € und 138
 > | | Kursgewinn Alpenquell | [[1.314,00]] |
 > | – | Kursverlust Isarwerk | [[1.486,00]] |
 > | + | Dividenden, 258,00 + 138,00 | [[396,00]] |
-> | – | Depotgebühr, 2 · 36,00 | [[72,00]] |
-> | = | **Ergebnis der Aktien** | [[152,00]] |
+> | – | Depotgebühr, 2 · 30,00 | [[60,00]] |
+> | = | **Ergebnis der Aktien** | [[164,00]] |
 
-Die Reihenfolge ist egal. Die Aktien haben in zwei Jahren zusammen [[152,00 € Gewinn]] gebracht.
+Die Reihenfolge ist egal. Die Aktien haben in zwei Jahren zusammen [[164,00 € Gewinn]] gebracht.
 
 **Typischer Fehler:** die Spesen noch einmal abgezogen. Sie stecken schon im Kursgewinn und im Kursverlust.
 
@@ -43,15 +43,15 @@ Die Reihenfolge ist egal. Die Aktien haben in zwei Jahren zusammen [[152,00 € 
 
 ### Lösung 4.7.3 Was wäre, wenn …?
 
-Die Aktien haben in zwei Jahren 152,00 € gebracht, Festgeld hätte 715,08 € gebracht. Bei Isarwerk gab es 1.486,00 € Verlust. Bei gleichem Kurs wären es nur 100,00 € gewesen.
+Die Aktien haben in zwei Jahren 164,00 € gebracht, Festgeld hätte 715,08 € gebracht. Bei Isarwerk gab es 1.486,00 € Verlust. Bei gleichem Kurs wären es nur 100,00 € gewesen.
 
-**a)** 152,00 + 1.486,00 – 100,00 = [[1.538,00]] €
+**a)** 164,00 + 1.486,00 – 100,00 = [[1.550,00]] €
 
-**b)** [[Diesmal wäre Festgeld besser gewesen, es hätte 715,08 € statt 152,00 € gebracht. Schuld ist eine einzige Aktie. Hätte Jakob sein Geld auf mehr verschiedene Aktien verteilt, hätte sie weniger ausgemacht.]]
+**b)** [[Diesmal wäre Festgeld besser gewesen, es hätte 715,08 € statt 164,00 € gebracht. Schuld ist eine einzige Aktie. Hätte Jakob sein Geld auf mehr verschiedene Aktien verteilt, hätte sie weniger ausgemacht.]]
 
 **Das muss drinstehen:**
 
-- Festgeld war diesmal besser, mit beiden Beträgen: 715,08 € und 152,00 €.
+- Festgeld war diesmal besser, mit beiden Beträgen: 715,08 € und 164,00 €.
 - Streuung (viele verschiedene Aktien oder ein Fonds) senkt das Risiko.
 
 Für die nächsten Jahre beweist der Rückblick nichts. Vorher wusste niemand, dass Isarwerk fällt.

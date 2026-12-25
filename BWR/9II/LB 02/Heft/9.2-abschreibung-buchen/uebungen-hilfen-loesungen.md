@@ -18,14 +18,11 @@ an 0840 FP | 2.500,00
 **b)**
 
 ```buchung
-8020 GUV | 90.000,00
-an 6520 ABSA | 90.000,00
----
-8010 SBK | 60.000,00
-an 0840 FP | 60.000,00
+8010 SBK | 78.000,00
+an 0840 FP | 78.000,00
 ```
 
-**Typischer Fehler:** 2.500,00 € oder 33.500,00 €. Das sind nur die Beträge für den Kombi. Ein Konto schließt du immer mit seinem ganzen Saldo ab.
+**Typischer Fehler:** bei b) 33.500,00 €. Das ist nur der Restbuchwert des Kombis. Ein Konto schließt du immer mit seinem ganzen Saldo ab.
 
 ### Lösung 2.7.8 Hobelmaschine
 

@@ -26,9 +26,9 @@ Welcher Kurs war zuerst da? Bei Satz 2 sind die 80,00 € der alte Wert.
 
 Aus dem Diagramm: 3.200, 4.000, 4.400 und 5.200 Depots.
 
-**a)** (5.200 – 3.200) · 100 : 3.200 = [[62,5 %]]
+**a)** \frac{(5.200 – 3.200) · 100 %}{3.200} = [[62,5 %]]
 
-**b)** (4.400 – 4.000) · 100 : 4.000 = [[10 %]]
+**b)** \frac{(4.400 – 4.000) · 100 %}{4.000} = [[10 %]]
 
 **Typischer Fehler:** durch den neuen Wert geteilt.
 
@@ -36,7 +36,7 @@ Aus dem Diagramm: 3.200, 4.000, 4.400 und 5.200 Depots.
 
 **a)** März: [[40,00 €]], Mai: [[50,00 €]]
 
-**b)** 10,00 · 100 : 40,00 = [[+25 %]]
+**b)** \frac{10,00 · 100 %}{40,00} = [[+25 %]]
 
 **c)** 60 · 50,00 = [[3.000,00 €]]
 
@@ -71,9 +71,9 @@ Aus dem Diagramm: 3.200, 4.000, 4.400 und 5.200 Depots.
 ### Lösung 4.4.9 Bens Rechnung
 
 **Satz 1:** 100 % ist der alte Kurs von 50,00 €.\
-30,00 · 100 : 50,00 = [[60]] %. Der Kurs ist um 60 % gestiegen.
+\frac{30,00 · 100 %}{50,00} = [[60]] %. Der Kurs ist um 60 % gestiegen.
 
 **Satz 2:** Jetzt sind 80,00 € die 100 %.\
-30,00 · 100 : 80,00 = [[37,5]] %. Fällt der Kurs um 37,5 %, steht er wieder bei 50,00 €.
+\frac{30,00 · 100 %}{80,00} = [[37,5]] %. Fällt der Kurs um 37,5 %, steht er wieder bei 50,00 €.
 
 **Probe:** 60 % von 80,00 € sind 48,00 €. Dann stünde der Kurs nur noch bei 32,00 €.

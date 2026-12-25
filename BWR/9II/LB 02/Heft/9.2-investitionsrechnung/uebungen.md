@@ -29,7 +29,6 @@
 >     | B | 88 Dezibel | blau | 1 Woche | nach 1 Woche |
 
 > [!AUFGABEN|nr=2.4|zusammen] Wann ist das Geld zurück?
-> Zum Rückfluss gehören immer die Abschreibung, die kalkulatorischen Zinsen und der zusätzliche Gewinn.
 > 12. Saitgig möchte eine Bandsäge für 36.000,00 € kaufen. Nutzungsdauer 6 Jahre, Zinssatz 3 %. Über die Säge laufen 1.640 Instrumente im Jahr. Jedes bringt 1,50 € zusätzlichen Gewinn. Berechne die Amortisationszeit und beurteile, ob sich der Kauf lohnt. **(Hilfe)**
 > 13. Berechne die Amortisationszeit. Prüfe genau, welche Zahlen du brauchst. **(Hilfe)**
 >

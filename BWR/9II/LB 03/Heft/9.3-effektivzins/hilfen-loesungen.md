@@ -10,6 +10,7 @@
 1. Wie viele Hunderter bekommt Saitgig? Teile den ausgezahlten Betrag durch 100.
 2. Verteile die Kreditkosten auf diese Hunderter.
 3. Das gilt für 5 Jahre. Teile für ein Jahr durch 5.
+4. Kommt bei beiden Banken 22,50 € heraus? Dann hast du bei Flussperle mit dem falschen Betrag gerechnet.
 
 ### Hilfe 3.6.4 Die Formel
 
@@ -60,8 +61,8 @@ Zinsen bei Donau: 80.000,00 · 4,5 : 100 = 3.600,00 € im Jahr, in 5 Jahren 18.
 > | Kosten für je 100 € in 5 Jahren | [[22,50]] € | [[23,20]] € |
 > | **Kosten für je 100 € in 1 Jahr** | [[4,50]] € | [[4,64]] € |
 
-Donau: 18.000,00 · 100 : 80.000,00 = 22,50 € und 22,50 : 5 = 4,50 €\
-Flussperle: 18.000,00 · 100 : 77.600,00 = 23,195… ≈ 23,20 € und 23,20 : 5 = 4,64 €
+Donau: \frac{18.000,00 · 100}{80.000,00} = 22,50 € und 22,50 : 5 = 4,50 €\
+Flussperle: \frac{18.000,00 · 100}{77.600,00} = 23,195… ≈ 23,20 € und 23,20 : 5 = 4,64 €
 
 Beide Kredite kosten gleich viel. Bei Flussperle bekommt Saitgig dafür aber 2.400,00 € weniger. Flussperle ist also schlechter, obwohl der Zinssatz mit 3,9 % am niedrigsten aussieht.
 
@@ -76,7 +77,7 @@ statt Kapital: [[Auszahlungsbetrag]]
 
 Es ist derselbe Wert wie in Aufgabe 3.6.3. Mit der Formel brauchst du nur einen Schritt.
 
-**Zweite Probe:** Ohne Disagio muss der normale Zinssatz herauskommen. Bei Donau sind das 18.000,00 · 100 · 360 : (80.000,00 · 1.800) = 4,50 %.
+**Zweite Probe:** Ohne Disagio muss der normale Zinssatz herauskommen. Bei Donau sind das \frac{18.000,00 · 100 · 360}{80.000,00 · 1.800} = 4,50 %.
 
 **Typischer Fehler:** 80.000,00 € unter dem Bruchstrich. Dann kommen 4,50 % heraus. Das Disagio hat Saitgig aber nie bekommen.
 

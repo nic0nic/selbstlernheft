@@ -61,11 +61,11 @@ Du darfst die Reihenfolge ändern, zum Beispiel 24.000,00 · 6 · 75 : 100 : 360
 
 Der Kredit über 30.000,00 € hat in 60 Tagen 350,00 € Zinsen gekostet.
 
-**a)** bei 1 %: [[30.000,00 · 1 · 60 : (100 · 360)]] = [[50,00]] €
+**a)** bei 1 %: <span class="bruch"><span><span class="a" style="height:auto;border:0;margin:0">30.000,00 · 1 · 60</span></span><span><span class="a" style="height:auto;border:0;margin:0">100 · 360</span></span></span> = [[50,00]] €
 
 **b)** 350,00 : [[50,00]] = [[7]], der Zinssatz war also [[7]] %.
 
-**Probe:** 30.000,00 · 7 · 60 : (100 · 360) = 350,00 €
+**Probe:** \frac{30.000,00 · 7 · 60}{100 · 360} = 350,00 €
 
 ### Lösung 3.4.5 Drei Formeln
 

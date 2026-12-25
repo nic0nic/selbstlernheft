@@ -10,17 +10,17 @@
 > nr: A-{{GJ}}-031
 > datum: 09.03.{{GJ}}
 > lieferdatum: April {{GJ}}
-> pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 80.000,00
+> pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 82.000,00
 > rabatt: 5
-> zusatz: Fracht | 1.500,00
-> zusatz: Montage | 4.500,00
+> zusatz: Fracht | 800,00
+> zusatz: Montage | 1.300,00
 > ohne: netto
 > ```
 >
-> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **97.580,00 €**.“ Ben, der Auszubildende, hat selbst gerechnet: „Nein, **82.000,00 €**.“ Wer hat recht?
+> Jakob liest die letzte Zeile: „Die Fräse kostet mich also **95.200,00 €**.“ Ben, der Auszubildende, hat selbst gerechnet: „Nein, **80.000,00 €**.“ Wer hat recht?
 
 > [!AUFGABEN|nr=2.2|zusammen] Jakobs Zahl
-> 1. In den 97.580,00 € stecken 15.580,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
+> 1. In den 95.200,00 € stecken 15.200,00 € Umsatzsteuer. Kreuze an, was damit geschieht. Denk an den Einkauf von Werkstoffen in der 8. Klasse.
 >
 >    ```ankreuzen
 >    [ ] Saitgig muss sie selbst tragen. Die Fräse wird dadurch teurer.
@@ -33,11 +33,11 @@
 >    <div class="bz"><b>a)</b> Gib für jeden Betrag an, ob er nur <b>einmal</b> anfällt, bis die Fräse fertig aufgestellt ist, oder im Betrieb <b>laufend</b>, also immer wieder. <b>(Hilfe)</b></div>
 >
 >    ```richtigfalsch werte="einmal/laufend"
->    [x] Listenpreis 80.000,00 €
+>    [x] Listenpreis 82.000,00 €
 >    [ ] Maschinenversicherung, in jedem Jahr 600,00 €
->    [x] Fracht 1.500,00 €
+>    [x] Fracht 800,00 €
 >    [ ] Schmieröl, in jedem Monat 300,00 €
->    [x] Montage 4.500,00 €
+>    [x] Montage 1.300,00 €
 >    ```
 >
 >    <div class="bz"><b>b)</b> Vergleiche Bens Zettel mit dem Angebot. Nenne den Posten, der noch fehlt: <span class="a" style="min-width:42mm">Rabatt (5 %)</span></div>
@@ -51,11 +51,11 @@
 >
 >    | | € | 5 % Rabatt | 10 % Rabatt |
 >    |---|---|---|---|
->    | | Listenpreis | 80.000,00 | 80.000,00 |
->    | – | Rabatt | [[4.000,00]] | [[8.000,00]] |
->    | + | Fracht | [[1.500,00]] | [[1.500,00]] |
->    | + | Montage | [[4.500,00]] | [[4.500,00]] |
->    | **=** | **Anschaffungskosten** | [[82.000,00]] | [[78.000,00]] |
+>    | | Listenpreis | 82.000,00 | 82.000,00 |
+>    | – | Rabatt | [[4.100,00]] | [[8.200,00]] |
+>    | + | Fracht | [[800,00]] | [[800,00]] |
+>    | + | Montage | [[1.300,00]] | [[1.300,00]] |
+>    | **=** | **Anschaffungskosten** | [[80.000,00]] | [[75.900,00]] |
 > 4. Angenommen, Jakob bekommt 10 % Rabatt. Berechne die Anschaffungskosten in der letzten Spalte.
 
 **Einer von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3.

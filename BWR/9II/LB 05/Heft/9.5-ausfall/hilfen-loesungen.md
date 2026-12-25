@@ -16,6 +16,7 @@
 - Rechne von oben nach unten. Die Prozentsätze stehen dabei.
 - 40 % und 60 % gehören zur ganzen Forderung.
 - Die letzte Zeile ist der Rest: das, was vom Bruttoausfall noch übrig ist.
+- Zur Kontrolle: Der Nettoausfall beträgt 6.000,00 €.
 
 ### Hilfe 5.3.5 Emils Rechnung
 

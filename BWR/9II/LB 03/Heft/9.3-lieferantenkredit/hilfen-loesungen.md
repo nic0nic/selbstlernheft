@@ -70,7 +70,7 @@ Z = <span class="bruch"><span><span class="a" style="height:auto;border:0;margin
 **a)** Überweisungsbetrag: [[9.520,00 – 95,20]] = [[9.424,80]] €\
 Nettoskonto: [[95,20 : 1,19]] = [[80,00]] €\
 Tage: 60 – 10 = 50\
-Zinsen: [[9.424,80 · 9 · 50 : (100 · 360)]] = [[117,81]] €
+Zinsen: <span class="bruch"><span><span class="a" style="height:auto;border:0;margin:0">9.424,80 · 9 · 50</span></span><span><span class="a" style="height:auto;border:0;margin:0">100 · 360</span></span></span> = [[117,81]] €
 
 Die Zinsen sind um 37,81 € höher als das Nettoskonto. Hier wartet Saitgig besser bis zum 60. Tag.
 

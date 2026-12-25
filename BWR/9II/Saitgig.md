@@ -122,10 +122,11 @@ Diese Fälle ziehen sich durch mehrere Lernbereiche. Die Eckwerte sind fest.
 
 | | |
 |---|---:|
-| Listenpreis netto | 80.000,00 € |
-| – 5 % Rabatt | 4.000,00 € |
-| = Zieleinkaufspreis | 76.000,00 € |
-| + Fracht und Montage netto | 4.000,00 € |
+| Listenpreis netto | 82.000,00 € |
+| – 5 % Rabatt | 4.100,00 € |
+| = Zieleinkaufspreis | 77.900,00 € |
+| + Fracht netto | 800,00 € |
+| + Montage netto | 1.300,00 € |
 | **= Anschaffungskosten** | **80.000,00 €** |
 
 LB 02 behandelt Kauf und Abschreibung, LB 03 die Frage, wie Jakob 80.000,00 € finanziert. Ohne Umsatzsteuer gerechnet, weil Saitgig die Vorsteuer zurückbekommt. Nutzungsdauer: **5 Jahre**, also 16.000,00 € Abschreibung im Jahr (vorläufig, Begründung in `LB 02/Notes/Recherche.md`).

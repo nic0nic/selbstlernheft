@@ -55,7 +55,7 @@
 >
 >    <div class="ab" data-n="1" style="height:7.5mm;--h:7.5mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Entscheide, ob er ein Aufwand oder ein Ertrag ist, und begründe mit der Seite aus b). Denke daran: Aufwand steht im Soll, Ertrag im Haben.</div>
+>    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Entscheide, ob er ein Aufwand oder ein Ertrag ist, und begründe mit der Seite aus b).</div>
 >
 >    [[linien 2]]
 >    Lösung: Ertrag, denn der Betrag fehlt im Haben, und Erträge stehen im Haben.

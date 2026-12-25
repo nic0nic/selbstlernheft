@@ -9,7 +9,7 @@
 > | + Grunderwerbsteuer, Notar, Grundbuch | 10.000,00 | 2.000,00 | 8.000,00 |
 > | **= Anschaffungskosten** | 210.000,00 | 42.000,00 | 168.000,00 |
 >
-> Anteil am Kaufpreis in % = \frac{Preis des Grundstücks (oder Gebäudes) · 100}{gesamter Kaufpreis}
+> Anteil am Kaufpreis = \frac{Preis des Grundstücks (oder Gebäudes) · 100 %}{gesamter Kaufpreis}
 >
 > - Alle Nebenkosten bezahlt der Käufer und bucht sie auf `0500 GR` und `0530 BVG`, nicht als Aufwand. Vorsteuer nur beim Notar.
 > - Im Haben steht beim Kaufvertrag `4400 VE`, bei der Grunderwerbsteuer `4830 VFA`.

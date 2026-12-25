@@ -20,19 +20,19 @@
 >    | Preis in € | [[180,00|22mm]] | [[250,00|22mm]] | [[251,00|22mm]] | [[540,00|22mm]] | [[800,00|22mm]] | [[801,00|22mm]] |
 >    |---|---|---|---|---|---|---|
 >    | Konto | [[6800|22mm]] | [[6800|22mm]] | [[0890|22mm]] | [[0890|22mm]] | [[0890|22mm]] | [[0870|22mm]] |
-> 2. Zwischen welchen Preisen wechselt das Konto? Ergänze die zwei Grenzen. Es sind glatte Beträge. **(Hilfe)**
+> 2. Ergänze die zwei Grenzen, an denen das Konto wechselt. Es sind glatte Beträge. **(Hilfe)**
 >
->    | Preis netto für ein Stück | Konto |
->    |---|---|
->    | bis [[250,00|34mm!important]] € | `6800 BMK` Büromaterial und Kleingüter |
->    | darüber, bis [[800,00|34mm!important]] € | `0890 GWG` Geringwertige Wirtschaftsgüter |
->    | noch teurer | normales Konto der Anlage, zum Beispiel `0870 BGA` oder `0700 MA` |
+>    | Preis netto für ein Stück | Grenze in € | Konto |
+>    |---|---|---|
+>    | bis | [[250,00|24mm]] | `6800 BMK` Büromaterial und Kleingüter |
+>    | darüber, bis | [[800,00|24mm]] | `0890 GWG` Geringwertige Wirtschaftsgüter |
+>    | noch teurer | – | normales Konto der Anlage, zum Beispiel `0870 BGA` oder `0700 MA` |
 
 > [!NEUES WORT|zusammen] Kleingüter und GWG
 > **Kleingüter** sind sofort Aufwand. **Geringwertige Wirtschaftsgüter (GWG)** sind Anlagen, die wenig kosten. Beide müssen beweglich und abnutzbar sein, und man muss sie **allein** benutzen können. Ein Monitor läuft nur am Computer. Er gehört deshalb immer zu `0860 BM`, egal was er kostet.
 
 > [!AUFGABEN|nr=2.8|zusammen] Welcher Preis zählt?
-> Es zählen die AK **für ein Stück**: **ohne Umsatzsteuer**, **minus Rabatt**, **plus Nebenkosten** wie die Fracht.\
+> Es zählen die Anschaffungskosten **für ein Stück**: **ohne Umsatzsteuer**, **minus Rabatt**, **plus Nebenkosten** wie die Fracht.\
 > Ist die Umsatzsteuer schon enthalten, sind das 119 %.
 > 3. Berechne den Preis, der zählt, und nenne das Konto. **(Hilfe)**
 >

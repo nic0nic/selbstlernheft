@@ -14,7 +14,7 @@
 >    | – | Eigenkapital | 312.000,00 | 240.000,00 |
 >    | **=** | **Fremdkapital** ① | [[728.000,00]] | [[360.000,00]] |
 >
->    <div class="bz"><b>b)</b> Stell dir vor, das Gesamtkapital besteht aus lauter 100-€-Scheinen. Berechne, wie viel Euro von je 100 € eigenes Geld sind. Das ist eine Prozentrechnung, das Gesamtkapital sind 100 %.</div>
+>    <div class="bz"><b>b)</b> Stell dir vor, das Gesamtkapital besteht aus lauter 100-€-Scheinen. Berechne, wie viel Euro von je 100 € eigenes Geld sind.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
@@ -23,7 +23,7 @@
 >    ![Zwei Streifen aus je zehn Feldern zu 10 Euro, einer für Saitgig, einer für Moosrain|76%](../../Ressources/streifen-eigenkapital.svg)
 > 2. Schreibe deinen Rechenweg aus Aufgabe 3.2.1 b) als Formel auf. Verwende die Wörter **Eigenkapital** und **Gesamtkapital**.
 >
->    eigener Anteil in % = [[Eigenkapital · 100 : Gesamtkapital|95mm]]
+>    eigener Anteil = <span class="bruch"><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">Eigenkapital · 100 %</span></span><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">Gesamtkapital</span></span></span>
 
 > [!AUFGABEN|nr=3.2|zusammen|klasse=rechne] Wer übersteht eine Krise?
 > 3. Angenommen, eine Krise trifft beide gleich hart: Maschinen und Vorräte verlieren so viel Wert, dass beide 35 % ihres Vermögens einbüßen. Die Schulden bleiben gleich hoch.
@@ -59,7 +59,7 @@
 >    Lösung: Das Gesamtkapital steigt. Das gleiche Eigenkapital ist davon ein kleinerer Teil.
 
 > [!MERKE|zusammen] Eigenkapitalquote
-> <p class="formel">Eigenkapitalquote in % = <span class="bruch"><span>Eigenkapital · 100</span><span>Gesamtkapital</span></span></p>
+> <p class="formel">Eigenkapitalquote = <span class="bruch"><span>Eigenkapital · 100 %</span><span>Gesamtkapital</span></span></p>
 >
 > Sie sagt, wie viel Euro von je 100 € Kapital dem Unternehmen selbst gehören. Saitgig: 30 %
 >

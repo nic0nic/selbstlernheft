@@ -7,7 +7,8 @@
 
 ### Hilfe 3.8.3 Drei Vermutungen
 
-- Wie viel ein Tag mit 28.000,00 € kostet, steht über den Vermutungen.
+- Wie viel ein Tag mit 28.000,00 € kostet, steht über den Vermutungen. So kommt man darauf: 9 % von 28.000,00 € sind 2.520,00 € im Jahr, geteilt durch 360 Tage sind das 7,00 €.
+- Vom 15. bis zum 25. April ist der geliehene Betrag kleiner.
 - Für 12.000,00 € rechnest du genauso: erst das Jahr, dann der Tag.
 - Vom 5. bis zum 15. April sind es 10 Zinstage.
 

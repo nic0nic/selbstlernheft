@@ -1,7 +1,7 @@
 ## 2.3 Die Fräse verliert Wert
 
 > [!DAS IST DER FALL]
-> Jakob hat verhandelt: Die Montage der computergesteuerten Oberfräse (CNC-Fräse) wird 2.000,00 € billiger. Bis die Fräse fertig in der Werkstatt steht, kostet sie jetzt 80.000,00 €. Das sind ihre **Anschaffungskosten (AK)**. Jakob will den ganzen Betrag sofort als Aufwand buchen. Aylin aus der Buchhaltung ist dagegen: „Dann sieht dieses Jahr schrecklich aus und die nächsten viel zu gut. Die Fräse arbeitet doch viele Jahre für uns.“ Wie verteilt man das Geld gerecht?
+> Bis die computergesteuerte Oberfräse (CNC-Fräse) fertig in der Werkstatt steht, kostet sie 80.000,00 €. Das sind ihre **Anschaffungskosten (AK)**. Jakob will den ganzen Betrag sofort als Aufwand buchen. Aylin aus der Buchhaltung ist dagegen: „Dann sieht dieses Jahr schrecklich aus und die nächsten viel zu gut. Die Fräse arbeitet doch viele Jahre für uns.“ Wie verteilt man das Geld gerecht?
 
 > [!AUFGABEN|nr=2.3|zusammen] Warum wird die Fräse weniger wert?
 > 1. Wertverlust hat drei mögliche Ursachen. Ordne jeder Ursache das passende Beispiel zu.

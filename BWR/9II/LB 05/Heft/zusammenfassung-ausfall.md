@@ -27,7 +27,7 @@
 > | **uneinbringlich** | Verfahren beendet oder Antrag abgewiesen, kein Vermögen mehr da |
 
 > [!MERKE|zusammen|klasse=zf] 5.2 Insolvenz
-> - **Insolvenzquote** in % = \frac{(Vermögen – Kosten des Verfahrens) · 100}{alle Schulden}
+> - **Insolvenzquote** = \frac{(Vermögen – Kosten des Verfahrens) · 100 %}{alle Schulden}
 > - **Mangels Masse:** Das Vermögen reicht nicht für die Kosten, keine Quote.
 > - **Sanierung:** Der Betrieb geht weiter. **Liquidation:** Er wird aufgelöst.
 > - **Folgen:** Verwalter bestimmt über das Vermögen, Gläubiger: nur die Quote, Arbeitsplätze in Gefahr.

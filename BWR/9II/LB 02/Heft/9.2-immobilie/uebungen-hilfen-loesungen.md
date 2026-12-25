@@ -29,11 +29,11 @@ an 4400 VE | 2.380,00
 an 2800 BK | 1.000,00
 ```
 
-**Typischer Fehler:** ein Aufwandskonto. Notar und Grundbuch fallen einmal beim Kauf an und gehören deshalb zu den AK.
+**Typischer Fehler:** ein Aufwandskonto. Notar und Grundbuch fallen einmal beim Kauf an und gehören deshalb zu den Anschaffungskosten.
 
 ### Lösung 2.9.7 Neuer Fall
 
-**a)** Grundstück: 90.000,00 · 100 : 300.000,00 = 30 %, Gebäude: 70 %
+**a)** Grundstück: \frac{90.000,00 · 100 %}{300.000,00} = 30 %, Gebäude: 70 %
 
 > [!RECHNUNG|zusammen|klasse=rechne]
 > | | in € | gesamt | Grundstück | Gebäude |
@@ -42,9 +42,9 @@ an 2800 BK | 1.000,00
 > | + | Nebenkosten | 15.000,00 | [[4.500,00]] | [[10.500,00]] |
 > | **=** | **Anschaffungskosten** | [[315.000,00]] | [[94.500,00]] | [[220.500,00]] |
 
-**b)** Volles Jahr: 220.500,00 · 3 : 100 = 6.615,00 €
+**b)** Volles Jahr: \frac{220.500,00 · 3}{100} = 6.615,00 €
 
-Juli bis Dezember sind 6 Monate: 6.615,00 · 6 : 12 = [[3.307,50]] €
+Juli bis Dezember sind 6 Monate: \frac{6.615,00 · 6}{12} = [[3.307,50]] €
 
 **c)**
 
@@ -60,6 +60,6 @@ an 0530 BVG | 3.307,50
 | Satz | Antwort | Berichtigung oder Grund |
 |---|---|---|
 | A | [[falsch]] | Den Notar bezahlt der Käufer, also Saitgig. |
-| B | [[richtig]] | Die Gebühr ist kein Aufwand. Sie gehört zu den AK und wird aktiviert. |
+| B | [[richtig]] | Die Gebühr ist kein Aufwand. Sie gehört zu den Anschaffungskosten und wird aktiviert. |
 | C | [[falsch]] | Saitgig bekommt sie als Vorsteuer zurück. Sie steht auf `2600 VORST`. |
-| D | [[richtig]] | Sie steckt in den AK des Grundstücks, und das nutzt sich nicht ab. |
+| D | [[richtig]] | Sie steckt in den Anschaffungskosten des Grundstücks, und das nutzt sich nicht ab. |

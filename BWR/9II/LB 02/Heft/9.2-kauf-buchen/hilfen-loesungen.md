@@ -16,21 +16,19 @@ Aylins Regel sagt: Auf `0700 MA` müssen die vollen AK stehen. Das ist der Betra
 > [!RECHNUNG|zusammen|klasse=geld]
 > | | CNC-Fräse | € |
 > |---|---|---|
-> | | Listenpreis | 80.000,00 |
-> | – | Rabatt (80.000,00 · 5 : 100) | 4.000,00 |
-> | + | Fracht | 1.500,00 |
-> | + | Montage | 2.500,00 |
+> | | Listenpreis | 82.000,00 |
+> | – | Rabatt (82.000,00 · 5 : 100) | 4.100,00 |
+> | + | Fracht | 800,00 |
+> | + | Montage | 1.300,00 |
 > | **=** | **Anschaffungskosten** ① | [[80.000,00]] |
 
 **Typischer Fehler:** 95.200,00 €. Das ist der Betrag mit Umsatzsteuer. Die Umsatzsteuer gehört nicht zu den AK.
-
-Dass wieder der Listenpreis herauskommt, ist Zufall: Der Rabatt ist so hoch wie Fracht und Montage zusammen. Meistens kommt ein anderer Betrag heraus als der Listenpreis.
 
 ### Lösung 2.5.2 Zwei Wege
 
 [[Weg 2 ist richtig, denn nur dort stehen die vollen AK von 80.000,00 € auf dem Konto der Maschine.]]
 
-**Das muss drinstehen:** „Weg 2“ und als Grund, dass auf `0700 MA` die vollen AK ① stehen. Auch richtig ist „Bei Weg 1 fehlen dort 1.500,00 € Fracht“.
+**Das muss drinstehen:** „Weg 2“ und als Grund, dass auf `0700 MA` die vollen AK ① stehen. Auch richtig ist „Bei Weg 1 fehlen dort 800,00 € Fracht“.
 
 Ohne die Lieferung könnte Saitgig mit der Fräse nichts anfangen. Deshalb gehört die Fracht zu ihrem Wert.
 

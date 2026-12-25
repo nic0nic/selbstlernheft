@@ -32,9 +32,9 @@ Es kommt immer darauf an, ob mehr Leute kaufen oder verkaufen wollen.
 
 | Aktie | gestern | heute | Rechnung | Änderung |
 |---|---|---|---|---|
-| Alpenquell | 18,00 € | 18,90 € | 0,90 · 100 : 18,00 | +5 % |
-| Isarwerk | 25,00 € | 24,00 € | [[–1,00 · 100 : 25,00]] | [[–4 %]] |
-| Donautal | 80,00 € | 81,60 € | [[1,60 · 100 : 80,00]] | [[+2 %]] |
+| Alpenquell | 18,00 € | 18,90 € | \frac{0,90 · 100 %}{18,00} | +5 % |
+| Isarwerk | 25,00 € | 24,00 € | <span class="bruch"><span><span style="color:#1565c0;font-weight:700">–1,00 · 100 %</span></span><span><span style="color:#1565c0;font-weight:700">25,00</span></span></span> | [[–4 %]] |
+| Donautal | 80,00 € | 81,60 € | <span class="bruch"><span><span style="color:#1565c0;font-weight:700">1,60 · 100 %</span></span><span><span style="color:#1565c0;font-weight:700">80,00</span></span></span> | [[+2 %]] |
 
 **b)** (5 – 4 + 2) : 3 = [[+1]] %
 
@@ -75,6 +75,6 @@ Aktien für 12.000,00 € haben 20 % verloren.
 9.600,00 + 1.920,00 = [[11.520,00]] €. Emil hat nicht recht, es fehlen noch 480,00 €.
 
 **c)** Es fehlen 2.400,00 € bis zum alten Wert.\
-2.400,00 · 100 : 9.600,00 = [[25]] %
+\frac{2.400,00 · 100 %}{9.600,00} = [[25]] %
 
 **Typischer Fehler:** bei c) durch 12.000,00 geteilt. Die Aktien steigen aber von 9.600,00 € aus, das sind jetzt 100 %.

@@ -7,7 +7,7 @@
 > 8. Eine Maschine verliert in einem vollen Jahr 6.000,00 € an Wert. Im ersten Jahr waren es 2.000,00 €. Ermittle, in welchem Monat sie gekauft wurde. **(Hilfe)**
 
 > [!AUFGABEN|nr=2.6|zusammen] Ein Kombi im August
-> 9. Saitgig kauft am 22.08.{{GJ}} einen Kombi für 36.000,00 € (AK). Nutzungsdauer: 6 Jahre.
+> 9. Kauf eines Kombis am 22.08.{{GJ}}: Anschaffungskosten 36.000,00 €, Nutzungsdauer 6 Jahre.
 >
 >    **a)** Berechne die Abschreibung für das Jahr {{GJ}}.\
 >    **b)** Berechne die Restbuchwerte am 31.12.{{GJ}} und am 31.12.{{GJ+1}}.\

@@ -23,7 +23,7 @@ Je Angabe 1 Punkt:
 ### Lösung 2.13.2 Anstieg in Prozent (2 P)
 
 Anstieg: 68 – 41 = [[27]] Tausend Stück (1 P)\
-In Prozent: 27 · 100 : 41 = [[65,85]] % (1 P)
+In Prozent: \frac{27 · 100 %}{41} = [[65,85 %]] (1 P)
 
 **Vorwissen aus der 7. Klasse:** Der Grundwert ist immer der alte Wert, hier das Jahr 1.
 

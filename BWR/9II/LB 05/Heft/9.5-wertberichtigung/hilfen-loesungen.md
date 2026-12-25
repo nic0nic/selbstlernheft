@@ -99,7 +99,7 @@ Der Aufwand steht im Soll, der Gegenposten im Haben.
 > | 31.12.{{GJ-2}} | 110.000,00 € | 1.190,00 € |
 > | **zusammen** | [[200.000,00 €]] | [[2.000,00 €]] |
 
-**b)** 2.000,00 · 100 : 200.000,00 = [[1]] %
+**b)** \frac{2.000,00 · 100 %}{200.000,00} = [[1]] %
 
 **c)** [[Niemand weiß, welcher einwandfreie Kunde später nicht zahlt.]]
 

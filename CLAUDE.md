@@ -78,7 +78,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 ## Rückmeldung der Lehrkraft zum Heft LB 02 (25.12.2026, gilt für alle Lernbereiche)
 
 - **Richtig/Falsch-Aufgaben:** „Gib an, ob …“ oder „Kreuze für jede Aussage richtig oder falsch an.“ „Beurteile“ ist dafür der falsche Operator (ersetzt die Formulierung aus LB 01).
-- **Soll und Haben nie mit „links“ und „rechts“ umschreiben**, auch keine Ortsangabe „rechts“ für ein Eingabefeld neben Konten oder Buchungen.
+- **Keine Ortsangabe „links“ oder „rechts“ für Eingabefelder neben Konten oder Buchungen**, sie wird mit Soll und Haben verwechselt. Erlaubt bleibt die Erklärung selbst (Soll ist die linke Seite des Kontos), z. B. in „Kurz erinnert“.
 - **Tabellen:** keine Schreiblinie hinter einer Zahl im Kreis, die Zelle ist das Feld. Lücken im Text brauchen Zeilenabstand für Handschrift.
 - **Keine Kontrollzahlen** und keine Lösungshinweise in der Aufgabe, sie gehören in die Online-Hilfe. Einfache Prozentrechnung kann die Klasse, nicht vormachen.
 - **Einführungsbeispiele ohne Zufallsgleichheit:** Zwei verschiedene Größen (z. B. Listenpreis und Anschaffungskosten) dürfen nicht denselben Betrag haben.

@@ -28,7 +28,7 @@
 >    <table class="t"><tr><th>Anlage</th><th>Geld zurück</th><th>Verlust</th><th>Verdienst</th></tr><tr><td>Girokonto</td><td>gut</td><td>gut</td><td>schlecht</td></tr><tr><td>Tagesgeld</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td></tr><tr><td>Festgeld</td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">mittel</span></td></tr><tr><td>Aktien</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">gut</span></td></tr><tr><td>Gold</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">mittel</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td></tr><tr><td>Wohnung</td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">mittel</span></td><td><span class="a" style="min-width:36mm">mittel</span></td></tr></table>
 
 > [!AUFGABEN|nr=4.1|zusammen] Was fällt dir auf?
-> 3. Werte deine Tabelle aus.
+> 3. Werte deine Tabelle aus Aufgabe 4.1.2 aus.
 >    <div class="bz"><b>a)</b> Gib an, ob eine Anlage dreimal „gut“ hat.</div>
 >
 >    <div class="ab" data-n="1" style="height:7.5mm;--h:7.5mm"><div class="at"></div></div>

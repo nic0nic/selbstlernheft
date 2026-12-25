@@ -16,7 +16,7 @@
 >    |---|---|---|
 >    | **ohne** Factoring | <span class="a" style="min-width:34mm!important">0,00</span> € | <span class="a" style="min-width:34mm!important">40.000,00</span> € |
 >    | **mit** Factoring | <span class="a" style="min-width:34mm!important">1.428,00</span> € | <span class="a" style="min-width:34mm!important">1.428,00</span> € |
-> 3. Erkläre mit den Zahlen aus der Tabelle, was Jakob für die Gebühr bekommt. **(Hilfe)**
+> 3. Erkläre mit den Zahlen aus der Tabelle in 5.5.2, was Jakob für die Gebühr bekommt. **(Hilfe)**
 >
 >    [[linien 2]]
 >    Lösung: Sicherheit. Er zahlt auf jeden Fall 1.428,00 €, kann dafür aber keine 40.000,00 € mehr verlieren.

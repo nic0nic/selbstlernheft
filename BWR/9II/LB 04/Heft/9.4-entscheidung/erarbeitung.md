@@ -4,7 +4,7 @@
 > Vor zwei Jahren hat Jakob für 11.918,00 € Aktien von drei Unternehmen gekauft. Alpenquell und Isarwerk sind inzwischen verkauft, die Aktien von Donautal liegen noch im Depot. Ob sie Gewinn oder Verlust bringen, zeigt sich erst beim Verkauf. Beim Mittagessen fragt er: „Hätte ich das Geld lieber als Festgeld angelegt?“ Aylin gibt dir ihre Zahlen, damit du es ausrechnest.
 
 > [!AUFGABEN|nr=4.7|zusammen] Was haben die Aktien gebracht?
-> <table class="t"><tr><th>Verkauf Alpenquell</th><th>Verkauf Isarwerk</th><th>Dividenden aller Aktien</th><th>Depotgebühr</th></tr><tr><td>Kursgewinn<br>1.314,00 €</td><td>Kursverlust<br>1.486,00 €</td><td>1. Jahr: 258,00 €<br>2. Jahr: 138,00 €</td><td>36,00 €<br>in jedem Jahr</td></tr></table>
+> <table class="t"><tr><th>Verkauf Alpenquell</th><th>Verkauf Isarwerk</th><th>Dividenden aller Aktien</th><th>Depotgebühr</th></tr><tr><td>Kursgewinn<br>1.314,00 €</td><td>Kursverlust<br>1.486,00 €</td><td>1. Jahr: 258,00 €<br>2. Jahr: 138,00 €</td><td>30,00 €<br>in jedem Jahr</td></tr></table>
 > 1. Berechne, wie viel die Aktien in den zwei Jahren zusammen gebracht haben. Rechne mit den Beträgen der Tabelle untereinander: Was kam dazu (+), was ging weg (–)? Die Spesen stecken schon in Kursgewinn und Kursverlust. **(Hilfe)**
 >
 >    [[linien 6]]
@@ -22,7 +22,7 @@
 >    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beurteile mit deinen Ergebnissen aus 4.7.1 und 4.7.2, ob Festgeld für Jakob besser gewesen wäre. Nenne außerdem, was sein Risiko bei den Aktien kleiner gemacht hätte.</div>
 >
 >    [[linien 3]]
->    Lösung: Diesmal wäre Festgeld besser gewesen: 715,08 € statt 152,00 €. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
+>    Lösung: Diesmal wäre Festgeld besser gewesen: 715,08 € statt 164,00 €. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
 
 > [!AUFGABEN|nr=4.7|zusammen] Jetzt berätst du
 > Theresa aus dem Einkauf fragt dich privat um Rat. Sie hat 6.000,00 € gespart und will in **zwei Jahren** ein gebrauchtes Auto für **6.300,00 €** kaufen. Bis dahin kann sie nichts dazulegen, braucht das Geld aber auch nicht. Sie hat drei Möglichkeiten (Zahlen angenommen, Zinsen werden jedes Jahr ausgezahlt):

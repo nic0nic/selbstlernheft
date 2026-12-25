@@ -38,5 +38,5 @@
 > [!AUFGABEN|nr=4.4|zusammen] Bens Rechnung
 > Ein Kurs ist von 50,00 € auf 80,00 € gestiegen. Ben schreibt:
 >
-> <div class="karten k2"><div><b>Satz 1</b><p>„30,00 · 100 : 80,00 = 37,5. Der Kurs ist um 37,5 % gestiegen.“</p></div><div><b>Satz 2</b><p>„Fällt er danach um 60 %, steht er wieder bei 50,00 €.“</p></div></div>
+> <div class="karten k2"><div><b>Satz 1</b><p>„<span class="bruch"><span>30,00 · 100 %</span><span>80,00</span></span> = 37,5 %. Der Kurs ist um 37,5 % gestiegen.“</p></div><div><b>Satz 2</b><p>„Fällt er danach um 60 %, steht er wieder bei 50,00 €.“</p></div></div>
 > 9. Ben nimmt in beiden Sätzen den falschen Kurs als 100 %. Berichtige beide Sätze mit einer Rechnung. **(Hilfe)**

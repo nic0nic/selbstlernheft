@@ -8,7 +8,7 @@ Berechne für jedes Angebot zuerst Kreditkosten und Auszahlungsbetrag. Bei A wir
 
 ### Lösung 3.6.7 Berechnen
 
-Zinsen: 50.000,00 · 4,2 · 1.440 : (100 · 360) = [[8.400,00]] €\
+Zinsen: \frac{50.000,00 · 4,2 · 1.440}{100 · 360} = [[8.400,00]] €\
 Disagio: [[1.000,00]] €\
 Kreditkosten: [[9.400,00]] €\
 Auszahlungsbetrag: [[49.000,00]] €
@@ -17,7 +17,7 @@ Auszahlungsbetrag: [[49.000,00]] €
 
 ### Lösung 3.6.8 Überprüfen
 
-Zinsen: 36.000,00 · 5 · 540 : (100 · 360) = [[2.700,00]] €\
+Zinsen: \frac{36.000,00 · 5 · 540}{100 · 360} = [[2.700,00]] €\
 Disagio: [[540,00]] €\
 Kreditkosten: [[3.240,00]] €\
 Auszahlungsbetrag: [[35.460,00]] €
@@ -28,7 +28,7 @@ Auszahlungsbetrag: [[35.460,00]] €
 
 ### Lösung 3.6.9 Zwei Angebote
 
-**A:** Zinsen 40.000,00 · 5,2 · 1.080 : (100 · 360) = [[6.240,00]] €, kein Disagio
+**A:** Zinsen \frac{40.000,00 · 5,2 · 1.080}{100 · 360} = [[6.240,00]] €, kein Disagio
 
 <p class="formel">effektiver Zinssatz = <span class="bruch"><span>6.240,00 · 100 · 360</span><span>40.000,00 · 1.080</span></span> = <span class="a">5,20</span> %</p>
 

@@ -37,7 +37,7 @@
 > **Es gilt Zeile C, Aylin hat recht.** Steht fest, dass das Geld nicht mehr kommt, wird die Umsatzsteuer korrigiert. Hat Saitgig sie schon ans Finanzamt gezahlt, wird sie verrechnet.
 >
 > Für die Buchung drehst du den Buchungssatz vom Verkauf um: Forderung und Umsatzsteuer wechseln die Seite. Nur die Umsatzerlöse bleiben, denn verkauft hat Saitgig ja. An ihre Stelle tritt ein Aufwand, `6950 ABFO` (Abschreibungen auf Forderungen). Man sagt: Die Forderung wird **abgeschrieben**.
-> 3. Bilde den Buchungssatz für den Ausfall der Forderung an das Bandwerk Ottenhofer. Überlege zuerst, auf welchem Konto sie seit Juni steht. **(Hilfe)**
+> 3. Bilde den Buchungssatz für den Ausfall der Forderung an das Bandwerk Ottenhofer. **(Hilfe)**
 >
 >    ```buchung luecke
 >    6950 ABFO | 8.000,00
@@ -64,7 +64,7 @@
 > Die Gitarrenstube Wiesgruber schuldet Saitgig 11.900,00 €, die Forderung steht auf `2470 ZWFO`. Jetzt ist das Insolvenzverfahren zu Ende. Die **Insolvenzquote** beträgt 40 %: So viel Prozent der Forderung überweist der Insolvenzverwalter. Mehr kommt nicht.
 >
 > Verloren ist nur, was nicht bezahlt wird. Dieser **Bruttoausfall** enthält noch Umsatzsteuer, er entspricht 119 %. Der **Nettoausfall** entspricht 100 %.
-> 4. Berechne, wie viel ankommt und wie viel verloren ist. Zur Kontrolle: Der Nettoausfall beträgt 6.000,00 €. **(Hilfe)**
+> 4. Berechne, wie viel ankommt und wie viel verloren ist. **(Hilfe)**
 >
 >    | | Forderung an Wiesgruber | Anteil | € |
 >    |---|---|---|---|

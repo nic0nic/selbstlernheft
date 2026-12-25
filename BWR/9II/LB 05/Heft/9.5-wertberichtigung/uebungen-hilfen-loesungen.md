@@ -24,7 +24,7 @@ Gehe wie in Aufgabe 5.4.6 vor. Überlege zuerst, welche Forderungen überhaupt z
 
 - A: 7.600,00 · 75 : 100 = 5.700,00
 - B: Bei einer Quote von 55 % kommen 55 % an. Es fallen 100 % – 55 % = 45 % aus. 11.000,00 · 45 : 100 = 4.950,00
-- C: 3.200,00 · 100 : 4.000,00 = 80 %
+- C: \frac{3.200,00 · 100 %}{4.000,00} = 80 %
 
 **Typische Fehler:** bei B mit 55 % gerechnet. Bei C den Bruttobetrag 4.760,00 € als 100 % genommen, die 3.200,00 € sind aber ein Nettobetrag.
 

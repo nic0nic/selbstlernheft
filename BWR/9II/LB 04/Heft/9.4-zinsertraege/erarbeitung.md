@@ -29,7 +29,7 @@
 >
 > **Kapital** ist das angelegte Geld. Beim Zinssatz setzt du nur die Zahl ein, bei 2 % also 2.\
 > **Zinstage zählen:** Jeder Monat hat 30 Tage. Der erste Tag zählt nicht, der letzte zählt.\
-> Bei den Krediten heißt dieselbe Formel kurz Z = K · p · t : (100 · 360).
+> Bei den Krediten heißt dieselbe Formel kurz Z = \frac{K · p · t}{100 · 360}.
 >
 > **Beispiel:** 9.000,00 € zu 2 % p. a., vom 10. März bis zum 25. Juni\
 > Zinstage: 20 (März) + 30 (April) + 30 (Mai) + 25 (Juni) = 105

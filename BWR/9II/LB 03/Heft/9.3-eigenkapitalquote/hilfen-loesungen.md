@@ -25,8 +25,8 @@
 
 **b)** Von je 100 € sind eigenes Geld:
 
-Saitgig: [[312.000,00 · 100 : 1.040.000,00]] = [[30]] €\
-Moosrain: [[240.000,00 · 100 : 600.000,00]] = [[40]] €
+Saitgig: <span class="bruch"><span><span class="a" style="height:auto;border:0;margin:0">312.000,00 · 100</span></span><span><span class="a" style="height:auto;border:0;margin:0">1.040.000,00</span></span></span> = [[30]] €\
+Moosrain: <span class="bruch"><span><span class="a" style="height:auto;border:0;margin:0">240.000,00 · 100</span></span><span><span class="a" style="height:auto;border:0;margin:0">600.000,00</span></span></span> = [[40]] €
 
 **c)** Saitgig drei Felder, Moosrain vier Felder:
 
@@ -38,9 +38,9 @@ Saitgig hat mehr Eigenkapital, aber auch viel mehr Schulden. Beim **Anteil** lie
 
 ### Lösung 3.2.2 Die Formel
 
-eigener Anteil in % = [[Eigenkapital · 100 : Gesamtkapital]]
+eigener Anteil = <span class="bruch"><span><span class="a" style="height:auto;border:0;margin:0">Eigenkapital · 100 %</span></span><span><span class="a" style="height:auto;border:0;margin:0">Gesamtkapital</span></span></span>
 
-Auch richtig: Eigenkapital : Gesamtkapital · 100
+Auch richtig: \frac{Eigenkapital}{Gesamtkapital} · 100 % oder nur · 100 ohne Prozentzeichen. Dann ist das Ergebnis der Betrag von je 100 €.
 
 **Typischer Fehler:** Gesamtkapital durch Eigenkapital geteilt. Mach die Probe: Das Ergebnis kann nie größer als 100 % sein.
 
@@ -72,8 +72,8 @@ Es kommen 80.000,00 € für die CNC-Fräse dazu.
 > | Gesamtkapital in € | 1.040.000,00 | [[1.120.000,00]] | [[1.120.000,00]] |
 > | **Eigenkapitalquote** | 30,00 % | [[27,86 %]] | [[35,00 %]] |
 
-Darlehen: 312.000,00 · 100 : 1.120.000,00 = 27,857… ≈ 27,86 %\
-Einlage: 392.000,00 · 100 : 1.120.000,00 = 35,00 %
+Darlehen: \frac{312.000,00 · 100 %}{1.120.000,00} = 27,857… ≈ 27,86 %\
+Einlage: \frac{392.000,00 · 100 %}{1.120.000,00} = 35,00 %
 
 **b)** [[Das Gesamtkapital steigt. Das gleiche Eigenkapital ist davon ein kleinerer Teil.]]
 

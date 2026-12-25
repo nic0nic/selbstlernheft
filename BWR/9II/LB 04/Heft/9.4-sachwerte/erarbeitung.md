@@ -81,6 +81,6 @@
 
 > [!MERKE|zusammen|braucht=4.3.6] Sachwerte
 > - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt.
-> - **Rendite** in % = \frac{(Miete im Jahr – Kosten im Jahr) · 100}{eingesetztes Geld} (mit Notar, Steuer, Makler)
-> - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Wohnungen vermietet man meist ohne Umsatzsteuer. Bei allen anderen Mieten rechnest du in diesem Heft mit 19 %, wenn nichts anderes dabeisteht.
-> - **Rückwärts:** Die Überweisung sind 119 %. Miete ohne Umsatzsteuer = Betrag : 1,19
+> - **Rendite** = \frac{(Miete im Jahr – Kosten im Jahr) · 100 %}{eingesetztes Geld} (mit Notar, Steuer, Makler)
+> - **Miete mit Umsatzsteuer:** `2800 BK` an `5400 EMP` und `4800 UST`. Bei Wohnungen meist keine Umsatzsteuer, sonst 19 %, wenn nichts anderes dabeisteht.
+> - **Rückwärts:** Die Überweisung sind 119 %. Miete ohne Umsatzsteuer = \frac{Betrag}{1,19}

@@ -12,7 +12,7 @@
 > „Die Maschine wird 5 Jahre genutzt. **Deshalb** soll auch der Kredit 5 Jahre laufen.“
 
 > [!MERKE|zusammen|klasse=zf] 3.2 Eigenkapitalquote
-> <p class="formel">Eigenkapitalquote in % = <span class="bruch"><span>Eigenkapital · 100</span><span>Gesamtkapital</span></span></p>
+> <p class="formel">Eigenkapitalquote = <span class="bruch"><span>Eigenkapital · 100 %</span><span>Gesamtkapital</span></span></p>
 >
 > | hohe Quote | niedrige Quote |
 > |---|---|

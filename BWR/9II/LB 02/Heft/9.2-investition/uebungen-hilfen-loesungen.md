@@ -12,7 +12,7 @@
 **a)** [[gestiegen]] (200, 240, 300)\
 **b)** [[Maschinen]]\
 **c)** [[gleich viel]] (beide Male 20)\
-**d)** \frac{180 · 100}{300} = [[60]] %
+**d)** \frac{180 · 100 %}{300} = [[60 %]]
 
 **Typischer Fehler:** bei d) 180 % oder 1,67. Du teilst den Teil durch die ganze Säule, nicht umgekehrt.
 
@@ -20,7 +20,7 @@
 
 300 – 240 = [[60]] (Tausend Euro)
 
-\frac{60 · 100}{240} = [[25]] %
+\frac{60 · 100 %}{240} = [[25 %]]
 
 **Typischer Fehler:** 20 %. Dann hast du durch den neuen Wert 300 geteilt statt durch den alten Wert 240.
 

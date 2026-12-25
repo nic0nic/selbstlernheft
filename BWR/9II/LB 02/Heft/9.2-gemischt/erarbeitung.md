@@ -14,7 +14,7 @@
 > rabatt: 10
 > zusatz: Montage | 1.500,00
 > info: Auf Wunsch: Wartungsvertrag für 300,00 € im Jahr
-> ohne: netto, rabatt, ust, brutto
+> ohne: netto, ust, brutto
 > ```
 
 > [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf

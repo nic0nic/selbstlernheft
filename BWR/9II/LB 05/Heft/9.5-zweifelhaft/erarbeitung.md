@@ -126,7 +126,7 @@
 >    | [[G|14mm]] | kein Eintreiben des Geldes auf eigene Faust mehr |
 
 > [!MERKE|zusammen|braucht=5.2.10, 5.2.11] Insolvenz
-> - **Insolvenzquote** in % = \frac{(Vermögen – Kosten des Verfahrens) · 100}{alle Schulden}
+> - **Insolvenzquote** = \frac{(Vermögen – Kosten des Verfahrens) · 100 %}{alle Schulden}
 > - **Mangels Masse** abgewiesen oder eingestellt: Das Vermögen reicht nicht einmal für die Kosten. Es gibt keine Quote.
 > - **Sanierung:** Der Betrieb geht weiter. **Liquidation:** Der Betrieb wird aufgelöst, sein Vermögen verkauft.
 

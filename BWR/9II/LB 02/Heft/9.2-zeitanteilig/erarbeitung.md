@@ -4,7 +4,7 @@
 > Die CNC-Fräse (Anschaffungskosten 80.000,00 €, Nutzungsdauer 5 Jahre) verliert in einem **vollen** Jahr 16.000,00 € an Wert. Gekauft hat Saitgig sie aber erst am 10.04.{{GJ}}. Wie viel Abschreibung gehört in das Jahr {{GJ}}? Jakob zählt acht Monate: „Der April war ja schon angebrochen.“ Ben, der Auszubildende, zählt neun. Du sollst das klären.
 
 > [!AUFGABEN|nr=2.6|zusammen] Die Regel entdecken
-> Aylin zeigt dir vier andere Anlagen. Jede verliert in einem vollen Jahr 12.000,00 € an Wert. Drei Beträge sind schon richtig berechnet.
+> Aylin zeigt dir vier andere Anlagen. Jede verliert in einem vollen Jahr 24.000,00 € an Wert. Drei Beträge sind schon richtig berechnet.
 > 1. Finde heraus, wie viele Monate jeweils gezählt wurden. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Abschreibung für einen Monat.</div>
 >
@@ -14,10 +14,10 @@
 >
 >    | gekauft am | Abschreibung im ersten Jahr | gezählte Monate |
 >    |---|---|---|
->    | 03.01.{{GJ}} | 12.000,00 € | [[12|18mm]] |
->    | 28.04.{{GJ}} | 9.000,00 € | [[9|18mm]] |
->    | 20.12.{{GJ}} | 1.000,00 € | [[1|18mm]] |
->    | 05.09.{{GJ}} | [[4.000,00|34mm!important]] € | [[4|18mm]] |
+>    | 03.01.{{GJ}} | 24.000,00 € | [[12|18mm]] |
+>    | 28.04.{{GJ}} | 18.000,00 € | [[9|18mm]] |
+>    | 20.12.{{GJ}} | 2.000,00 € | [[1|18mm]] |
+>    | 05.09.{{GJ}} | [[8.000,00|34mm!important]] € | [[4|18mm]] |
 > 2. Kreuze die Regel an, die zu allen drei Beispielen passt.
 >
 >    ```ankreuzen
@@ -32,13 +32,13 @@
 > [!AUFGABEN|nr=2.6|zusammen] Acht oder neun?
 > 4. Berechne die Abschreibung der CNC-Fräse für das Jahr {{GJ}}. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Gib die Anzahl der Monate an, die im ersten Jahr abgeschrieben werden: <span class="a" style="min-width:24mm">9</span></div>
->    <div class="bz"><b>b)</b> Berechne die Abschreibung ① für diese Monate. Rechne zuerst mal die Monate und teile dann durch 12, sonst musst du runden.</div>
+>    <div class="bz"><b>b)</b> Berechne die Abschreibung ① für diese Monate.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 
 > [!AUFGABEN|nr=2.6|zusammen] Die Anlagenkarte weiterführen
 > Auf der Anlagenkarte steht, was eine Anlage am Ende jedes Jahres noch wert ist. Dieser Wert heißt **Restbuchwert**.
-> 5. Führe die Karte der CNC-Fräse bis zum Jahr {{GJ+4}}. Im ersten Jahr nimmst du ①, danach volle Jahre. **(Hilfe)**
+> 5. Führe die Karte bis {{GJ+4}}. Im ersten Jahr nimmst du ①, danach volle Jahre. **(Hilfe)**
 >
 >    | Datum | Abschreibung in € | Restbuchwert in € |
 >    |---|---|---|
@@ -49,7 +49,7 @@
 >    | 31.12.{{GJ+3}} | [[16.000,00|34mm]] | [[20.000,00|36mm]] |
 >    | 31.12.{{GJ+4}} | [[16.000,00|34mm]] | [[4.000,00|36mm]] |
 > 6. Fünf Kalenderjahre sind vorbei und es ist noch etwas übrig. Finde heraus, warum. **(Hilfe)**
->    <div class="bz"><b>a)</b> 5 Jahre Nutzungsdauer sind 60 Monate. Berechne, wie viele davon bis zum 31.12.{{GJ+4}} gezählt wurden: die Monate im ersten Jahr und vier volle Jahre.</div>
+>    <div class="bz"><b>a)</b> 5 Jahre Nutzungsdauer sind 60 Monate. Berechne, wie viele davon bis zum 31.12.{{GJ+4}} gezählt wurden.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
@@ -63,6 +63,6 @@
 >
 > Abschreibung im ersten Jahr = \frac{Abschreibung im vollen Jahr · Monate}{12}
 >
-> Restbuchwert = AK – alle bisherigen Abschreibungen
+> Restbuchwert = Anschaffungskosten – alle bisherigen Abschreibungen
 >
 > Was im ersten Jahr fehlt, kommt im letzten Jahr dazu.

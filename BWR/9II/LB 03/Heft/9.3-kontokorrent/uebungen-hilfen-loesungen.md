@@ -12,8 +12,8 @@ Teile die 75.000,00 € in zwei Teile: bis zur Kreditlinie und darunter. Rechne 
 
 ### Lösung 3.8.7 Zwei Zinssätze
 
-Bis zur Linie: 70.000,00 · 9 · 6 : (100 · 360) = [[105,00]] €\
-Darunter: 5.000,00 · 14,4 · 6 : (100 · 360) = [[12,00]] €\
+Bis zur Linie: \frac{70.000,00 · 9 · 6}{100 · 360} = [[105,00]] €\
+Darunter: \frac{5.000,00 · 14,4 · 6}{100 · 360} = [[12,00]] €\
 Zusammen: [[117,00]] €
 
 **Typischer Fehler:** die ganzen 75.000,00 € mit einem Zinssatz gerechnet.

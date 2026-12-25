@@ -115,12 +115,12 @@
 >    ```
 
 > [!AUFGABEN|nr=4.5|zusammen] Gebühr für das Depot
-> Aktien liegen bei der Bank in einem **Depot**, das ist ein Konto für Wertpapiere. Dafür bucht die Bank jedes Jahr 36,00 € Depotgebühr ab. Solche Gebühren der Bank stehen auf `6750 KGV` (Kosten des Geldverkehrs).
+> Aktien liegen bei der Bank in einem **Depot**, das ist ein Konto für Wertpapiere. Dafür bucht die Bank jedes Jahr 30,00 € Depotgebühr ab. Solche Gebühren der Bank stehen auf `6750 KGV` (Kosten des Geldverkehrs).
 > 8. Bilde den Buchungssatz für die Depotgebühr.
 >
 >    ```buchung luecke
->    6750 KGV | 36,00
->    an 2800 BK | 36,00
+>    6750 KGV | 30,00
+>    an 2800 BK | 30,00
 >    ```
 > 9. Spesen gehören zum Wert der Aktien, die Depotgebühr nicht. Erkläre den Unterschied. **(Hilfe)**
 >
@@ -129,6 +129,6 @@
 
 > [!MERKE|zusammen] Aktien kaufen und behalten
 > - **Kauf:** Die ganze Banklastschrift kommt auf `1500 WP`. Man sagt: Die Aktien **stehen mit** diesem Betrag **zu Buche**.
-> - **Rückwärts:** Banklastschrift : 101 · 100 = Kurswert. 1 % von der Banklastschrift abzuziehen ist falsch.
+> - **Rückwärts:** Kurswert = \frac{Banklastschrift · 100 %}{101 %}. 1 % von der Banklastschrift abzuziehen ist falsch.
 > - **Dividende:** Anteil am Gewinn, den eine AG an ihre Aktionäre auszahlt. Für Saitgig ist sie ein Ertrag.
 > - **Depotgebühr:** Bankgebühr für das Aufbewahren, also ein Aufwand.

@@ -35,7 +35,7 @@
 > Zahlt Saitgig schon am 10. Tag, rutscht das leere Konto ins Minus. Am 30. Tag haben Kunden bezahlt und das Konto ist wieder ausgeglichen. So berechnet man die Zinsen für einzelne Tage:
 >
 > Z = <span class="bruch"><span>Kapital · Zinssatz · Tage</span><span>100 · 360</span></span>
-> 3. Berechne die Zinsen für den Kontokorrentkredit. Überlege zuerst, wie viel Geld Saitgig leiht und für wie viele Tage. **(Hilfe)**
+> 3. Berechne die Zinsen für den Kontokorrentkredit. **(Hilfe)**
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
@@ -83,7 +83,7 @@
 > [!MERKE|zusammen] Skonto mit geliehenem Geld
 > 1. **Überweisungsbetrag** = Rechnungsbetrag – Bruttoskonto
 > 2. **Zinsen** für den Überweisungsbetrag berechnen. Tage = Zahlungsziel – Skontofrist
-> 3. **Nettoskonto** = Bruttoskonto : 1,19. Davon die Zinsen abziehen.
+> 3. **Nettoskonto** = \frac{Bruttoskonto}{1,19}. Davon die Zinsen abziehen.
 >
 > Bleibt etwas übrig, lohnt es sich, das Konto zu überziehen und Skonto zu nutzen.
 >

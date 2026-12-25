@@ -36,7 +36,7 @@ Beides ist genau die Hälfte der Anschaffungskosten. So viel Geld ist im Durchsc
 
 ### Hilfe 2.4.6 An wen wird bezahlt?
 
-Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungsgesellschaft. Frage dich bei den anderen Teilen: An wen müsste Saitgig sie in diesem Jahr überweisen? Fällt dir niemand ein, dann male den Teil an.
+Den Strom bezahlt Saitgig dem Stromversorger, die Versicherung der Versicherungsgesellschaft. Frage dich bei den anderen Teilen: An wen müsste Saitgig sie im Jahr nach dem Kauf überweisen? Fällt dir niemand ein, dann male den Teil an.
 
 ### Hilfe 2.4.7 Zeit für Angebot 1
 

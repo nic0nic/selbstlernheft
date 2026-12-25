@@ -24,7 +24,7 @@
 **b)** [[Im Bundesanzeiger]]. Bekannt gegeben wird er von der Deutschen Bundesbank.
 
 **c)** Zinstage: September 20 Tage, Oktober 20 Tage, zusammen [[40]] Tage\
-5.355,00 · 8,50 · 40 : (100 · 360) = [[50,58]] €\
+\frac{5.355,00 · 8,50 · 40}{100 · 360} = [[50,58]] €\
 Die Verzugszinsen auf der Mahnung [[stimmen]].
 
 **d)** Neu dazu kommen die Zinsen und die Mahngebühr: 50,58 + 40,00 = 90,58 €
@@ -44,7 +44,7 @@ an 5710 ZE | 50,58
 ### Lösung 5.1.9 Eine Privatkundin zahlt zu spät
 
 **a)** Verzugszinssatz: 2,00 + 5 = [[7]] %\
-Verzugszinsen: 761,60 · 7 · 72 : (100 · 360) = [[10,66]] €\
+Verzugszinsen: \frac{761,60 · 7 · 72}{100 · 360} = [[10,66]] €\
 Die Pauschale von 40,00 € darf Saitgig nach dem Merkkasten [[nicht]] verlangen.\
 761,60 + 10,66 = [[772,26]] €
 
@@ -61,9 +61,9 @@ an 5710 ZE | 10,66
 
 Erlaubt sind bei einem Unternehmen 2,00 + 9 = 11 %.
 
-**Weg 1:** p = Z · 100 · 360 : (K · t)\
-130,90 · 100 · 360 : (11.900,00 · 36) = [[11]] %
+**Weg 1:** p = \frac{Z · 100 · 360}{K · t}\
+\frac{130,90 · 100 · 360}{11.900,00 · 36} = [[11]] %
 
-**Weg 2:** 11.900,00 · 11 · 36 : (100 · 360) = [[130,90]] €
+**Weg 2:** \frac{11.900,00 · 11 · 36}{100 · 360} = [[130,90]] €
 
 [[Saitgig hält den Verzugszinssatz ein. Es sind genau die erlaubten 11 %.]] Ein Weg reicht.

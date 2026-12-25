@@ -23,11 +23,11 @@
 >    am 25. April: [[88.000,00|34mm]] €
 
 > [!AUFGABEN|nr=3.8|zusammen] Wofür verlangt die Bank Zinsen?
-> Die Bank rechnet mit 360 Tagen im Jahr. Für 28.000,00 € verlangt sie im Jahr 28.000,00 · 9 : 100 = 2.520,00 €, also am Tag 2.520,00 : 360 = 7,00 €. In der Verwaltung gibt es drei Vermutungen, wie sie im April rechnet:
+> Die Bank rechnet mit 360 Tagen im Jahr. Für 28.000,00 € verlangt sie im Jahr 2.520,00 €, also am Tag 7,00 €. In der Verwaltung gibt es drei Vermutungen, wie sie im April rechnet:
 >
 > <div class="karten k3"><div><b>Ben</b><p>„Zinsen für 70.000,00 €, den ganzen Monat.“<br>Das wären 525,00 €.</p></div><div><b>Miriam</b><p>„Zinsen für 28.000,00 €, vom 5. bis zum 25. April.“<br>Das wären 140,00 €.</p></div><div><b>Aylin</b><p>„Zinsen für den Betrag, der gerade fehlt, und nur für die Tage im Minus.“</p></div></div>
 > 3. Auf dem Kontoauszug stehen am Monatsende **100,00 €** Zinsen. Finde heraus, wer richtig vermutet hat. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die Zinsen nach Aylin. Vom 15. bis zum 25. April ist der geliehene Betrag kleiner.</div>
+>    <div class="bz"><b>a)</b> Berechne die Zinsen nach Aylin.</div>
 >
 >    <div class="karo" data-n="5" style="height:25mm;--h:25mm"><div class="at"></div></div>
 >

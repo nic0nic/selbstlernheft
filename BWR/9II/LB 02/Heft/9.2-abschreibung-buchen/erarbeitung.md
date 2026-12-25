@@ -22,46 +22,53 @@
 >    ```
 
 > [!AUFGABEN|nr=2.7|zusammen] Vier Konten bis zur Bilanz
-> Am Jahresende schließt du die Konten ab. Der Saldo (Unterschied der Seiten) eines Bestandskontos geht auf `8010 SBK` (Schlussbilanzkonto), der eines Aufwandskontos auf `8020 GUV` (Gewinn und Verlust). In Wirklichkeit stehen auf `0700 MA` alle Maschinen zusammen. **Hier rechnest du vereinfacht nur mit der CNC-Fräse.**
+> Am Jahresende schließt du die Konten ab. Der Saldo (Unterschied der Seiten) eines Bestandskontos geht auf `8010 SBK` (Schlussbilanzkonto), der eines Aufwandskontos auf `8020 GUV` (Gewinn und Verlust).
+>
+> Auf `0700 MA` stehen **alle Maschinen** zusammen. Schon eingetragen sind der Anfangsbestand (AB), der Kauf der CNC-Fräse (`4400 VE`) und 48.000,00 € Abschreibung für die übrigen Maschinen. Auf `6520 ABSA` stehen außerdem 30.000,00 € für andere Anlagen, zum Beispiel Fahrzeuge. **Es fehlt nur noch die Abschreibung der CNC-Fräse.**
 > 3. Führe die vier Konten. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Trage den Buchungssatz aus Aufgabe 2.7.2 in <code>0700 MA</code> und <code>6520 ABSA</code> ein.</div>
->    <div class="bz"><b>b)</b> Berechne den Saldo von <code>0700 MA</code>. Das ist der Restbuchwert ②. Trage ihn auf der kleineren Seite ein, bilde die Summen und übertrage ihn auf <code>8010 SBK</code>.</div>
+>    <div class="bz"><b>b)</b> Berechne den Saldo ② von <code>0700 MA</code>. So viel sind alle Maschinen zusammen noch wert. Trage ihn auf der kleineren Seite ein, bilde die Summen und übertrage ihn auf <code>8010 SBK</code>.</div>
 >    <div class="bz"><b>c)</b> Schließe <code>6520 ABSA</code> ab und übertrage den Saldo auf <code>8020 GUV</code>.</div>
 >
 >    ```tkonto
 >    titel: 0700 MA
+>    soll: AB | 260.000,00
 >    soll: 4400 VE | 80.000,00
+>    haben: 6520 ABSA | 48.000,00
 >    haben: ?6520 ABSA | ?12.000,00
->    haben: ?8010 SBK | ?68.000,00
+>    haben: ?8010 SBK | ?280.000,00
 >    summe: ?
 >    ---
 >    titel: 6520 ABSA
+>    soll: 0700 MA | 48.000,00
+>    soll: mehrere | 30.000,00
 >    soll: ?0700 MA | ?12.000,00
->    haben: ?8020 GUV | ?12.000,00
+>    haben: ?8020 GUV | ?90.000,00
 >    summe: ?
->    zeilen: 2
 >    ```
 >
 >    ```tkonto
 >    titel: 8010 SBK
->    soll: ?0700 MA | ?68.000,00
+>    soll: ?0700 MA | ?280.000,00
 >    ---
 >    titel: 8020 GUV
->    soll: ?6520 ABSA | ?12.000,00
+>    soll: ?6520 ABSA | ?90.000,00
 >    ```
+
+> [!AUFGABEN|nr=2.7|zusammen] Die Konten abschließen
 > 4. Bilde die beiden Buchungssätze für den Abschluss.
 >    <div class="bz"><b>a)</b> <code>6520 ABSA</code> wird abgeschlossen.</div>
 >
 >    ```buchung luecke
->    8020 GUV | 12.000,00
->    an 6520 ABSA | 12.000,00
+>    8020 GUV | 90.000,00
+>    an 6520 ABSA | 90.000,00
 >    ```
 >
 >    <div class="bz"><b>b)</b> <code>0700 MA</code> wird abgeschlossen.</div>
 >
 >    ```buchung luecke
->    8010 SBK | 68.000,00
->    an 0700 MA | 68.000,00
+>    8010 SBK | 280.000,00
+>    an 0700 MA | 280.000,00
 >    ```
 
 > [!AUFGABEN|nr=2.7|zusammen] Eine Fräse für 1,00 €

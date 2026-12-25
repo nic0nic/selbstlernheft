@@ -27,7 +27,9 @@
 > **Fixe Kosten** bleiben bei jeder Stückzahl gleich. **Variable Kosten** fallen je Stück an, zum Beispiel Strom.
 
 > [!AUFGABEN|nr=2.4|zusammen] Zinsen, die niemand bezahlt
-> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank brächte es Zinsen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist: <b>kalkulatorische Zinsen</b>.<br>Man berechnet sie vom <b>durchschnittlich gebundenen Kapital</b>. Bei linearer Abschreibung ist das der Wert der Fräse nach der Hälfte der Nutzungsdauer, also <span class="bruch"><span>Anschaffungskosten</span><span>2</span></span></p><img style="width:60mm;max-width:60mm" src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
+> <div class="textbild"><p>In der Fräse steckt Geld. Auf der Bank brächte es Zinsen, zum Beispiel 4 % im Jahr. Jakob rechnet sie als Kosten mit, obwohl er sie nicht überweist: <b>kalkulatorische Zinsen</b>.<br>Man berechnet sie vom <b>durchschnittlich gebundenen Kapital</b>. Bei linearer Abschreibung ist das der Wert der Fräse nach der Hälfte der Nutzungsdauer.</p><img style="width:60mm;max-width:60mm" src="../../Ressources/gebundenes-geld.svg" alt="Gerade Linie: Das Geld in der Fräse sinkt in fünf Jahren von 80.000 Euro auf 0. Die halbe Zeit ist markiert."></div>
+>
+> durchschnittlich gebundenes Kapital = \frac{Anschaffungskosten}{2}
 >
 > 2. Berechne die kalkulatorischen Zinsen für Angebot 1. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne das durchschnittlich gebundene Kapital: <span class="a" style="min-width:32mm">40.000,00</span> €</div>
@@ -74,7 +76,7 @@
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Einen Teil des Geldes gibt Saitgig dieses Jahr wieder aus, zum Beispiel für Strom. Die Fräse selbst ist aber schon seit dem Kauf bezahlt, kalkulatorische Zinsen überweist niemand und den Gewinn behält Saitgig. Male alle Teile an, für die dieses Jahr <b>kein</b> Geld abfließt.</div>
+>    <div class="bz"><b>b)</b> Stell dir ein Jahr nach dem Kauf vor. Die Fräse ist schon bezahlt, und zwar mit eigenem Geld. Einen Teil des Geldes der Kunden gibt Saitgig in diesem Jahr wieder aus, zum Beispiel für Strom. Male alle Teile an, für die in diesem Jahr <b>kein</b> Geld abfließt.</div>
 
 > [!AUFGABEN|nr=2.4|zusammen|klasse=geld doppelt] Wie lange dauert es?
 > Die Kunden bezahlen alle Teile. Diese drei bleiben im Betrieb, weil dafür im Jahr kein Geld abfließt:
@@ -125,6 +127,8 @@
 > **Der Kaufpreis allein entscheidet nicht.** Auch Gründe zählen, die man nicht ausrechnen kann.
 >
 > kalkulatorische Zinsen = \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}
+>
+> Rückfluss = Abschreibung + kalkulatorische Zinsen + zusätzlicher Gewinn
 >
 > Amortisationszeit = \frac{Anschaffungskosten}{Rückfluss im Jahr}
 >

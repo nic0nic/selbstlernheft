@@ -170,7 +170,7 @@ LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3-zins
 | **Bankgutschrift** | **4.950,00 €** | **3.564,00 €** | – | |
 | **Kurserfolg** | **+1.314,00 €** | **–1.486,00 €** | – | –172,00 € |
 
-- **Depotgebühren** 36,00 € im Jahr. Alpenquell-Spesen betragen zufällig ebenfalls 36,00 €, deshalb wird die Gebühr im Text immer beim Namen genannt.
+- **Depotgebühren** 30,00 € im Jahr, bewusst anders als die Alpenquell-Spesen (36,00 €).
 - **Grund für den Verkauf:** Das Dach der Werkstatt muss unerwartet erneuert werden, die Reserve reicht nicht. So kann es auch mit langfristigem Geld gehen. Das ist eine Grenze der Aktienanlage und das Motiv der AP („benötigt unerwartet liquide Mittel“).
 - **Daten:** Belege nennen nur Monat und Jahr, damit kein Börsengeschäft auf ein Wochenende fällt.
 
@@ -306,7 +306,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   5. Konto zeigen: Jakob will die Aktien jahrelang behalten → Anlagevermögen → `1500 WP`.
   6. **Zwei Vorschläge.** A: `1500 WP 3.600,00 €` und `6750 KGV 36,00 €` (Kosten des Geldverkehrs, z. B. Kontogebühren). B: `1500 WP 3.636,00 €`. Prüffrage: „Hätte Jakob die Aktien auch ohne die 36,00 € bekommen?“ Nein, also gehören sie zum Wert der Aktien: B. `1500 WP an 2800 BK 3.636,00 €`.
   7. **Aktien behalten.** Kontoauszug im Mai {{GJ+1}}: „Alpenquell 90,00 +“. Alpenquell macht 3.000.000,00 € Gewinn, 1.800.000,00 € gehen an 4.000.000 Aktien. Je Aktie **0,45 €**, für 200 Aktien **90,00 €**. Name: Dividende. `2800 BK an 5780 DDE 90,00 €`. Kein Zins: Isarwerk zahlt ein Jahr später nichts.
-  8. „Depotgebühr 36,00 –“ = Aufbewahrung im Depot. `6750 KGV an 2800 BK 36,00 €`. **Kippfrage:** Warum nicht auf `1500 WP` wie die Spesen? Einmalig für den Kauf gegen jedes Jahr für die Verwahrung.
+  8. „Depotgebühr 30,00 –“ = Aufbewahrung im Depot. `6750 KGV an 2800 BK 30,00 €`. **Kippfrage:** Warum nicht auf `1500 WP` wie die Spesen? Einmalig für den Kauf gegen jedes Jahr für die Verwahrung.
 - **Übungen:** Kaufbeleg buchen; Abrechnung und Buchung (150 Stück zu 62,40 € → 9.453,60 €); **rückwärts** (Handreichung S. 73): Lastschrift 6.060,00 €, 240 Stück → Stückkurs 25,00 €; Kontoauszug mit drei Zeilen; Stückdividende aus der Gutschrift (48,00 € für 40 Stück); Dividende in einem Satz definieren; Fehler finden (Spesen abgezogen, Spesen auf `6750 KGV`, Depotgebühr auf `1500 WP`).
 - **Schreibplatz:** Tabelle dafür/dagegen, drei Abrechnungen, drei Buchungssätze.
 - **Hilfen:** „Teile den Aufschlag durch den Kurswert.“ · rückwärts: „Die Lastschrift sind 101 %, nicht 100 %.“ · „Einmal für den Kauf oder jedes Jahr?“
@@ -340,9 +340,9 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 - **Umfang:** E 1,5 · Ü 1,5 · L 1,5. **Zeit:** 90 min, davon etwa 25 für die Generalprobe.
 - **Problem:** Jakob zieht Bilanz über Topf C: „Hätte ich lieber alles als Festgeld angelegt?“
 - **Weg: geführte Rechnung**, das Urteil fällt der Schüler.
-  1. 1.314,00 – 1.486,00 + Dividenden 396,00 – Depotgebühren 72,00 = **+152,00 €** in zwei Jahren (Dividenden: 258,00 im ersten, 138,00 im zweiten Jahr). Satz dazu: „Donautal ist noch nicht verkauft. Ob hier Gewinn oder Verlust entsteht, zeigt sich erst beim Verkauf.“
+  1. 1.314,00 – 1.486,00 + Dividenden 396,00 – Depotgebühren 60,00 = **+164,00 €** in zwei Jahren (Dividenden: 258,00 im ersten, 138,00 im zweiten Jahr). Satz dazu: „Donautal ist noch nicht verkauft. Ob hier Gewinn oder Verlust entsteht, zeigt sich erst beim Verkauf.“
   2. Festgeld auf 11.918,00 € zu angenommen 3 %, zweimal Jahreszinsen: **715,08 €**. Diesmal gewinnt das Festgeld.
-  3. „Was wäre, wenn …?“ Isarwerk noch bei 25,00 €: Verlust 100,00 statt 1.486,00 €, Ergebnis **+1.538,00 €**. Eine einzige Aktie dreht das Urteil. Genau dagegen hilft Streuung, etwa mit einem ETF. Ein Rückblick beweist nichts für die Zukunft.
+  3. „Was wäre, wenn …?“ Isarwerk noch bei 25,00 €: Verlust 100,00 statt 1.486,00 €, Ergebnis **+1.550,00 €**. Eine einzige Aktie dreht das Urteil. Genau dagegen hilft Streuung, etwa mit einem ETF. Ein Rückblick beweist nichts für die Zukunft.
 - **Übungen:** drei Beratungen (Miriam: 3.000,00 € Notgroschen; Goran: 10.000,00 € für 15 Jahre, verträgt Schwankungen; Großeltern: 5.000,00 € für Lottes Führerschein in vier Jahren). Zwei Wörter aus Liquidität, Sicherheit, Rendite, Streuung müssen vorkommen. Die Lösung nennt je Fall passende Anlagen und **eine unpassende mit Grund**; gemischtes Journal mit acht Vorgängen. Teile zu Miete, Gold oder Immobilien erscheinen nur, wenn `9.4-sachwerte` gewählt ist.
 - **Schreibplatz:** Rückblickrechnung.
 - **Hilfen:** „Welche Beträge kamen dazu, welche gingen weg?“ · Beratung: „Wann wird das Geld gebraucht?“

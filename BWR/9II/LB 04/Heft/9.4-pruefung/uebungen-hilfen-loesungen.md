@@ -14,12 +14,12 @@
 
 Anstieg: 390 – 240 = [[150]] Stück (1 P)
 
-<p class="formel">Anstieg in % = <span class="bruch"><span>150 · 100</span><span>240</span></span> = <span class="a">62,5</span> % (1 P)</p>
+<p class="formel">prozentualer Anstieg = <span class="bruch"><span>150 · 100 %</span><span>240</span></span> = <span class="a">62,5</span> % (1 P)</p>
 
 **Typische Fehler:**
 
 - durch 390 geteilt (38,46 %). 100 % ist immer der alte Wert.
-- 390 · 100 : 240 = 162,5 % als Anstieg angegeben. Das ist der neue Wert, nicht die Änderung.
+- \frac{390 · 100 %}{240} = 162,5 % als Anstieg angegeben. Das ist der neue Wert, nicht die Änderung.
 
 ### Lösung 4.8.3 Preisstrategie (2 P)
 
@@ -216,8 +216,8 @@ Bankgutschrift: 180 · 32,50 = 5.850,00 €, abzüglich 58,50 € Spesen = [[5.7
 
 ### Lösung 4.8.18 Zwei Aktien vergleichen (3 P)
 
-Aktie K: von 40 € auf 50 €, also 10 · 100 : 40 = [[25]] % (1 P)\
-Aktie L: von 40 € auf 56 €, also 16 · 100 : 40 = [[40]] % (1 P)\
+Aktie K: von 40 € auf 50 €, also \frac{10 · 100 %}{40} = [[25]] % (1 P)\
+Aktie L: von 40 € auf 56 €, also \frac{16 · 100 %}{40} = [[40]] % (1 P)\
 [[Bei Aktie L war das Risiko größer, weil ihr Kurs stark geschwankt ist. Einmal fiel er von 58 € auf 30 €. Aktie K stieg gleichmäßig.]] (1 P)
 
 **Typischer Fehler:** L für sicherer gehalten, weil der Kurs stärker gestiegen ist. Mehr Rendite heißt nicht mehr Sicherheit.
@@ -239,7 +239,7 @@ Auch richtig sind z. B. erneuerbare Energie und wenig Müll (ökologisch) oder s
 
 Unterschied: 9.000,00 – 8.550,00 = [[450,00]] € (1 P)
 
-<p class="formel">Anstieg in % = <span class="bruch"><span>450,00 · 100</span><span>8.550,00</span></span> = <span class="a">5,26</span> % (1 P)</p>
+<p class="formel">prozentualer Anstieg = <span class="bruch"><span>450,00 · 100 %</span><span>8.550,00</span></span> = <span class="a">5,26</span> % (1 P)</p>
 
 **Typischer Fehler:** durch 9.000,00 € geteilt (5 %). Steigen muss der Rückkaufpreis, also sind 8.550,00 € die 100 %.
 

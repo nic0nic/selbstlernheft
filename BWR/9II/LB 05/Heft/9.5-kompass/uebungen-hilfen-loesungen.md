@@ -103,5 +103,5 @@ Das sind Lösungsvorschläge, nicht amtlich. Beim Diskutieren und Begründen sin
 - 6.1.3: Die Aussage ist falsch. Bei der Sanierung geht der Betrieb weiter, die Versteigerung gehört zur Liquidation.
 - 6.2: ein Argument dafür (z. B. Geld sofort), eines dagegen (z. B. Kundenbeziehung belastet) und ein Schluss
 - 6.3: `6950 ABFO` 5.850,00 € und `4800 UST` 1.111,50 € an `2470 ZWFO` 6.961,50 €
-- 6.4.1: 12.240,00 · 100 : 15.300,00 = 80 %
+- 6.4.1: \frac{12.240,00 · 100 %}{15.300,00} = 80 %
 - 6.4.2: 6.045,00 + 12.240,00 = 18.285,00 €. `6950 ABFO` an `3670 EWB` 18.285,00 €

@@ -4,7 +4,7 @@
 
 - a) Du kennst den Preis für eine Aktie und die Anzahl.
 - b) Vergleiche a) mit dem Betrag auf dem Kontoauszug.
-- c) Der Preis aus a) ist 100 %. Rechne: mehr abgebucht · 100 : Preis.
+- c) Der Preis aus a) ist 100 %. Rechne: \frac{mehr abgebucht · 100 %}{Preis}
 
 ### Hilfe 4.5.4 Vom Kontoauszug zum Stückkurs
 
@@ -50,7 +50,7 @@ Gekauft wurden je 200 Aktien: Alpenquell zu 18,00 € und Isarwerk zu 25,00 €.
 > |---|---|---|
 > | a) Preis für alle Aktien | 200 · 18,00 = [[3.600,00]] € | 200 · 25,00 = [[5.000,00]] € |
 > | b) mehr abgebucht | 3.636,00 – 3.600,00 = [[36,00]] € | 5.050,00 – 5.000,00 = [[50,00]] € |
-> | c) in Prozent | 36,00 · 100 : 3.600,00 = [[1]] % | 50,00 · 100 : 5.000,00 = [[1]] % |
+> | c) in Prozent | \frac{36,00 · 100 %}{3.600,00} = [[1]] % | \frac{50,00 · 100 %}{5.000,00} = [[1]] % |
 
 Die Bank rechnet also immer gleich: Sie bucht 1 % mehr ab, als die Aktien kosten.
 
@@ -78,7 +78,7 @@ Für 100 Aktien wurden 2.828,00 € abgebucht, Spesen 1 %. Im Schema ist die unt
 > [!RECHNUNG|zusammen|klasse=geld doppelt]
 > | | | Prozent | Betrag |
 > |---|---|---|---|
-> | | Kurswert (2.828,00 : 101 · 100) | 100 % | [[2.800,00 €]] |
+> | | Kurswert \frac{2.828,00 · 100 %}{101 %} | 100 % | [[2.800,00 €]] |
 > | + | Spesen | 1 % | [[28,00 €]] |
 > | = | Banklastschrift | 101 % | 2.828,00 € |
 
@@ -135,11 +135,11 @@ an 5780 DDE | 90,00
 
 ### Lösung 4.5.8 Die Depotgebühr buchen
 
-Die Bank bucht 36,00 € Depotgebühr ab.
+Die Bank bucht 30,00 € Depotgebühr ab.
 
 ```buchung luecke
-6750 KGV | 36,00
-an 2800 BK | 36,00
+6750 KGV | 30,00
+an 2800 BK | 30,00
 ```
 
 ### Lösung 4.5.9 Zwei Kosten im Vergleich

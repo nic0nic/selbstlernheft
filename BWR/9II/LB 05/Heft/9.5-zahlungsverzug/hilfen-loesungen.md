@@ -35,7 +35,7 @@
 
 **a)** April 5 Tage, Mai 30 Tage, Juni 10 Tage: 5 + 30 + 10 = [[45]] Tage
 
-**b)** 14.280,00 · 9 · 45 : (100 · 360) = [[160,65]] €
+**b)** \frac{14.280,00 · 9 · 45}{100 · 360} = [[160,65]] €
 
 **Typischer Fehler:** den Mai mit 31 Tagen gezählt. Bei Zinsen hat jeder Monat 30 Tage.
 
@@ -56,7 +56,7 @@ Forderung 14.280,00 €, 45 Tage, Basiszinssatz 2,00 %. Dreiklinger ist ein Unte
 
 **a)** 2 + 9 = [[11]] %
 
-**b)** 14.280,00 · 11 · 45 : (100 · 360) = [[196,35]] € ①
+**b)** \frac{14.280,00 · 11 · 45}{100 · 360} = [[196,35]] € ①
 
 **c)** [[Ja. 196,35 € sind mehr als die 160,65 €, die Jakob der Bank zahlt.]]
 

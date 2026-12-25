@@ -9,9 +9,9 @@
 > Ein **Index** fasst viele Kurse in einer Zahl zusammen. Der **DAX** zeigt die Entwicklung der größten Unternehmen an der deutschen Börse (seit 2021 sind es 40), der **Dow Jones** die von 30 großen Unternehmen aus den USA. Steigt ein Index, können einzelne Aktien trotzdem fallen.
 
 > [!MERKE|zusammen|klasse=zf] 4.4 Änderung in Prozent
-> Änderung in % = \frac{Änderung · 100}{alter Wert}
+> prozentuale Änderung = \frac{Änderung · 100 %}{alter Wert}
 >
-> Beispiel: von 20,00 € auf 23,00 € sind 3,00 · 100 : 20,00 = +15 %.
+> Beispiel: von 20,00 € auf 23,00 € sind \frac{3,00 · 100 %}{20,00} = +15 %.
 >
 > Nach einem Verlust braucht es mehr Prozent nach oben: Von 100,00 € um 50 % auf 50,00 €, zurück auf 100,00 € sind es +100 %.
 

@@ -72,7 +72,7 @@ punkte: 4
 > | – | Selbstkosten | 320,00 |
 > | **=** | **Gewinn**, 1 P | [[15,16]] |
 
-Gewinn in Prozent: 15,16 · 100 : 320,00 = [[4,74]] % (1 P)
+Gewinn in Prozent: \frac{15,16 · 100 %}{320,00} = [[4,74]] % (1 P)
 
 [[Jakob sollte den Auftrag nicht annehmen, weil der Gewinn mit 4,74 % unter den verlangten 5 % liegt.]] (1 P)
 
@@ -203,7 +203,7 @@ Ersparnis: 164,00 – 47,81 = [[116,19]] € (1 P)
 
 ### Lösung 5.7.12 Vom Konto zum Buchungssatz (4 P)
 
-1.216,00 € sind 19 %. Die Forderung ohne Umsatzsteuer ist 100 %: 1.216,00 · 100 : 19 = [[6.400,00]] € (1 P)\
+1.216,00 € sind 19 %. Die Forderung ohne Umsatzsteuer ist 100 %: \frac{1.216,00 · 100 %}{19 %} = [[6.400,00]] € (1 P)\
 Zahlung des Kunden: 6.400,00 + 1.216,00 = [[7.616,00]] €
 
 ```buchung luecke
@@ -241,7 +241,7 @@ Auch richtig ist: Der Factor übernimmt das Mahnen, Saitgig hat weniger Arbeit. 
 ### Lösung 5.7.15 Ausfall in Prozent (2 P)
 
 Forderung netto: 5.593,00 : 1,19 = [[4.700,00]] € (1 P)\
-Ausfall in Prozent: 2.115,00 · 100 : 4.700,00 = [[45]] % (1 P)
+Ausfall in Prozent: \frac{2.115,00 · 100 %}{4.700,00} = [[45]] % (1 P)
 
 **Typischer Fehler:** durch 5.593,00 € geteilt (37,82 %). Die 2.115,00 € sind ein Nettobetrag, also muss auch die Forderung netto sein.
 

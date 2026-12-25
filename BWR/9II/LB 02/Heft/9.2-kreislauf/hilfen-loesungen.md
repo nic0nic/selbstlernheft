@@ -55,7 +55,7 @@ In den Karten von oben links nach unten rechts stehen also: 3, 1, 4, 2.
 
 **a)** 88.000,00 – 80.000,00 = [[8.000,00]] €
 
-**b)** Zurück kommen 80.000,00 · 3 : 4 = [[60.000,00]] €
+**b)** Zurück kommen \frac{80.000,00 · 3}{4} = [[60.000,00]] €
 
 Es fehlen 88.000,00 – 60.000,00 = [[28.000,00]] €
 
@@ -65,6 +65,6 @@ Es fehlen 88.000,00 – 60.000,00 = [[28.000,00]] €
 
 ### Lösung 2.10.5 Steuer
 
-[[16.000,00 · 30 : 100]] = [[4.800,00]] €
+\frac{16.000,00 · 30}{100} = [[4.800,00]] €
 
 **Typischer Fehler:** 16.000,00 € als Ersparnis. Gespart wird nur die Steuer auf diesen Betrag, nicht der Betrag selbst.

@@ -74,7 +74,7 @@ Nach 3 Jahren ist das Geld wieder da. Genutzt wird die Anlage 6 Jahre. Der Kauf 
 
 ### Lösung 2.12.5 Kauf buchen
 
-Anschaffungskosten aus Aufgabe 2.12.2: 24.000,00 €. Umsatzsteuer: 24.000,00 · 19 : 100 = [[4.560,00]] €
+Anschaffungskosten aus Aufgabe 2.12.2: 24.000,00 €. Umsatzsteuer: \frac{24.000,00 · 19}{100} = [[4.560,00]] €
 
 ```buchung
 0700 MA | 24.000,00
@@ -88,7 +88,7 @@ Nachlesen: 2.5
 
 Volles Jahr: 24.000,00 : 6 = 4.000,00 €
 
-Im Jahr {{GJ}}, 3 Monate: 4.000,00 · 3 : 12 = 1.000,00 € ①
+Im Jahr {{GJ}}, 3 Monate: \frac{4.000,00 · 3}{12} = 1.000,00 € ①
 
 | Datum | Abschreibung in € | Restbuchwert in € |
 |---|---|---|
@@ -116,7 +116,7 @@ Nachlesen: 2.7
 | A | [[richtig]] | „Ersatz“ heißt: neu für alt. | 2.1 |
 | B | [[falsch]] | Saitgig bekommt sie als Vorsteuer zurück. | 2.2 |
 | C | [[richtig]] | Sie gehört zu den Anschaffungskosten. | 2.5 |
-| D | [[falsch]] | 100 : 8 = 12,5, also 12,5 %. | 2.3 |
+| D | [[falsch]] | \frac{100 %}{8} = 12,5 % | 2.3 |
 | E | [[falsch]] | Fixe Kosten bleiben gleich. Variable Kosten steigen. | 2.4 |
 | F | [[richtig]] | Sie muss auch kürzer sein als die Nutzungsdauer. | 2.4 |
 | G | [[falsch]] | Der Monat des Kaufs zählt ganz, egal an welchem Tag. | 2.6 |

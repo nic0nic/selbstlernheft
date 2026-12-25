@@ -14,7 +14,7 @@
 > [!AUFGABEN|nr=2.9|zusammen] Ein neuer Fall
 > 7. Angenommen, Saitgig kauft im Juli {{GJ}} eine Werkhalle mit Grundstück. Kaufpreis: 90.000,00 € für das Grundstück und 210.000,00 € für das Gebäude. Die Nebenkosten betragen zusammen 15.000,00 € netto. **(Hilfe)**
 >
->    **a)** Verteile die Nebenkosten und berechne die AK von Grundstück und Gebäude.\
+>    **a)** Verteile die Nebenkosten und berechne die Anschaffungskosten von Grundstück und Gebäude.\
 >    **b)** Berechne die Abschreibung für {{GJ}}. Das Gebäude wird mit 3 % im Jahr abgeschrieben.\
 >    **c)** Bilde den Buchungssatz für diese Abschreibung am 31.12.{{GJ}}.
 

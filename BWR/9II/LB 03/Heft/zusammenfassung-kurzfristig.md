@@ -11,7 +11,7 @@
 > [!MERKE|zusammen|klasse=zf] 3.9 Lieferantenkredit: Lohnt sich Skonto?
 > 1. **Überweisungsbetrag** = Rechnungsbetrag – Bruttoskonto
 > 2. **Zinsen** dafür, Tage = Zahlungsziel – Skontofrist
-> 3. **Nettoskonto** = Bruttoskonto : 1,19. Ist es höher als die Zinsen, lohnt es sich.
+> 3. **Nettoskonto** = \frac{Bruttoskonto}{1,19}. Ist es höher als die Zinsen, lohnt es sich.
 >
 > Zahlung mit Skonto: **4400 VE** an **2800 BK**, **6002 NR** und **2600 VORST** (Fremdbauteile 6012 NF, Hilfsstoffe 6022 NH)
 

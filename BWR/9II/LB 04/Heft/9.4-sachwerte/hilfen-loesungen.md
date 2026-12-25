@@ -56,7 +56,7 @@ Kaufpreis 200.000,00 €, dazu 10 % für Notar, Grunderwerbsteuer und Makler. Mi
 **b)** 9.000,00 – 2.400,00 = [[6.600,00]] €
 
 **c)** 220.000,00 € sind 100 %.\
-6.600,00 · 100 : 220.000,00 = [[3]] %
+\frac{6.600,00 · 100 %}{220.000,00} = [[3]] %
 
 **Typischer Fehler:** bei c) durch 200.000,00 € geteilt. Auch die 20.000,00 € für Notar, Steuer und Makler hat man eingesetzt.
 

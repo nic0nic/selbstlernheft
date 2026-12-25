@@ -22,16 +22,16 @@
 >
 > Restbuchwert = AK – alle bisherigen Abschreibungen
 >
-> CNC-Fräse, Kauf im April: 16.000,00 · 9 : 12 = 12.000,00 €. Restbuchwert: 80.000,00 – 12.000,00 = 68.000,00 €.
+> CNC-Fräse, Kauf im April: \frac{16.000,00 · 9}{12} = 12.000,00 €, Restbuchwert 68.000,00 €
 
 > [!MERKE|zusammen|klasse=zf] 2.7 Abschreibung buchen (31.12.)
 > | Schritt | Buchungssatz |
 > |---|---|
-> | Abschreibung | `6520 ABSA` an `0700 MA` 12.000,00 € |
-> | Abschluss Aufwand | `8020 GUV` an `6520 ABSA` 12.000,00 € |
-> | Abschluss Anlagekonto | `8010 SBK` an `0700 MA` 68.000,00 € |
+> | Abschreibung der CNC-Fräse | `6520 ABSA` an `0700 MA` 12.000,00 € |
+> | Abschluss Aufwand (alle Anlagen) | `8020 GUV` an `6520 ABSA` 90.000,00 € |
+> | Abschluss Anlagekonto (alle Maschinen) | `8010 SBK` an `0700 MA` 280.000,00 € |
 >
-> **Erinnerungswert:** Wird eine Anlage nach der Nutzungsdauer weiter genutzt, bleibt 1,00 € stehen. Im Beispiel steht nur die CNC-Fräse auf `0700 MA`. Abgeschlossen wird immer mit dem Saldo des ganzen Kontos.
+> **Erinnerungswert:** Wird eine Anlage nach der Nutzungsdauer weiter genutzt, bleibt 1,00 € stehen. Abgeschlossen wird immer mit dem Saldo des ganzen Kontos.
 
 > [!MERKE|zusammen|klasse=zf] 2.8 Kleingüter und GWG
 > | AK je Stück | Beim Kauf | Am 31.12. |

@@ -102,8 +102,8 @@ Grund: Links reichen Alltagslogik oder Muster in Zahlen. Rechts stehen Festlegun
 
 | | |
 |---|---:|
-| Listenpreis 80.000,00 € – 5 % Rabatt | 76.000,00 € |
-| + Fracht 1.500,00 € + Montage 2.500,00 € | 4.000,00 € |
+| Listenpreis 82.000,00 € – 5 % Rabatt (4.100,00 €) | 77.900,00 € |
+| + Fracht 800,00 € + Montage 1.300,00 € | 2.100,00 € |
 | **Anschaffungskosten** | **80.000,00 €** |
 | Vorsteuer / Rechnungsbetrag | 15.200,00 € / 95.200,00 € |
 | Nutzungsdauer / Satz / Jahresbetrag | 5 Jahre / 20 % / 16.000,00 € |
@@ -173,13 +173,13 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 #### 7.2 `9.2-anschaffungskosten` · Was kostet die Fräse wirklich?
 
 - **Voraussetzungen:** keine
-- **Problem:** Das Angebot von `kolbinger` endet mit 95.200,00 € brutto. Jakob: „Also kostet sie 95.200,00 €.“ Ben hat alle Posten rund um die Fräse addiert: 84.900,00 €. Wer hat recht? Keiner von beiden.
-- **Posten:** Listenpreis 80.000,00; Rabatt 5 % (von Ben übersehen); Fracht 1.500,00; Montage 2.500,00; Maschinenversicherung, jedes Jahr 600,00; Schmieröl, Bedarf je Monat 300,00.
+- **Problem:** Das Angebot von `kolbinger` endet mit 95.200,00 € brutto. Jakob: „Also kostet sie 95.200,00 €.“ Ben nennt 80.000,00 €. Wer hat recht? Einer von beiden, nämlich Ben.
+- **Posten:** Listenpreis 82.000,00; Rabatt 5 % (fehlt auf Bens Zettel); Fracht 800,00; Montage 1.300,00; Maschinenversicherung, jedes Jahr 600,00; Schmieröl, Bedarf je Monat 300,00.
 - **Weg:** Kriterium selbst finden, Schema zeigen.
   1. Umsatzsteuer: Saitgig bekommt sie als Vorsteuer zurück, also netto. Jakobs Irrtum ist geklärt.
   2. Zu jedem Posten entscheiden: Gehört er zum **Kaufen, Bringen und Aufstellen** (einmalig), oder fällt er **immer wieder im laufenden Betrieb** an?
-  3. Geführtes Schema: 80.000,00 – 4.000,00 + 4.000,00 = 80.000,00. Ein Satz dazu: „Auch Skonto ist eine Anschaffungspreisminderung.“
-  4. „Also immer der Listenpreis?“ Gegenprobe mit 10 % Rabatt: 80.000,00 – 8.000,00 + 4.000,00 = 76.000,00. Der gleiche Betrag war Zufall.
+  3. Geführtes Schema: 82.000,00 – 4.100,00 + 2.100,00 = 80.000,00. Ein Satz dazu: „Auch Skonto ist eine Anschaffungspreisminderung.“
+  4. Noch einmal mit 10 % Rabatt: 82.000,00 – 8.200,00 + 2.100,00 = 75.900,00. Listenpreis und Anschaffungskosten sind nirgends gleich.
 - **Hilfe:** Schritt 2: „Müsste Jakob den Betrag nächsten Monat oder nächstes Jahr noch einmal zahlen?“
 - **Übungen (1,5 S.):**
   - Kombi (`Autohaus Reginger`): 38.000,00 – 10 % + Überführung 900,00 + Regaleinbau 900,00 = 36.000,00. Ablenker: Kfz-Versicherung im Jahr, Tanken jede Woche.
@@ -250,7 +250,7 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 - **Weg:** Kontenwahl selbst, Begriff zeigen.
   1. Zwei Buchungen nebeneinander: die Fracht als Aufwand wie bei Ausgangsfrachten oder auf dem Konto der Maschine. Bei welcher stehen die vollen AK von 80.000,00 € auf dem Konto?
   2. Begriff „Aktivierung“: auf dem Bestandskonto erfassen.
-  3. Geführt: 0700 MA 80.000,00 und 2600 VORST 15.200,00 an 4400 VE 95.200,00. Kreiszahlen: ① AK, ② Vorsteuer, ③ Rechnungsbetrag, auf der Rechnung und im Buchungssatz.
+  3. Geführt: 0700 MA 80.000,00 und 2600 VORST 15.200,00 an 4400 VE 95.200,00. Kreiszahlen: ① AK, ② Vorsteuer, ③ Rechnungsbetrag, auf der Rechnung und im Buchungssatz. Die Rechnung hat dieselben Beträge wie das Angebot in 2.2.
   4. Konten: 0700 MA, 0840 FP, 0860 BM, 0870 BGA.
   5. Anlagenkarte: nur Kopf aus dem Beleg ausfüllen (Bezeichnung, Konto, Lieferer, Datum, AK). Nutzungsdauer, Satz und Verfahren sind vorgedruckt.
 - **Hilfe:** „Alles, was zu den AK gehört, kommt auf dasselbe Konto wie die Maschine.“
@@ -424,7 +424,7 @@ Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig 
 
 | Punkt | Grund |
 |---|---|
-| 4.000,00 € Nebenkosten geteilt in Fracht 1.500,00 und Montage 2.500,00 | macht die Zuordnung sichtbar, Summe unverändert |
+| Listenpreis 82.000,00 €, Fracht 800,00 €, Montage 1.300,00 € | Zuordnung sichtbar, Listenpreis und AK verschieden, AK weiter 80.000,00 € |
 | „computergesteuerte Oberfräse (CNC-Fräse)“ bei der ersten Nennung | im AfA-Auszug auffindbar. Gleiche Maschine wie in LB 03 |
 | Zweites Angebot 60.000,00 € | nötig für den Vergleich |
 | Holzlager in Musterau (200.000,00 €) | Aufteilung der Nebenkosten. Nur in diesem Abschnitt und als Annahme („Angenommen, …“), Ausgangsbilanz unberührt. Sonst Widerspruch zu LB 04, wo im September 30.000,00 € frei sind |

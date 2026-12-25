@@ -6,7 +6,7 @@
 > [!NEUES WORT|zusammen] Aktie, Börse, Kurs
 > - Eine **Aktie** ist ein kleiner Anteil an einer **Aktiengesellschaft (AG)**. Wer Aktien kauft, ist Miteigentümer. Er hat der AG kein Geld geliehen und bekommt deshalb keine Zinsen.
 > - An der **Börse** handeln Käufer und Verkäufer mit Aktien, meist über Computer.
-> - Der **Kurs** ist der Preis einer Aktie an der Börse. Er ändert sich ständig: Wollen mehr Leute kaufen als verkaufen, steigt er. Wollen mehr Leute verkaufen, fällt er.
+> - Der **Kurs** ist der Preis einer Aktie. Wollen mehr Leute kaufen als verkaufen, steigt er, umgekehrt fällt er.
 
 > [!AUFGABEN|nr=4.4|zusammen|stil=--spalte:'Nachricht'] Nachrichten bewegen Kurse
 > 1. Kreuze an, wie sich der Kurs der Aktie nach diesen Nachrichten ändert.
@@ -19,11 +19,11 @@
 >    ```
 
 > [!AUFGABEN|nr=4.4|zusammen] Was die App ausrechnet
-> Stell dir eine kleine Börse mit nur drei Aktien vor. Die App rechnet zuerst aus, um wie viel Prozent sich jeder Kurs geändert hat. 100 % ist dabei immer der **alte** Kurs.
+> Stell dir eine kleine Börse mit nur drei Aktien vor. 100 % ist immer der **alte** Kurs.
 > 2. Hat die App recht? Prüfe es mit den Kursen. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die Änderungen. Bei einem Minus schreibst du das Zeichen mit. Die erste Zeile ist fertig.</div>
+>    <div class="bz"><b>a)</b> Berechne die Änderungen. Ein Minus schreibst du mit. Die erste Zeile ist fertig.</div>
 >
->    <table class="t"><tr><th>Aktie</th><th>Kurs gestern</th><th>Kurs heute</th><th>Rechnung</th><th>Änderung</th></tr><tr><td>Alpenquell</td><td style="text-align:right">18,00 €</td><td style="text-align:right">18,90 €</td><td>0,90 · 100 : 18,00</td><td style="text-align:right">+5 %</td></tr><tr><td>Isarwerk</td><td style="text-align:right">25,00 €</td><td style="text-align:right">24,00 €</td><td style="height:7mm"><span class="a" style="min-width:46mm!important">–1,00 · 100 : 25,00</span></td><td style="text-align:right"><span class="a" style="min-width:24mm!important">–4</span> %</td></tr><tr><td>Donautal</td><td style="text-align:right">80,00 €</td><td style="text-align:right">81,60 €</td><td style="height:7mm"><span class="a" style="min-width:46mm!important">1,60 · 100 : 80,00</span></td><td style="text-align:right"><span class="a" style="min-width:24mm!important">+2</span> %</td></tr></table>
+>    <table class="t"><tr><th>Aktie</th><th>Kurs gestern</th><th>Kurs heute</th><th>Rechnung</th><th>Änderung</th></tr><tr><td>Alpenquell</td><td style="text-align:right">18,00 €</td><td style="text-align:right">18,90 €</td><td><span class="bruch"><span>0,90 · 100 %</span><span>18,00</span></span></td><td style="text-align:right">+5 %</td></tr><tr><td>Isarwerk</td><td style="text-align:right">25,00 €</td><td style="text-align:right">24,00 €</td><td style="height:11mm"><span class="a" style="min-width:46mm!important">–1,00 · 100 % : 25,00</span></td><td style="text-align:right"><span class="a" style="min-width:24mm!important">–4</span> %</td></tr><tr><td>Donautal</td><td style="text-align:right">80,00 €</td><td style="text-align:right">81,60 €</td><td style="height:11mm"><span class="a" style="min-width:46mm!important">1,60 · 100 % : 80,00</span></td><td style="text-align:right"><span class="a" style="min-width:24mm!important">+2</span> %</td></tr></table>
 >
 >    <div class="bz"><b>b)</b> Berechne den Durchschnitt der drei Änderungen.</div>
 >
@@ -78,4 +78,4 @@
 > - Der **Kurs** steigt, wenn mehr Leute kaufen als verkaufen wollen.
 > - Ein **Index** wie der **DAX** zeigt, wie sich viele Aktien zusammen entwickeln. Einzelne Aktien können sich ganz anders bewegen.
 > - Wer sein Geld auf verschiedene Anlagen verteilt, am besten auf Unternehmen aus verschiedenen Branchen (zum Beispiel Autos, Strom, Medizin), senkt das Risiko. Das heißt **Streuung** (Fachwort: Diversifikation). Fallen alle Kurse, schützt sie nur wenig.
-> - Änderung in % = \frac{Änderung · 100}{alter Wert}
+> - prozentuale Änderung = \frac{Änderung · 100 %}{alter Wert}

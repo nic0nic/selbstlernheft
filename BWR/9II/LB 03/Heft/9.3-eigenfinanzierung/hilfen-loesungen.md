@@ -82,7 +82,7 @@ Die Isarwerk Automation AG verkauft 100.000 junge Aktien zu je 24,00 €.
 > | Aktien der größten Aktionärin | 255.000 | [[255.000]] |
 > | **ihr Anteil** | 51 % | [[42,5 %]] |
 
-Ihr Anteil nachher: 255.000 · 100 : 600.000 = 42,5 %
+Ihr Anteil nachher: \frac{255.000 · 100 %}{600.000} = 42,5 %
 
 **c)** Bei Abstimmungen hat sie [[keine Mehrheit mehr]].
 

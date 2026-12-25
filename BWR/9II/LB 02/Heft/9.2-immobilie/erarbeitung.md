@@ -9,7 +9,7 @@
 > | Notar (netto) | 2.000,00 € | beurkundet den Vertrag, sonst ist er nicht gültig |
 > | Grundbuch | 1.000,00 € | amtliches Verzeichnis: Saitgig wird als Eigentümer eingetragen |
 >
-> Aylin gibt dir die Unterlagen: „Nebenkosten gehören zu den AK. Aber wie viel davon zum Grundstück und wie viel zum Gebäude?“
+> Aylin gibt dir die Unterlagen: „Nebenkosten gehören zu den Anschaffungskosten. Aber wie viel davon zum Grundstück und wie viel zum Gebäude?“
 
 > [!AUFGABEN|nr=2.9|zusammen] Warum trennen wir das überhaupt?
 > 1. Nur eines von beiden wird jedes Jahr planmäßig abgeschrieben: das Grundstück oder das Gebäude. Entscheide dich und begründe.
@@ -29,7 +29,7 @@
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Verteile jede Zeile mit diesen Prozentsätzen und berechne die AK. Zur Probe müssen Grundstück und Gebäude zusammen immer „gesamt“ ergeben.</div>
+>    <div class="bz"><b>b)</b> Verteile jede Zeile mit diesen Prozentsätzen und berechne die Anschaffungskosten. Zur Probe müssen Grundstück und Gebäude zusammen immer „gesamt“ ergeben.</div>
 >
 >    | | in € | gesamt | Grundstück | Gebäude |
 >    |---|---|---|---|---|
@@ -40,9 +40,9 @@
 >    | **=** | **Anschaffungskosten** | [[210.000,00|34mm]] | [[42.000,00|34mm]] | ⑤ [[168.000,00|28mm!important]] |
 
 > [!AUFGABEN|nr=2.9|zusammen] Das Gebäude abschreiben
-> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor: **3 % der AK im Jahr**. Nach gut 33 Jahren ist das Gebäude also abgeschrieben.
+> Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor: **3 % der Anschaffungskosten im Jahr**. Nach gut 33 Jahren ist das Gebäude also abgeschrieben.
 > 4. Berechne die Abschreibung des Gebäudes.
->    <div class="bz"><b>a)</b> in einem vollen Jahr, mit den AK ⑤:</div>
+>    <div class="bz"><b>a)</b> in einem vollen Jahr, mit den Anschaffungskosten ⑤:</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
@@ -54,7 +54,7 @@
 > [!AUFGABEN|nr=2.9|zusammen] Den Kauf buchen
 > Grundstücke stehen auf `0500 GR`, Betriebsgebäude auf `0530 BVG` (Betriebs- und Verwaltungsgebäude). Beim Kauf einer Immobilie fällt in der Regel keine Umsatzsteuer an, dafür die Grunderwerbsteuer. Du buchst also keine Vorsteuer. Was Saitgig dem Verkäufer schuldet, steht wie beim Kauf einer Maschine auf Ziel auf `4400 VE`.
 > 5. Bilde die Buchungssätze. Bezahlt wird beides später. **(Hilfe)**
->    <div class="bz"><b>a)</b> Kaufvertrag: Im Soll stehen ① und ②. Im Haben steht, was Saitgig dem Verkäufer schuldet.</div>
+>    <div class="bz"><b>a)</b> Kaufvertrag (① und ②)</div>
 >
 >    ```buchung luecke
 >    0500 GR | 40.000,00
@@ -73,7 +73,7 @@
 > [!MERKE|zusammen] Grundstück und Gebäude kaufen
 > **Nebenkosten verteilst du im selben Verhältnis wie den Kaufpreis.** Alles kommt auf die beiden Anlagekonten (Aktivierung), nichts auf ein Aufwandskonto.
 >
-> Anteil am Kaufpreis in % = \frac{Preis des Grundstücks (oder Gebäudes) · 100}{gesamter Kaufpreis}
+> Anteil am Kaufpreis = \frac{Preis des Grundstücks (oder Gebäudes) · 100 %}{gesamter Kaufpreis}
 >
 > - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar, denn nur seine Rechnung enthält Umsatzsteuer.
-> - Abgeschrieben wird nur das Gebäude, und zwar von den AK **mit** Nebenkosten.
+> - Abgeschrieben wird nur das Gebäude, und zwar von den Anschaffungskosten **mit** Nebenkosten.

@@ -8,10 +8,10 @@
 > an: saitgig
 > nr: {{GJ}}-118
 > datum: 10.04.{{GJ}}
-> pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 80.000,00
+> pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 82.000,00
 > rabatt: 5
-> zusatz: Fracht | 1.500,00
-> zusatz: Montage | 2.500,00
+> zusatz: Fracht | 800,00
+> zusatz: Montage | 1.300,00
 > ziel: 30
 > ohne: netto
 > ```
@@ -19,10 +19,10 @@
 > Jakob gibt dir einen Auftrag: „Klär bitte, ob das alles auf ein Konto kommt oder ob wir die Fracht extra buchen.“
 
 > [!AUFGABEN|nr=2.5|zusammen] Was hat die Fräse gekostet?
-> 1. Berechne die AK ① der CNC-Fräse mit den Beträgen aus der Rechnung.
+> 1. Berechne die Anschaffungskosten (AK) ① der CNC-Fräse mit den Beträgen aus der Rechnung.
 >
 >    [[karo 4]]
->    Lösung: 80.000,00 – 4.000,00 + 1.500,00 + 2.500,00 = 80.000,00 €
+>    Lösung: 82.000,00 – 4.100,00 + 800,00 + 1.300,00 = 80.000,00 €
 
 > [!AUFGABEN|nr=2.5|zusammen] Ein Konto oder zwei?
 > Maschinen haben das Konto `0700 MA`. Aylin aus der Buchhaltung gibt dir eine Regel mit: „Auf dem Konto einer Anlage müssen die **vollen AK** stehen.“
@@ -30,7 +30,7 @@
 >
 >    | | auf `0700 MA` | auf einem Aufwandskonto |
 >    |---|---|---|
->    | **Weg 1:** Fracht extra als Aufwand | 78.500,00 € | 1.500,00 € |
+>    | **Weg 1:** Fracht extra als Aufwand | 79.200,00 € | 800,00 € |
 >    | **Weg 2:** alles auf ein Konto | 80.000,00 € | 0,00 € |
 >
 >    [[linien 2]]

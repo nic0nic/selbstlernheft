@@ -28,7 +28,7 @@ Vier Monate bis Dezember sind September, Oktober, November, Dezember. Gekauft wu
 
 **a)** Volles Jahr: 36.000,00 : 6 = 6.000,00 €
 
-August bis Dezember sind 5 Monate: 6.000,00 · 5 : 12 = [[2.500,00]] €
+August bis Dezember sind 5 Monate: \frac{6.000,00 · 5}{12} = [[2.500,00]] €
 
 **b)**
 
@@ -43,7 +43,7 @@ August bis Dezember sind 5 Monate: 6.000,00 · 5 : 12 = [[2.500,00]] €
 
 **c)** Im ersten Jahr zählten 5 Monate. Es fehlen also 12 – 5 = [[7]] Monate.
 
-6.000,00 · 7 : 12 = [[3.500,00]] €
+\frac{6.000,00 · 7}{12} = [[3.500,00]] €
 
 **Probe:** 5 + 5 · 12 + 7 = 72 Monate, das sind genau 6 Jahre.
 
@@ -51,7 +51,7 @@ August bis Dezember sind 5 Monate: 6.000,00 · 5 : 12 = [[2.500,00]] €
 
 Volles Jahr: 24.000,00 : 8 = 3.000,00 €
 
-Oktober bis Dezember: 3 Monate. 3.000,00 · 3 : 12 = [[750,00]] €
+Oktober bis Dezember: 3 Monate. \frac{3.000,00 · 3}{12} = [[750,00]] €
 
 24.000,00 – 750,00 = [[23.250,00]] €
 

@@ -22,4 +22,4 @@ Verfolge bei A bis D den Weg des Geldes: Fließt überhaupt etwas, wohin kommt e
 
 Abschreibung: 30.000,00 : 5 = 6.000,00 €
 
-Ersparnis: 6.000,00 · 30 : 100 = [[1.800,00]] €
+Ersparnis: \frac{6.000,00 · 30}{100} = [[1.800,00]] €

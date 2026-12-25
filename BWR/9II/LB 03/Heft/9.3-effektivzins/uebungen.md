@@ -16,7 +16,7 @@
 >
 >     **C:** <span class="bruch"><span>18.000,00 · 100 · 360</span><span>80.000,00 · 1.800</span></span> = 4,50 %
 >
-> 11. Beurteile die Aussagen und berichtige die falschen.
+> 11. Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Berichtige die falschen Aussagen.
 >
 >     **A** Bei einem Disagio ist der effektive Zinssatz höher als der Zinssatz im Angebot.\
 >     **B** Das Disagio muss Saitgig nicht zurückzahlen, weil es das Geld nie bekommen hat.\
