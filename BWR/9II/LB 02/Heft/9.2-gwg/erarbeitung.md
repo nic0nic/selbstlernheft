@@ -18,7 +18,7 @@
 >    | noch teurer | – | Konto der Anlage, zum Beispiel `0870 BGA` |
 
 > [!NEUES WORT|zusammen] Kleingüter und GWG
-> **Kleingüter** sind sofort Aufwand. **Geringwertige Wirtschaftsgüter (GWG)** sind Anlagen, die wenig kosten. Beide müssen beweglich und abnutzbar sein, und man muss sie **allein** benutzen können. Ein Monitor läuft nur am Computer. Er gehört deshalb immer zu `0860 BM`, egal was er kostet.
+> **Kleingüter** sind sofort Aufwand. **Geringwertige Wirtschaftsgüter (GWG)** sind Anlagen, die wenig kosten. Beide müssen beweglich und abnutzbar sein, und man muss sie **allein** benutzen können. Monitor und Drucker laufen nur am Computer. Sie gehören deshalb immer zu `0860 BM`, egal was sie kosten.
 >
 > GWG schreibst du im Jahr des Kaufs **ganz** ab, auch wenn sie erst im Dezember kamen. Monate zählst du nicht.
 

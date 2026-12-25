@@ -13,7 +13,7 @@
 >    | – | Werkstoffe, Löhne, Zinsen und Übriges | 1.144.000,00 | 1.144.000,00 |
 >    | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00|34mm]] |
 >    | **=** | **Das bleibt übrig** | [[100.000,00|34mm]] | [[190.000,00|34mm]] |
-> 2. Nenne die Zeile, durch die auf dem Bankkonto mehr übrig bleibt. Berechne, wie viel mehr es ist.
+> 2. Nenne die Zeile, durch die auf dem Bankkonto mehr bleibt als der Gewinn. Berechne, wie viel mehr.
 >
 >    <div class="paar"><div>Zeile: <span class="a">Abschreibungen</span></div><div>mehr Geld: <span class="a">90.000,00</span> €</div></div>
 

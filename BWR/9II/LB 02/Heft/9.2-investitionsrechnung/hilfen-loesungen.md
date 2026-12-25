@@ -36,9 +36,9 @@ Beides ist genau die Hälfte der Anschaffungskosten. So viel Geld ist im Durchsc
 
 ### Hilfe 2.4.5 Zwei Hobelmaschinen
 
-1. Abschreibung: Anschaffungskosten : Nutzungsdauer.
-2. Kalkulatorische Zinsen: \frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}.
-3. Fixe Kosten sind die drei Zeilen Abschreibung, Zinsen sowie Wartung und Versicherung.
+1. Schreibe die Zeilen aus dem Merkkasten „Kostenvergleichsrechnung“ untereinander und daneben zwei Spalten, eine für A und eine für B.
+2. Fixe Kosten: Abschreibung (Anschaffungskosten : Nutzungsdauer), kalkulatorische Zinsen (\frac{Anschaffungskosten}{2} · \frac{Zinssatz}{100}) sowie Wartung und Versicherung.
+3. Variable Kosten: Zahl der Instrumente mal Kosten je Instrument.
 
 ### Hilfe Z 2.4.5 Was sonst noch zählt
 
@@ -117,16 +117,28 @@ Hast du auf Angebot 1 getippt, lagst du richtig. Bei den fixen Kosten ist Angebo
 ### Lösung 2.4.5 Zwei Hobelmaschinen
 
 > [!RECHNUNG|zusammen|klasse=geld doppelt]
-> | | Kosten im Jahr | Angebot A | Angebot B |
+> | | a) Kosten im Jahr in € | Angebot A | Angebot B |
 > |---|---|---|---|
-> | | Abschreibung | [[7.500,00]] | 6.000,00 |
+> | | Abschreibung | [[7.500,00]] | [[6.000,00]] |
 > | + | kalkulatorische Zinsen | [[1.500,00]] | [[1.200,00]] |
 > | + | Wartung und Versicherung | 1.900,00 | 1.500,00 |
 > | **=** | **fixe Kosten** | [[10.900,00]] | [[8.700,00]] |
-> | + | variable Kosten | 38.350,00 | 40.800,00 |
-> | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
+> | + | variable Kosten | [[38.400,00]] | [[40.800,00]] |
+> | **=** | **Gesamtkosten** | [[49.300,00]] | [[49.500,00]] |
 
-Angebot A: 60.000,00 : 8 = 7.500,00 € und 60.000,00 : 2 · 5 : 100 = 1.500,00 €
+**Rechenweg Angebot A:**\
+Abschreibung: 60.000,00 : 8 = 7.500,00 €\
+Zinsen: 60.000,00 : 2 · 5 : 100 = 1.500,00 €\
+variable Kosten: 2.400 · 16,00 = 38.400,00 €
+
+**Rechenweg Angebot B:**\
+Abschreibung: 48.000,00 : 8 = 6.000,00 €\
+Zinsen: 48.000,00 : 2 · 5 : 100 = 1.200,00 €\
+variable Kosten: 2.400 · 17,00 = 40.800,00 €
+
+**b)** [[Angebot A ist günstiger. Es kostet im Jahr 49.500,00 – 49.300,00 = 200,00 € weniger.]]
+
+**Typische Fehler:** Hast du 50.800,00 € und 50.700,00 €? Dann hast du die Zinsen von den ganzen Anschaffungskosten berechnet. Hast du dich für B entschieden, weil es beim Kauf 12.000,00 € billiger ist? Es zählen die Kosten im Jahr.
 
 ### Lösung Z 2.4.5 Was sonst noch zählt
 
@@ -135,7 +147,7 @@ Diese zwei Gründe sprechen für A:
 - [[A ist leiser. Das schont das Gehör der Mitarbeiter.]]
 - [[Der Kundendienst kommt schon nach 1 Tag. Die Maschine steht bei einem Schaden nur kurz still.]]
 
-**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 250,00 € günstiger ist, stimmt. Gefragt sind aber Gründe aus der Tabelle in der Aufgabe, und dort stehen keine Kosten.
+**Typische Fehler:** Die Lieferzeit spricht für B, nicht für A. Die Farbe bringt Saitgig nichts. Dass A um 200,00 € günstiger ist, stimmt. Gefragt sind aber Gründe aus der Tabelle in der Aufgabe, und dort stehen keine Kosten.
 
 ### Lösung 2.4.6 Der Hochdruckreiniger
 

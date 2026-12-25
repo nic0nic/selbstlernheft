@@ -11,7 +11,10 @@
 >     **b)** In jedem Jahr floss das meiste Geld in die Anschaffung von [[Maschinen|45mm]].\
 >     **c)** Für Büroausstattung wurde letztes Jahr [[gleich viel|45mm]] ausgegeben wie vor zwei Jahren.\
 >     **d)** Dieses Jahr entfallen [[60|20mm]] % der Investitionen auf Maschinen.
-> 8. Berechne den prozentualen Anstieg der gesamten Investitionen vom letzten auf dieses Jahr.
+> 8. Berechne den prozentualen Anstieg der gesamten Investitionen
+>
+>     **a)** von vor zwei Jahren auf letztes Jahr,\
+>     **b)** vom letzten auf dieses Jahr.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ohne Anlagen keine Gitarren
 > Z8. Ordne jeder Sachanlage zu, was sie in der Fertigung leistet. **(Hilfe)**

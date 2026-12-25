@@ -10,7 +10,7 @@ Berechne zuerst, wie viel Prozent vom Kaufpreis auf das Grundstück entfallen. G
 
 # Lösungen
 
-### Lösung 2.9.6 Notar und Grundbuch
+### Lösung 2.9.6 Nebenkosten buchen
 
 **a)**
 
@@ -31,7 +31,7 @@ an 2800 BK | 1.000,00
 
 [[/z]]
 
-**Typischer Fehler:** ein Aufwandskonto. Notar und Grundbuch fallen einmal beim Kauf an und gehören deshalb zu den Anschaffungskosten.
+**Typischer Fehler:** ein Aufwandskonto. Nebenkosten fallen einmal beim Kauf an und gehören deshalb zu den Anschaffungskosten.
 
 ### Lösung 2.9.7 Neuer Fall
 

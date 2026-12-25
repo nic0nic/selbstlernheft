@@ -94,7 +94,7 @@ Die übrigen Aufgaben **müssen neu nummeriert werden**, sonst entstehen Lücken
 | Anschaffungskosten | 2.2.3 bis 2.2.6, 2.5.1, 2.5.6, 2.12.2 | 25 NT 2.2.1 |
 | Kostenvergleich, Amortisation, weitere Gründe | 2.4.3 bis 2.4.12, 2.12.3 | 23 HT 4.4, 24 NT 5.2, 25 HT 4.3 |
 | Kauf buchen | 2.5.4, 2.5.6 bis 2.5.9, 2.12.4 | 23 HT 4.4.3, 24 HT 4.5, 24 NT 5.3.1, 25 HT 4.4 |
-| Monatsregel, Restbuchwert | 2.6.4 bis 2.6.9, 2.12.5 | 23 NT 3.2.5, 24 NT 5.3.3, 25 HT 4.5.1 |
+| Monatsregel, Restbuchwert | 2.6.4 bis 2.6.9, 2.12.5 | 24 NT 5.3.3, 25 HT 4.5.1 |
 | Abschreibung buchen | 2.7.2, 2.7.6, 2.7.7, 2.9.7, 2.12.6 | 25 HT 4.5.2 |
 | GWG kaufen und abschreiben | 2.8.1 bis 2.8.8 | 23 HT 4.5 und 5.1.2, 24 NT 7.1.4, 25 NT 2.3 |
 | Grundstück und Gebäude | 2.9.1 bis 2.9.8 | 24 HT 8.2 |

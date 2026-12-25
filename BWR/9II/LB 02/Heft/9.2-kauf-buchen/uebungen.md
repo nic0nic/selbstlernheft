@@ -18,7 +18,7 @@
 >    **a)** Berechne die Anschaffungskosten.\
 >    **b)** Bilde den Buchungssatz.
 > 7. Für die Lieferung eines neuen Kompressors (Konto `0700 MA`) stellt die Spedition Fernweg eine eigene Rechnung über 400,00 € netto, dazu 19 % Umsatzsteuer. Du bezahlst sie sofort per Überweisung. Bilde den Buchungssatz. **(Hilfe)**
-> 8. Auf den Lieferwagen kommt eine Werbefolie für 280,00 € netto, dazu 19 % Umsatzsteuer. Du bezahlst sie bar. Werbung gehört nicht zu den AK, auch wenn sie auf dem Auto klebt. Ihr Aufwandskonto heißt `6870 WER`. Bilde den Buchungssatz.
+> 8. Auf den Lieferwagen kommt eine Werbefolie für 280,00 € netto, dazu 19 % Umsatzsteuer. Du bezahlst sie bar. Werbung gehört nicht zu den Anschaffungskosten, auch wenn sie auf dem Auto klebt. Ihr Aufwandskonto heißt `6870 WER`. Bilde den Buchungssatz.
 > 9. Saitgig hat ein Regalsystem für das Holzlager auf Ziel gekauft. Bilde den Buchungssatz zur Rechnung, die zu dieser Anlagenkarte gehört. Das Konto fehlt noch auf der Karte. **(Hilfe)**
 >
 >    | Anlagenkarte | Inventar-Nr. 63 |

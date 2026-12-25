@@ -22,11 +22,15 @@ Die Namen verraten viel: Was passiert, wenn etwas trocknet, wenn man sägt und w
 
 ### Lösung 2.1.8 Anstieg
 
-300 – 240 = [[60]] (Tausend Euro)
+**a)** 240 – 200 = [[40]] (Tausend Euro)
+
+\frac{40 · 100 %}{200} = [[20 %]]
+
+**b)** 300 – 240 = [[60]] (Tausend Euro)
 
 \frac{60 · 100 %}{240} = [[25 %]]
 
-**Typischer Fehler:** 20 %. Dann hast du durch den neuen Wert 300 geteilt statt durch den alten Wert 240.
+**Typischer Fehler:** bei b) 20 %. Dann hast du durch den neuen Wert 300 geteilt statt durch den alten Wert 240.
 
 ### Lösung Z 2.1.8 Ohne Anlagen keine Gitarren
 

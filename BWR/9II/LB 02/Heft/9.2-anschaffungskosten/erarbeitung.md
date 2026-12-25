@@ -40,7 +40,7 @@
 >    [x] Montage 1.300,00 €
 >    ```
 >
->    <div class="bz"><b>b)</b> Vergleiche Bens Zettel mit dem Angebot. Nenne den Posten, der noch fehlt: <span class="a" style="min-width:42mm">Rabatt (5 %)</span></div>
+>    <div class="bz"><b>b)</b> Vergleiche mit dem Angebot. Nenne den Posten, der für die Kosten noch fehlt: <span class="a" style="min-width:42mm">Rabatt (5 %)</span></div>
 
 > [!NEUES WORT|zusammen] Anschaffungskosten
 > **Anschaffungskosten (AK)** sind alle Kosten, die **einmal** anfallen, bis eine Anlage gekauft, geliefert und betriebsbereit aufgestellt ist. Gerechnet wird **ohne Umsatzsteuer**. Laufende Kosten gehören nicht dazu.

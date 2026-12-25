@@ -71,9 +71,9 @@
 >    ```
 
 > [!MERKE|zusammen] Grundstück und Gebäude kaufen
-> **Verteile Nebenkosten im selben Verhältnis wie den Kaufpreis.** Buche sie auf die Anlagekonten.
+> **Verteile Nebenkosten im selben Verhältnis wie den Kaufpreis.** Aktiviere sie auf den Anlagekonten.
 >
 > Anteil am Kaufpreis = \frac{Preis des Grundstücks (oder Gebäudes) · 100 %}{gesamter Kaufpreis}
 >
-> - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar.
+> - Alle Nebenkosten bezahlt der Käufer. Vorsteuer nur beim Notar, nur er berechnet Umsatzsteuer.
 > - Abgeschrieben wird nur das Gebäude, **mit** Nebenkosten: `6520 ABSA` an `0530 BVG`.

@@ -31,7 +31,7 @@ Saitgig bezahlt die 15.200,00 € zwar an Kolbinger, bekommt sie aber wieder. Di
 | Schmieröl, in jedem Monat 300,00 € | [[laufend]] |
 | Montage 1.300,00 € | [[einmal]] |
 
-**b)** Auf dem Zettel fehlt [[der Rabatt von 5 %]].
+**b)** Auf dem Zettel fehlt [[der Rabatt von 5 %]]. Die Umsatzsteuer fehlt zu Recht, sie gehört nicht zu den Kosten der Fräse.
 
 ### Lösung 2.2.3 Die Anschaffungskosten der CNC-Fräse
 

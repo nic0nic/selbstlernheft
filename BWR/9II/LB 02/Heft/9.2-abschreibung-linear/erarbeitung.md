@@ -18,7 +18,7 @@
 > <div class="textbild halb"><p><b>Angenommen, die Fräse kommt am 2. Januar.</b> Dann arbeitet sie schon im ersten Jahr zwölf Monate lang.</p><table class="t"><tr><th>AfA-Tabelle „Holzverarbeitende Industrie“ (Auszug)</th><th>Jahre</th></tr><tr><td>Kopierfräsen</td><td>6</td></tr><tr><td>Oberfräsen</td><td>5</td></tr><tr><td>Tischfräsen</td><td>7</td></tr></table></div>
 >
 > 2. Verteile die Anschaffungskosten gleichmäßig auf die Jahre der Nutzungsdauer. **(Hilfe)**
->    <div class="bz"><b>a)</b> Lies aus der Tabelle ab, wie viele Jahre Saitgig die CNC-Fräse nutzen kann: <span class="a" style="min-width:16mm">5</span> Jahre</div>
+>    <div class="bz"><b>a)</b> Lies aus der Tabelle ab, wie viele Jahre Saitgig die CNC-Oberfräse nutzen kann: <span class="a" style="min-width:16mm">5</span> Jahre</div>
 >    <div class="bz"><b>b)</b> Berechne den Betrag ① für ein Jahr.</div>
 >
 >    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>

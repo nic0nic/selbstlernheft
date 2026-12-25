@@ -58,18 +58,17 @@
 > [!MERKE|zusammen|braucht=2.4.5] Kostenvergleichsrechnung
 > <table class="sch"><tr><td></td><td>fixe Kosten</td><td>Abschreibung + kalkulatorische Zinsen + Wartung und Versicherung</td></tr><tr><td>+</td><td>variable Kosten</td><td>Stückzahl · Kosten je Stück</td></tr><tr class="e"><td>=</td><td>Gesamtkosten im Jahr</td><td>Die Anlage mit den niedrigeren Gesamtkosten ist günstiger.</td></tr></table>
 
-> [!AUFGABEN|nr=2.4|klasse=geld doppelt] Ein halb fertiger Kostenvergleich
-> Für zwei Hobelmaschinen gilt: Nutzungsdauer 8 Jahre, Zinssatz 5 %. Anschaffungskosten: 60.000,00 € bei A, 48.000,00 € bei B.
-> 5. Ergänze die Tabelle. **(Hilfe)**
+> [!AUFGABEN|nr=2.4|klasse=werte] Zwei Hobelmaschinen vergleichen
+> 5. Saitgig baut 2.400 Instrumente im Jahr und braucht eine Hobelmaschine. Beide Maschinen werden 8 Jahre genutzt, der Zinssatz beträgt 5 %. Rechne auf einem Blockblatt oder im Heft. **(Hilfe)**
 >
->    | | Kosten im Jahr in € | Angebot A | Angebot B |
->    |---|---|---|---|
->    | | Abschreibung | [[7.500,00]] | 6.000,00 |
->    | + | kalkulatorische Zinsen | [[1.500,00]] | [[1.200,00]] |
->    | + | Wartung und Versicherung | 1.900,00 | 1.500,00 |
->    | **=** | **fixe Kosten** | [[10.900,00]] | [[8.700,00]] |
->    | + | variable Kosten | 38.350,00 | 40.800,00 |
->    | **=** | **Gesamtkosten** | [[49.250,00]] | [[49.500,00]] |
+>    | | Angebot A | Angebot B |
+>    |---|---|---|
+>    | Anschaffungskosten | 60.000,00 € | 48.000,00 € |
+>    | Wartung und Versicherung im Jahr | 1.900,00 € | 1.500,00 € |
+>    | variable Kosten je Instrument | 16,00 € | 17,00 € |
+>
+>    <div class="bz"><b>a)</b> Berechne für beide Angebote die Gesamtkosten im Jahr.</div>
+>    <div class="bz"><b>b)</b> Entscheide, welches Angebot günstiger ist, und begründe mit dem Unterschied in Euro.</div>
 
 > [!AUFGABEN|nr=2.4] Was sonst noch zählt
 > Z5. Bei den Hobelmaschinen liegen die Kosten nah beieinander. Jakob nimmt Maschine A. Wähle dafür zwei Gründe aus der Tabelle und erkläre jeweils kurz, was Saitgig davon hat. **(Hilfe)**
@@ -127,7 +126,7 @@
 > [!AUFGABEN|nr=2.4|zusammen] Und Angebot 2?
 > 9. Berechne die Amortisationszeit für **Angebot 2**. Die Kunden zahlen auch hier 63.200,00 €, denn der Verkaufspreis bleibt gleich.
 >    <div class="bz"><b>a)</b> Berechne den zusätzlichen Gewinn wie in Aufgabe 2.4.7.</div>
->    <div class="bz"><b>b)</b> Fülle in Aufgabe 2.4.8 die Spalte „Angebot 2“ aus. Berechne die Zeit auf zwei Stellen nach dem Komma.</div>
+>    <div class="bz"><b>b)</b> Fülle in 2.4.8 die Spalte „Angebot 2“ aus. Berechne die Zeit und runde auf zwei Stellen nach dem Komma.</div>
 >
 >    [[karo 4]]
 >    Lösung: 63.200,00 – 54.000,00 = 9.200,00 €<br>60.000,00 : 22.400,00 = 2,68 Jahre

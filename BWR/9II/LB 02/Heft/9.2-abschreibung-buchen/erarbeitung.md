@@ -24,7 +24,7 @@
 > [!AUFGABEN|nr=2.7|zusammen] Vier Konten bis zur Bilanz
 > Am Jahresende schließt du die Konten ab. Der Saldo (Unterschied der Seiten) eines Bestandskontos geht auf `8010 SBK` (Schlussbilanzkonto), der eines Aufwandskontos auf `8020 GUV` (Gewinn und Verlust).
 >
-> Auf `0700 MA` stehen **alle Maschinen** zusammen. Schon eingetragen sind der Anfangsbestand (AB), der Kauf der CNC-Fräse (`4400 VE`) und 48.000,00 € Abschreibung für die übrigen Maschinen. Auf `6520 ABSA` stehen außerdem 30.000,00 € für andere Anlagen, zum Beispiel Fahrzeuge. **Es fehlt nur noch die Abschreibung der CNC-Fräse.**
+> Auf `0700 MA` stehen **alle Maschinen** zusammen. Eingetragen sind der Anfangsbestand (AB), der Kauf der CNC-Fräse (`4400 VE`) und 48.000,00 € Abschreibung für die übrigen Maschinen. Auf `6520 ABSA` stehen auch 30.000,00 € für andere Anlagen. **Es fehlt nur noch die Abschreibung der CNC-Fräse.**
 > 3. Führe die vier Konten. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Trage den Buchungssatz aus Aufgabe 2.7.2 in <code>0700 MA</code> und <code>6520 ABSA</code> ein.</div>
 >    <div class="bz"><b>b)</b> Berechne den Saldo ② von <code>0700 MA</code>. So viel sind alle Maschinen zusammen noch wert. Trage ihn auf der kleineren Seite ein, bilde die Summen und übertrage ihn auf <code>8010 SBK</code>.</div>
@@ -94,8 +94,7 @@
 >    | Wert danach | [[1,00|34mm!important]] € | [[0,00|34mm!important]] € |
 
 > [!MERKE|zusammen] Abschreibung am 31.12.
-> **Die Abschreibung wirkt an zwei Stellen: Die Anlage steht mit weniger Wert in der Bilanz, und der Gewinn wird kleiner.**
+> **Die Abschreibung wirkt doppelt: Die Anlage ist in der Bilanz weniger wert, der Gewinn sinkt.**
 >
 > - Gebucht wird am 31.12., immer mit dem Betrag, der in dieses Jahr gehört.
 > - Fahrzeuge, Computer und Möbel buchst du genauso. Statt `0700 MA` nimmst du ihr Konto.
-> - Grundstücke werden nicht planmäßig abgeschrieben.

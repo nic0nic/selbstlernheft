@@ -14,7 +14,10 @@
 >    | Anschaffungskosten | 18.000,00 € |
 >    | Nutzungsdauer | 9 Jahre, linear |
 >    | Restbuchwert 31.12.{{GJ-1}} | 17.000,00 € |
-> 7. Eine Bandsäge (`0700 MA`) steht am 01.01.{{GJ}} mit 1.500,00 € in den Büchern. {{GJ}} ist ihr letztes Nutzungsjahr, doch Goran will sie weiter benutzen. Bilde den Buchungssatz für den 31.12.{{GJ}}.
+> 7. Eine Bandsäge (`0700 MA`) steht am 01.01.{{GJ}} mit 1.500,00 € in den Büchern. {{GJ}} ist ihr letztes Nutzungsjahr, doch Goran will sie weiter benutzen.
+>
+>    **a)** Bilde den Buchungssatz für die Abschreibung am 31.12.{{GJ}}.\
+>    **b)** Danach beträgt der Saldo auf `6520 ABSA` 54.000,00 €. Bilde den Buchungssatz für den Abschluss.
 > Z7. Ben erklärt es einem neuen Kollegen. Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Berichtige die falschen Aussagen.
 >
 >    **A** Die Abschreibung steht auf `6520 ABSA` im Haben.\

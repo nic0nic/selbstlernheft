@@ -16,12 +16,12 @@
 > ohne: netto
 > ```
 >
-> Jakob gibt dir einen Auftrag: „Klär bitte, ob das alles auf ein Konto kommt oder ob wir die Fracht extra buchen.“
+> Jakob fragt dich: „Kommt das alles auf ein Konto, oder buchen wir die Fracht extra?“
 
 > [!AUFGABEN|nr=2.5|zusammen] Was hat die Fräse gekostet?
-> 1. Berechne die Anschaffungskosten (AK) ① der CNC-Fräse mit den Beträgen aus der Rechnung.
+> 1. Berechne die Anschaffungskosten (AK) ① der CNC-Fräse aus der Rechnung.
 >
->    [[karo 4]]
+>    [[karo 8]]
 >    Lösung: 82.000,00 – 4.100,00 + 800,00 + 1.300,00 = 80.000,00 €
 
 > [!AUFGABEN|nr=2.5|zusammen] Ein Konto oder zwei?
@@ -81,4 +81,4 @@
 > an 4400 VE | 1.547,00
 > ```
 >
-> Zahlt Saitgig sofort, steht im Haben `2800 BK` oder `2880 KA`.
+> Zahlt Saitgig sofort, steht im Haben `2800 BK` (Überweisung, Girocard) oder `2880 KA` (bar).

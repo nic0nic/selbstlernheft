@@ -37,12 +37,23 @@ an 0700 MA | 2.000,00
 
 ### Lösung 2.7.7 Bandsäge
 
+**a)**
+
 ```buchung
 6520 ABSA | 1.499,00
 an 0700 MA | 1.499,00
 ```
 
 1.500,00 – 1,00 = 1.499,00 €. Der Erinnerungswert von 1,00 € bleibt stehen.
+
+**b)**
+
+```buchung
+8020 GUV | 54.000,00
+an 6520 ABSA | 54.000,00
+```
+
+**Typischer Fehler:** `8010 SBK` im Soll. Aufwandskonten schließt du über `8020 GUV` ab, und zwar mit dem Saldo aller Abschreibungen.
 
 ### Lösung Z 2.7.7 Richtig oder falsch
 

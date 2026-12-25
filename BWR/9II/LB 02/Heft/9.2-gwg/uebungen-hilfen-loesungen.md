@@ -7,7 +7,8 @@
 
 ### Hilfe 2.8.6 Rechnung
 
-Schau bei jedem Posten auf den Preis für ein Stück. Die Umsatzsteuer steht für alle zusammen in einer Zeile.
+1. Schau bei jedem Posten auf den Preis für ein Stück: Kleingut oder GWG?
+2. Gebucht wird wie beim Kauf der CNC-Fräse, nur mit anderen Konten. Jedes Konto bekommt im Soll eine eigene Zeile, auch die Vorsteuer.
 
 ### Hilfe 2.8.7 Welches Konto?
 
@@ -29,19 +30,17 @@ an 2800 BK | 297,50
 
 ### Lösung 2.8.6 Rechnung
 
-- Schreibtisch 1.040,00 € je Stück: über 800,00 €, also `0870 BGA`
 - zwei Bürostühle zu 320,00 €: `0890 GWG`, zusammen 640,00 €
 - Aktenvernichter 210,00 €: `6800 BMK`
 
 ```buchung
-0870 BGA | 1.040,00
 0890 GWG | 640,00
 6800 BMK | 210,00
-2600 VORST | 359,10
-an 4400 VE | 2.249,10
+2600 VORST | 161,50
+an 4400 VE | 1.011,50
 ```
 
-**Typischer Fehler:** alles auf `0870 BGA`, weil es Büromöbel auf einer Rechnung sind. Prüfe jeden Posten einzeln, und zwar mit dem Preis für **ein** Stück.
+**Typischer Fehler:** alles auf `0890 GWG`, weil es auf einer Rechnung steht. Prüfe jeden Posten einzeln, und zwar mit dem Preis für **ein** Stück.
 
 ### Lösung Z 2.8.6 Schreibtisch
 
