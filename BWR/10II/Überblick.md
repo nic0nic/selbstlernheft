@@ -70,7 +70,7 @@ Beim Nachlesen der Originale aufgefallen, dort noch nicht geändert:
 
 ## Saitgig in der 10. Klasse (Vorschlag)
 
-Die Zahlen passen über LB 02 bis 04 zusammen:
+Die Zahlen passen über LB 01 bis 04 zusammen, verbindlich stehen sie in `Saitgig.md`:
 
 - 100.000 € Gewinn in der GUV-Rechnung, 34.000 € Betriebsergebnis nach Abzug des Unternehmerlohns (66.000 €).
 - „Riff One“: 640,00 € Preis, 617,50 € Selbstkosten, 340,00 € variable Kosten.
@@ -78,7 +78,7 @@ Die Zahlen passen über LB 02 bis 04 zusammen:
 
 ## Offene Fragen an die Lehrkraft
 
-In Klammern steht, was ohne Antwort gilt.
+In Klammern steht, was ohne Antwort gilt. Die Konzepte (seit 25.12.2026) rechnen mit diesen Vorschlägen, Widerspruch ist jederzeit möglich.
 
 1. **LB 04:** Welches Produkt wird gestrichen? AK10 streicht die mit dem niedrigsten Stückdeckungsbeitrag. (Nur bei negativem Deckungsbeitrag streichen.)
 2. **LB 04:** Kritische Menge bei Eigenfertigung oder Fremdbezug: Reicht das Diagramm oder auch die Formel? (Diagramm, Rechnung kurz.)
@@ -87,3 +87,15 @@ In Klammern steht, was ohne Antwort gilt.
 5. **LB 03:** Zählen Fremdbauteile zum Fertigungsmaterial? (Ja.)
 
 Geklärt durch AK10: Schema der aufbereiteten GUV-Rechnung, Zuordnung von ARA, PRA und Rückstellungen. Die Engpassrechnung entfällt, sie steht in keiner Quelle.
+
+## Umfang der Hefte (Vorschlag)
+
+Etwa zwei Seiten je Unterrichtsstunde wie in Klasse 9, in LB 03 weniger. Gedruckt, ohne Prüfung, „Kurz erinnert“ und Lösungen.
+
+| LB | Stunden | Obergrenze |
+|---|---:|---:|
+| 01 | 10 | 20 |
+| 02 | 17 | 32 |
+| 03 | 30 | 48 |
+| 04 | 15 | 28 |
+| Summe | 72 | 128 |
