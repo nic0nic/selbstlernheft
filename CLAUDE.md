@@ -87,6 +87,12 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Verweise eindeutig:** „die Tabelle aus 2.6.1“ statt „die Übersicht“.
 - **Schreibaufträge ohne Mehrwert für das Fach** weglassen.
 
+## Z-Aufgaben (Lehrkraft, 25.12.2026)
+
+- **Was beim Kürzen aus dem Pflichtweg fällt, bleibt als Z-Aufgabe (Zwischenaufgabe) erhalten**, außer es ist fachlich falsch oder überholt. Z-Aufgaben sind in der HTML-Auswahl zuwählbar, Standard ist aus.
+- **Nummern:** `Z 1.5.1` steht nach Aufgabe 1.5.1 (`Z 1.5.0` vor der ersten). Teilaufgaben: `z0)` vor a), `z1)` nach a), `z2)` nach b). Reihenfolge z0) a) z1) b) z2). Die normalen Nummern und Buchstaben sind gleich, ob Z-Aufgaben gewählt sind oder nicht.
+- Ohne Z-Aufgaben muss alles lösbar bleiben: Braucht eine normale Aufgabe ein Ergebnis daraus, steht der Wert in ihrer Angabe.
+
 ## Wünsche der Lehrkraft vom 25.12.2026
 
 - **Eingeschränktes Vorwissen:** Die Hefte müssen auch mit lückenhaftem Stoff aus 7 und 8 machbar sein. Vorn steht deshalb „Kurz erinnert“ (`werkzeuge/kurz-erinnert.md`: Buchen, Umsatzsteuer, Ziel, Abschluss), in der HTML-Auswahl abwählbar. Beim ersten Buchungssatz eines Lernbereichs steht zusätzlich ein Dreizeiler (`klasse=vor` hält ihn bei der Aufgabe dahinter). Fachwörter beim ersten Vorkommen kurz erklären.

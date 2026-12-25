@@ -28,7 +28,9 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 | 04 | Karl | Till | 27 | 607 von 675 Min. |
 
 ## Als Nächstes
-**Läuft seit 25.12.2026 abends (nach Rechnerabsturz, nichts verloren):** 37 Kommentare der Lehrkraft zu LB 02 (`~/austausch/Feedback Selbstlernhefte 2026-12-25(1).md`). Simon 2.1 bis 2.4, Lukas 2.5 bis 2.13 und Technik, danach Gegenprüfung, dann Regeln auf LB 03 bis 05 übertragen. Clara schreibt `BWR/9II/LB 02/Notes/Kürzungsplan.md` (Ziel: möglichst 10 Seiten weniger, nichts Relevantes fällt weg). **Gekürzt wird erst nach Freigabe des Plans.**
+**Stand 25.12.2026, 22:30:** 37 Kommentare zu LB 02 eingearbeitet, geprüft (Viktor, Emma) und committet, Regeln auf LB 03 bis 05 übertragen (Lukas, geprüft von Ines). Durchsicht-Seite neu gebaut, Online-Lösungen in vibe-learning committet, nicht gepusht.
+**Läuft:** Nils baut Z-Aufgaben (Regeln in `CLAUDE.md`) in alle Werkzeuge ein und stellt LB 01, 1.5 um (alte 1.5.2 wird Z 1.5.1, 1.5.3 wird 1.5.2, dessen a) wird z0)). Clara schreibt `BWR/9II/LB 02/Notes/Kürzungsplan.md`. **Gekürzt wird erst nach Freigabe des Plans.** Danach: LB 01 auf `main` nachziehen, Durchsicht-Seite und Online-Lösungen neu bauen.
+**Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.
 1. Rückmeldungen der Lehrkraft einarbeiten, dann den Stand von `beta` auf `main` bringen.
