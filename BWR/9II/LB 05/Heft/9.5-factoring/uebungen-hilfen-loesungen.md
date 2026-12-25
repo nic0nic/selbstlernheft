@@ -2,11 +2,8 @@
 
 ### Hilfe 5.5.6 Viele treue Stammkunden
 
-Du kannst diese Satzanfänge benutzen:
-
-- „Für Factoring spricht, dass …“
-- „Allerdings …“
-- „Ich rate dem Geschäft deshalb …, weil …“
+- Suche zuerst je ein Argument dafür und dagegen. Denke an die treuen Stammkunden.
+- Entscheide dich zum Schluss für eine Seite und nenne den Grund.
 
 # Lösungen
 

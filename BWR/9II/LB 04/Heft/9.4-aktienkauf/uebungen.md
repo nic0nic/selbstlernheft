@@ -28,7 +28,7 @@
 > 14. Für 250 Aktien werden Saitgig 187,50 € Dividende gutgeschrieben.
 >
 >    **a)** Berechne die Dividende je Aktie.\
->    **b)** Definiere den Fachbegriff Dividende in einem Satz.
+>    **b)** Definiere den Fachbegriff Dividende.
 
 > [!AUFGABEN|nr=4.5|zusammen] Ben hat gebucht
 > Saitgig hat 60 Aktien zum Stückkurs von 35,00 € gekauft (Spesen 1 %). Später kommen 42,00 € Dividende und eine Depotgebühr von 25,00 €. Ben schreibt:

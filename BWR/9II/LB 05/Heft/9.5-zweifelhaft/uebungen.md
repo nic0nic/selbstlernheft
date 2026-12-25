@@ -16,7 +16,7 @@
 > Dieser Laden schuldet Saitgig 6.545,00 €. Die Forderung steht auf `2400 FO`.
 > 9. Bearbeite den Fall des Musikladens. **(Hilfe)**
 >
->    **a)** Gib an, warum die Forderung jetzt zweifelhaft ist.\
+>    **a)** Begründe, warum die Forderung jetzt zweifelhaft ist.\
 >    **b)** Bilde den Buchungssatz.
 
 > [!AUFGABEN|nr=5.2|zusammen] Die Insolvenzquote
@@ -28,7 +28,7 @@
 > [!AUFGABEN|nr=5.2|zusammen] Aussagen und Folgen
 > 11. Bearbeite beide Teile. **(Hilfe)**
 >
->    **a)** Prüfe, ob die Aussagen richtig oder falsch sind. Berichtige die falschen.
+>    **a)** Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Berichtige die falschen Aussagen.
 >
 >    **A** Wird der Antrag mangels Masse abgewiesen, bekommen die Gläubiger trotzdem eine Quote.\
 >    **B** Bei einer Sanierung wird der Betrieb aufgelöst und sein Vermögen verkauft.\

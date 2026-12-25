@@ -7,7 +7,7 @@
 > Im Februar hat Saitgig dem Bandwerk Gitarren und Bässe für 9.520,00 € verkauft. In diesem Betrag stecken 19 % Umsatzsteuer.
 > 1. Ergänze, was Aylin damals gebucht hat. Berechne dafür zuerst den Nettobetrag.
 >
->    [[9.520,00 : 1,19|60mm]] = [[8.000,00|30mm]] €
+>    Nettobetrag: [[9.520,00 : 1,19 = 8.000,00|90mm]] €
 >
 >    ```buchung
 >    2400 FO | 9.520,00
@@ -28,10 +28,10 @@
 >    | | Kunde zahlt | – Finanzamt bekommt | = Saitgig bleiben | So viel fehlt gegenüber Zeile A |
 >    |---|---|---|---|---|
 >    | A | 9.520,00 | 1.520,00 | 8.000,00 | 0,00 |
->    | B | 0,00 | [[1.520,00|26mm]] | [[–1.520,00|26mm]] | [[9.520,00|26mm]] |
->    | C | 0,00 | [[0,00|26mm]] | [[0,00|26mm]] | [[8.000,00|26mm]] |
+>    | B | 0,00 | [[1.520,00|34mm]] | [[–1.520,00|34mm]] | [[9.520,00|34mm]] |
+>    | C | 0,00 | [[0,00|34mm]] | [[0,00|34mm]] | [[8.000,00|34mm]] |
 >
->    <div class="bz"><b>b)</b> Ben denkt an Zeile <span class="a" style="min-width:14mm">B</span>, Aylin an Zeile <span class="a" style="min-width:14mm">C</span>.</div>
+>    <div class="bz"><b>b)</b> Gib an, an welche Zeile Ben und an welche Aylin denkt. &nbsp;Ben: <span class="a" style="min-width:18mm">B</span> &nbsp;Aylin: <span class="a" style="min-width:18mm">C</span></div>
 
 > [!AUFGABEN|nr=5.3|zusammen] Den Ausfall buchen
 > **Es gilt Zeile C, Aylin hat recht.** Steht fest, dass das Geld nicht mehr kommt, wird die Umsatzsteuer korrigiert. Hat Saitgig sie schon ans Finanzamt gezahlt, wird sie verrechnet.
@@ -57,7 +57,8 @@
 > [!GUT ZU WISSEN|zusammen] Ausfall ohne Vorwarnung
 > Manchmal fällt eine Forderung aus, die noch als einwandfrei gilt. Dann wurde sie nie umgebucht. Im Haben steht `2400 FO` statt `2470 ZWFO`, sonst bleibt alles gleich.
 
-<div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 50 Minuten.</div>
+> [!VERKNÜPFUNG|klasse=vk]
+> Zieht ein Kunde Skonto ab, bekommt Saitgig auch weniger Geld als vereinbart. Auch dann wird die Umsatzsteuer korrigiert.
 
 > [!AUFGABEN|nr=5.3|zusammen|klasse=geld doppelt] Teil B: 10. Dezember: Ein Teil kommt doch
 > Die Gitarrenstube Wiesgruber schuldet Saitgig 11.900,00 €, die Forderung steht auf `2470 ZWFO`. Jetzt ist das Insolvenzverfahren zu Ende. Die **Insolvenzquote** beträgt 40 %: So viel Prozent der Forderung überweist der Insolvenzverwalter. Mehr kommt nicht.
@@ -99,13 +100,11 @@
 > [!AUFGABEN|nr=5.3|zusammen] 20. Dezember: Eine Überraschung
 > Auf dem Bankkonto sind 3.570,00 € eingegangen. Herr Ottenhofer, der für das Bandwerk privat haftet, hat geerbt und zahlt einen Teil der alten Rechnung. **Abschreiben heißt nicht verzichten:** Er schuldet das Geld weiter. Auf `2470 ZWFO` steht von Ottenhofer aber seit Juli nichts mehr.
 > 7. Entwickle den Buchungssatz. **(Hilfe)**
->    <div class="bz"><b>a)</b> Suche im Kontenplan bei den Erträgen das passende Konto: <span class="a" style="min-width:42mm">5495 EFO</span></div>
->    <div class="bz"><b>b)</b> Lies im Merkkasten „Wann ändert sich die Umsatzsteuer?“ nach. Es gilt Regel Nr. <span class="a" style="min-width:12mm">2</span>, die Umsatzsteuer steht also im <span class="a" style="min-width:24mm">Haben</span>.</div>
+>    <div class="bz"><b>a)</b> Gib das passende Konto an. Du findest es im Kontenplan bei den Erträgen. <span class="a" style="min-width:42mm">5495 EFO</span></div>
+>    <div class="bz"><b>b)</b> Gib an, welche Regel aus dem Merkkasten „Wann ändert sich die Umsatzsteuer?“ hier gilt und auf welcher Seite die Umsatzsteuer steht. &nbsp;Regel Nr. <span class="a" style="min-width:14mm">2</span> &nbsp;Seite: <span class="a" style="min-width:34mm">Haben</span></div>
 >    <div class="bz"><b>c)</b> Berechne den Nettobetrag der Zahlung und die Umsatzsteuer.</div>
 >
->    [[3.570,00 : 1,19|60mm]] = [[3.000,00|30mm]] €
->
->    [[3.570,00 – 3.000,00|60mm]] = [[570,00|30mm]] €
+>    <div class="karo" data-n="4" style="height:20mm;--h:20mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>d)</b> Bilde den Buchungssatz.</div>
 >
@@ -114,7 +113,10 @@
 >    an 5495 EFO | 3.000,00
 >    4800 UST | 570,00
 >    ```
-> 8. Wie viel hat Jakob wirklich verloren? Rechne mit den Nettobeträgen. An Ottenhofer hat Saitgig am Ende <span class="a" style="min-width:52mm">8.000,00 – 3.000,00</span> = <span class="a" style="min-width:26mm">5.000,00</span> € verloren, an Wiesgruber <span class="a" style="min-width:26mm">6.000,00</span> €.
+> 8. Berechne, wie viel Jakob an Ottenhofer und an Wiesgruber am Ende wirklich verloren hat. Rechne mit den Nettobeträgen.
+>
+>    [[karo 3]]
+>    Lösung: Ottenhofer: 8.000,00 – 3.000,00 = 5.000,00 €. Wiesgruber: 6.000,00 €.
 
 > [!MERKE|zusammen|braucht=5.3.9, 5.3.10, 5.3.11, 5.3.12, 5.3.13] Buchungskarten: Ausfall und spätere Zahlung
 > | Anlass | Buchungssatz | Brutto oder netto? | Umsatzsteuer |
@@ -122,6 +124,3 @@
 > | **Ausfall ganz:** Es kommt nichts mehr. | `6950 ABFO`,&nbsp;`4800 UST`<br>an&nbsp;`2470 ZWFO` (oder&nbsp;`2400 FO`) | Aufwand netto, Forderung brutto | Soll |
 > | **Ausfall teilweise:** Ein Teil kommt, der Rest ist verloren. | `2800 BK`, `6950 ABFO`,&nbsp;`4800 UST`<br>an&nbsp;`2470 ZWFO` (oder&nbsp;`2400 FO`) | Bank, was ankommt. Aufwand netto, Forderung brutto | Soll, nur vom verlorenen Teil |
 > | **Spätere Zahlung:** Abgeschriebenes Geld kommt doch. | `2800 BK`<br>an&nbsp;`5495 EFO`,&nbsp;`4800 UST` | Bank brutto, Ertrag netto | Haben |
-
-> [!VERKNÜPFUNG|klasse=vk]
-> Zieht ein Kunde Skonto ab, bekommt Saitgig auch weniger Geld als vereinbart. Auch dann wird die Umsatzsteuer korrigiert.

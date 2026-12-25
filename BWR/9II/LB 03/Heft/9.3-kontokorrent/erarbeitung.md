@@ -9,7 +9,7 @@
 >    <div class="bz"><b>a)</b> Berechne in der Tabelle die Kontostände. Ein Minus vor der Zahl heißt: Saitgig schuldet der Bank Geld.</div>
 >    <div class="bz"><b>b)</b> Zeichne die Treppe im Bild zu Ende, bis zum 30. April.</div>
 >
->    <div class="textbild halb"><table class="t"><tr><th>Tag</th><th>Vorgang</th><th>Kontostand in €</th></tr><tr><td>01.04.</td><td>Anfang</td><td style="text-align:right">12.000,00</td></tr><tr><td>05.04.</td><td>Löhne, Gehälter,<br>Abgaben: 40.000,00 €</td><td style="text-align:right"><span class="a" style="min-width:24mm">–28.000,00</span></td></tr><tr><td>15.04.</td><td>Ein Kunde zahlt<br>16.000,00 €.</td><td style="text-align:right"><span class="a" style="min-width:24mm">–12.000,00</span></td></tr><tr><td>25.04.</td><td>Ein Kunde zahlt<br>30.000,00 €.</td><td style="text-align:right"><span class="a" style="min-width:24mm">18.000,00</span></td></tr></table><img src="../../Ressources/konto-april.svg" alt="Kontostand im April in Euro. Die Treppe beginnt bei 12.000 und fällt am 5. April auf minus 28.000. Eine gestrichelte Linie liegt bei minus 70.000."></div>
+>    <div class="textbild halb"><table class="t"><tr><th>Tag</th><th>Vorgang</th><th>Kontostand in €</th></tr><tr><td>01.04.</td><td>Anfang</td><td style="text-align:right">12.000,00</td></tr><tr><td>05.04.</td><td>Löhne, Gehälter,<br>Abgaben: 40.000,00 €</td><td style="text-align:right"><span class="a" style="min-width:34mm">–28.000,00</span></td></tr><tr><td>15.04.</td><td>Ein Kunde zahlt<br>16.000,00 €.</td><td style="text-align:right"><span class="a" style="min-width:34mm">–12.000,00</span></td></tr><tr><td>25.04.</td><td>Ein Kunde zahlt<br>30.000,00 €.</td><td style="text-align:right"><span class="a" style="min-width:34mm">18.000,00</span></td></tr></table><img src="../../Ressources/konto-april.svg" alt="Kontostand im April in Euro. Die Treppe beginnt bei 12.000 und fällt am 5. April auf minus 28.000. Eine gestrichelte Linie liegt bei minus 70.000."></div>
 
 > [!AUFGABEN|nr=3.8|zusammen] Drei Wörter für das Bild
 > - ① **Kreditlinie:** So weit darf das Konto höchstens ins Minus.
@@ -19,26 +19,19 @@
 >    <div class="bz"><b>a)</b> Schreibe ①, ② und ③ an passende Stellen in das Bild.</div>
 >    <div class="bz"><b>b)</b> Berechne, wie viel Saitgig noch ausgeben kann, bis die Kreditlinie erreicht ist.</div>
 >
->    am 5. April nach der Überweisung: [[42.000,00|32mm]] €\
->    am 25. April: [[88.000,00|32mm]] €
+>    am 5. April nach der Überweisung: [[42.000,00|34mm]] €\
+>    am 25. April: [[88.000,00|34mm]] €
 
 > [!AUFGABEN|nr=3.8|zusammen] Wofür verlangt die Bank Zinsen?
 > Die Bank rechnet mit 360 Tagen im Jahr. Für 28.000,00 € verlangt sie im Jahr 28.000,00 · 9 : 100 = 2.520,00 €, also am Tag 2.520,00 : 360 = 7,00 €. In der Verwaltung gibt es drei Vermutungen, wie sie im April rechnet:
 >
-> <div class="karten k3"><div><b>Ben</b><p>„Zinsen für 70.000,00 €, den ganzen Monat.“<br>Das wären 525,00 €.</p></div><div><b>Miriam</b><p>„Zinsen für 28.000,00 €, vom 5. bis zum 25. April.“</p></div><div><b>Aylin</b><p>„Zinsen für den Betrag, der gerade fehlt, und nur für die Tage im Minus.“</p></div></div>
+> <div class="karten k3"><div><b>Ben</b><p>„Zinsen für 70.000,00 €, den ganzen Monat.“<br>Das wären 525,00 €.</p></div><div><b>Miriam</b><p>„Zinsen für 28.000,00 €, vom 5. bis zum 25. April.“<br>Das wären 140,00 €.</p></div><div><b>Aylin</b><p>„Zinsen für den Betrag, der gerade fehlt, und nur für die Tage im Minus.“</p></div></div>
 > 3. Auf dem Kontoauszug stehen am Monatsende **100,00 €** Zinsen. Finde heraus, wer richtig vermutet hat. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die Zinsen nach Miriam.</div>
+>    <div class="bz"><b>a)</b> Berechne die Zinsen nach Aylin. Vom 15. bis zum 25. April ist der geliehene Betrag kleiner.</div>
 >
->    [[20 · 7,00|50mm]] = [[140,00|26mm]] €
+>    <div class="karo" data-n="5" style="height:25mm;--h:25mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Berechne die Zinsen nach Aylin. Vom 15. bis zum 25. April ist der geliehene Betrag kleiner.</div>
->
->    Vom 5. bis 15. April: [[10 · 7,00|50mm]] = [[70,00|26mm]] €\
->    Ab dem 15. April für einen Tag: [[12.000,00 · 9 : 100 : 360|56mm]] = [[3,00|22mm]] €\
->    Vom 15. bis 25. April: [[10 · 3,00|50mm]] = [[30,00|26mm]] €\
->    Zusammen: [[70,00 + 30,00|50mm]] = [[100,00|26mm]] €
->
->    <div class="bz"><b>c)</b> Richtig vermutet hat <span class="a" style="min-width:34mm">Aylin</span>.</div>
+>    <div class="bz"><b>b)</b> Gib an, wer richtig vermutet hat: <span class="a" style="min-width:50mm">Aylin</span></div>
 
 > [!AUFGABEN|nr=3.8|zusammen] Der Kredit, den man nicht bucht
 > Das Konto `2800 BK` heißt im Kontenplan „Bank (Kontokorrentkonto)“. Der Kredit entsteht von selbst, wenn es ins Minus geht. Deshalb braucht man dafür **kein eigenes Kreditkonto**. Zinsen bucht man auf `7510 ZAW` (Zinsaufwendungen), Gebühren der Bank auf `6750 KGV` (Kosten des Geldverkehrs).
@@ -64,15 +57,15 @@
 >    an 2800 BK | 12,90
 >    ```
 >
->    <div class="bz"><b>d)</b> Nimm den Kontostand vom 25.04. aus Aufgabe 3.8.1. Berechne den Stand nach den Buchungen b) und c): <span class="a" style="min-width:32mm">17.887,10</span> €</div>
+>    <div class="bz"><b>d)</b> Nimm den Kontostand vom 25.04. aus Aufgabe 3.8.1. Berechne den Stand nach den Buchungen b) und c): <span class="a" style="min-width:40mm">17.887,10</span> €</div>
 
 > [!AUFGABEN|nr=3.8|zusammen] Dasselbe privat
 > Auch Privatleute dürfen ihr Konto oft überziehen. Dann heißt der Kredit **Dispositionskredit**, kurz Dispo.
-> 5. Ben ist 19 Jahre alt und mit 600,00 € im Dispo. Seine Bank verlangt 12 % Zinsen im Jahr. Berechne die Zinsen …
+> 5. Ben ist 19 Jahre alt und mit 600,00 € im Dispo. Seine Bank verlangt 12 % Zinsen im Jahr. Berechne die Zinsen für die drei Zeiträume.
 >
->    für ein ganzes Jahr: [[72,00|26mm]] €\
->    für einen Tag: [[0,20|26mm]] €\
->    für 20 Tage: [[4,00|26mm]] €
+>    ein ganzes Jahr: [[72,00|34mm]] €\
+>    ein Tag: [[0,20|34mm]] €\
+>    20 Tage: [[4,00|34mm]] €
 
 > [!MERKE|zusammen] Kontokorrentkredit
 > Beim **Kontokorrentkredit** erlaubt die Bank einem Unternehmen, das Konto bis zur **Kreditlinie** zu überziehen.

@@ -11,13 +11,12 @@
 > 1. Berechne, wie viel Zinsen Saitgig für die 12.000,00 € bekommt.
 >    <div class="bz"><b>a)</b> bei Angebot 1. Rechne in drei Schritten: für ein Jahr, für einen Tag, für die ganze Laufzeit. **(Hilfe)**</div>
 >
->    [[12.000,00 · 3 : 100|60mm]] = [[360,00|28mm]] €\
->    [[360,00 : 360|60mm]] = [[1,00|28mm]] €\
->    [[1,00 · 270|60mm]] = [[270,00|28mm]] €
+>    <div class="karo" data-n="4" style="height:20mm;--h:20mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> bei Angebot 2.</div>
 >
->    [[12.000,00 · 3,2 : 100|60mm]] = [[384,00|28mm]] €
+>    [[karo 3]]
+>    Lösung: 12.000,00 · 3,2 : 100 = 384,00 €
 > 2. Entscheide, welches Angebot Jakob nehmen soll, und begründe.
 >
 >    [[linien 2]]
@@ -40,10 +39,13 @@
 > [!AUFGABEN|nr=4.2|zusammen] Die Reserve
 > Weitere 6.000,00 € liegen seit dem 20. September als Reserve auf einem **Tagesgeldkonto** zu 1,5 % p. a. Steigen die Preise in einem Jahr um mehr als 1,5 %, kann Jakob später trotz der Zinsen weniger davon kaufen. Am 10. Dezember geht eine Maschine kaputt. Jakob holt das Geld am selben Tag zurück.
 > 3. Prüfe, was die Reserve gebracht hat. **(Hilfe)**
->    <div class="bz"><b>a)</b> Zähle die Zinstage: <span class="a" style="min-width:62mm">10 + 30 + 30 + 10</span> = <span class="a" style="min-width:18mm">80</span> Tage</div>
+>    <div class="bz"><b>a)</b> Berechne die Zinstage.</div>
+>
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
 >    <div class="bz"><b>b)</b> Berechne die Zinsen mit der Formel.</div>
 >
->    [[linien 2]]
+>    [[karo 3]]
 >    Lösung: 6.000,00 · 1,5 · 80 : (100 · 360) = 20,00 €
 
 > [!ZUR ERINNERUNG|zusammen|klasse=vor] Soll an Haben
@@ -71,5 +73,3 @@
 >    2800 BK | 270,00
 >    an 5710 ZE | 270,00
 >    ```
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 4.2 ist geschafft. Die Übungen kannst du auch später machen.</div>

@@ -50,9 +50,7 @@ Am 25. April ist das Konto im Plus. Saitgig kann das Guthaben ausgeben **und** d
 
 ### Lösung 3.8.3 Drei Vermutungen
 
-**a)** Miriam: [[20 · 7,00]] = [[140,00]] €
-
-**b)** Aylin, vom 5. bis 15. April (28.000,00 €): [[10 · 7,00]] = [[70,00]] €
+**a)** Aylin, vom 5. bis 15. April (28.000,00 €): [[10 · 7,00]] = [[70,00]] €
 
 Vom 15. bis 25. April (12.000,00 €):\
 für ein Jahr: 12.000,00 · 9 : 100 = 1.080,00 €\
@@ -61,7 +59,7 @@ für 10 Tage: [[10 · 3,00]] = [[30,00]] €
 
 zusammen: 70,00 + 30,00 = [[100,00]] €
 
-**c)** Richtig vermutet hat [[Aylin]]. Ihr Ergebnis steht auf dem Kontoauszug.
+**b)** Richtig vermutet hat [[Aylin]]. Ihr Ergebnis steht auf dem Kontoauszug. Ben kommt auf 525,00 €, Miriam auf 140,00 € (20 Tage zu je 7,00 €).
 
 **Das bedeutet:** Zinsen zahlt Saitgig nur für das, was wirklich geliehen ist. Die 70.000,00 € sind nur die Grenze. Wer sie nicht nutzt, zahlt dafür keine Zinsen.
 

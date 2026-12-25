@@ -30,7 +30,7 @@
 
 > [!AUFGABEN|nr=2.2|zusammen|stil=--spalte:'Kosten'] Bens Zahl
 > 2. Auf Bens Zettel stehen fünf Beträge, alle ohne Umsatzsteuer.
->    <div class="bz"><b>a)</b> Entscheide für jeden Betrag: Fällt er nur <b>einmal</b> an, bis die Fräse fertig aufgestellt ist? Oder fällt er im Betrieb <b>laufend</b> an, also immer wieder? <b>(Hilfe)</b></div>
+>    <div class="bz"><b>a)</b> Gib für jeden Betrag an, ob er nur <b>einmal</b> anfällt, bis die Fräse fertig aufgestellt ist, oder im Betrieb <b>laufend</b>, also immer wieder. <b>(Hilfe)</b></div>
 >
 >    ```richtigfalsch werte="einmal/laufend"
 >    [x] Listenpreis 80.000,00 €
@@ -58,7 +58,7 @@
 >    | **=** | **Anschaffungskosten** | [[80.000,00]] | [[76.000,00]] |
 > 4. Angenommen, Jakob bekommt 10 % Rabatt.
 >    <div class="bz"><b>a)</b> Fülle die letzte Spalte aus.</div>
->    <div class="bz"><b>b)</b> Entscheide mit beiden Spalten: Sind die AK immer so hoch wie der Listenpreis? <span class="a" style="min-width:20mm">nein</span></div>
+>    <div class="bz"><b>b)</b> Gib mit Hilfe beider Spalten an, ob die AK immer so hoch wie der Listenpreis sind: <span class="a" style="min-width:34mm">nein</span></div>
 
 > [!MERKE|zusammen] Anschaffungskosten berechnen
 > **Keiner von beiden hat recht.** Der richtige Betrag steht in deiner Rechnung 2.2.3. Rechne immer mit dem ganzen Schema:

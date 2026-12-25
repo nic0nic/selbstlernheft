@@ -1,21 +1,21 @@
 ## 5.5 Kann man das Risiko verkaufen?
 
 > [!DAS IST DER FALL|zusammen]
-> Der Musikversand Zupfinger kauft Gitarren für 47.600,00 € und zahlt erst in 90 Tagen. „Und wenn er gar nicht zahlt?“, fragt Jakob. Die Eulenried Factoring GmbH bietet an, Saitgig die Forderung sofort abzukaufen. Als Gebühr behält sie 3 % vom Forderungsbetrag. Das Ausfallrisiko übernimmt sie im Vertrag. Vielleicht kennst du das Angebot aus Lernbereich 3. Dort ging es um schnelles Geld, hier geht es um die Sicherheit.
+> Der Musikversand Zupfinger kauft Gitarren für 47.600,00 € und zahlt erst in 90 Tagen. „Und wenn er gar nicht zahlt?“, fragt Jakob. Die Eulenried Factoring GmbH bietet an, Saitgig die Forderung sofort abzukaufen. Als Gebühr behält sie 3 % vom Forderungsbetrag. Das Ausfallrisiko übernimmt sie im Vertrag. Aus Lernbereich 3 kennst du das vielleicht als schnelles Geld, hier geht es um Sicherheit.
 
 > [!NEUES WORT|zusammen] Factoring
 > Beim **Factoring** verkauft ein Unternehmen eine offene Forderung an eine Factoringgesellschaft, den **Factor**. Der Kunde zahlt später an ihn. Hat der Factor das Ausfallrisiko im Vertrag übernommen, trägt er auch den Verlust, wenn der Kunde nicht zahlt.
 
 > [!AUFGABEN|nr=5.5|zusammen|klasse=werte] Mit oder ohne Factor?
-> 1. Berechne die Gebühr für das Factoring. Kennst du sie noch aus Lernbereich 3, trage sie direkt ein.
+> 1. Berechne die Gebühr für das Factoring.
 >
->    [[47.600,00 · 3 : 100|60mm]] = [[1.428,00|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 > 2. Trage ein, wie viel Geld Jakob in jedem Fall verliert oder als Gebühr zahlt. In den 47.600,00 € stecken 7.600,00 € Umsatzsteuer. Sie werden bei einem Ausfall korrigiert, sind also nicht verloren. **(Hilfe)**
 >
 >    | Jakob verliert oder zahlt … | wenn Zupfinger zahlt | wenn Zupfinger nicht zahlt |
 >    |---|---|---|
->    | **ohne** Factoring | [[0,00|34mm]] € | [[40.000,00|34mm]] € |
->    | **mit** Factoring | [[1.428,00|34mm]] € | [[1.428,00|34mm]] € |
+>    | **ohne** Factoring | <span class="a" style="min-width:34mm!important">0,00</span> € | <span class="a" style="min-width:34mm!important">40.000,00</span> € |
+>    | **mit** Factoring | <span class="a" style="min-width:34mm!important">1.428,00</span> € | <span class="a" style="min-width:34mm!important">1.428,00</span> € |
 > 3. Erkläre mit den Zahlen aus der Tabelle, was Jakob für die Gebühr bekommt. **(Hilfe)**
 >
 >    [[linien 2]]

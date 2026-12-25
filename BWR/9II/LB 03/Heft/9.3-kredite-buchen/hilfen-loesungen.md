@@ -14,21 +14,19 @@
 
 ### Lösung 3.7.1 Das Schuldenkonto
 
-**a)** Mit der Zahl vom Kontoauszug sieht das Konto nach fünf Jahren so aus:
+Aylin hat 79.200,00 € vom Kontoauszug eingetragen. Im Vertrag stehen 80.000,00 € Darlehen.
+
+**a)** Tilgung in 5 Jahren: 5 · 16.000,00 = [[80.000,00]] €
+
+**b)** Unterschied: [[80.000,00 – 79.200,00]] = [[800,00]] €
+
+Mit Aylins Zahl hätte Saitgig 800,00 € mehr getilgt, als es Schulden hatte. Das kann nicht sein. Im Haben müssen [[80.000,00]] € stehen, also die Zahl aus dem **Vertrag** ③, nicht die vom Kontoauszug. So ist es richtig, Soll und Haben sind nach 5 Jahren gleich:
 
 ```tkonto
 titel: 4250 LBKV
-soll: 5 Tilgungen zu 16.000,00 € | ?80.000,00
-haben: Auszahlung ① | 79.200,00
+soll: 5 Tilgungen zu 16.000,00 € | 80.000,00
+haben: Darlehen ③ | ?80.000,00
 ```
-
-5 · 16.000,00 = [[80.000,00]] €
-
-**b)** [[80.000,00 – 79.200,00]] = [[800,00]] €
-
-Im Haben müssen [[80.000,00]] € stehen.
-
-Mit 79.200,00 € hätte Saitgig 800,00 € mehr getilgt, als es Schulden hatte. Das geht nicht. Auf das Schuldenkonto kommt also die Zahl aus dem **Vertrag**, nicht die vom Kontoauszug.
 
 ### Lösung 3.7.2 Die Auszahlung
 

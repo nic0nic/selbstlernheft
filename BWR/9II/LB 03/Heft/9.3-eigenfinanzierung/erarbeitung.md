@@ -24,23 +24,28 @@
 > 2. Vergleiche die Kosten für das erste Jahr. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Zinsen der Bank.</div>
 >
->    [[80.000,00 · 4,5 : 100|60mm]] = [[3.600,00|32mm]] € ①
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Zinsen der Bank: [[3.600,00|40mm]] € ①
 >
 >    <div class="bz"><b>b)</b> Berechne, was Helga in drei verschiedenen Jahren bekommt oder trägt. Trage auch ① ein.</div>
 >
 >    | Saitgig macht im Jahr … | Helga | Bank |
 >    |---|---|---|
->    | 100.000,00 € Gewinn | bekommt [[8.000,00|26mm]] € | bekommt [[3.600,00|26mm]] € |
->    | 30.000,00 € Gewinn | bekommt [[2.400,00|26mm]] € | bekommt [[3.600,00|26mm]] € |
->    | 20.000,00 € Verlust | trägt [[1.600,00|26mm]] € | bekommt [[3.600,00|26mm]] € |
+>    | 100.000,00 € Gewinn | bekommt [[8.000,00|30mm!important]] € | bekommt [[3.600,00|30mm!important]] € |
+>    | 30.000,00 € Gewinn | bekommt [[2.400,00|30mm!important]] € | bekommt [[3.600,00|30mm!important]] € |
+>    | 20.000,00 € Verlust | trägt [[1.600,00|30mm!important]] € | bekommt [[3.600,00|30mm!important]] € |
 >
 >    <p class="klein">Gemeint ist der Gewinn oder Verlust, bevor Helga oder die Bank Geld bekommt.</p>
 >
->    <div class="bz"><b>c)</b> Ergänze: Das Geld der Bank ist für Saitgig billiger als das von Helga im Jahr mit <span class="a" style="min-width:42mm">100.000,00 € Gewinn</span></div>
+>    <div class="bz"><b>c)</b> Gib an, in welchem der drei Jahre das Geld der Bank für Saitgig billiger ist als das von Helga.</div>
+>
+>    [[linien 1]]
+>    Lösung: im Jahr mit 100.000,00 € Gewinn
 
 > [!AUFGABEN|nr=3.3|zusammen] Helga oder die Bank?
 > Helgas Geld wird **Eigenkapital**, ein Darlehen ist **Fremdkapital**. Deshalb spricht man von **Eigenfinanzierung** und **Fremdfinanzierung**. Das Darlehen muss Saitgig in 5 Jahren zurückzahlen.
-> 3. Entscheide, ob die Aussage zur Eigen- oder zur Fremdfinanzierung passt (**eigen** oder **fremd**).
+> 3. Ordne jede Aussage der Eigen- oder der Fremdfinanzierung zu (**eigen** oder **fremd**).
 >
 >    ```richtigfalsch werte=eigen/fremd
 >    [ ] Der Geldgeber bekommt jedes Jahr feste Zinsen, auch wenn Saitgig Verlust macht.
@@ -55,7 +60,7 @@
 > 4. Untersuche, was sich dadurch ändert. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld die AG bekommt.</div>
 >
->    [[100.000 · 24,00|50mm]] = [[2.400.000,00|38mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Berechne den Anteil der größten Aktionärin nach dem Verkauf.</div>
 >
@@ -83,5 +88,3 @@
 > **Grund für Eigenfinanzierung in der Prüfung:** „Das Unternehmen muss keine Zinsen zahlen.“
 >
 > <p class="klein">Eine Privateinlage bucht man auf dem Privatkonto (Lernbereich 1). Aktien als Geldanlage gehören zu Lernbereich 4.</p>
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.3 ist geschafft. Die Übungen kannst du auch später machen.</div>

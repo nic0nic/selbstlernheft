@@ -15,18 +15,19 @@
 
 > [!AUFGABEN|nr=3.7|zusammen] Welche Zahl gehört auf das Schuldenkonto?
 > Darlehen über mehr als ein Jahr stehen auf `4250 LBKV` (langfristige Bankverbindlichkeiten). Auf diesem Konto stehen neue Schulden im **Haben**, jede Tilgung steht im **Soll**.
-> 1. Aylin trägt zur Probe die Zahl vom Kontoauszug ① ein. In den 5 Jahren kommen dann fünf Tilgungen dazu.
+> 1. Aylin hat die Zahl vom Kontoauszug ① eingetragen. Dabei ist ihr ein Fehler passiert. Finde ihn mit den fünf Tilgungen, die in den 5 Jahren dazukommen.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Saitgig insgesamt tilgt, und trage es ein.</div>
 >
 >    ```tkonto
->    titel: 4250 LBKV
+>    titel: 4250 LBKV (mit Fehler)
 >    soll: 5 Tilgungen zu 16.000,00 € | ?80.000,00
 >    haben: Auszahlung ① | 79.200,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Berechne, wie viel Saitgig damit mehr getilgt hätte, als im Haben steht. Gib dann an, welcher Betrag von Anfang an im Haben stehen muss.</div>
+>    <div class="bz"><b>b)</b> Vergleiche Soll und Haben: Berechne den Unterschied und berichtige den Eintrag im Haben.</div>
 >
->    [[80.000,00 – 79.200,00|44mm]] = [[800,00|22mm]] € zu viel, ins Haben gehören [[80.000,00|28mm]] €
+>    [[karo 3]]
+>    Lösung: 80.000,00 – 79.200,00 = 800,00 € Unterschied. Ins Haben gehören 80.000,00 €.
 
 > [!ZUR ERINNERUNG|zusammen|klasse=vor] Soll an Haben
 > Vor „an“ steht das Soll, nach „an“ das Haben.\
@@ -38,7 +39,9 @@
 > 2. Bereite die Buchung der Auszahlung vor und bilde den Buchungssatz. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne das Disagio: 1 % vom Darlehen.</div>
 >
->    [[80.000,00 · 1 : 100|52mm]] = [[800,00|28mm]] € ②
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Disagio: [[800,00|34mm]] € ②
 >
 >    <div class="bz"><b>b)</b> Bilde den Buchungssatz. Überlege bei ①, ② und ③, auf welches Konto und auf welche Seite der Betrag gehört.</div>
 >

@@ -12,43 +12,44 @@
 > Aylin gibt dir die Unterlagen: „Nebenkosten gehören zu den AK. Aber wie viel davon zum Grundstück und wie viel zum Gebäude?“
 
 > [!AUFGABEN|nr=2.9|zusammen] Warum trennen wir das überhaupt?
-> 1. Nur eines von beiden wird jedes Jahr planmäßig abgeschrieben: das Grundstück oder das Gebäude. Entscheide dich und begründe in einem Satz.
+> 1. Nur eines von beiden wird jedes Jahr planmäßig abgeschrieben: das Grundstück oder das Gebäude. Entscheide dich und begründe.
 >
->    [[linien 1]]
+>    [[linien 2]]
 >    Lösung: Das Gebäude, denn nur das Gebäude nutzt sich mit den Jahren ab.
 
 > [!AUFGABEN|nr=2.9|zusammen] Gerecht geteilt
 > Ben und Aylin bestellen zusammen Pizza, Ben für 20,00 € und Aylin für 80,00 €. Die Lieferung kostet 5,00 €. „Jeder die Hälfte“, sagt Aylin. „Ungerecht!“, findet Ben. Sie einigen sich: Wer mehr bestellt, zahlt im selben Verhältnis mehr von der Lieferung.
 > 2. Teile die 5,00 € auf. **(Hilfe)**
 >
->    Ben: [[1,00|24mm]] € &emsp; Aylin: [[4,00|24mm]] €
+>    Ben: [[1,00|34mm]] € &emsp; Aylin: [[4,00|34mm]] €
 
 > [!AUFGABEN|nr=2.9|zusammen|klasse=rechne] Die Nebenkosten verteilen
 > 3. Verteile die Nebenkosten des Holzlagers nach derselben Idee. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel Prozent vom Kaufpreis auf das Grundstück und auf das Gebäude entfallen.</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel Prozent vom Kaufpreis auf das Grundstück und auf das Gebäude entfallen. Beispiel: 4,00 € von 80,00 € sind 4,00 · 100 : 80,00 = 5 %.</div>
 >
->    Grundstück: 40.000,00 : 200.000,00 · 100 = [[20|16mm]] % &emsp; Gebäude: [[80|16mm]] %
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Verteile jede Zeile mit diesen Prozentsätzen und berechne die AK. Zur Probe müssen Grundstück und Gebäude zusammen immer „gesamt“ ergeben.</div>
 >
 >    | | in € | gesamt | Grundstück | Gebäude |
 >    |---|---|---|---|---|
 >    | | Kaufpreis | 200.000,00 | ① 40.000,00 | ② 160.000,00 |
->    | + | Grunderwerbsteuer | 7.000,00 | ③ [[1.400,00|28mm]] | ④ [[5.600,00|28mm]] |
->    | + | Notar (netto) | 2.000,00 | [[400,00|28mm]] | [[1.600,00|28mm]] |
->    | + | Grundbuch | 1.000,00 | [[200,00|28mm]] | [[800,00|28mm]] |
->    | **=** | **Anschaffungskosten** | [[210.000,00|28mm]] | [[42.000,00|28mm]] | ⑤ [[168.000,00|28mm]] |
+>    | + | Grunderwerbsteuer | 7.000,00 | ③ [[1.400,00|28mm!important]] | ④ [[5.600,00|28mm!important]] |
+>    | + | Notar (netto) | 2.000,00 | [[400,00|34mm]] | [[1.600,00|34mm]] |
+>    | + | Grundbuch | 1.000,00 | [[200,00|34mm]] | [[800,00|34mm]] |
+>    | **=** | **Anschaffungskosten** | [[210.000,00|34mm]] | [[42.000,00|34mm]] | ⑤ [[168.000,00|28mm!important]] |
 
 > [!AUFGABEN|nr=2.9|zusammen] Das Gebäude abschreiben
 > Für ein Betriebsgebäude musst du keine Nutzungsdauer nachschlagen. Das Steuerrecht gibt den Satz vor, **hier 3 % der AK im Jahr**.
 > 4. Berechne die Abschreibung des Gebäudes.
->    <div class="bz"><b>a)</b> in einem vollen Jahr:</div>
+>    <div class="bz"><b>a)</b> in einem vollen Jahr, mit den AK ⑤:</div>
 >
->    ⑤ [[168.000,00|34mm]] · 3 : 100 = [[5.040,00|34mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> im Jahr {{GJ}}, wenn Saitgig im September gekauft hat:</div>
 >
->    [[5.040,00|34mm]] · [[4|14mm]] : 12 = [[1.680,00|34mm]] €
+>    [[karo 3]]
+>    Lösung: 5.040,00 · 4 : 12 = 1.680,00 €
 
 > [!AUFGABEN|nr=2.9|zusammen] Den Kauf buchen
 > Grundstücke stehen auf `0500 GR`, Betriebsgebäude auf `0530 BVG` (Betriebs- und Verwaltungsgebäude). Beim Kauf einer Immobilie fällt in der Regel keine Umsatzsteuer an, dafür die Grunderwerbsteuer. Du buchst also keine Vorsteuer. Was Saitgig dem Verkäufer schuldet, steht wie beim Kauf einer Maschine auf Ziel auf `4400 VE`.
@@ -76,5 +77,3 @@
 >
 > - Grunderwerbsteuer, Notar und Grundbuch bezahlt der Käufer. Vorsteuer gibt es nur beim Notar, denn nur seine Rechnung enthält Umsatzsteuer.
 > - Abgeschrieben wird nur das Gebäude, und zwar von den AK **mit** Nebenkosten.
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.9 ist geschafft. Die Übungen kannst du auch später machen.</div>

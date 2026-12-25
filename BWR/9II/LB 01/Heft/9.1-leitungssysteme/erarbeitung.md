@@ -92,5 +92,3 @@
 > Manchmal ist die Stabsstelle direkt an den Kasten der Leitung gezeichnet. Das bedeutet dasselbe.
 >
 > **So antwortest du in der Prüfung:** „Es handelt sich um ein Mehrliniensystem, **da** ein Mitarbeiter mehrere direkte (unmittelbare) Vorgesetzte hat.“
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 1.2 ist geschafft. Die Übungen kannst du auch später machen.</div>

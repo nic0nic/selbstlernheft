@@ -1,7 +1,7 @@
 ## 3.2 Wem gibt die Bank eher Geld?
 
 > [!DAS IST DER FALL]
-> Vielleicht braucht Saitgig für die CNC-Fräse einen Kredit. Bekommt Saitgig ihn überhaupt? Zwei Gitarrenbauer fragen bei derselben Bank nach einem Kredit. Saitgig hat 312.000,00 € Eigenkapital, die Moosrain Gitarrenbau GmbH nur 240.000,00 €. Trotzdem bekommt Moosrain den Kredit leichter. Jakob will von dir wissen, worauf die Bank achtet.
+> Vielleicht braucht Saitgig für die CNC-Fräse einen Kredit. Zwei Gitarrenbauer fragen bei derselben Bank danach: Saitgig hat 312.000,00 € Eigenkapital, die Moosrain Gitarrenbau GmbH nur 240.000,00 €. Trotzdem bekommt Moosrain den Kredit leichter. Jakob will von dir wissen, worauf die Bank achtet.
 
 > [!AUFGABEN|nr=3.2|klasse=rechne] Wie viel ist eigenes Geld?
 > Das **Gesamtkapital** ist alles Geld, mit dem ein Unternehmen arbeitet: eigenes (**Eigenkapital**) und geliehenes (**Fremdkapital**).
@@ -16,12 +16,11 @@
 >
 >    <div class="bz"><b>b)</b> Stell dir vor, das Gesamtkapital besteht aus lauter 100-€-Scheinen. Berechne, wie viel Euro von je 100 € eigenes Geld sind. Das ist eine Prozentrechnung, das Gesamtkapital sind 100 %.</div>
 >
->    Saitgig: [[312.000,00 · 100 : 1.040.000,00|80mm]] = [[30|16mm]] €\
->    Moosrain: [[240.000,00 · 100 : 600.000,00|80mm]] = [[40|16mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>c)</b> Male in jedem Streifen den Teil an, der eigenes Geld ist.</div>
 >
->    ![Zwei Streifen aus je zehn Feldern zu 10 Euro, einer für Saitgig, einer für Moosrain|92%](../../Ressources/streifen-eigenkapital.svg)
+>    ![Zwei Streifen aus je zehn Feldern zu 10 Euro, einer für Saitgig, einer für Moosrain|76%](../../Ressources/streifen-eigenkapital.svg)
 > 2. Schreibe deinen Rechenweg aus Aufgabe 3.2.1 b) als Formel auf. Verwende die Wörter **Eigenkapital** und **Gesamtkapital**.
 >
 >    eigener Anteil in % = [[Eigenkapital · 100 : Gesamtkapital|95mm]]

@@ -18,7 +18,7 @@
 >
 >    <div class="bz"><b>b)</b> Trage in den Zeitstrahl beide Beträge ein und wie viele Tage dazwischen liegen.</div>
 >
->    ![Zeitstrahl: Tag 0 Rechnung, Tag 10 Ende der Skontofrist, Tag 30 Zahlungsziel|94%](../../Ressources/zahlungsziel.svg)
+>    ![Zeitstrahl: Tag 0 Rechnung, Tag 10 Ende der Skontofrist, Tag 30 Zahlungsziel|84%](../../Ressources/zahlungsziel.svg)
 
 > [!NEUES WORT|zusammen] Lieferantenkredit
 > Saitgig hat das Holz schon und zahlt erst später. Der Lieferer leiht Saitgig also Geld: Das ist ein **Lieferantenkredit**. Bis zum 10. Tag kostet er nichts. Wer länger wartet, verliert das Skonto. Das ist der Preis für die Tage danach.
@@ -27,7 +27,9 @@
 > Im Bruttoskonto stecken 19 % Umsatzsteuer. Beim Einkauf heißt sie **Vorsteuer**: Saitgig zahlt sie an den Lieferer und bekommt sie vom Finanzamt zurück. Wer weniger zahlt, bekommt auch weniger zurück, sie ist also nicht gespart. Wirklich gespart ist nur das **Nettoskonto**. Es entspricht 100 %, das Bruttoskonto 119 %.
 > 2. Berechne das Nettoskonto.
 >
->    [[285,60 : 1,19|60mm]] = [[240,00|30mm]] € ②
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Nettoskonto: [[240,00|40mm]] € ②
 
 > [!AUFGABEN|nr=3.9|zusammen] Was kostet das geliehene Geld?
 > Zahlt Saitgig schon am 10. Tag, rutscht das leere Konto ins Minus. Am 30. Tag haben Kunden bezahlt und das Konto ist wieder ausgeglichen. So berechnet man die Zinsen für einzelne Tage:
@@ -35,15 +37,17 @@
 > Z = <span class="bruch"><span>Kapital · Zinssatz · Tage</span><span>100 · 360</span></span>
 > 3. Berechne die Zinsen für den Kontokorrentkredit. Überlege zuerst, wie viel Geld Saitgig leiht und für wie viele Tage. **(Hilfe)**
 >
->    Z = <span class="bruch"><span><span class="a" style="min-width:62mm;height:6.5mm;border:0;margin:0">9.234,40 · 9 · 20</span></span><span><span class="a" style="min-width:62mm;height:6.5mm;border:0;margin:0">100 · 360</span></span></span> = [[46,17|30mm]] € ③
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Zinsen: [[46,17|40mm]] € ③
 
 > [!AUFGABEN|nr=3.9|zusammen] Schnell zahlen oder warten?
 > 4. Vergleiche ② und ③.
 >    <div class="bz"><b>a)</b> Berechne den Unterschied.</div>
 >
->    [[240,00 – 46,17|60mm]] = [[193,83|30mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Schreibe Theresa in einem Satz, wann Saitgig zahlen soll und warum.</div>
+>    <div class="bz"><b>b)</b> Empfiehl Theresa, wann Saitgig zahlen soll, und begründe mit einer Zahl.</div>
 >
 >    [[linien 2]]
 >    Lösung: Saitgig soll am 10. Tag zahlen, da das Nettoskonto um 193,83 € höher ist als die Zinsen.
@@ -51,11 +55,9 @@
 > [!AUFGABEN|nr=3.9|zusammen] Lohnt sich das immer?
 > Ein anderer Lieferer schreibt auf eine Rechnung über ebenfalls 9.520,00 €: „**1 %** Skonto innerhalb von 10 Tagen, Zahlungsziel **60 Tage**“.
 > 5. Prüfe, ob Saitgig auch hier am 10. Tag mit geliehenem Geld zahlen soll (9 % Zinsen). **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die drei Beträge.</div>
+>    <div class="bz"><b>a)</b> Berechne Überweisungsbetrag, Nettoskonto und Zinsen.</div>
 >
->    Überweisungsbetrag: [[9.520,00 – 95,20|60mm]] = [[9.424,80|30mm]] €\
->    Nettoskonto: [[95,20 : 1,19|60mm]] = [[80,00|30mm]] €\
->    Zinsen: [[9.424,80 · 9 · 50 : (100 · 360)|74mm]] = [[117,81|30mm]] €
+>    <div class="karo" data-n="5" style="height:25mm;--h:25mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Formuliere eine Regel, wann es sich lohnt, für das Skonto Geld zu leihen. Verwende die Wörter <b>Nettoskonto</b> und <b>Zinsen</b>.</div>
 >
@@ -86,5 +88,3 @@
 > Bleibt etwas übrig, lohnt es sich, das Konto zu überziehen und Skonto zu nutzen.
 >
 > **So antwortest du in der Prüfung:** „Es lohnt sich, da das Nettoskonto um … € höher ist als die Zinsen.“
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.9 ist geschafft. Die Übungen kannst du auch später machen.</div>

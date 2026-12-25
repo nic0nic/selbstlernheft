@@ -77,7 +77,8 @@ Kaufpreis 200.000,00 €, dazu 10 % für Notar, Grunderwerbsteuer und Makler. Mi
 
 Der Stellplatz kostet 100,00 € im Monat, dazu 19 % Umsatzsteuer.
 
-**a)** 100,00 + 19,00 = [[119,00]] €
+**a)** Umsatzsteuer: 100,00 · 19 : 100 = 19,00 €\
+100,00 + 19,00 = [[119,00]] €
 
 **b)**
 
@@ -90,5 +91,7 @@ an 5400 EMP | 100,00
 `5400 EMP` heißt „Erlöse aus Vermietung und Verpachtung“.
 
 **c)** [[100,00]] €. [[Die 19,00 € Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.]] Sie sind kein Ertrag.
+
+**Das muss drinstehen:** der Betrag ohne Umsatzsteuer und was mit der Umsatzsteuer passiert.
 
 **Typischer Fehler:** 119,00 € auf `5400 EMP` gebucht. Auf ein Ertragskonto gehört nur der Betrag ohne Umsatzsteuer.

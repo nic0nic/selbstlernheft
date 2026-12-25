@@ -9,7 +9,7 @@
 >    **b)** Belastung: 135,00 € Zinsen für das überzogene Konto.\
 >    **c)** Belastung: 14,50 € Gebühr für die Kontoführung.
 > 9. Ben sagt: „Beim Kontokorrentkredit zahlt man Zinsen für die ganze Kreditlinie.“ Beurteile die Aussage.
-> 10. Entscheide jeweils, ob sich der Kontokorrentkredit eignet, und begründe kurz.
+> 10. Entscheide jeweils, ob sich der Kontokorrentkredit eignet. Denke daran: Wer „entscheidet“, muss auch begründen.
 >
 >     **a)** Die Löhne sind heute fällig, die Kunden zahlen in 8 Tagen.\
 >     **b)** Saitgig kauft günstiges Holz, die Kunden zahlen in drei Wochen.\

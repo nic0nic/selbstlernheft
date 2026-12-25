@@ -7,8 +7,7 @@
 > Jemand kauft heute einen Goldbarren und verkauft ihn nach drei Jahren dem Händler zurück:
 >
 > <div class="karten k3"><div><b>Preise des Händlers heute</b><p>Er verkauft den Barren für 3.000,00 €.<br>Er kauft ihn für 2.850,00 € zurück.</p></div><div><b>Preise in drei Jahren</b><p>Sein Rückkaufpreis ist 8 % höher als der Rückkaufpreis heute.</p></div><div><b>Schließfach</b><p>Dort liegt der Barren.<br>Kosten: 60,00 € im Jahr</p></div></div>
-> 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Rechne untereinander und schreibe zu jedem Betrag, was er bedeutet. **(Hilfe)**\
->    Beginne so: Rückkaufpreis in drei Jahren = 2.850,00 € + 8 % davon = …
+> 1. Berechne den Gewinn oder Verlust nach den drei Jahren. Stelle deine Rechnung untereinander dar und bezeichne jeden Betrag. **(Hilfe)**
 >
 >    [[linien 7]]
 >    Lösung: siehe Lösung 4.3.1
@@ -29,15 +28,16 @@
 > 3. Prüfe das Angebot. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel Geld man für den Kauf insgesamt einsetzen muss.</div>
 >
->    [[200.000,00 + 20.000,00|64mm]] = [[220.000,00|30mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Berechne, wie viel in einem Jahr von der Miete übrig bleibt.</div>
 >
->    [[9.000,00 – 2.400,00|64mm]] = [[6.600,00|30mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>c)</b> Berechne die Rendite.</div>
 >
->    [[6.600,00 · 100 : 220.000,00|64mm]] = [[3|30mm]] %
+>    [[karo 3]]
+>    Lösung: 6.600,00 · 100 : 220.000,00 = 3 %
 
 > [!AUFGABEN|nr=4.3|zusammen] Gold und Immobilien im Vergleich
 > Grundstücke, Häuser und Wohnungen heißen zusammen **Immobilien**.
@@ -60,11 +60,11 @@
 > <p class="klein">Für andere Edelmetalle wie Silber und Platin gilt Ähnliches wie für Gold.</p>
 
 > [!AUFGABEN|nr=4.3|zusammen] Vermieten, was schon da ist
-> Eine Wohnung ist für Saitgig zu teuer. Angenommen, im Hof wäre aber ein **Stellplatz** für ein Auto frei. Die Inhaberin einer Töpferei in der Nachbarschaft möchte ihn mieten. Im Vertrag steht: 100,00 € im Monat, dazu 19 % Umsatzsteuer. Die Miete kommt jeden Monat auf das Bankkonto.
+> Angenommen, im Hof von Saitgig ist ein **Stellplatz** frei. Eine Töpferin mietet ihn für 100,00 € im Monat, dazu 19 % Umsatzsteuer. Sie überweist monatlich.
 > 5. Bearbeite die Miete für einen Monat. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne, wie viel die Mieterin überweist.</div>
 >
->    [[100,00 + 19,00|64mm]] = [[119,00|30mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Suche im Kontenplan das Konto für Erlöse aus Vermietung. Bilde den Buchungssatz für die Überweisung.</div>
 >
@@ -74,8 +74,10 @@
 >    4800 UST | 19,00
 >    ```
 >
->    <div class="bz"><b>c)</b> Gib an, wie viel Saitgig in diesem Monat an der Miete verdient. <span class="a" style="min-width:30mm">100,00</span> €</div>
->    <div class="bz">Begründe: <span class="a" style="min-width:120mm">Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.</span></div>
+>    <div class="bz"><b>c)</b> Gib an, wie viel Saitgig in diesem Monat an der Miete verdient, und begründe.</div>
+>
+>    [[linien 2]]
+>    Lösung: 100,00 €. Die Umsatzsteuer muss Saitgig an das Finanzamt weitergeben.
 
 > [!MERKE|zusammen|braucht=4.3.6] Sachwerte
 > - **Gold:** Der Händler zahlt beim Rückkauf weniger, als er beim Verkauf verlangt.

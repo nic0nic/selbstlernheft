@@ -8,7 +8,7 @@
 ### Hilfe 5.5.3 Was kauft Jakob?
 
 - Vergleiche die beiden Felder ohne Factoring, danach die beiden mit Factoring. Wo gibt es einen Unterschied, wo nicht?
-- Du kannst so anfangen: „Mit Factoring zahlt Jakob auf jeden Fall …“
+- Überlege, welcher Betrag bei Factoring feststeht, egal ob Zupfinger zahlt.
 
 # Lösungen
 

@@ -30,7 +30,7 @@
 >
 >    <div class="bz"><b>b)</b> Z kostet jedes Jahr 3.600,00 € Zinsen. Berechne die Zinsen für alle 5 Jahre.</div>
 >
->    [[5 · 3.600,00|44mm]] = [[18.000,00|32mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>c)</b> Begründe, warum Z am meisten Zinsen kostet. Verwende das Wort <b>Restschuld</b>.</div>
 >
@@ -42,18 +42,20 @@
 >
 > 3. Ordne die Namen den Varianten X, Y und Z zu.
 >
->    X: [[Abzahlungsdarlehen|45mm]] Y: [[Annuitätendarlehen|45mm]] Z: [[Festdarlehen|34mm]]
+>    X: [[Abzahlungsdarlehen|70mm]] Y: [[Annuitätendarlehen|70mm]]\
+>    Z: [[Festdarlehen|70mm]]
 
 > [!AUFGABEN|nr=3.5|zusammen] Bequem am Anfang, teuer am Ende
 > 4. In der Besprechung sagt Emil: „Nehmen wir Z, da zahlen wir im 1. Jahr am wenigsten.“ Vergleiche Z mit X.
 >
 >    <div class="bz"><b>a)</b> Berechne, um wie viel die Rate im 1. Jahr bei Z niedriger ist als bei X.</div>
 >
->    19.600,00 – [[3.600,00|32mm]] = [[16.000,00|32mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Berechne, um wie viel die Zinsen in 5 Jahren bei Z höher sind als bei X.</div>
 >
->    [[18.000,00|32mm]] – 10.800,00 = [[7.200,00|32mm]] €
+>    [[karo 3]]
+>    Lösung: 18.000,00 – 10.800,00 = 7.200,00 €
 
 > [!MERKE|zusammen] Darlehensarten
 > **Zinsen zahlt man immer für die Restschuld.** Je schneller sie sinkt, desto weniger Zinsen kostet das Darlehen.
@@ -69,5 +71,3 @@
 > **So antwortest du in der Prüfung (abgrenzen):** „Beim Abzahlungsdarlehen wird jedes Jahr gleich viel getilgt, beim Festdarlehen **dagegen** alles am Ende in einer Summe.“
 >
 > <p class="klein">Häuser werden meist mit einem Annuitätendarlehen bezahlt. So bleibt die Rate für die Familie immer gleich.</p>
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.5 ist geschafft. Die Übungen kannst du auch später machen.</div>

@@ -6,7 +6,7 @@ Aylin hat viermal so viel bestellt wie Ben. Teile die 5,00 € in fünf gleiche 
 
 ### Hilfe 2.9.3 Nebenkosten
 
-1. Beide Prozentsätze ergeben zusammen 100 %.
+1. Anteil des Grundstücks: Preis des Grundstücks · 100 : gesamter Kaufpreis. Beide Prozentsätze ergeben zusammen 100 %.
 2. Grunderwerbsteuer für das Grundstück: 7.000,00 · Prozentsatz : 100. Den Rest bekommt das Gebäude.
 
 ### Hilfe 2.9.5 Buchungssätze
@@ -34,9 +34,9 @@ Aylin: 5,00 · 80 : 100 = [[4,00]] €
 
 ### Lösung 2.9.3 Nebenkosten
 
-**a)** Grundstück: 40.000,00 : 200.000,00 · 100 = [[20]] %
+**a)** Grundstück: 40.000,00 · 100 : 200.000,00 = [[20]] %
 
-Gebäude: 160.000,00 : 200.000,00 · 100 = [[80]] %
+Gebäude: 160.000,00 · 100 : 200.000,00 = [[80]] %
 
 > [!RECHNUNG|zusammen|klasse=rechne]
 > | | b) in € | gesamt | Grundstück | Gebäude |

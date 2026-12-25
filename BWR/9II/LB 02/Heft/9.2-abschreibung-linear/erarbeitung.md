@@ -19,9 +19,9 @@
 >
 > 2. Verteile die AK gleichmäßig auf die Jahre der Nutzungsdauer. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Lies aus der Tabelle ab, wie viele Jahre Saitgig die CNC-Fräse nutzen kann: <span class="a" style="min-width:16mm">5</span> Jahre</div>
->    <div class="bz"><b>b)</b> Berechne den Betrag für ein Jahr.</div>
+>    <div class="bz"><b>b)</b> Berechne den Betrag ① für ein Jahr.</div>
 >
->    80.000,00 : [[5|16mm]] = [[16.000,00|36mm]] € ①
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 
 > [!NEUES WORT|zusammen] Abschreibung und Restbuchwert
 > Der Betrag ① ist die **Abschreibung**: So viel Wert verliert die Anlage in einem Jahr, und so viel Aufwand gehört in dieses Jahr. Was am Jahresende noch übrig ist, heißt **Restbuchwert**.
@@ -44,9 +44,9 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >    | Abschreibungssatz | 25 % | 20 % | 10 % | [[12,5 %]] |
 >
 >    <div class="bz"><b>a)</b> Berechne den Satz für 8 Jahre und trage ihn ein.</div>
->    <div class="bz"><b>b)</b> Begründe in einem Satz, warum der Satz kleiner wird, wenn die Nutzungsdauer länger ist.</div>
+>    <div class="bz"><b>b)</b> Begründe, warum der Satz kleiner wird, wenn die Nutzungsdauer länger ist.</div>
 >
->    [[linien 1]]
+>    [[linien 2]]
 >    Lösung: Die 100 % verteilen sich auf mehr Jahre, also ist der Teil für ein Jahr kleiner.
 
 > [!AUFGABEN|nr=2.3|zusammen] Es geht auch anders
@@ -54,7 +54,7 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 >
 > ![Zwei Linien: linear sinkt der Restbuchwert jedes Jahr um 16.000 Euro, degressiv um 24.000, 16.800 und 11.760 Euro|74%](../../Ressources/linear-degressiv.svg)
 >
-> 5. Vergleiche die beiden Linien. Kreuze an, ob die Aussagen stimmen.
+> 5. Beurteile die Aussagen mit Hilfe der beiden Linien.
 >
 >    ```richtigfalsch
 >    [x] Im ersten Jahr ist die degressive Abschreibung höher als die lineare.
@@ -73,5 +73,3 @@ Im **Liniendiagramm** entsteht eine gerade Linie. Deshalb heißt diese Methode *
 > - **Linear:** jedes Jahr der gleiche Betrag. **Degressiv:** jedes Jahr der gleiche Prozentsatz vom Restbuchwert. Steuerlich ist degressiv nur zeitweise erlaubt, zurzeit für Käufe vom 01.07.2025 bis 31.12.2027 (Stand 12/2026).
 > - **AfA** heißt **Absetzung für Abnutzung**. So nennt das Steuerrecht die Abschreibung.
 > - Grundstücke nutzen sich nicht ab. Sie werden **nicht** planmäßig abgeschrieben.
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.3 ist geschafft. Die Übungen kannst du auch später machen.</div>

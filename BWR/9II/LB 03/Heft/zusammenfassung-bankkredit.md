@@ -7,7 +7,7 @@
 > **Zinstage:** Monat 30 Tage, Jahr 360 Tage. Der erste Tag zählt nicht, der letzte zählt.
 
 > [!MERKE|zusammen|klasse=zf] 3.5 Darlehensarten
-> ![Drei Säulenbilder: Abzahlungsdarlehen, Annuitätendarlehen, Festdarlehen|70%](../../Ressources/darlehen-saeulen-namen.svg)
+> ![Drei Säulenbilder: Abzahlungsdarlehen, Annuitätendarlehen, Festdarlehen|82%](../../Ressources/darlehen-saeulen-namen.svg)
 >
 > | | Abzahlungsdarlehen | Annuitätendarlehen | Festdarlehen |
 > |---|---|---|---|

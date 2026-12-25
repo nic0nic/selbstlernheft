@@ -11,12 +11,12 @@
 >
 >    | | Leasing | Kauf mit Darlehen |
 >    |---|---|---|
->    | So viel zahlt Saitgig insgesamt. | [[96.000,00|30mm]] € | [[90.800,00|30mm]] € |
->    | So viele Jahre nutzt Saitgig die CNC-Fräse. | [[4|30mm]] | [[5|30mm]] |
->    | Eigentümer der CNC-Fräse ist … | [[Eulenried Leasing|38mm]] | [[Saitgig|38mm]] |
+>    | So viel zahlt Saitgig insgesamt. | [[96.000,00|34mm!important]] € | [[90.800,00|34mm!important]] € |
+>    | So viele Jahre nutzt Saitgig die CNC-Fräse. | [[4|34mm]] | [[5|34mm]] |
+>    | Eigentümer der CNC-Fräse ist … | [[Eulenried Leasing|45mm]] | [[Saitgig|45mm]] |
 >
 >    <p class="klein">Die Umsatzsteuer lassen wir in diesem Abschnitt weg.</p>
-> 2. Viele Unternehmen leasen, auch wenn ein Kauf billiger wäre. Entscheide, ob die Aussage ein Vorteil oder ein Nachteil des Leasings ist.
+> 2. Viele Unternehmen leasen, auch wenn ein Kauf billiger wäre. Gib zu jeder Aussage an, ob sie einen Vorteil oder einen Nachteil des Leasings nennt.
 >
 >    ```richtigfalsch werte=Vorteil/Nachteil
 >    [x] Am Anfang muss man nicht den ganzen Kaufpreis aufbringen.
@@ -35,7 +35,7 @@
 >
 > Der Staat will Vorhaben anstoßen, die es ohne ihn nicht gäbe. Was schon bestellt ist, fördert er deshalb nicht mehr. Den Antrag stellt man in der Regel über die Hausbank. Sicher ist die Förderung erst mit der Zusage.
 > 3. Für die CNC-Fräse gibt es einen Förderkredit. Er kostet in 5 Jahren 7.680,00 € Zinsen, das normale Darlehen 10.800,00 €. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel Saitgig mit dem Förderkredit spart: <span class="a" style="min-width:32mm">3.120,00</span> €</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel Saitgig mit dem Förderkredit spart: <span class="a" style="min-width:40mm">3.120,00</span> €</div>
 >    <div class="bz"><b>b)</b> Goran, der Leiter der Fertigung, will Zeit sparen: „Ich bestelle die Fräse heute, den Antrag stellen wir nächste Woche.“ Begründe, warum Saitgig dann keinen Förderkredit bekommt.</div>
 >
 >    [[linien 2]]
@@ -54,13 +54,13 @@
 > 5. Untersuche das Angebot. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Gebühr.</div>
 >
->    [[47.600,00 · 3 : 100|60mm]] = [[1.428,00|30mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Trage in den Zeitstrahl ein, wie viel Saitgig heute bekommt und an wen der Kunde später zahlt.</div>
 >
->    ![Zeitstrahl: heute zahlt Eulenried Factoring an Saitgig, in 90 Tagen zahlt der Kunde|92%](../../Ressources/factoring-zeit.svg)
+>    ![Zeitstrahl: heute zahlt Eulenried Factoring an Saitgig, in 90 Tagen zahlt der Kunde|78%](../../Ressources/factoring-zeit.svg)
 >
->    <div class="bz"><b>c)</b> Kreuze an, in welcher Lage Factoring hilft.</div>
+>    <div class="bz"><b>c)</b> Kreuze die Lage an, in der Factoring hilft. Nur eine Antwort ist richtig.</div>
 >
 >    ```ankreuzen
 >    [ ] Saitgig hat genug Geld auf dem Konto und wartet auf die Zahlung.

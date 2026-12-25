@@ -3,7 +3,7 @@
 > [!AUFGABEN|nr=2.1|zusammen] Eine Grafik auswerten
 > Fünf erfundene Instrumentenbauer haben ihre Investitionen zusammengezählt.
 >
-> ![Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung|60%](../../Ressources/investitionen-balken.svg)
+> ![Säulen: Investitionen vor zwei Jahren 200, letztes Jahr 240, dieses Jahr 300 Tausend Euro, aufgeteilt in Maschinen, Fahrzeuge und Büroausstattung|52%](../../Ressources/investitionen-balken.svg)
 >
 > Das ist ein **Säulendiagramm**. Verbindet eine Linie die Werte, heißt es **Liniendiagramm**.
 >
@@ -14,10 +14,10 @@
 >
 > 7. Ergänze die vier Lücken mit Hilfe der Grafik. **(Hilfe)**
 >
->     **a)** Die gesamten Investitionen sind von Jahr zu Jahr [[gestiegen|34mm]].\
->     **b)** In jedem Jahr floss das meiste Geld in die Anschaffung von [[Maschinen|34mm]].\
->     **c)** Für Büroausstattung wurde letztes Jahr [[gleich viel|34mm]] ausgegeben wie vor zwei Jahren.\
->     **d)** Dieses Jahr entfallen [[60|16mm]] % der Investitionen auf Maschinen.
+>     **a)** Die gesamten Investitionen sind von Jahr zu Jahr [[gestiegen|45mm]].\
+>     **b)** In jedem Jahr floss das meiste Geld in die Anschaffung von [[Maschinen|45mm]].\
+>     **c)** Für Büroausstattung wurde letztes Jahr [[gleich viel|45mm]] ausgegeben wie vor zwei Jahren.\
+>     **d)** Dieses Jahr entfallen [[60|20mm]] % der Investitionen auf Maschinen.
 > 8. Berechne den prozentualen Anstieg der gesamten Investitionen vom letzten auf dieses Jahr.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ohne Anlagen keine Gitarren
@@ -29,10 +29,10 @@
 >    Lackierkabine | Sie hält Staub vom frischen Lack fern.
 >    ```
 >
->    **b)** Die Trockenkammer fällt vier Wochen aus. Beschreibe in einem Satz die Folgen für Fertigung und Umsatz.
+>    **b)** Die Trockenkammer fällt vier Wochen aus. Beschreibe die Folgen für Fertigung und Umsatz.
 
 > [!AUFGABEN|nr=2.1|zusammen] Ziel und Art
-> 10. Leite zu jedem Fall ab, welches Investitionsziel Saitgig verfolgt. Schreibe jeweils: „Saitgig verfolgt ein … Ziel, da …“
+> 10. Leite zu jedem Fall ab, welches Investitionsziel Saitgig verfolgt.
 >
 >    **A** Der alte Lieferwagen wird durch ein Elektroauto ersetzt, das ohne Abgase fährt.\
 >    **B** Neue Werkbänke lassen sich in der Höhe verstellen. Niemand muss mehr gebückt arbeiten.\

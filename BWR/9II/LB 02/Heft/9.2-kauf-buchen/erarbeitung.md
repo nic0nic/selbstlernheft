@@ -19,20 +19,22 @@
 > Jakob gibt dir einen Auftrag: „Klär bitte, ob das alles auf ein Konto kommt oder ob wir die Fracht extra buchen.“
 
 > [!AUFGABEN|nr=2.5|zusammen] Was hat die Fräse gekostet?
-> 1. Berechne die AK der CNC-Fräse mit den Beträgen aus der Rechnung.
->    <div class="bz">Listenpreis – Rabatt + Fracht + Montage = <span class="a" style="min-width:36mm">80.000,00</span> € ①</div>
+> 1. Berechne die AK ① der CNC-Fräse mit den Beträgen aus der Rechnung.
+>
+>    [[karo 4]]
+>    Lösung: 80.000,00 – 4.000,00 + 1.500,00 + 2.500,00 = 80.000,00 €
 
 > [!AUFGABEN|nr=2.5|zusammen] Ein Konto oder zwei?
 > Maschinen haben das Konto `0700 MA`. Aylin aus der Buchhaltung gibt dir eine Regel mit: „Auf dem Konto einer Anlage müssen die **vollen AK** stehen.“
-> 2. Prüfe beide Möglichkeiten. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel jeweils auf <code>0700 MA</code> steht.</div>
+> 2. Vergleiche die zwei Wege mit ①. Entscheide nach Aylins Regel, welcher richtig ist. **(Hilfe)**
 >
 >    | | auf `0700 MA` | auf einem Aufwandskonto |
 >    |---|---|---|
->    | **Weg 1:** Fracht extra als Aufwand | [[78.500,00|32mm]] € | 1.500,00 € |
->    | **Weg 2:** alles auf ein Konto | [[80.000,00|32mm]] € | 0,00 € |
+>    | **Weg 1:** Fracht extra als Aufwand | 78.500,00 € | 1.500,00 € |
+>    | **Weg 2:** alles auf ein Konto | 80.000,00 € | 0,00 € |
 >
->    <div class="bz"><b>b)</b> Entscheide mit Aylins Regel, welcher Weg richtig ist: Weg <span class="a" style="min-width:14mm">2</span></div>
+>    [[linien 2]]
+>    Lösung: Weg 2, denn nur dort stehen die vollen AK von 80.000,00 € auf 0700 MA.
 
 > [!NEUES WORT|zusammen] Aktivierung
 > Erfasst man Kosten auf dem Konto einer Anlage, heißt das **Aktivierung**. Die AK stehen dann bei den Aktiva der Bilanz. Welches Konto passt, hängt von der Anlage ab:
@@ -43,11 +45,11 @@
 
 > [!AUFGABEN|nr=2.5|zusammen] Buchen wie beim Einkauf
 > **Auf Ziel** heißt: Saitgig bezahlt erst später und hat bis dahin Verbindlichkeiten (`4400 VE`). So buchst du Holz für 100,00 € netto: `6000 AWR` 100,00 und `2600 VORST` 19,00 an `4400 VE` 119,00. Bei einer Anlage steht statt des Aufwandskontos das Konto der Anlage.
-> 3. Im Buchungsprogramm steht schon ein Entwurf: `0700 MA` an `4400 VE` 95.200,00 €. Erkläre den Fehler in einem Satz.
+> 3. Im Buchungsprogramm steht schon ein Entwurf: `0700 MA` an `4400 VE` 95.200,00 €. Erkläre den Fehler.
 >
->    [[linien 1]]
+>    [[linien 2]]
 >    Lösung: Die Umsatzsteuer gehört nicht zu den AK, denn Saitgig bekommt sie als Vorsteuer zurück.
-> 4. Bilde den richtigen Buchungssatz. Du brauchst die AK ①, die Umsatzsteuer und den Rechnungsbetrag. **(Hilfe)**
+> 4. Bilde den richtigen Buchungssatz mit ①, der Umsatzsteuer und dem Rechnungsbetrag. **(Hilfe)**
 >
 >    ```buchung luecke
 >    0700 MA | 80.000,00
@@ -57,7 +59,7 @@
 
 > [!AUFGABEN|nr=2.5|zusammen] Eine Karte für jede Anlage
 > Zu jeder Anlage gehört eine **Anlagenkarte**, oft im Computer. Sie ist der Lebenslauf der Anlage: Was ist es, was hat es gekostet, was ist es noch wert?
-> 5. Die Karte für die CNC-Fräse ist schon angelegt, aber **zwei** Einträge sind falsch. Vergleiche mit der Rechnung und mit Aufgabe 2.5.4. Streiche die Fehler durch und schreibe daneben, was dort stehen muss.
+> 5. Die Karte für die CNC-Fräse ist schon angelegt, aber **zwei** Einträge sind falsch. Vergleiche mit der Rechnung und mit Aufgabe 2.5.4. Streiche die Fehler durch und berichtige sie.
 >
 >    | Anlagenkarte | Inventar-Nr. 57 | Berichtigung |
 >    |---|---|---|
@@ -83,5 +85,3 @@
 
 > [!VERKNÜPFUNG|klasse=vk]
 > Den Einkauf von Werkstoffen auf Ziel kennst du aus der 8. Klasse.
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.5 ist geschafft. Die Übungen kannst du auch später machen.</div>

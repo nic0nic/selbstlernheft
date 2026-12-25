@@ -2,7 +2,7 @@
 
 ### Hilfe 2.5.2 Zwei Wege
 
-Bei Weg 1 fehlt die Fracht auf dem Konto der Maschine. Ziehe sie von ① ab.
+Aylins Regel sagt: Auf `0700 MA` müssen die vollen AK stehen. Das ist der Betrag ①. Bei welchem Weg findest du ihn in der Spalte `0700 MA`?
 
 ### Hilfe 2.5.4 Buchungssatz
 
@@ -28,12 +28,9 @@ Dass wieder der Listenpreis herauskommt, ist Zufall: Der Rabatt ist so hoch wie 
 
 ### Lösung 2.5.2 Zwei Wege
 
-| a) | auf `0700 MA` | auf einem Aufwandskonto |
-|---|---|---|
-| **Weg 1** | [[78.500,00]] € | 1.500,00 € |
-| **Weg 2** | [[80.000,00]] € | 0,00 € |
+[[Weg 2 ist richtig, denn nur dort stehen die vollen AK von 80.000,00 € auf dem Konto der Maschine.]]
 
-**b)** Richtig ist [[Weg 2]]. Nur dort stehen die vollen AK ① auf dem Konto.
+**Das muss drinstehen:** „Weg 2“ und als Grund, dass auf `0700 MA` die vollen AK ① stehen. Auch richtig ist „Bei Weg 1 fehlen dort 1.500,00 € Fracht“.
 
 Ohne die Lieferung könnte Saitgig mit der Fräse nichts anfangen. Deshalb gehört die Fracht zu ihrem Wert.
 

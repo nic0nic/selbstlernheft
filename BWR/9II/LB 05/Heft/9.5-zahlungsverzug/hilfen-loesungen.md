@@ -60,6 +60,8 @@ Forderung 14.280,00 €, 45 Tage, Basiszinssatz 2,00 %. Dreiklinger ist ein Unte
 
 **c)** [[Ja. 196,35 € sind mehr als die 160,65 €, die Jakob der Bank zahlt.]]
 
+**Das muss drinstehen:** ja, und der Vergleich der beiden Beträge.
+
 Jakob darf also fürs Warten Geld verlangen und muss nicht draufzahlen.
 
 ### Lösung 5.1.4 Die Mahnung

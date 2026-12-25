@@ -14,7 +14,7 @@
 >
 >    **a)** Berechne, wie viel die Aktien in den zwei Jahren zusammen gebracht haben.\
 >    **b)** Berechne die Zinsen, wenn er die Banklastschrift beim Kauf zwei Jahre zu 3 % im Jahr angelegt hätte. Die Zinsen werden jedes Jahr ausgezahlt.\
->    **c)** Entscheide, was diesmal besser war, und gib den Unterschied in Euro an.
+>    **c)** Entscheide, was diesmal besser war, und begründe mit dem Unterschied in Euro.
 
 > [!AUFGABEN|nr=4.7|zusammen] Alles durcheinander
 > 8. Bilde bei Saitgig zu jedem Vorgang den Buchungssatz. Bei Aktien betragen die Spesen 1 %. **(Hilfe)**

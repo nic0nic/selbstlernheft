@@ -29,7 +29,7 @@
 >
 > 3. Trage ein, wie viele Tage in jedem Monat zählen. Prüfe, ob zusammen 75 herauskommen.
 >
->    ![Zeitstrahl vom 10. März bis zum 25. Mai, in jedem Monat ein Feld für die Zahl der Tage|96%](../../Ressources/zinstage.svg)
+>    ![Zeitstrahl vom 10. März bis zum 25. Mai, in jedem Monat ein Feld für die Zahl der Tage|84%](../../Ressources/zinstage.svg)
 
 > [!AUFGABEN|nr=3.4|zusammen] Rückwärts rechnen
 > Was du entwickelt hast, heißt **Tageszinsformel**: Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span>
@@ -38,11 +38,12 @@
 > 4. Finde den Zinssatz heraus.
 >    <div class="bz"><b>a)</b> Berechne, wie viel Zinsen es bei einem Zinssatz von 1 % gewesen wären.</div>
 >
->    [[30.000,00 · 1 · 60 : (100 · 360)|75mm]] = [[50,00|24mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Berechne, wie oft dieser Betrag in 350,00 € steckt.</div>
+>    <div class="bz"><b>b)</b> Berechne, wie oft dieser Betrag in 350,00 € steckt, und gib den Zinssatz an.</div>
 >
->    350,00 : [[50,00|24mm]] = [[7|16mm]], der Zinssatz war also [[7|16mm]] %.
+>    [[karo 3]]
+>    Lösung: 350,00 : 50,00 = 7, der Zinssatz war 7 %
 
 > [!AUFGABEN|nr=3.4|zusammen] Drei Formeln, ein Muster
 > Der Weg aus Aufgabe 3.4.4 steht als Formel im mittleren Kästchen. Die beiden anderen sind genauso gebaut. Schau, welche Größe gesucht ist und welche beiden unten stehen.
@@ -51,7 +52,8 @@
 >    <div class="karten k3"><div><b>Kapital gesucht</b><p>K = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">p · t</span></span></span></p></div><div><b>Zinssatz gesucht</b><p>p = <span class="bruch"><span>Z · 100 · 360</span><span>K · t</span></span></p></div><div><b>Tage gesucht</b><p>t = <span class="bruch"><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">Z · 100 · 360</span></span><span><span class="a" style="min-width:32mm;height:6.5mm;border:0;margin:0">K · p</span></span></span></p></div></div>
 > 6. Prüfe deine Formel für die Tage am Holzkredit: 24.000,00 €, 6 %, 300,00 € Zinsen. Welche Zahl muss herauskommen?
 >
->    t = <span class="bruch"><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">300,00 · 100 · 360</span></span><span><span class="a" style="min-width:42mm;height:6.5mm;border:0;margin:0">24.000,00 · 6</span></span></span> = [[75|20mm]] Tage
+>    [[karo 3]]
+>    Lösung: t = 300,00 · 100 · 360 : (24.000,00 · 6) = 75 Tage
 
 > [!MERKE|zusammen|braucht=3.4.10] Tageszinsen
 > <p class="formel">Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span></p>

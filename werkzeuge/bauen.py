@@ -221,12 +221,24 @@ def aufgabennummern(md):
     return out
 
 
+def verschluckt(md):
+    """Aufgaben, bei denen nach „Lösung:“ eines Schreibfelds noch Inhalt kommt: Der ginge beim Umwandeln verloren."""
+    out = []
+    for m in re.finditer(r'^> \[!AUFGABEN\|([^\]]*)\].*\n((?:>.*\n?)*)', md, flags=re.M):
+        p, teile = re.search(r'nr=([\d.]+)', m[1]), re.split(r'^> (\d+)\. ', m[2], flags=re.M)
+        for n, t in zip(teile[1::2], teile[2::2]):
+            if re.search(r'\[\[(?:karo|linien) [\d.]+\]\]\s*\n(?:>\s*\n)*>\s*Lösung:.*\n(?:>\s*\n)+>\s*(?!Lösung:)\S', t):
+                out.append(f'{p[1]}.{n}')
+    return out
+
+
 def pruefen(heft, hilfen, loesungen):
     nr = aufgabennummern(heft + '\n')
     alle = [n for n, _ in nr]
     f = [f'{n} doppelt' for n in set(alle) if alle.count(n) > 1]
     H, L = re.findall(r'^### Hilfe ([\d.]+)', hilfen, flags=re.M), re.findall(r'^### Lösung ([\d.]+)', loesungen, flags=re.M)
     f += [f'Lösung {n} fehlt' for n in alle if n not in L] + [f'Lösung {n} ohne Aufgabe' for n in L if n not in alle]
+    f += [f'Text nach dem Schreibfeld in {n} geht verloren (mittleres Feld als <div class="karo"> bzw. "ab" schreiben)' for n in verschluckt(heft + '\n')]
     f += [f'Hilfe {n} fehlt' for n, h in nr if h and n not in H] + [f'Hilfe {n} ohne „(Hilfe)“ im Heft' for n in H if (n, True) not in nr]
     print(f'{len(alle)} Aufgaben, {len(H)} Hilfen, {len(L)} Lösungen' + (': ' + '; '.join(f) if f else ', Verweise stimmen'), flush=True)
     return f

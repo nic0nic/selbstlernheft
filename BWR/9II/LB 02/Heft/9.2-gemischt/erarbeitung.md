@@ -19,7 +19,7 @@
 
 > [!AUFGABEN|nr=2.12|zusammen] Vor dem Kauf (auf dem Block)
 > Hier läuft alles so ab wie in der Abschlussprüfung. Plane bis zum Selbsttest ungefähr 45 Minuten ein, am besten an einem neuen Tag.
-> 1. Leite aus dem Fall ein **soziales** und ein **ökonomisches** Investitionsziel ab. Schreibe zu jedem einen Satz mit „da“. **(Hilfe)**
+> 1. Leite aus dem Fall ein **soziales** und ein **ökonomisches** Investitionsziel ab. **(Hilfe)**
 > 2. Berechne die Anschaffungskosten der Absauganlage. Zur Kontrolle: Es müssen 24.000,00 € herauskommen. **(Hilfe)**
 > 3. Saitgig nutzt die Anlage 6 Jahre. Der Zinssatz für die kalkulatorischen Zinsen beträgt 3 %. Weil weniger nachgearbeitet wird, bringt die Anlage 3.640,00 € zusätzlichen Gewinn im Jahr. Berechne die Amortisationszeit. Zum Rückfluss gehören die Abschreibung, die kalkulatorischen Zinsen und der zusätzliche Gewinn. Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3. **(Hilfe)**
 > 4. Eine andere Anlage würde nur 22.000,00 € kosten. Nenne **zwei** Gründe aus der Übersicht, trotzdem die Anlage von Kolbinger zu nehmen.
@@ -38,14 +38,14 @@
 >    | Bezeichnung: Absauganlage | Konto: `0700 MA` | Nutzungsdauer: 6 Jahre, linear |
 >    | **Datum** | **Abschreibung in €** | **Restbuchwert in €** |
 >    | 06.10.{{GJ}} (Kauf) | – | [[24.000,00|36mm]] |
->    | 31.12.{{GJ}} | ① [[1.000,00|32mm]] | ② [[23.000,00|36mm]] |
->    | 31.12.{{GJ+1}} | [[4.000,00|32mm]] | [[19.000,00|36mm]] |
+>    | 31.12.{{GJ}} | ① [[1.000,00|34mm!important]] | ② [[23.000,00|34mm!important]] |
+>    | 31.12.{{GJ+1}} | [[4.000,00|34mm]] | [[19.000,00|36mm]] |
 > 7. Bilde auf dem Block die Buchungssätze zum 31.12.{{GJ}}. **(Hilfe)**
 >    <div class="bz"><b>a)</b> die Abschreibung ①</div>
 >    <div class="bz"><b>b)</b> den Abschluss des Kontos <code>0700 MA</code> mit dem Restbuchwert ② (nur diese Anlage)</div>
 
 > [!AUFGABEN|nr=2.12|zusammen] Selbsttest: Sitzt alles?
-> 8. Kreuze an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
+> 8. Beurteile die Aussagen A bis J: Kreuze richtig oder falsch an. In der Lösung steht bei jedem Satz, wo du nachlesen kannst.
 >
 >    ```richtigfalsch
 >    [x] A: Eine Ersatzinvestition löst eine alte Anlage ab.
@@ -59,5 +59,3 @@
 >    [ ] I: Das Konto 0700 MA wird über 8020 GUV abgeschlossen.
 >    [x] J: Eine Maschine, die nach der Nutzungsdauer weiterläuft, bleibt mit 1,00 € in den Büchern.
 >    ```
-
-**Geschafft!** Du hast eine Anlage vom Angebot bis in die Bilanz begleitet. Bei acht oder mehr richtigen Sätzen sitzt der Stoff.

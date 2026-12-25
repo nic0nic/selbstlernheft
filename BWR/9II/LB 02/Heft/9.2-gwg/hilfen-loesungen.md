@@ -62,6 +62,7 @@ soll: 4400 VE | 540,00
 soll: 2800 BK | 800,00
 soll: 2880 KA | 251,00
 haben: 6540 ABGWG | 1.591,00
+summe: ja
 ```
 
 **b)**

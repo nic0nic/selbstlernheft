@@ -22,9 +22,8 @@ titel: 0840 FP
 soll: 4400 VE | 36.000,00
 haben: 6520 ABSA | 2.500,00
 haben: 8010 SBK | 33.500,00
+summe: ja
 ```
-
-Vor den 36.000,00 € darf auch `2800 BK` stehen. Die Aufgabe sagt nicht, wie der Kombi bezahlt wurde.
 
 **c)**
 
@@ -55,9 +54,9 @@ an 0700 MA | 1.499,00
 
 ### Lösung 2.7.10 Richtig oder falsch
 
-| Satz | Antwort | Berichtigung |
+| Satz | Antwort | Berichtigung oder Grund |
 |---|---|---|
 | A | [[falsch]] | Die Abschreibung ist Aufwand und steht im Soll. |
 | B | [[falsch]] | Es fließt kein Geld. Bezahlt wurde die Anlage schon beim Kauf. |
-| C | [[richtig]] | |
+| C | [[richtig]] | Der Saldo ist das, was nach der Abschreibung noch auf dem Konto steht. |
 | D | [[falsch]] | `6520 ABSA` ist ein Aufwandskonto und wird über `8020 GUV` abgeschlossen. |

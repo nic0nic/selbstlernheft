@@ -16,8 +16,9 @@
 > 1. Untersuche das Angebot der Flussperle Direktbank (3,9 % Zinsen, 3 % Disagio). **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne die Zinsen für ein Jahr und dann für 5 Jahre.</div>
 >
->    1 Jahr: [[80.000,00 · 3,9 : 100|52mm]] = [[3.120,00|30mm]] €\
->    5 Jahre: [[5 · 3.120,00|52mm]] = [[15.600,00|30mm]] € ①
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Zinsen für 5 Jahre: [[15.600,00|40mm]] € ①
 >
 >    <div class="bz"><b>b)</b> Berechne, wie viel Geld die Bank auszahlt.</div>
 >
@@ -40,7 +41,8 @@
 >
 >    <div class="bz"><b>b)</b> Bei Flussperle bestehen die Kreditkosten aus ① und ②. Prüfe das mit einer Rechnung.</div>
 >
->    ① [[15.600,00|32mm]] + ② [[2.400,00|32mm]] = [[18.000,00|32mm]] €
+>    [[karo 3]]
+>    Lösung: ① 15.600,00 + ② 2.400,00 = 18.000,00 €
 
 > [!AUFGABEN|nr=3.6|zusammen|klasse=werte] Gleich teuer. Auch gleich gut?
 > Im Supermarkt vergleichst du zwei Packungen über den Preis für je 100 g. Genauso kannst du Kredite vergleichen: über die Kosten für **je 100 €, die Saitgig wirklich bekommt**.
@@ -49,28 +51,29 @@
 >    | | Donau | Flussperle |
 >    |---|---|---|
 >    | Kreditkosten | 18.000,00 € | 18.000,00 € |
->    | So viel Geld bekommt Saitgig wirklich ③. | [[80.000,00]] € | [[77.600,00]] € |
->    | Kosten für je 100 € in 5 Jahren | [[22,50]] € | [[23,20]] € |
->    | **Kosten für je 100 € in 1 Jahr** | [[4,50]] € | [[4,64]] € |
+>    | So viel Geld bekommt Saitgig wirklich ③. | [[80.000,00|34mm!important]] € | [[77.600,00|34mm!important]] € |
+>    | Kosten für je 100 € in 5 Jahren | [[22,50|34mm!important]] € | [[23,20|34mm!important]] € |
+>    | **Kosten für je 100 € in 1 Jahr** | [[4,50|34mm!important]] € | [[4,64|34mm!important]] € |
 >
 >    <p class="klein">Kommt bei beiden Banken 22,50 € heraus? Dann hast du bei Flussperle mit dem falschen Betrag gerechnet.</p>
 
 > [!AUFGABEN|nr=3.6|zusammen] Dein Weg als Formel
-> Kosten für je 100 € in einem Jahr sind nichts anderes als Prozent im Jahr. Du hast also einen Zinssatz berechnet, in dem **alle** Kreditkosten stecken. Er heißt **effektiver Zinssatz**, das heißt: tatsächlicher Zinssatz.
+> Kosten für je 100 € in einem Jahr sind Prozent im Jahr. Du hast also einen Zinssatz berechnet, in dem **alle** Kreditkosten stecken. Er heißt **effektiver** (tatsächlicher) **Zinssatz**.
 >
 > Den normalen Zinssatz berechnet man so: p = <span class="bruch"><span>Zinsen · 100 · 360</span><span>Kapital · Tage</span></span>
 > 4. Baue daraus die Formel für den effektiven Zinssatz. **(Hilfe)**
->    <div class="bz"><b>a)</b> Du hast in Aufgabe 3.6.3 nicht mit den Zinsen und nicht mit dem ganzen Kredit gerechnet. Gib an, was du stattdessen genommen hast.</div>
+>    <div class="bz"><b>a)</b> Du hast in 3.6.3 nicht mit den Zinsen und nicht mit dem ganzen Kredit gerechnet. Gib an, was du stattdessen genommen hast.</div>
 >
->    statt Zinsen: [[Kreditkosten|48mm]] statt Kapital: [[Auszahlungsbetrag|48mm]]
+>    statt Zinsen: [[Kreditkosten|55mm]] statt Kapital: [[Auszahlungsbetrag|55mm]]
 >
 >    <div class="bz"><b>b)</b> Schreibe die neue Formel auf.</div>
 >
 >    effektiver Zinssatz = <span class="bruch"><span><span class="a" style="min-width:72mm;height:6.5mm;border:0;margin:0">Kreditkosten · 100 · 360</span></span><span><span class="a" style="min-width:72mm;height:6.5mm;border:0;margin:0">Auszahlungsbetrag · Tage</span></span></span>
 >
->    <div class="bz"><b>c)</b> Mach die Probe mit Flussperle. 5 Jahre sind 5 · 360 = 1.800 Tage. Kommt derselbe Wert heraus wie in Aufgabe 3.6.3?</div>
+>    <div class="bz"><b>c)</b> Mach die Probe mit Flussperle (5 · 360 = 1.800 Tage). Vergleiche mit 3.6.3.</div>
 >
->    <span class="bruch"><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">18.000,00 · 100 · 360</span></span><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">77.600,00 · 1.800</span></span></span> = [[4,64|24mm]] %
+>    [[karo 3]]
+>    Lösung: 18.000,00 · 100 · 360 : (77.600,00 · 1.800) = 4,64 %
 
 > [!AUFGABEN|nr=3.6|zusammen|klasse=geld] Das dritte Angebot
 > 5. Untersuche nun die Brückenstein Bank (4,1 % Zinsen, 1 % Disagio, 1.800 Tage).
@@ -87,23 +90,24 @@
 >
 >    <div class="bz"><b>b)</b> Berechne den effektiven Zinssatz. Runde auf zwei Stellen nach dem Komma.</div>
 >
->    <span class="bruch"><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">17.200,00 · 100 · 360</span></span><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">79.200,00 · 1.800</span></span></span> = [[4,34|24mm]] %
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>c)</b> Erstelle die Rangliste für Jakob. Schreibe den effektiven Zinssatz dazu.</div>
+>    <div class="bz"><b>c)</b> Erstelle die Rangliste für Jakob. Gib zu jeder Bank den effektiven Zinssatz an.</div>
 >
->    1: [[Brückenstein, 4,34 %|50mm]] 2: [[Donau, 4,50 %|46mm]] 3: [[Flussperle, 4,64 %|46mm]]
+>    1: [[Brückenstein, 4,34 %|50mm]] 2: [[Donau, 4,50 %|50mm]] 3: [[Flussperle, 4,64 %|50mm]]
 
 > [!AUFGABEN|nr=3.6|zusammen] Das Kleingedruckte
 > Im Angebot der Brückenstein Bank steht ganz unten: „Voraussetzung ist ein Konto bei uns für 15,00 € im Monat.“
 > 6. Prüfe, ob die Rangliste dann noch stimmt.
 >    <div class="bz"><b>a)</b> Berechne, wie viel das Konto in 5 Jahren kostet und wie hoch die gesamten Kreditkosten damit sind.</div>
 >
->    Konto: [[60 · 15,00|36mm]] = [[900,00|26mm]] €\
->    Kreditkosten: 17.200,00 + [[900,00|26mm]] = [[18.100,00|32mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Berechne den effektiven Zinssatz neu und gib an, welche Bank jetzt vorn liegt.</div>
 >
->    <span class="bruch"><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">18.100,00 · 100 · 360</span></span><span><span class="a" style="min-width:60mm;height:6.5mm;border:0;margin:0">79.200,00 · 1.800</span></span></span> = [[4,57|24mm]] % Vorn liegt [[die Donau-Kreditbank|46mm]].
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Bank vorn: [[die Donau-Kreditbank|70mm]]
 
 > [!MERKE|zusammen|neue-seite|braucht=3.6.7, 3.6.8, 3.6.9, 3.11.5] Effektiver Zinssatz
 > <p class="formel">effektiver Zinssatz in % = <span class="bruch"><span>Kreditkosten · 100 · 360</span><span>Auszahlungsbetrag · Tage</span></span></p>
@@ -114,5 +118,3 @@
 > **Günstiger ist das Angebot mit dem niedrigeren effektiven Zinssatz.** Die Zahl ist aber nur so gut wie die Kosten, die man einrechnet. Unsere Formel kennt nur Zinsen und Disagio.
 >
 > <p class="klein">Die Formel gilt nur, wenn der ganze Kredit erst am Ende getilgt wird, also beim Festdarlehen.</p>
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 3.6 ist geschafft. Die Übungen kannst du auch später machen.</div>

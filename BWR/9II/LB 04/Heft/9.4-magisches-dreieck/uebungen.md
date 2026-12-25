@@ -1,7 +1,7 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=4.1|zusammen] Was ist den Leuten wichtig?
-> **Freiwilliges Training:** Hier festigst du die Fachwörter. Wenn sie dir noch schwerfallen, lohnt sich das besonders.
+> **Freiwilliges Training** zu den Fachwörtern.
 > 8. Gib zu jedem Satz das passende Fachwort an: **Liquidität, Sicherheit, Rendite, ökologisch, sozial** oder **ethisch**. Jedes kommt genau einmal vor.
 >
 >    **A** „Aus jedem angelegten Euro soll möglichst viel werden.“\
@@ -27,10 +27,10 @@
 >     **b)** Berechne, wie viel Euro ihres Geldes auf gesetzlich geschützten Konten liegen. **(Hilfe)**
 
 > [!AUFGABEN|nr=4.1|zusammen] Lottes Gitarre
-> 11. Lotte hat 800,00 € geschenkt bekommen. In sechs Monaten will sie sich davon eine Gitarre kaufen. Ihre Bank bietet Tagesgeld, Festgeld für neun Monate und Aktien. Entscheide dich für eine Anlage und erkläre, warum die beiden anderen nicht passen.
+> 11. Lotte hat 800,00 € geschenkt bekommen. In sechs Monaten will sie sich davon eine Gitarre kaufen. Ihre Bank bietet Tagesgeld, Festgeld für neun Monate und Aktien. Entscheide dich für eine Anlage. Denke daran: Wer „entscheidet“, muss auch begründen. Erkläre dabei, warum die beiden anderen nicht passen.
 
 > [!AUFGABEN|nr=4.1|zusammen] Stimmt das?
-> 12. Gib an, welche Sätze richtig und welche falsch sind. Berichtige die falschen. **(Hilfe)**
+> 12. Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Berichtige die falschen Aussagen. **(Hilfe)**
 >
 >     **A** Wer 80.000 € Tagesgeld bei einer Bank und 80.000 € bei einer anderen Bank hat, ist mit dem ganzen Geld geschützt.\
 >     **B** Aktien sind eine sichere Anlage, weil man sie an jedem Börsentag verkaufen kann.\

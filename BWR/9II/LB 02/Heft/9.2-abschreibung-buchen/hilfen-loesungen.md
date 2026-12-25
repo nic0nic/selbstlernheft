@@ -45,10 +45,12 @@ titel: 0700 MA
 soll: 4400 VE | 80.000,00
 haben: 6520 ABSA | 12.000,00
 haben: 8010 SBK | 68.000,00
+summe: ja
 ---
 titel: 6520 ABSA
 soll: 0700 MA | 12.000,00
 haben: 8020 GUV | 12.000,00
+summe: ja
 zeilen: 2
 ```
 

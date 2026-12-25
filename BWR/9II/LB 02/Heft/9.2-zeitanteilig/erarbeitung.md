@@ -6,7 +6,10 @@
 > [!AUFGABEN|nr=2.6|zusammen] Die Regel entdecken
 > Aylin zeigt dir vier andere Anlagen. Jede verliert in einem vollen Jahr 12.000,00 € an Wert. Drei Beträge sind schon richtig berechnet.
 > 1. Finde heraus, wie viele Monate jeweils gezählt wurden. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne die Abschreibung für einen Monat: 12.000,00 : 12 = <span class="a" style="min-width:30mm">1.000,00</span> €</div>
+>    <div class="bz"><b>a)</b> Berechne die Abschreibung für einen Monat.</div>
+>
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
 >    <div class="bz"><b>b)</b> Trage bei den ersten drei Anlagen die Zahl der Monate ein.</div>
 >
 >    | gekauft am | Abschreibung im ersten Jahr | gezählte Monate |
@@ -14,7 +17,7 @@
 >    | 03.01.{{GJ}} | 12.000,00 € | [[12|18mm]] |
 >    | 28.04.{{GJ}} | 9.000,00 € | [[9|18mm]] |
 >    | 20.12.{{GJ}} | 1.000,00 € | [[1|18mm]] |
->    | 05.09.{{GJ}} | [[4.000,00|32mm]] € | [[4|18mm]] |
+>    | 05.09.{{GJ}} | [[4.000,00|34mm!important]] € | [[4|18mm]] |
 > 2. Kreuze die Regel an, die zu allen drei Beispielen passt.
 >
 >    ```ankreuzen
@@ -28,10 +31,10 @@
 
 > [!AUFGABEN|nr=2.6|zusammen] Acht oder neun?
 > 4. Berechne die Abschreibung der CNC-Fräse für das Jahr {{GJ}}. **(Hilfe)**
->    <div class="bz"><b>a)</b> Entscheide, wer richtig gezählt hat: <span class="a" style="min-width:24mm">Ben</span></div>
->    <div class="bz"><b>b)</b> Rechne mit den richtigen Monaten.</div>
+>    <div class="bz"><b>a)</b> Gib an, wer richtig gezählt hat: <span class="a" style="min-width:24mm">Ben</span></div>
+>    <div class="bz"><b>b)</b> Berechne die Abschreibung ① mit den richtigen Monaten. Rechne zuerst mal die Monate und teile dann durch 12, sonst musst du runden.</div>
 >
->    16.000,00 · [[9|16mm]] : 12 = [[12.000,00|36mm]] € ①
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 
 > [!AUFGABEN|nr=2.6|zusammen] Die Anlagenkarte weiterführen
 > Auf der Anlagenkarte steht, was eine Anlage am Ende jedes Jahres noch wert ist. Dieser Wert heißt **Restbuchwert**.
@@ -40,19 +43,20 @@
 >    | Datum | Abschreibung in € | Restbuchwert in € |
 >    |---|---|---|
 >    | 10.04.{{GJ}} (Kauf) | – | 80.000,00 |
->    | 31.12.{{GJ}} | ① [[12.000,00|32mm]] | [[68.000,00|36mm]] |
->    | 31.12.{{GJ+1}} | [[16.000,00|32mm]] | [[52.000,00|36mm]] |
->    | 31.12.{{GJ+2}} | [[16.000,00|32mm]] | [[36.000,00|36mm]] |
->    | 31.12.{{GJ+3}} | [[16.000,00|32mm]] | [[20.000,00|36mm]] |
->    | 31.12.{{GJ+4}} | [[16.000,00|32mm]] | [[4.000,00|36mm]] |
-> 6. Fünf Kalenderjahre sind vorbei und es ist noch etwas übrig. Kläre, warum. **(Hilfe)**
+>    | 31.12.{{GJ}} | ① [[12.000,00|34mm!important]] | [[68.000,00|36mm]] |
+>    | 31.12.{{GJ+1}} | [[16.000,00|34mm]] | [[52.000,00|36mm]] |
+>    | 31.12.{{GJ+2}} | [[16.000,00|34mm]] | [[36.000,00|36mm]] |
+>    | 31.12.{{GJ+3}} | [[16.000,00|34mm]] | [[20.000,00|36mm]] |
+>    | 31.12.{{GJ+4}} | [[16.000,00|34mm]] | [[4.000,00|36mm]] |
+> 6. Fünf Kalenderjahre sind vorbei und es ist noch etwas übrig. Finde heraus, warum. **(Hilfe)**
 >    <div class="bz"><b>a)</b> 5 Jahre Nutzungsdauer sind 60 Monate. Berechne, wie viele davon bis zum 31.12.{{GJ+4}} gezählt wurden: die Monate im ersten Jahr und vier volle Jahre.</div>
 >
->    [[9|14mm]] + 4 · 12 = [[57|16mm]] Monate
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <div class="bz"><b>b)</b> Berechne die Abschreibung für die Monate, die noch fehlen. Sie gehört in das Jahr {{GJ+5}}.</div>
 >
->    16.000,00 · [[3|16mm]] : 12 = [[4.000,00|36mm]] €
+>    [[karo 3]]
+>    Lösung: 16.000,00 · 3 : 12 = 4.000,00 €
 
 > [!MERKE|zusammen|braucht=2.6.7, 2.6.8, 2.6.9, 2.6.10] Zeitanteilige Abschreibung
 > **Im ersten Jahr zählen nur die Monate, in denen die Anlage da ist. Der Monat des Kaufs zählt ganz, egal an welchem Tag gekauft wurde.** So schreibt es das Steuerrecht vor.

@@ -31,9 +31,9 @@
 >
 >    | | Alpenquell | Isarwerk |
 >    |---|---|---|
->    | a) Berechne den Preis für alle 200 Aktien. | [[3.600,00|30mm]] € | [[5.000,00|30mm]] € |
->    | b) So viel hat die Bank mehr abgebucht. | [[36,00|30mm]] € | [[50,00|30mm]] € |
->    | c) So viel Prozent vom Preis aus a) sind das. | [[1|30mm]] % | [[1|30mm]] % |
+>    | a) Berechne den Preis für alle 200 Aktien. | [[3.600,00|34mm!important]] € | [[5.000,00|34mm!important]] € |
+>    | b) So viel hat die Bank mehr abgebucht. | [[36,00|34mm!important]] € | [[50,00|34mm!important]] € |
+>    | c) So viel Prozent vom Preis aus a) sind das. | [[1|34mm!important]] % | [[1|34mm!important]] % |
 
 > [!MERKE|zusammen|klasse=geld doppelt|braucht=4.5.3, 4.5.4] Aktienkauf: ein Schema
 > Bank und Börse verlangen für ihre Arbeit **Spesen**. In diesem Heft sind das immer 1 % vom Kurswert.\
@@ -53,17 +53,18 @@
 > [!AUFGABEN|nr=4.5|zusammen|klasse=geld doppelt] Die dritte Aktie
 > Jakob möchte noch 40 Aktien der Donautal Medizintechnik AG. Der Stückkurs beträgt 80,00 €.
 > 3. Prüfe, ob das Geld reicht.
->    <div class="bz"><b>a)</b> Schreibe die Abrechnung als Schema auf, mit den Kreiszahlen ①, ② und ③.</div>
+>    <div class="bz"><b>a)</b> Stelle die Abrechnung als Schema dar und kennzeichne die Beträge mit ①, ② und ③.</div>
 >
 >    | | | Prozent | Donautal |
 >    |---|---|---|---|
->    | [[ ]] | [[Kurswert (40 · 80,00) ①]] | [[100 %]] | [[3.200,00 €]] |
->    | [[+]] | [[Spesen ②]] | [[1 %]] | [[32,00 €]] |
->    | [[=]] | [[Banklastschrift ③]] | [[101 %]] | [[3.232,00 €]] |
+>    | [[ ]] | [[Kurswert (40 · 80,00) ①]] | [[100 %]] | [[3.200,00 €|34mm]] |
+>    | [[+]] | [[Spesen ②]] | [[1 %]] | [[32,00 €|34mm]] |
+>    | [[=]] | [[Banklastschrift ③]] | [[101 %]] | [[3.232,00 €|34mm]] |
 >
 >    <div class="bz"><b>b)</b> Für Alpenquell hat die Bank 3.636,00 € abgebucht, für Isarwerk 5.050,00 €. Berechne, was von den 12.000,00 € nach allen drei Käufen übrig bleibt.</div>
 >
->    [[12.000,00 – 3.636,00 – 5.050,00 – 3.232,00|96mm]] = [[82,00|26mm]] €
+>    [[karo 3]]
+>    Lösung: 12.000,00 – 3.636,00 – 5.050,00 – 3.232,00 = 82,00 €
 
 > [!AUFGABEN|nr=4.5|zusammen] Rückwärts gerechnet
 > Miriam hat privat 100 Aktien gekauft. Sie weiß nur noch, dass 2.828,00 € abgebucht wurden.
@@ -71,8 +72,6 @@
 >
 >    [[linien 4]]
 >    Lösung: 2.828,00 : 101 · 100 = 2.800,00 € Kurswert, 2.800,00 : 100 = 28,00 € Stückkurs
-
-<div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
 
 > [!AUFGABEN|nr=4.5|zusammen] Teil B: Zwei Vorschläge für die Buchung
 > Jakob will die Aktien jahrelang behalten. Sie gehören deshalb zum Anlagevermögen, wie eine Maschine. Das Konto heißt `1500 WP` (Wertpapiere des Anlagevermögens). Für die 200 Aktien von Alpenquell gibt es zwei Vorschläge. Kurswert 3.600,00 € ①, Spesen 36,00 € ②, Banklastschrift 3.636,00 € ③:
@@ -82,7 +81,7 @@
 >
 >    [[linien 2]]
 >    Lösung: Aylin hat recht. Ohne die Spesen hätte Jakob die Aktien nicht bekommen, sie gehören zum Wert der Aktien.
-> 6. Bilde die Buchungssätze für die beiden Käufe. Schreibe ①, ② oder ③ an den Betrag, den du buchst.
+> 6. Bilde die Buchungssätze für die beiden Käufe. Kennzeichne den gebuchten Betrag mit ①, ② oder ③.
 >    <div class="bz"><b>a)</b> 200 Aktien Alpenquell</div>
 >
 >    ```buchung luecke
@@ -100,8 +99,14 @@
 > [!AUFGABEN|nr=4.5|zusammen] Post von Alpenquell
 > Im Mai {{GJ+1}} meldet die Alpenquell Energie AG 3.000.000,00 € Gewinn. Davon zahlt sie 1.800.000,00 € an ihre Aktionäre aus, also an alle, denen Aktien gehören. Es gibt 4.000.000 Aktien. Saitgig hat 200 davon.
 > 7. Bearbeite die Dividende. **(Hilfe)**
->    <div class="bz"><b>a)</b> Dividende für eine Aktie: <span class="a" style="min-width:62mm">1.800.000,00 : 4.000.000</span> = <span class="a" style="min-width:24mm">0,45</span> €</div>
->    <div class="bz"><b>b)</b> Dividende für Saitgig: <span class="a" style="min-width:62mm">200 · 0,45</span> = <span class="a" style="min-width:24mm">90,00</span> €</div>
+>    <div class="bz"><b>a)</b> Berechne die Dividende für eine Aktie.</div>
+>
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    <div class="bz"><b>b)</b> Berechne die Dividende für Saitgig.</div>
+>
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
 >    <div class="bz"><b>c)</b> Das Geld kommt auf das Bankkonto. Suche im Kontenplan das passende Ertragskonto und bilde den Buchungssatz.</div>
 >
 >    ```buchung luecke

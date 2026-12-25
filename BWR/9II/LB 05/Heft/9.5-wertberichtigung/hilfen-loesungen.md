@@ -71,6 +71,8 @@ Aylins Vorschlag war: buchen wie einen Ausfall, also `6950 ABFO` und `4800 UST` 
 
 **c)** [[Regel Nr. 3: Die Umsatzsteuer nicht anfassen.]] Es steht kein Verlust fest, und es kommt auch kein abgeschriebenes Geld.
 
+**Das muss drinstehen:** a) nein, nur geschätzt. b) nein, die Schuld besteht weiter. c) Regel Nr. 3, `4800 UST` bleibt unverändert.
+
 Aylins Vorschlag passt also nicht. `4800 UST` und `2470 ZWFO` bleiben, wie sie sind.
 
 ### Lösung 5.4.4 Die Einzelwertberichtigung buchen
@@ -120,6 +122,8 @@ Alle Forderungen: 171.360,00 €, davon zweifelhaft: 28.560,00 €, Prozentsatz:
 
 **b)** [[Sie sind schon einzeln berichtigt und würden sonst zweimal berichtigt.]]
 
+**Das muss drinstehen:** schon einzeln berichtigt, sonst doppelt.
+
 **Typische Fehler:** 1 % vom Bruttobetrag berechnet (1.428,00 €) oder die zweifelhaften Forderungen nicht abgezogen (1.440,00 €).
 
 ### Lösung 5.4.7 Die Pauschalwertberichtigung buchen
@@ -150,6 +154,8 @@ Miriam hat recht: Die Forderungen sind weniger wert als 171.360,00 €.
 Gebucht wurden 9.700,00 € Einzelwertberichtigung und 1.200,00 € Pauschalwertberichtigung.
 
 **a)** [[Nein. Die Berichtigungen stehen auf eigenen Konten, `3670 EWB` und `3680 PWB`.]]
+
+**Das muss drinstehen:** nein, und die eigenen Konten.
 
 **b)** 9.700,00 + 1.200,00 = [[10.900,00]] €
 

@@ -15,9 +15,9 @@
 >    | – | Kauf der CNC-Fräse | 80.000,00 |
 >    | **=** | **nach dem Kauf verfügbar** ① | [[29.000,00]] |
 >
->    <div class="bz"><b>b)</b> In zehn Tagen sind 40.000,00 € für Löhne, Gehälter und Abgaben fällig. Die Kunden zahlen erst danach. Berechne, wie viel Geld dann fehlt.</div>
+>    <div class="bz"><b>b)</b> In zehn Tagen sind 40.000,00 € für Löhne, Gehälter und Abgaben fällig. Die Kunden zahlen erst danach. Rechne mit ① weiter und berechne, wie viel Geld dann fehlt.</div>
 >
->    40.000,00 – [[29.000,00|32mm]] ① = [[11.000,00|32mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    <p class="klein">Die Umsatzsteuer lassen wir weg. Sie würde die Lücke vorübergehend noch vergrößern.</p>
 
@@ -30,9 +30,9 @@
 > 2. Vergleiche die Zeiten.
 >    <div class="bz"><b>a)</b> Zeichne in jede Zeile einen Balken: So lange ist das Geld gebunden oder so lange bleibt es. Was über 10 Jahre hinausgeht, bekommt einen Pfeil. Kann die Bank das Geld jederzeit zurückverlangen, bleibt die Zeile leer. Die erste Zeile ist fertig.</div>
 >
->    ![Sechs Zeilen mit Zeitachse von 0 bis 10 Jahren: Gebäude, CNC-Fräse, Holz, Eigenkapital, Darlehen, überzogenes Konto|96%](../../Ressources/zeitstrahl-fristen.svg)
+>    ![Sechs Zeilen mit Zeitachse von 0 bis 10 Jahren: Gebäude, CNC-Fräse, Holz, Eigenkapital, Darlehen, überzogenes Konto|82%](../../Ressources/zeitstrahl-fristen.svg)
 >
->    <div class="bz"><b>b)</b> Gib an, welches Geld <b>genau</b> so lange bleibt, nicht länger, wie die CNC-Fräse genutzt wird: <span class="a" style="min-width:36mm">das Darlehen</span></div>
+>    <div class="bz"><b>b)</b> Gib an, welches Geld <b>genau</b> so lange bleibt, nicht länger, wie die CNC-Fräse genutzt wird: <span class="a" style="min-width:60mm">das Darlehen</span></div>
 
 > [!AUFGABEN|nr=3.1|zusammen|klasse=werte] Was ändert sich in der Bilanz?
 > Die **Bilanz** zeigt links den Besitz, rechts, woher das Geld kommt, nach Zeit getrennt:
@@ -49,12 +49,14 @@
 >
 >    <div class="bz"><b>b)</b> Vergleiche in jeder Spalte die obere mit der unteren Zahl. In einer Spalte reicht das Geld, das lange bleibt, nicht für das Anlagevermögen. Gib sie an und berechne, wie viel fehlt.</div>
 >
->    Spalte: [[Konto überzogen|48mm]]\
->    Es fehlen [[860.000,00 – 832.000,00|56mm]] = [[28.000,00|32mm]] €
-> 4. Wie lange muss das Geld bleiben, mit dem Saitgig eine Maschine bezahlt? Schreibe die Regel fertig: „Was Saitgig lange nutzt, …“ **(Hilfe)**
+>    Spalte: [[Konto überzogen|60mm]]
+>
+>    [[karo 3]]
+>    Lösung: 860.000,00 – 832.000,00 = 28.000,00 €
+> 4. Formuliere eine Regel: Wie lange muss das Geld bleiben, mit dem Saitgig eine Maschine bezahlt? **(Hilfe)**
 >
 >    [[linien 2]]
->    Lösung: … muss mit Geld bezahlt werden, das auch lange bleibt.
+>    Lösung: Was Saitgig lange nutzt, muss mit Geld bezahlt werden, das auch lange bleibt.
 
 > [!MERKE|zusammen|braucht=3.1.5, 3.1.6] Goldene Finanzierungsregel
 > **Geld muss mindestens so lange bleiben, wie es gebunden ist.** Die CNC-Fräse wird 5 Jahre genutzt, also läuft der Kredit 5 Jahre.
@@ -63,7 +65,7 @@
 >
 > So sieht das bei Saitgig vor dem Kauf aus. Das Zeichen ≤ heißt „höchstens so groß wie“:
 >
-> ![Bilanzbild: links Anlagevermögen 780.000 Euro, rechts Eigenkapital 312.000 Euro und langfristiges Fremdkapital 520.000 Euro reichen weiter nach unten|76%](../../Ressources/bilanz-regel.svg)
+> ![Bilanzbild: links Anlagevermögen 780.000 Euro, rechts Eigenkapital 312.000 Euro und langfristiges Fremdkapital 520.000 Euro reichen weiter nach unten|62%](../../Ressources/bilanz-regel.svg)
 >
 > 780.000,00 € ≤ 832.000,00 €: Die Regel ist eingehalten.
 >

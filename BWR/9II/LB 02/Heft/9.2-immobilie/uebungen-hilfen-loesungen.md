@@ -33,7 +33,7 @@ an 2800 BK | 1.000,00
 
 ### Lösung 2.9.7 Neuer Fall
 
-**a)** Grundstück: 90.000,00 : 300.000,00 · 100 = 30 %, Gebäude: 70 %
+**a)** Grundstück: 90.000,00 · 100 : 300.000,00 = 30 %, Gebäude: 70 %
 
 > [!RECHNUNG|zusammen|klasse=rechne]
 > | | in € | gesamt | Grundstück | Gebäude |

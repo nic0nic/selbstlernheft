@@ -8,7 +8,7 @@
 
 ### Hilfe 3.1.4 Die Regel
 
-Die CNC-Fräse wird 5 Jahre genutzt. Wie lange soll das Geld dafür bleiben? Schreibe den Satz so, dass er für jede Maschine gilt.
+Die CNC-Fräse wird 5 Jahre genutzt. Wie lange soll das Geld dafür bleiben? Deine Regel soll für jede Maschine gelten.
 
 # Lösungen
 
@@ -66,7 +66,7 @@ Dieser Teil der CNC-Fräse wäre mit Geld bezahlt, das die Bank jederzeit zurüc
 
 ### Lösung 3.1.4 Die Regel
 
-Was Saitgig lange nutzt, [[muss mit Geld bezahlt werden, das auch lange bleibt.]]
+[[Was Saitgig lange nutzt, muss mit Geld bezahlt werden, das auch lange bleibt.]]
 
 **Das muss drinstehen:** Das Geld bleibt mindestens so lange, wie die Sache genutzt wird. Auch richtig: „… darf man nicht mit einem überzogenen Konto bezahlen.“
 

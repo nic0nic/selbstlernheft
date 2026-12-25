@@ -17,15 +17,15 @@
 > [!AUFGABEN|nr=2.8|zusammen] Aylins Regel
 > 1. Ordne die sechs Preise von klein nach groß und schreibe das Konto dazu. **(Hilfe)**
 >
->    | Preis in € | [[180,00|17mm]] | [[250,00|17mm]] | [[251,00|17mm]] | [[540,00|17mm]] | [[800,00|17mm]] | [[801,00|17mm]] |
+>    | Preis in € | [[180,00|22mm]] | [[250,00|22mm]] | [[251,00|22mm]] | [[540,00|22mm]] | [[800,00|22mm]] | [[801,00|22mm]] |
 >    |---|---|---|---|---|---|---|
->    | Konto | [[6800|17mm]] | [[6800|17mm]] | [[0890|17mm]] | [[0890|17mm]] | [[0890|17mm]] | [[0870|17mm]] |
+>    | Konto | [[6800|22mm]] | [[6800|22mm]] | [[0890|22mm]] | [[0890|22mm]] | [[0890|22mm]] | [[0870|22mm]] |
 > 2. Zwischen welchen Preisen wechselt das Konto? Ergänze die zwei Grenzen. Es sind glatte Beträge. **(Hilfe)**
 >
 >    | Preis netto für ein Stück | Konto |
 >    |---|---|
->    | bis [[250,00|24mm]] € | `6800 BMK` Büromaterial und Kleingüter |
->    | darüber, bis [[800,00|24mm]] € | `0890 GWG` Geringwertige Wirtschaftsgüter |
+>    | bis [[250,00|34mm!important]] € | `6800 BMK` Büromaterial und Kleingüter |
+>    | darüber, bis [[800,00|34mm!important]] € | `0890 GWG` Geringwertige Wirtschaftsgüter |
 >    | noch teurer | normales Konto der Anlage, zum Beispiel `0870 BGA` oder `0700 MA` |
 
 > [!NEUES WORT|zusammen] Kleingüter und GWG
@@ -38,14 +38,14 @@
 >
 >    | Kauf | Preis, der zählt | Konto |
 >    |---|---|---|
->    | **A** Bandschleifer, 821,10 € mit 19 % Umsatzsteuer | [[690,00|24mm]] € | [[0890 GWG|26mm]] |
->    | **B** vier Hocker, zusammen 920,00 € netto | [[230,00|24mm]] € | [[6800 BMK|26mm]] |
->    | **C** Werkbank, 850,00 € netto, davon 10 % Rabatt | [[765,00|24mm]] € | [[0890 GWG|26mm]] |
+>    | **A** Bandschleifer, 821,10 € mit 19 % Umsatzsteuer | [[690,00|34mm!important]] € | [[0890 GWG|34mm!important]] |
+>    | **B** vier Hocker, zusammen 920,00 € netto | [[230,00|34mm!important]] € | [[6800 BMK|34mm!important]] |
+>    | **C** Werkbank, 850,00 € netto, davon 10 % Rabatt | [[765,00|34mm!important]] € | [[0890 GWG|34mm!important]] |
 
 > [!AUFGABEN|nr=2.8|zusammen] Und am Jahresende?
 > Für GWG gibt es eine Abkürzung: Du schreibst sie im Jahr des Kaufs **ganz** ab, auch wenn sie erst im Dezember kamen. Monate zählst du nicht. Das Aufwandskonto heißt `6540 ABGWG`, Abschreibungen auf GWG.
 > 4. Auf dem Konto stehen die drei GWG aus Aylins Liste. Schließe es am 31.12.{{GJ}} ab. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel abgeschrieben wird, und trage rechts das Aufwandskonto und den Betrag ein.</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel abgeschrieben wird, und trage rechts das Aufwandskonto und den Betrag ein. Bilde die Summen.</div>
 >
 >    ```tkonto
 >    titel: 0890 GWG
@@ -53,6 +53,7 @@
 >    soll: 2800 BK | 800,00
 >    soll: 2880 KA | 251,00
 >    haben: ?6540 ABGWG | ?1.591,00
+>    summe: ?
 >    ```
 >
 >    <div class="bz"><b>b)</b> Bilde den Buchungssatz.</div>
@@ -62,8 +63,8 @@
 >    an 0890 GWG | 1.591,00
 >    ```
 > 5. Ein neuer Fall: Saitgig kauft im Dezember zwei Geräte. Berechne, wie viel Aufwand jedes in diesem Jahr bringt. Bei normalen Anlagen gilt: Preis geteilt durch Nutzungsdauer, und es zählen nur die Monate ab dem Kauf. Der Kaufmonat zählt ganz. **(Hilfe)**
->    <div class="bz"><b>A</b> Schwingschleifer, 780,00 € netto: <span class="a" style="min-width:30mm">780,00</span> €</div>
->    <div class="bz"><b>B</b> Poliermaschine, 960,00 € netto, Nutzungsdauer 8 Jahre: <span class="a" style="min-width:30mm">10,00</span> €</div>
+>    <div class="bz"><b>A</b> Schwingschleifer, 780,00 € netto: <span class="a" style="min-width:34mm">780,00</span> €</div>
+>    <div class="bz"><b>B</b> Poliermaschine, 960,00 € netto, Nutzungsdauer 8 Jahre: <span class="a" style="min-width:34mm">10,00</span> €</div>
 
 > [!MERKE|zusammen|braucht=2.8.6, 2.8.8, 2.8.9] Kleine Anschaffungen
 > **Für einen Akkuschrauber rechnet niemand fünf Jahre.** Was wenig kostet, wird im Jahr des Kaufs ganz zu Aufwand.

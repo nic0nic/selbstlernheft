@@ -24,8 +24,8 @@
 >    | [[ökonomisch]] | [[sozial]] | [[ökologisch]] |
 
 > [!AUFGABEN|nr=2.1|zusammen] So antwortest du in der Prüfung
-> Dort sollst du ein Ziel aus einem Text ableiten. Nenne das Ziel und begründe es mit **da**. Ein Beispiel: „Saitgig verfolgt mit der Solaranlage ein ökologisches Ziel, **da** sie Strom ohne Abgase erzeugt.“
-> 3. Leite das Ziel ab, das Saitgig mit der **Absauganlage** (Zettel B) verfolgt. Schreibe einen Satz wie im Beispiel.
+> Dort sollst du oft ein Ziel aus einem Text **ableiten**. Das heißt: das Ziel nennen und es mit dem Text begründen. Ein Beispiel: „Saitgig verfolgt mit der Solaranlage ein ökologisches Ziel, **da** sie Strom ohne Abgase erzeugt.“
+> 3. Leite das Ziel ab, das Saitgig mit der **Absauganlage** (Zettel B) verfolgt.
 >
 >    [[linien 2]]
 >    Lösung: Saitgig verfolgt mit der Absauganlage ein soziales Ziel, da sie die Lunge der Mitarbeiter schützt.
@@ -45,7 +45,7 @@
 >    | Eine neue Anlage löst eine alte ab. | [[A|14mm]] | [[Ersatzinvestition|56mm]] |
 
 > [!AUFGABEN|nr=2.1|zusammen] Dein Vorschlag
-> 6. Saitgig kann zuerst nur einen Wunsch bezahlen. Entscheide dich für einen Zettel und begründe deinen Vorschlag mit dem Ziel, das dir am wichtigsten ist.
+> 6. Saitgig kann zuerst nur einen Wunsch bezahlen. Entscheide dich für einen Zettel. Begründe mit dem Ziel, das dir am wichtigsten ist. („Entscheide“ verlangt immer eine Begründung.)
 >
 >    [[linien 2]]
 >    Lösung: zum Beispiel: Zettel A, da Saitgig ohne Fräse keine Gitarren bauen und nichts verdienen kann.

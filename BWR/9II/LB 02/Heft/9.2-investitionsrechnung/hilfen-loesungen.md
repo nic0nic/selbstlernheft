@@ -8,7 +8,8 @@ Stell dir vor, die Fräse steht eine ganze Woche still. Welche Kosten entstehen 
 
 1. Suche im Diagramm die gestrichelte Linie „halbe Zeit“. Gehe von ihrem Schnittpunkt mit der schrägen Linie waagrecht nach links.
 2. Am Anfang stecken 80.000,00 € in der Fräse, am Ende 0,00 €. Wie viel ist genau dazwischen?
-3. Bei c): Durch welche Zahl musst du 80.000,00 € teilen, damit du auf den Betrag aus a) kommst?
+3. Bei b): 4 % von einem Betrag sind Betrag · 4 : 100.
+4. Bei c): Durch welche Zahl musst du 80.000,00 € teilen, damit du auf den Betrag aus a) kommst?
 
 ### Hilfe 2.4.3 Angebot 1 Zeile für Zeile
 

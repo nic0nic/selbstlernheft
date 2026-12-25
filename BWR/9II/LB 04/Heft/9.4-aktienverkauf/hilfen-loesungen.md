@@ -66,7 +66,9 @@ haben: ?② | ?3.636,00
 
 **b)** Neu sind 4.950,00 € im Soll und 3.636,00 € im Haben. Es fehlen [[1.314,00]] € im [[Haben]].
 
-**c)** Der Kurserfolg ist ein [[Ertrag, denn Erträge stehen im Haben]].
+**c)** [[Der Kurserfolg ist ein Ertrag, denn der Betrag fehlt im Haben, und dort stehen Erträge.]]
+
+**Das muss drinstehen:** „Ertrag“ und die Seite aus b).
 
 **Typischer Fehler:** auf `1500 WP` die Bankgutschrift eingetragen. Vom Konto weg muss aber der Betrag, mit dem die Aktien dort stehen.
 
@@ -118,6 +120,8 @@ haben: ?② | ?5.050,00
 ```
 
 **b)** Neu sind 3.564,00 € im Soll und 5.050,00 € im Haben. [[Im Soll fehlen 1.486,00 €. Dort stehen Aufwendungen]], der Kursverlust ist also ein Aufwand.
+
+**Das muss drinstehen:** die Seite „Soll“ und „Aufwand“ oder „Verlust“.
 
 **c)**
 

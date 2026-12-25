@@ -9,8 +9,8 @@
 >
 >    | | | Prozent | Alpenquell |
 >    |---|---|---|---|
->    | | Kurswert | 100 % | [[5.000,00 €]] |
->    | [[–]] | Spesen | 1 % | [[50,00 €]] |
+>    | | Kurswert | 100 % | [[5.000,00 €|34mm]] |
+>    | [[–]] | Spesen | 1 % | [[50,00 €|34mm]] |
 >    | = | Bankgutschrift ① | [[99 %]] | 4.950,00 € |
 
 > [!AUFGABEN|nr=4.6|zusammen] Lotte oder Aylin?
@@ -18,11 +18,13 @@
 > 2. Vergleiche, was Jakob bezahlt und was er bekommen hat. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Berechne den Gewinn ③.</div>
 >
->    [[4.950,00 – 3.636,00|60mm]] = [[1.314,00|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Gewinn: [[1.314,00|40mm]] € ③
 >
 >    <div class="bz"><b>b)</b> Berechne, wie viel das weniger ist als bei Lotte. Erkläre, woher der Unterschied kommt.</div>
 >
->    [[1.400,00 – 1.314,00|60mm]] = [[86,00|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
 >    [[linien 2]]
 >    Lösung: Lotte hat die Spesen vergessen: 36,00 € beim Kauf und 50,00 € beim Verkauf.
@@ -49,8 +51,14 @@
 >    haben: ?② | ?3.636,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Im Buchungssatz müssen Soll und Haben gleich groß sein. Vergleiche deine zwei neuen Einträge (① und ②): Es fehlen noch <span class="a" style="min-width:26mm">1.314,00</span> € im <span class="a" style="min-width:26mm">Haben</span>.</div>
->    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Denke daran: Aufwand steht im Soll, Ertrag im Haben. Ist er ein Aufwand oder ein Ertrag? Begründe mit der Seite aus b). <span class="a" style="min-width:150mm">Ertrag, denn Erträge stehen im Haben.</span></div>
+>    <div class="bz"><b>b)</b> Im Buchungssatz müssen Soll und Haben gleich groß sein. Vergleiche deine zwei neuen Einträge (① und ②). Gib an, wie viel noch fehlt und auf welcher Seite.</div>
+>
+>    <div class="ab" data-n="1" style="height:7.5mm;--h:7.5mm"><div class="at"></div></div>
+>
+>    <div class="bz"><b>c)</b> Der Betrag aus b) ist der Kurserfolg ③. Entscheide, ob er ein Aufwand oder ein Ertrag ist, und begründe mit der Seite aus b). Denke daran: Aufwand steht im Soll, Ertrag im Haben.</div>
+>
+>    [[linien 2]]
+>    Lösung: Ertrag, denn der Betrag fehlt im Haben, und Erträge stehen im Haben.
 > 4. Suche im Kontenplan das Konto für den Betrag aus 4.6.3 c). Bilde dann den ganzen Buchungssatz.
 >
 >    ```buchung luecke
@@ -59,21 +67,22 @@
 >    5650 EAWP | 1.314,00
 >    ```
 
-<div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
-
 > [!AUFGABEN|nr=4.6|zusammen|klasse=geld doppelt] Teil B: Die zweite Aktie
 > Bei Isarwerk ist es genau umgekehrt: Die 200 Aktien haben beim Kauf 25,00 € je Stück gekostet, jetzt ist der Kurs 18,00 €. Beim Kauf wurden mit Spesen 5.050,00 € abgebucht ②.
 > 5. Lotte sagt vorsichtig: „Dann sind es wohl 1.400,00 € Verlust.“
->    <div class="bz"><b>a)</b> Schätze zuerst: Der Verlust ist in Wirklichkeit &nbsp;☐ kleiner &nbsp;☐ genauso groß &nbsp;☐ größer.</div>
->    <div class="bz"><b>b)</b> Schreibe die Abrechnung für den Verkauf als Schema auf. Kennzeichne die Bankgutschrift mit ①.</div>
+>    <div class="bz"><b>a)</b> Schätze zuerst und kreuze an: Der Verlust ist in Wirklichkeit &nbsp;☐ kleiner &nbsp;☐ genauso groß &nbsp;☐ größer.</div>
+>    <div class="bz"><b>b)</b> Stelle die Abrechnung für den Verkauf als Schema dar. Kennzeichne die Bankgutschrift mit ①.</div>
 >
 >    | | | Prozent | Isarwerk |
 >    |---|---|---|---|
->    | [[ ]] | [[Kurswert (200 · 18,00)]] | [[100 %]] | [[3.600,00 €]] |
->    | [[–]] | [[Spesen]] | [[1 %]] | [[36,00 €]] |
->    | [[=]] | [[Bankgutschrift ①]] | [[99 %]] | [[3.564,00 €]] |
+>    | [[ ]] | [[Kurswert (200 · 18,00)]] | [[100 %]] | [[3.600,00 €|34mm]] |
+>    | [[–]] | [[Spesen]] | [[1 %]] | [[36,00 €|34mm]] |
+>    | [[=]] | [[Bankgutschrift ①]] | [[99 %]] | [[3.564,00 €|34mm]] |
 >
->    <div class="bz"><b>c)</b> Berechne den Kurserfolg ③: <span class="a" style="min-width:60mm">3.564,00 – 5.050,00</span> = <span class="a" style="min-width:28mm">–1.486,00</span> €</div>
+>    <div class="bz"><b>c)</b> Berechne den Kurserfolg ③.</div>
+>
+>    [[karo 3]]
+>    Lösung: 3.564,00 – 5.050,00 = –1.486,00 €
 
 > [!AUFGABEN|nr=4.6|zusammen] Einen Verlust buchen
 > 6. Buche den Verkauf der Isarwerk-Aktien. **(Hilfe)**
@@ -89,7 +98,10 @@
 >    haben: ?② | ?5.050,00
 >    ```
 >
->    <div class="bz"><b>b)</b> Vergleiche deine zwei neuen Einträge (① und ②): Auf welcher Seite fehlt jetzt etwas, und was bedeutet das? <span class="a" style="min-width:150mm">Im Soll fehlen 1.486,00 €. Dort stehen Aufwendungen.</span></div>
+>    <div class="bz"><b>b)</b> Vergleiche deine zwei neuen Einträge (① und ②): Gib an, auf welcher Seite jetzt etwas fehlt, und erkläre, was das bedeutet.</div>
+>
+>    <div class="ab" data-n="2" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
 >    <div class="bz"><b>c)</b> Suche das passende Konto im Kontenplan und bilde den Buchungssatz.</div>
 >
 >    ```buchung luecke

@@ -65,17 +65,21 @@ Es gibt drei gute Antworten. Vergleiche deine Gründe mit der passenden Liste.
 > - Ein Tausch gegen ein neues Modell ist nach 36 Monaten möglich.
 > - Dagegen spricht: 16.000,00 € mehr als der Kaufpreis, und nach 4 Jahren ist die CNC-Fräse weg.
 
-**So kann es klingen:** [[Ich empfehle das Darlehen, weil es bei 100.000,00 € Gewinn mit 10.800,00 € am wenigsten kostet. Außerdem gehört die CNC-Fräse Saitgig.]]
+**Ein Beispiel:** [[Ich empfehle das Darlehen, weil es bei 100.000,00 € Gewinn mit 10.800,00 € am wenigsten kostet. Außerdem gehört die CNC-Fräse Saitgig.]]
 
 **Prüfe selbst:** Hast du dich für eine Möglichkeit entschieden? Stehen zwei Gründe da? Ist eine Zahl dabei?
 
 ### Lösung 3.11.4 Zwei Nachrichten
 
-**a)** Das spricht für [[Leasing]], weil [[nach 36 Monaten ein Tausch möglich ist]].
+**a)** [[Die Nachricht spricht für das Leasing, da nach 36 Monaten ein Tausch gegen ein neues Modell möglich ist.]]
+
+**Das muss drinstehen:** Leasing und der mögliche Tausch nach 36 Monaten.
 
 36 Monate sind genau 3 Jahre. Wer kauft, hat die alte CNC-Fräse noch zwei Jahre länger.
 
-**b)** Das spricht für [[das Darlehen]], weil [[es 3.120,00 € weniger kostet]].
+**b)** [[Die Nachricht spricht für das Darlehen, da es 3.120,00 € weniger kostet.]]
+
+**Das muss drinstehen:** das Darlehen und eine Zahl zu den niedrigeren Zinsen.
 
 10.800,00 – 7.680,00 = 3.120,00 €. Damit ist das Darlehen sogar bei schwachem Gewinn günstiger als Helga (8.000,00 €).
 

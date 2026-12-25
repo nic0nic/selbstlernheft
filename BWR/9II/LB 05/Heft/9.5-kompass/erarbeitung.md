@@ -22,7 +22,7 @@
 > 3. In allen anderen Fällen → Umsatzsteuer **nicht anfassen**.
 
 > [!AUFGABEN|nr=5.6|zusammen] Acht Karten sortieren
-> 1. Was ist auf jeder Karte mit dem Geld passiert? Schreibe die Buchstaben in die passende Zeile. Kontrolliere dich mit den drei Regeln zur Umsatzsteuer: Passt die Umsatzsteuer auf der Karte dazu? **(Hilfe)**
+> 1. Ordne jede Buchungskarte danach ein, was mit dem Geld passiert ist. Trage ihren Buchstaben in die passende Zeile ein. Kontrolliere dich mit den drei Regeln zur Umsatzsteuer: Passt die Umsatzsteuer auf der Karte dazu? **(Hilfe)**
 >
 >    | Das ist passiert | Karten |
 >    |---|---|

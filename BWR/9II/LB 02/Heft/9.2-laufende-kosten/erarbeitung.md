@@ -7,7 +7,7 @@
 
 > [!AUFGABEN|nr=2.11|zusammen|stil=--spalte:'Vorgang'] Anlage oder Aufwand?
 > Aylin hat eine Prüffrage: „Besitzt Saitgig danach eine Anlage mehr als vorher, oder gehört die Ausgabe zum Kauf einer Anlage? Nur dann kommt sie auf das Anlagekonto. Sonst ist sie Aufwand.“
-> 1. Prüfe die drei Belege und zwei weitere Vorgänge.
+> 1. Gib für jeden Vorgang an, ob er auf ein Anlagekonto kommt oder Aufwand ist.
 >
 >    ```richtigfalsch werte="Anlage/Aufwand"
 >    [ ] A: Die Bandsäge wird repariert.
@@ -18,11 +18,11 @@
 >    ```
 > 2. Vergleiche die Beträge auf den drei Belegen. Auf einem ist keine Umsatzsteuer ausgewiesen. Nenne den Beleg und das Konto, das du dort deshalb nicht brauchst.
 >
->    Beleg [[C|12mm]] &emsp; Konto: [[2600 VORST|36mm]]
+>    Beleg [[C|20mm]] &emsp; Konto: [[2600 VORST|55mm]]
 
 > [!AUFGABEN|nr=2.11|zusammen] Die Belege buchen
 > Die drei Aufwandskonten heißen `6160 FRI` (Fremdinstandhaltung), `6700 AWMP` (Mieten, Pachten) und `6900 VBEI` (Versicherungsbeiträge). „Fremd“ bedeutet: Eine andere Firma repariert.
-> 3. Bilde die Buchungssätze zu A, B und C. Achte darauf, wie bezahlt wird. **(Hilfe)**
+> 3. Bilde die Buchungssätze zu A, B und C. **(Hilfe)**
 >    <div class="bz"><b>A</b> Reparatur</div>
 >
 >    ```buchung luecke
@@ -49,6 +49,4 @@
 > [!MERKE|zusammen] Laufende Kosten der Anlagen
 > **Was eine Anlage nur erhält (Reparatur und Wartung: `6160 FRI`), mietet oder versichert, ist Aufwand.** Es wird sofort in voller Höhe gebucht und nicht abgeschrieben.
 >
-> Vorsteuer buchst du nur, wenn auf dem Beleg Umsatzsteuer steht.
-
-<div class="pause"><b>Pause.</b> Die Erarbeitung zu 2.11 ist geschafft. Die Übungen kannst du auch später machen.</div>
+> Vorsteuer buchst du nur, wenn auf dem Beleg Umsatzsteuer steht, bei Versicherungen also nie.

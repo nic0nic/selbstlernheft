@@ -17,7 +17,7 @@
 > | ein Unternehmen | Basiszinssatz + 9 Prozentpunkte | 40,00 € |
 > | eine Privatperson (Verbraucher) | Basiszinssatz + 5 Prozentpunkte | keine |
 >
-> Der Verzug beginnt am Tag nach dem Zahlungstermin. Der Basiszinssatz steht im Bundesanzeiger. Auf Zinsen und Gebühr kommt keine Umsatzsteuer.
+> Beginnt am Tag nach dem Termin. Basiszinssatz: Bundesanzeiger. Zinsen und Gebühr ohne Umsatzsteuer.
 
 > [!MERKE|zusammen|klasse=zf] 5.2 Drei Arten von Forderungen
 > | Forderung | Daran erkennt man sie |
@@ -27,7 +27,7 @@
 > | **uneinbringlich** | Verfahren beendet oder Antrag abgewiesen, kein Vermögen mehr da |
 
 > [!MERKE|zusammen|klasse=zf] 5.2 Insolvenz
-> - **Insolvenzquote** in % = (Vermögen – Kosten des Verfahrens) · 100 : alle Schulden
+> - **Insolvenzquote** in % = \frac{(Vermögen – Kosten des Verfahrens) · 100}{alle Schulden}
 > - **Mangels Masse:** Das Vermögen reicht nicht für die Kosten, keine Quote.
 > - **Sanierung:** Der Betrieb geht weiter. **Liquidation:** Er wird aufgelöst.
 > - **Folgen:** Verwalter bestimmt über das Vermögen, Gläubiger: nur die Quote, Arbeitsplätze in Gefahr.

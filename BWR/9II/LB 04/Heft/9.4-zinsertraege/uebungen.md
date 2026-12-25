@@ -20,7 +20,7 @@
 >    buchung: 18.12. | Festgeld, Rückzahlung | angelegtes Geld zurück | 25.000,00
 >    buchung: 18.12. | Zinsen Festgeld | 25.000,00 EUR, 3 % p. a., 90 Tage | 187,50
 >    ```
-> 8. Formuliere einen Geschäftsfall in einem Satz, zu dem dieser Buchungssatz passt: `2800 BK` an `5710 ZE` 145,00 €.
+> 8. Formuliere einen Geschäftsfall, zu dem dieser Buchungssatz passt: `2800 BK` an `5710 ZE` 145,00 €.
 
 > [!AUFGABEN|nr=4.2|zusammen] Erst sparen oder erst Schulden zahlen?
 > Ein Musikladen hat 5.000,00 € auf dem Tagesgeldkonto zu 1,5 % p. a. Gleichzeitig ist sein Bankkonto um 5.000,00 € überzogen. Dafür verlangt die Bank 9 % p. a. Beides dauert 60 Tage.

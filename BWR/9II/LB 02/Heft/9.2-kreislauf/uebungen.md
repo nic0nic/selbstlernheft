@@ -1,7 +1,7 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=2.10|zusammen] Was der neue Kollege glaubt
-> 6. Gib an, welche Sätze richtig und welche falsch sind. Begründe bei **D** deine Antwort mit einem Halbsatz. **(Hilfe)**
+> 6. Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Begründe bei **D** deine Antwort. **(Hilfe)**
 >
 >    **A** Das Geld aus der Abschreibung liegt von selbst auf einem eigenen Konto bereit.\
 >    **B** Auch in einem Jahr ohne Gewinn kostet die Abschreibung kein Geld vom Bankkonto.\

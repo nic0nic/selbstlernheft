@@ -25,18 +25,21 @@
 > <table class="t"><tr><th>Frage</th><th>gut</th><th>mittel</th><th>schlecht</th></tr><tr><td><b>Geld zurück:</b> Wie schnell?</td><td>in wenigen Tagen</td><td>in einigen Wochen</td><td>erst nach Monaten</td></tr><tr><td><b>Verlust:</b> Wie viel kann weg sein?</td><td>nichts, gesetzlich geschützt</td><td>ein Teil</td><td>schlimmstenfalls alles</td></tr><tr><td><b>Verdienst:</b> Wie viel im Jahr?</td><td>mehr als 3 % sind möglich</td><td>2 bis 3 %</td><td>weniger als 2 % oder keine laufenden Einnahmen</td></tr></table>
 > 2. Bewerte die sechs Karten mit „gut“, „mittel“ oder „schlecht“. Die erste Zeile ist fertig. **(Hilfe)**
 >
->    <table class="t"><tr><th>Anlage</th><th>Geld zurück</th><th>Verlust</th><th>Verdienst</th></tr><tr><td>Girokonto</td><td>gut</td><td>gut</td><td>schlecht</td></tr><tr><td>Tagesgeld</td><td><span class="a" style="min-width:26mm">gut</span></td><td><span class="a" style="min-width:26mm">gut</span></td><td><span class="a" style="min-width:26mm">schlecht</span></td></tr><tr><td>Festgeld</td><td><span class="a" style="min-width:26mm">schlecht</span></td><td><span class="a" style="min-width:26mm">gut</span></td><td><span class="a" style="min-width:26mm">mittel</span></td></tr><tr><td>Aktien</td><td><span class="a" style="min-width:26mm">gut</span></td><td><span class="a" style="min-width:26mm">schlecht</span></td><td><span class="a" style="min-width:26mm">gut</span></td></tr><tr><td>Gold</td><td><span class="a" style="min-width:26mm">gut</span></td><td><span class="a" style="min-width:26mm">mittel</span></td><td><span class="a" style="min-width:26mm">schlecht</span></td></tr><tr><td>Wohnung</td><td><span class="a" style="min-width:26mm">schlecht</span></td><td><span class="a" style="min-width:26mm">mittel</span></td><td><span class="a" style="min-width:26mm">mittel</span></td></tr></table>
+>    <table class="t"><tr><th>Anlage</th><th>Geld zurück</th><th>Verlust</th><th>Verdienst</th></tr><tr><td>Girokonto</td><td>gut</td><td>gut</td><td>schlecht</td></tr><tr><td>Tagesgeld</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td></tr><tr><td>Festgeld</td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">mittel</span></td></tr><tr><td>Aktien</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">gut</span></td></tr><tr><td>Gold</td><td><span class="a" style="min-width:36mm">gut</span></td><td><span class="a" style="min-width:36mm">mittel</span></td><td><span class="a" style="min-width:36mm">schlecht</span></td></tr><tr><td>Wohnung</td><td><span class="a" style="min-width:36mm">schlecht</span></td><td><span class="a" style="min-width:36mm">mittel</span></td><td><span class="a" style="min-width:36mm">mittel</span></td></tr></table>
 
 > [!AUFGABEN|nr=4.1|zusammen] Was fällt dir auf?
 > 3. Werte deine Tabelle aus.
->    <div class="bz"><b>a)</b> Gib an, ob eine Anlage dreimal „gut“ hat. Antwort: <span class="a" style="min-width:60mm">Es gibt keine.</span></div>
->    <div class="bz"><b>b)</b> Drei Anlagen haben beim Verdienst „mittel“ oder „gut“. Nenne sie und schreibe dazu, wo sie „schlecht“ sind.</div>
+>    <div class="bz"><b>a)</b> Gib an, ob eine Anlage dreimal „gut“ hat.</div>
 >
->    [[Festgeld|40mm]] schlecht bei: [[Geld zurück|40mm]]\
->    [[Aktien|40mm]] schlecht bei: [[Verlust|40mm]]\
->    [[Wohnung|40mm]] schlecht bei: [[Geld zurück|40mm]]
+>    <div class="ab" data-n="1" style="height:7.5mm;--h:7.5mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>c)</b> Beschreibe in einem Satz, was man in Kauf nehmen muss, wenn man mehr verdienen will.</div>
+>    <div class="bz"><b>b)</b> Drei Anlagen haben beim Verdienst „mittel“ oder „gut“. Nenne sie und gib an, bei welcher Frage sie „schlecht“ sind.</div>
+>
+>    [[Festgeld|52mm]] schlecht bei: [[Geld zurück|52mm]]\
+>    [[Aktien|52mm]] schlecht bei: [[Verlust|52mm]]\
+>    [[Wohnung|52mm]] schlecht bei: [[Geld zurück|52mm]]
+>
+>    <div class="bz"><b>c)</b> Beschreibe, was man in Kauf nehmen muss, wenn man mehr verdienen will.</div>
 >
 >    [[linien 2]]
 >    Lösung: Man muss länger auf sein Geld warten oder einen Verlust riskieren.
@@ -44,9 +47,7 @@
 > [!AUFGABEN|nr=4.1|zusammen] Dein Vorschlag für Jakob
 > 4. Wähle für jeden Topf eine passende Karte. Begründe jede Wahl mit einer Angabe von der Karte. **(Hilfe)**
 >
->    <table class="t"><tr><th style="width:62mm">Topf</th><th style="width:32mm">Anlage</th><th>Grund</th></tr><tr><td><b>A:</b> Reserve, 6.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:26mm">Tagesgeld</span></td><td><span class="a" style="min-width:66mm">an jedem Banktag zurück, geschützt, 1,5 % Zinsen</span></td></tr><tr><td><b>B:</b> Lackierkabine in neun Monaten,<br>12.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:26mm">Festgeld</span></td><td><span class="a" style="min-width:66mm">nach neun Monaten zurück, geschützt, 3 % Zinsen</span></td></tr><tr><td><b>C:</b> für später, 12.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:26mm">Aktien</span></td><td><span class="a" style="min-width:66mm">in guten Jahren weit über 3 %, Zeit für schlechte Jahre</span></td></tr></table>
-
-<div class="pause"><b>Pause.</b> Teil A ist geschafft, für heute reicht das. Teil B dauert ungefähr 45 Minuten.</div>
+>    <table class="t"><tr><th style="width:62mm">Topf</th><th style="width:38mm">Anlage</th><th>Grund</th></tr><tr><td><b>A:</b> Reserve, 6.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:36mm">Tagesgeld</span></td><td><span class="a" style="min-width:66mm">an jedem Banktag zurück, geschützt, 1,5 % Zinsen</span></td></tr><tr><td><b>B:</b> Lackierkabine in neun Monaten,<br>12.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:36mm">Festgeld</span></td><td><span class="a" style="min-width:66mm">nach neun Monaten zurück, geschützt, 3 % Zinsen</span></td></tr><tr><td><b>C:</b> für später, 12.000,00 €</td><td style="height:13mm"><span class="a" style="min-width:36mm">Aktien</span></td><td><span class="a" style="min-width:66mm">in guten Jahren weit über 3 %, Zeit für schlechte Jahre</span></td></tr></table>
 
 > [!AUFGABEN|nr=4.1|zusammen] Teil B: Was macht mein Geld dort?
 > Für eine **nachhaltige Geldanlage** prüft man das Unternehmen nach drei Kriterien (Maßstäben):

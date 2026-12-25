@@ -51,6 +51,7 @@ Der Schutz gilt je Kunde und je Bank. Lies bei B und C nach, was Sicherheit und 
 
 **Das muss drinstehen:**
 
+- Tagesgeld und ein Grund: rechtzeitig verfügbar oder vor Verlust geschützt.
 - Festgeld passt nicht, weil es neun Monate dauert und Lotte das Geld schon nach sechs braucht.
 - Aktien passen nicht, weil ihr Kurs sinken kann und dann Geld fehlt.
 

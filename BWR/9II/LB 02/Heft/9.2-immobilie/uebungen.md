@@ -19,7 +19,7 @@
 >    **c)** Bilde den Buchungssatz für diese Abschreibung am 31.12.{{GJ}}.
 
 > [!AUFGABEN|nr=2.9|zusammen] Stimmt das?
-> 8. Aylin prüft, was du verstanden hast. Gib an, welche Sätze richtig und welche falsch sind. Berichtige die falschen.
+> 8. Aylin prüft, was du verstanden hast. Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist. Berichtige die falschen Aussagen.
 >
 >    **A** Der Notar schickt seine Rechnung an den Verkäufer, denn der bekommt ja das Geld.\
 >    **B** Durch die Grundbuchgebühr steigt der Wert auf den Anlagekonten von Saitgig.\

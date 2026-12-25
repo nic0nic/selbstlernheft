@@ -9,5 +9,5 @@
 >    **D** Der Staat hilft bei einer sparsamen Maschine mit einem Darlehen zu niedrigen Zinsen.\
 >    **E** Die Löhne sind in drei Tagen fällig, die Kunden zahlen nächste Woche.
 > 7. Nenne je einen Vorteil und einen Nachteil des Leasings.
-> 8. Beschreibe in einem Satz, was ein öffentliches Förderprogramm ist.
+> 8. Beschreibe, was ein öffentliches Förderprogramm ist.
 > 9. Eine Factoringgesellschaft kauft eine Forderung über 23.800,00 € und behält 2,5 % als Gebühr. Berechne die Gebühr und wie viel Saitgig sofort bekommt.

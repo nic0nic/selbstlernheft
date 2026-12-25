@@ -1,7 +1,7 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=3.1|zusammen|klasse=werte] Regel und Liquidität
-> 5. Angenommen, Saitgig baut eine neue Halle. Danach stehen in der Bilanz diese Beträge: **(Hilfe)**
+> 5. Angenommen, Saitgig baut eine neue Halle. Danach zeigt die Bilanz: **(Hilfe)**
 >
 >    | Anlagevermögen | Umlaufvermögen | Eigenkapital | langfristiges Fremdkapital |
 >    |---|---|---|---|

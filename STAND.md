@@ -7,16 +7,16 @@
 | LB | Heft (mit „Kurz erinnert“) | Prüfung | Stand |
 |---|---|---|---|
 | 01 Unternehmensführung | 28 S., 62 Aufgaben | 1.8, 56 P | nach Feedback vom 25.12. überarbeitet, geprüft, wartet auf zweiten Blick der Lehrkraft |
-| 02 Anlagenbereich | 39 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
-| 03 Finanzierung | 36 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
-| 04 Kapitalanlage | 31 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
-| 05 Forderungen | 26 S., 60 Aufgaben | 5.7, 60 P | fertig, geprüft, online vorbereitet |
+| 02 Anlagenbereich | 40 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
+| 03 Finanzierung | 37 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
+| 04 Kapitalanlage | 32 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
+| 05 Forderungen | 25 S., 60 Aufgaben | 5.7, 60 P | fertig, geprüft, online vorbereitet |
 
 Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39, LB 03 41, LB 04 39 (kürzer erwünscht), LB 05 28.
 
 **25.12.2026:** Schlussprüfung aller Aufgaben (Viktor, Ines), Lernsicht mit wenig Vorwissen (Emma, Noah), fünf Prüfungen (Jonas LB 03 bis 05, Greta LB 01 und 02), alle gegengelesen und korrigiert. Berichte in `BWR/9II/Notes Gesamt/`. HTML-Auswahl mit Zahnrad, Merkblättern (A4/A5), Kästchen, Prüfungen.
 
-**Feedback LB 01 (25.12.2026):** 42 Kommentare eingearbeitet (Mara 1.1 bis 1.4, Simon 1.5 bis 1.7 und Prüfung, Otto Technik), geprüft von Viktor und Emma. Allgemeine Regeln daraus in `CLAUDE.md`. Technik (graue Linien, Hilfe-Knopf, Buchungssätze in voller Breite) gilt schon in allen Lernbereichen, Inhalte von LB 02 bis 05 noch **nicht** an die neuen Regeln angepasst: erst nach Rückmeldung der Lehrkraft. LB 01 liegt mit Zusatzseiten etwa eine Seite über der Obergrenze von 25.
+**Feedback LB 01 (25.12.2026):** 42 Kommentare eingearbeitet (Mara 1.1 bis 1.4, Simon 1.5 bis 1.7 und Prüfung, Otto Technik), geprüft von Viktor und Emma. Allgemeine Regeln daraus in `CLAUDE.md`. Technik (graue Linien, Hilfe-Knopf, Buchungssätze in voller Breite) gilt schon in allen Lernbereichen, Inhalte von LB 02 bis 05 am 25.12. ebenfalls an die Regeln angepasst (Paula, Lukas, Nele, Timo), geprüft von Viktor (02), Ines (03, 04) und Konrad (05). Offen: „So antwortest du in der Prüfung: …“ in Merkkästen als Musterantwort behalten? LB 01 liegt mit Zusatzseiten etwa eine Seite über der Obergrenze von 25.
 
 **Klasse 10 II (25.12.2026):** Stoffsammlungen und Konzepte für LB 01 bis 04 fertig, je von einem zweiten Agenten kritisiert, überarbeitet und gemeinsam abgeglichen (`BWR/10II/Abgleich.md`). Kein Heft gebaut.
 
@@ -50,6 +50,7 @@ Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schri
 - **Durchsehen und kommentieren:** `python3 werkzeuge/durchsicht.py [Ziel.html]` baut eine Seite mit den Konzepten 10 II, den gebauten Heften 9 II und der dokumentierten Kritik an der passenden Stelle. Liegt für die Lehrkraft im Austausch: `Selbstlernhefte durchsehen.html`. Rückmeldung kommt als `Feedback Selbstlernhefte <Datum>.md` (nicht ins öffentliche Repo legen). Nach Änderungen an Konzepten oder Heften neu bauen, eigene Kommentare bleiben im Browser.
 - **Bauen:** `flock <Scratchpad>/chromium.lock nice -n 19 python3 werkzeuge/bauen.py --lb N` (`--nur ID,ID`, `--ohne`, `--ohne-erinnert`, `--pruefung`, `--lehrkraft`, `-o`). Ausgabe `LB 0N/Heft/Ausgabe/`, nicht in git. Inhalt je LB in `Heft/bereiche.json`. Der Umbruch ist ein Algorithmus (`umbruch-regel.js`).
 - **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 5). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Edge, Safari.
+- **Schreibfelder:** Folgt nach `[[karo N]]` oder `[[linien N]]` in derselben Aufgabe noch Text, rückt das Feld ans Ende, mit `Lösung:` ginge der Text verloren (`bauen.py` meldet das). Mittlere Felder als `<div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>`. In Tabellenzellen mit „€“ daneben wirkt die Breite nur als `|34mm!important`.
 - **Kennzeichnung:** `> [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel`, wenn eine Aufgabe den Merkkasten davor braucht. Feld `lehrplan` in `bereiche.json` für die Lehrplan-Reihenfolge.
 - **Online-Lösungen:** Adresse `https://vl.nimals.de/heft/bwr9/#1.5.3-26`, steht auf Papier: nie ändern, veröffentlichte Nummern nicht neu vergeben (in der Beta noch erlaubt). Geprüfte Abschnitte unter `ONLINE` eintragen, committen, dann aus einem sauberen Klon von `beta` `werkzeuge/nach-vibe-learning.sh /home/claude/vibe-learning` laufen lassen und dort nur `pb_public/heft` committen. Andere Dateien dort (z. B. `access_aufgaben`) gehören der Lehrkraft.
 - **AP-Volltexte:** Skill `bwr-ap-lehrplan-mapping`, `scripts/show_ap.py 2023/NT 3 --ganz --loesung`.

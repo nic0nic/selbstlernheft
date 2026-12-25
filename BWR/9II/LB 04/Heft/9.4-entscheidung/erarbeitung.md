@@ -12,13 +12,14 @@
 >
 > 2. Zum Vergleich: Festgeld mit 3 % Zinsen im Jahr. Die Zinsen werden jedes Jahr ausgezahlt. Berechne, was die 11.918,00 € in zwei Jahren gebracht hätten.
 >
->    [[11.918,00 · 3 : 100 · 2|72mm]] = [[715,08|28mm]] €
+>    [[karo 3]]
+>    Lösung: 11.918,00 · 3 : 100 · 2 = 715,08 €
 > 3. Angenommen, der Kurs von Isarwerk wäre gleich geblieben. Dann wären dort nur die Spesen verloren: 100,00 € statt 1.486,00 €.
 >    <div class="bz"><b>a)</b> Berechne das neue Ergebnis der Aktien.</div>
 >
->    [[152,00 + 1.486,00 – 100,00|72mm]] = [[1.538,00|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beantworte Jakobs Frage mit beiden Beträgen. Nenne außerdem, was sein Risiko kleiner gemacht hätte.</div>
+>    <div class="bz"><b>b)</b> Zurück zu dem, was wirklich passiert ist: Beurteile mit deinen Ergebnissen aus 4.7.1 und 4.7.2, ob Festgeld für Jakob besser gewesen wäre. Nenne außerdem, was sein Risiko bei den Aktien kleiner gemacht hätte.</div>
 >
 >    [[linien 3]]
 >    Lösung: Diesmal wäre Festgeld besser gewesen: 715,08 € statt 152,00 €. Schuld ist eine einzige Aktie. Mit mehr verschiedenen Aktien (Streuung) hätte sie weniger ausgemacht.
@@ -29,11 +30,8 @@
 > <div class="karten k3"><div><b>Tagesgeld</b><p>1,5 % im Jahr<br>jederzeit verfügbar</p></div><div><b>Festgeld für zwei Jahre</b><p>3 % im Jahr<br>vorher nicht verfügbar</p></div><div><b>Aktien</b><p>nach zwei Jahren im besten Fall 40 % mehr, im schlechtesten 30 % weniger wert</p></div></div>
 > 4. Berechne, wie viel Geld Theresa nach zwei Jahren jeweils hat. **(Hilfe)**
 >
->    Tagesgeld: [[6.000,00 + 2 · 90,00|66mm]] = [[6.180,00|28mm]] €\
->    Festgeld: [[6.000,00 + 2 · 180,00|66mm]] = [[6.360,00|28mm]] €\
->    Aktien, bester Fall: [[6.000,00 + 2.400,00|66mm]] = [[8.400,00|28mm]] €\
->    Aktien, schlechtester Fall: [[6.000,00 – 1.800,00|66mm]] = [[4.200,00|28mm]] €
-> 5. Empfiehl ihr eine Möglichkeit. Schreibe deinen Rat in zwei bis vier Sätzen. Verwende mindestens zwei Beträge aus 4.7.4 und zwei der Wörter **Liquidität**, **Sicherheit**, **Rendite**. **(Hilfe)**
+>    <table class="t"><tr><th style="width:44mm">Anlage</th><th>Rechnung</th><th style="width:44mm">nach zwei Jahren</th></tr><tr style="height:9mm"><td>Tagesgeld</td><td><span class="a" style="min-width:80mm!important">6.000,00 + 2 · 90,00</span></td><td style="text-align:right"><span class="a" style="min-width:34mm!important">6.180,00</span> €</td></tr><tr style="height:9mm"><td>Festgeld</td><td><span class="a" style="min-width:80mm!important">6.000,00 + 2 · 180,00</span></td><td style="text-align:right"><span class="a" style="min-width:34mm!important">6.360,00</span> €</td></tr><tr style="height:9mm"><td>Aktien, bester Fall</td><td><span class="a" style="min-width:80mm!important">6.000,00 + 2.400,00</span></td><td style="text-align:right"><span class="a" style="min-width:34mm!important">8.400,00</span> €</td></tr><tr style="height:9mm"><td>Aktien, schlechtester Fall</td><td><span class="a" style="min-width:80mm!important">6.000,00 – 1.800,00</span></td><td style="text-align:right"><span class="a" style="min-width:34mm!important">4.200,00</span> €</td></tr></table>
+> 5. Empfiehl ihr eine Möglichkeit und begründe mit mindestens zwei Beträgen aus 4.7.4 und zwei der Wörter **Liquidität**, **Sicherheit**, **Rendite**. **(Hilfe)**
 >
 >    [[linien 5]]
 >    Lösung: siehe Lösung 4.7.5

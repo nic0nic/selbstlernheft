@@ -16,11 +16,11 @@
 >    | – | Löhne und Gehälter | 480.000,00 | 480.000,00 |
 >    | – | Zinsen | 28.000,00 | 28.000,00 |
 >    | – | übrige Aufwendungen | 166.000,00 | 166.000,00 |
->    | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00|32mm]] |
->    | **=** | **Das bleibt übrig** | [[100.000,00|32mm]] | [[190.000,00|32mm]] |
-> 2. Auf dem Bankkonto bleibt mehr übrig, als der Gewinn beträgt. Berechne, wie viel mehr, und nenne die Zeile, die daran schuld ist.
+>    | – | Abschreibungen auf alle Anlagen | 90.000,00 | [[0,00|34mm]] |
+>    | **=** | **Das bleibt übrig** | [[100.000,00|34mm]] | [[190.000,00|34mm]] |
+> 2. Auf dem Bankkonto bleibt mehr übrig, als der Gewinn beträgt. Berechne, wie viel mehr, und nenne die Zeile, die daran schuld ist: [[Abschreibungen|60mm]]
 >
->    [[190.000,00|32mm]] – [[100.000,00|32mm]] = [[90.000,00|30mm]] € &emsp; Zeile: [[Abschreibungen|34mm]]
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 
 > [!AUFGABEN|nr=2.10|zusammen] Der Weg durch eine Gitarre
 > Saitgig baut 2.400 Instrumente im Jahr. Auf jedes entfallen also 90.000,00 : 2.400 = 37,50 € Abschreibung.
@@ -35,16 +35,17 @@
 
 > [!AUFGABEN|nr=2.10|zusammen] Reicht das Geld?
 > 4. In den fünf Jahren sind über die Verkaufspreise 80.000,00 € für die Fräse zurückgekommen. Eine neue kostet dann aber 88.000,00 €. **(Hilfe)**
->    <div class="bz"><b>a)</b> Berechne, wie viel Geld noch fehlt: <span class="a" style="min-width:32mm">8.000,00</span> €</div>
+>    <div class="bz"><b>a)</b> Berechne, wie viel Geld noch fehlt: <span class="a" style="min-width:34mm">8.000,00</span> €</div>
 >    <div class="bz"><b>b)</b> Angenommen, die Geschäfte laufen schlecht: Saitgig verkauft in den fünf Jahren nur drei Viertel der Gitarren. Berechne, wie viel Geld dann für die Fräse zurückkommt und wie viel für die neue fehlt.</div>
 >
->    zurück: [[60.000,00|32mm]] € &emsp; es fehlen: [[28.000,00|32mm]] €
+>    zurück: [[60.000,00|34mm]] € &emsp; es fehlen: [[28.000,00|34mm]] €
 
 > [!AUFGABEN|nr=2.10|zusammen] Die Abschreibung spart Steuern
 > Jede Abschreibung ist Aufwand und macht den Gewinn kleiner. Auf den Gewinn zahlt Jakob Einkommensteuer. **Angenommen**, für je 100,00 € weniger Gewinn zahlt er 30,00 € weniger Steuer. Wie viel es wirklich ist, hängt von vielen anderen Dingen ab.
 > 5. Berechne, wie viel Steuer Jakob durch 16.000,00 € Abschreibung für die CNC-Fräse in einem Jahr spart. **(Hilfe)**
 >
->    Rechnung: [[16.000,00 · 30 : 100|56mm]] = [[4.800,00|34mm]] €
+>    [[karo 3]]
+>    Lösung: 16.000,00 · 30 : 100 = 4.800,00 €
 
 > [!MERKE|zusammen] Was die Abschreibung bewirkt
 > **Abschreibung ist Aufwand, aber es fließt dafür kein Geld ab.** Über den Verkaufspreis kommt es herein und kann die Anlage ersetzen.

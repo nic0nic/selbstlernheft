@@ -6,10 +6,17 @@
 > [!AUFGABEN|nr=5.1|zusammen] Was kostet das Warten?
 > **Zur Erinnerung:** Z = <span class="bruch"><span>K · p · t</span><span>100 · 360</span></span> Monat 30 Tage, der erste Tag zählt nicht, der letzte zählt.
 > 1. Berechne, was das Warten bis zum 10. Juni kostet. **(Hilfe)**
->    <div class="bz"><b>a)</b> Zinstage vom 25. April bis zum 10. Juni: <span class="a" style="min-width:52mm">5 + 30 + 10</span> = <span class="a" style="min-width:18mm">45</span> Tage</div>
->    <div class="bz"><b>b)</b> Zinsen, die Jakob der Bank für 14.280,00 € zahlt:</div>
+>    <div class="bz"><b>a)</b> Berechne die Zinstage vom 25. April bis zum 10. Juni.</div>
 >
->    [[14.280,00 · 9 · 45 : (100 · 360)|82mm]] = [[160,65|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Zinstage: [[45|24mm]]
+>
+>    <div class="bz"><b>b)</b> Berechne die Zinsen, die Jakob der Bank für 14.280,00 € zahlt.</div>
+>
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
+>
+>    Zinsen der Bank: [[160,65|34mm]] €
 
 > [!AUFGABEN|nr=5.1|zusammen|klasse=werte] Was das Gesetz erlaubt
 > Dreiklinger hat den festen Zahlungstermin verpasst. Das heißt **Zahlungsverzug**. Er beginnt am Tag nach dem Termin. Ab da darf Jakob **Verzugszinsen** verlangen. Ihr Zinssatz steht im Gesetz. Er hängt davon ab, wer zu spät zahlt, und vom **Basiszinssatz**. Der kann sich jedes halbe Jahr ändern.
@@ -36,14 +43,19 @@
 > [!AUFGABEN|nr=5.1|zusammen] Verzugszinsen für Dreiklinger
 > Das Musikhaus Dreiklinger ist eine GmbH, also ein Unternehmen. Der Basiszinssatz beträgt 2,00 % (angenommen).
 > 3. Berechne die Verzugszinsen auf 14.280,00 € für die Tage aus Aufgabe 5.1.1. **(Hilfe)**
->    <div class="bz"><b>a)</b> Verzugszinssatz: <span class="a" style="min-width:42mm">2 + 9</span> = <span class="a" style="min-width:18mm">11</span> %</div>
->    <div class="bz"><b>b)</b> Verzugszinsen ①:</div>
+>    <div class="bz"><b>a)</b> Berechne den Verzugszinssatz. <span class="a" style="min-width:72mm">2 + 9 = 11</span> %</div>
+>    <div class="bz"><b>b)</b> Berechne die Verzugszinsen.</div>
 >
->    [[14.280,00 · 11 · 45 : (100 · 360)|82mm]] = [[196,35|28mm]] €
+>    <div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>
 >
->    <div class="bz"><b>c)</b> Prüfe, ob das reicht, um die Zinsen der Bank aus Aufgabe 5.1.1 zu bezahlen. <span class="a" style="min-width:62mm">Ja, 196,35 € sind mehr als 160,65 €.</span></div>
+>    Verzugszinsen ①: [[196,35|34mm]] €
 >
-> <p class="klein"><b>Zahlen im Kreis:</b> ① meint im selben Abschnitt immer dieselbe Größe. Bei einem anderen Fall ist der Betrag ein anderer.</p>
+>    <p class="klein"><b>Zahlen im Kreis:</b> ① meint im selben Abschnitt immer dieselbe Größe. Bei einem anderen Fall ist der Betrag ein anderer.</p>
+>
+>    <div class="bz"><b>c)</b> Prüfe, ob das reicht, um die Zinsen der Bank aus Aufgabe 5.1.1 zu bezahlen.</div>
+>
+>    [[linien 2]]
+>    Lösung: Ja, 196,35 € sind mehr als 160,65 €.
 
 > [!AUFGABEN|nr=5.1|zusammen|klasse=geld] Die Mahnung
 > Aylin aus der Buchhaltung schreibt heute die Mahnung. Zwei Beträge und die Summe fehlen noch.
@@ -55,7 +67,7 @@
 >    | + | Verzugszinsen ① | [[196,35]] |
 >    | + | Pauschale (Mahngebühr) ② | [[40,00]] |
 >    | = | **Bitte überweisen Sie sofort** ③ | [[14.516,35]] |
-> 5. Umsatzsteuer berechnet ein Unternehmen, wenn es etwas liefert oder für jemanden arbeitet. In den 14.280,00 € ist sie schon enthalten. Was hat Saitgig für die Beträge ① und ② geliefert? Entscheide, ob auf sie Umsatzsteuer kommt, und begründe. **(Hilfe)**
+> 5. Umsatzsteuer berechnet ein Unternehmen, wenn es etwas liefert oder für jemanden arbeitet. In den 14.280,00 € ist sie schon enthalten. Was hat Saitgig für die Beträge ① und ② geliefert? Entscheide, ob auf sie Umsatzsteuer kommt. (Zu „Entscheide“ gehört immer eine Begründung.) **(Hilfe)**
 >
 >    [[linien 2]]
 >    Lösung: Nein. Saitgig hat dafür nichts geliefert. Die Beträge ersetzen nur den Schaden durch das Warten.
