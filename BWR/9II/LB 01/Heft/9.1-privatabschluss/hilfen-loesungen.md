@@ -5,7 +5,7 @@
 - Frage bei jeder Zeile: Nimmt Jakob etwas heraus (Entnahme) oder gibt er etwas hinein (Einlage)?
 - Entnahmen stehen im **Soll**, Einlagen im **Haben**.
 - Das Gegenkonto siehst du in der Spalte „Weg“: Bank ist `2800 BK`, Kasse ist `2880 KA`, Fuhrpark ist `0840 FP`.
-- Zur Kontrolle: Links stehen fünf Beträge, rechts zwei. Die dritte Zeile rechts füllst du erst in Aufgabe 1.7.5.
+- Zur Kontrolle: Links stehen danach fünf Beträge, rechts zwei. Die dritte Zeile rechts und die Summen füllst du erst in Aufgabe 1.7.5.
 
 ### Hilfe 1.7.4 Wohin mit dem Saldo?
 
@@ -21,7 +21,7 @@ Der Saldo steht bei `3001 P` im **Haben**. Also steht `3001 P` auch im Buchungss
 
 1. Ein Gewinn erhöht das Eigenkapital. Mehrungen stehen bei `3000 EK` im Haben.
 2. Die Entnahmen waren größer als die Einlagen. Das Privatkonto verringert das Eigenkapital, also Soll.
-3. Rechne die größere Seite zusammen. Schreibe diese Summe unter **beide** Seiten.
+3. Rechne die größere Seite zusammen. Schreibe diese Summe auf **beiden** Seiten unter den Summenstrich.
 4. Der Schlussbestand ist das, was auf der kleineren Seite noch fehlt.
 
 ### Hilfe 1.7.8 Untereinander rechnen
@@ -30,7 +30,7 @@ Frage bei jeder Zeile: Wird das Eigenkapital dadurch größer (+) oder kleiner (
 
 ### Hilfe 1.7.9 Die Einlagen sind größer
 
-1. Welche Seite ist jetzt größer? Der Saldo steht auf der **kleineren**. Er ist der Unterschied zwischen 75.500,00 € und 59.500,00 €.
+1. Welche Seite ist jetzt größer? Der Saldo steht auf der **kleineren**. Er ist der Unterschied zwischen 35.000,00 € und 14.400,00 €.
 2. Das Gegenkonto ist dasselbe wie in Aufgabe 1.7.5.
 3. Steht der Saldo bei `3001 P` im Soll, steht `3001 P` auch im Buchungssatz im Soll.
 
@@ -176,32 +176,34 @@ Bei Entnahmen und Einlagen kommen die **ganzen Summen** hin, nicht der Saldo. We
 
 ### Lösung 1.7.9 Die Einlagen sind größer
 
-**a)** Saldo: 75.500,00 – 59.500,00 = [[16.000,00]] €
+**a)** Saldo: 35.000,00 – 14.400,00 = [[20.600,00]] €
 
 ```tkonto luecke
 titel: 3001 P
-soll: Entnahmen | 59.500,00
-haben: Einlagen | 75.500,00
+soll: Entnahmen | 14.400,00
+haben: Einlagen | 35.000,00
 saldo: 3000 EK
 ```
 
 **b)** Buchungssatz:
 
 ```buchung luecke
-3001 P | 16.000,00
-an 3000 EK | 16.000,00
+3001 P | 20.600,00
+an 3000 EK | 20.600,00
 ```
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | c) mit der höheren Erbschaft | € |
+> | | c) Werkstatt | € |
 > |---|---|---|
-> | | Eigenkapital am 01.01. | 312.000,00 |
-> | + | Gewinn | 100.000,00 |
-> | – | Entnahmen | 59.500,00 |
-> | + | Einlagen | 75.500,00 |
-> | **=** | **Eigenkapital am 31.12.** | [[428.000,00]] |
+> | | Eigenkapital am 01.01. | 25.000,00 |
+> | + | Gewinn | 8.000,00 |
+> | – | Entnahmen | 14.400,00 |
+> | + | Einlagen | 35.000,00 |
+> | **=** | **Eigenkapital am 31.12.** | [[53.600,00]] |
 
-**Typischer Fehler:** den Buchungssatz aus Aufgabe 1.7.5 abgeschrieben. Jetzt erhöht das Privatkonto das Eigenkapital, also steht `3000 EK` im Haben.
+**Das fällt auf:** Das Eigenkapital ist um 28.600,00 € gestiegen, der Gewinn beträgt aber nur 8.000,00 €. Der größte Teil kommt von den Einlagen. Kurz nach der Gründung ist das oft so.
+
+**Typischer Fehler:** den Buchungssatz aus Aufgabe 1.7.5 abgeschrieben. Hier erhöht das Privatkonto das Eigenkapital, also steht `3000 EK` im Haben.
 
 ### Lösung 1.7.10 Der Gewinn des Ladens
 

@@ -2,25 +2,27 @@
 
 # Lösungen
 
-### Lösung 1.4.1 Fünf Anfragen
+### Lösung 1.4.1 Fünf Nachrichten
 
 > [!LÖSUNG|zusammen]
-> | Anfrage | Muss Jakob ran? | Warum? |
+> | Nachricht | Wer entscheidet? | Warum? |
 > |---|---|---|
-> | Lack für 1.850,00 € | [[nein]] | Theresa bestellt bis einschließlich 2.000,00 € selbst. |
-> | Mahagoni für 6.400,00 € | [[ja]] | Der Betrag liegt über 2.000,00 €. |
-> | neues Foto im Shop | [[nein]] | Das gehört zum Onlineshop, dort entscheidet Emil selbst. |
-> | Lieferwagen kaufen | [[ja]] | Das gehört nicht zum Onlineshop, also entscheidet Jakob. |
-> | fertige Gitarren noch einmal prüfen | [[nein]] | Den Weg zu weniger Reklamationen wählt Goran selbst. |
+> | Theresa: Lack für 1.850,00 € | [[Theresa]] | Theresa bestellt bis einschließlich 2.000,00 € selbst. |
+> | Theresa: Mahagoni für 6.400,00 € | [[Jakob]] | Der Betrag liegt über 2.000,00 €. |
+> | Emil: neues Foto im Shop | [[Emil]] | Das gehört zum Onlineshop, dort entscheidet Emil selbst. |
+> | Emil: Lieferwagen kaufen | [[Jakob]] | Das gehört nicht zum Onlineshop, also entscheidet Jakob. |
+> | Goran: jede Gitarre zweimal prüfen | [[Goran]] | Den Weg zu weniger Reklamationen wählt Goran selbst. |
 
-Jakob muss nur zwei Anfragen beantworten. Er schafft es zum Konzert.
+Jakob muss nur zweimal selbst entscheiden. Er schafft es zum Konzert.
 
-**Typischer Fehler:** bei Goran „ja“ angekreuzt, weil es etwas Neues ist. Vereinbart ist aber nur das Ziel. Den Weg dorthin sucht er selbst aus.
+**Typischer Fehler:** bei Goran „Jakob“ eingetragen, weil es etwas Neues ist. Vereinbart ist aber nur das Ziel. Den Weg dorthin sucht er selbst aus.
 
 ### Lösung 1.4.2 Drei Arten abzugeben
 
-- Theresa bekommt [[eine Grenze]]: 2.000,00 €.
-- Emil bekommt [[einen Bereich]]: den Onlineshop.
-- Goran bekommt [[ein Ziel]]: nur noch 48 Reklamationen.
+- **Theresa:** [[Sie entscheidet selbst, aber nur bis zu einer Grenze.]] Die Grenze sind 2.000,00 €.
+- **Emil:** [[Er ist für einen ganzen Bereich verantwortlich.]] Das ist der Onlineshop.
+- **Goran:** [[Er bekommt ein Ziel und wählt den Weg selbst.]] Das Ziel sind nur noch 48 Reklamationen.
 
-**Typischer Fehler:** Emil und Goran vertauscht. Prüfe, ob eine Zahl vereinbart ist, die jemand erreichen soll. Dann ist es ein Ziel.
+**Das muss drinstehen:** bei Theresa die Grenze, bei Emil der Bereich, bei Goran das Ziel. Andere Wörter sind auch richtig, wenn sie dasselbe sagen, zum Beispiel „Theresa darf bis 2.000,00 € selbst bestellen“.
+
+**Reicht nicht:** „Er darf selbst entscheiden.“ Das gilt für alle drei. Gefragt ist, worin sich die drei Arten unterscheiden.

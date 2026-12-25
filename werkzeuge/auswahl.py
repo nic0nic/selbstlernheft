@@ -20,7 +20,7 @@ Schreibplatz bei Übungen: Die Zahl der Zeilen wird aus dem Umfang der Lösung g
 import json, re, subprocess, sys
 from pathlib import Path
 
-import bauen, einstellungen
+import bauen, einstellungen, qr
 
 HIER = Path(__file__).resolve().parent
 ZIEL = HIER / 'ausgabe/Heft zusammenstellen BwR 9 II.html'
@@ -111,7 +111,7 @@ def main():
                 x['teile'] = ''
                 for art, datei, lsg in (('e', 'erarbeitung', 'hilfen-loesungen'), ('u', 'uebungen', 'uebungen-hilfen-loesungen')):
                     text = re.sub(r'^(## )(\d+\.\d+) ', r'\1<span class="nr">\2</span> ', lies(d / f'{datei}.md'), flags=re.M)
-                    if not teil(f"{x['id']}/{art}", text, d):
+                    if not teil(f"{x['id']}/{art}", qr.hilfe(text), d):
                         continue
                     x['teile'] += art
                     h, _, l = lies(d / f'{lsg}.md').partition('# Lösungen')

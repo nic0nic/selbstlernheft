@@ -1,9 +1,9 @@
 ### Übungen: Bearbeite sie auf einem Block
 
 > [!AUFGABEN|nr=1.6|zusammen] Eine Spende
-> 6. Bilde den Buchungssatz zum Beleg vom 15.05.{{GJ}}. Beschreibe, wie sich die Spende auf das Eigenkapital und auf den Gewinn auswirkt.
+> 6. Saitgig bekommt im Mai {{GJ}} diesen Beleg. Aylin hat eine Notiz darauf geklebt. Bilde den Buchungssatz zur Spende. Beschreibe, wie sich die Spende auf das Eigenkapital und auf den Gewinn auswirkt.
 >
->    ![Spendenbestätigung der Jugendmusikschule Klangwiese über 500,00 €, bezahlt vom Geschäftskonto|72%](../../Ressources/spende.svg)
+>    ![Spendenbescheinigung der Jugendmusikschule Klangwiese für Jakob Seite über 500,00 €. Notiz: vom Geschäftskonto von Saitgig überwiesen|82%](../../Ressources/spende.svg)
 
 > [!AUFGABEN|nr=1.6|zusammen] Ein ganzer Kontoauszug
 > 7. Du buchst das Geschäftskonto. Gib zu jedem der sechs Posten an, ob er **privat** oder **betrieblich** ist. Bilde dann die Buchungssätze für die Krankenkasse und das Finanzamt. **(Hilfe)**
@@ -29,20 +29,22 @@
 >    **c)** Jakobs private Hobelmaschine im Wert von 2.400,00 € steht ab heute in der Werkstatt und gehört dem Betrieb.
 
 > [!AUFGABEN|nr=1.6|zusammen] Fehler finden
-> 9. Von diesen vier Buchungen ist eine richtig, drei sind falsch. Gib die falschen an und berichtige sie. **(Hilfe)**
+> 9. Von diesen vier Buchungen ist eine richtig, drei sind falsch. Gib die Kennbuchstaben der falschen Buchungen an und berichtige sie. **(Hilfe)**
 >
 >    | | Vorgang (alles per Bank) | gebucht wurde |
 >    |---|---|---|
->    | A | Spende an den Sportverein, 120,00 € | `6870 WER` an `2800 BK` 120,00 € |
+>    | A | Jakob spendet privat an den Sportverein, 120,00 € | `6870 WER` an `2800 BK` 120,00 € |
 >    | B | Kraftfahrzeugsteuer für den Lieferwagen des Betriebs, 420,00 € | `7030 KFZST` an `2800 BK` 420,00 € |
 >    | C | Jakob überweist 5.000,00 € Erspartes auf das Geschäftskonto. | `3001 P` an `2800 BK` 5.000,00 € |
 >    | D | Fernseher für Jakobs Wohnzimmer, 1.190,00 € brutto | `3001 P` 1.000,00 € und `2600 VORST` 190,00 € an `2800 BK` 1.190,00 € |
 
 > [!AUFGABEN|nr=1.6|zusammen] Was ändert sich?
-> 10. Gib zu jedem Vorgang an, ob **Gewinn** und **Eigenkapital** steigen, sinken oder gleich bleiben. Lege dazu eine Tabelle an.
+> 10. Gib für jeden Geschäftsvorgang an, ob **Gewinn** und **Eigenkapital** steigen, sinken oder gleich bleiben. Trage direkt hier in die Tabelle ein.
 >
->     **A** Jakob entnimmt Bargeld.\
->     **B** Saitgig verbraucht Lack für neue Gitarren.\
->     **C** Jakob zahlt privates Geld auf das Geschäftskonto ein.\
->     **D** Saitgig verkauft Gitarren auf Rechnung.\
->     **E** Ein Kunde bezahlt eine offene Rechnung.
+>     | | Geschäftsvorgang | Gewinn | Eigenkapital |
+>     |---|---|---|---|
+>     | A | Jakob nimmt Bargeld für private Einkäufe aus der Kasse. | [[bleibt gleich]] | [[sinkt]] |
+>     | B | Saitgig kauft Lack für neue Gitarren und bezahlt per Bank. | [[sinkt]] | [[sinkt]] |
+>     | C | Jakob legt privates Bargeld in die Kasse von Saitgig. | [[bleibt gleich]] | [[steigt]] |
+>     | D | Saitgig verkauft Gitarren auf Rechnung. | [[steigt]] | [[steigt]] |
+>     | E | Ein Kunde bezahlt eine offene Rechnung. | [[bleibt gleich]] | [[bleibt gleich]] |

@@ -6,9 +6,9 @@
 > 1. Jakob könnte die Stelle auch mit jemandem aus der eigenen Werkstatt besetzen. Nenne den Fachbegriff für diese Art der Personalbeschaffung und einen Vorteil gegenüber der Anzeige. **(2&nbsp;P)**
 > 2. In der Anzeige stehen fachliche und überfachliche Anforderungen. Schreibe eine überfachliche heraus. **(1&nbsp;P)**
 > 3. Schließe aus der Anzeige auf den Führungsstil bei Saitgig. **(2&nbsp;P)**
-> 4. Saitgig stellt Tamara Wolny ein. Jakob schreibt für sie die Notiz unten. Leite daraus die Führungstechnik ab. **(2&nbsp;P)**
+> 4. Saitgig stellt Talia Wilkens ein. Jakob schreibt für sie die Notiz unten. Leite daraus die Führungstechnik ab. **(2&nbsp;P)**
 >
->    <div class="karten k1"><div><b>Notiz</b><p>Für Arbeitszeiten, Urlaub und Vertretungen in der Werkstatt ist ab sofort Frau Wolny zuständig. Sie entscheidet hier allein und trägt dafür die Verantwortung.</p></div></div>
+>    <div class="karten k1"><div><b>Notiz</b><p>Für Arbeitszeiten, Urlaub und Vertretungen in der Werkstatt ist ab sofort Frau Wilkens zuständig. Sie entscheidet hier allein und trägt dafür die Verantwortung.</p></div></div>
 > 5. Jakob zeichnet auch einen Entwurf für das neue Organigramm. Leite daraus das Leitungssystem ab, in dem die drei Teams arbeiten, und gib an, auf welcher Hierarchieebene die Teams stehen. **(3&nbsp;P)**
 >
 >    ![Organigramm: Unter Jakob stehen vier Abteilungen. Unter der Fertigung stehen Stellvertretung und Qualitätsprüfung. Die Teams Holz, Lack und Endmontage sind jeweils mit beiden verbunden.|84%](../../Ressources/pruefung-organigramm.svg)
@@ -16,20 +16,20 @@
 > 7. Ben sagt: „Wir entscheiden gemeinsam. Das ist in jeder Lage der beste Führungsstil.“ Nimm zu seiner Aussage Stellung. **(2&nbsp;P)**
 
 > [!AUFGABEN|nr=1.8] Aufgabe 2: Gehälter und der Lohn des Chefs (15 Punkte)
-> Für den ersten Monat mit Tamara Wolny liegt dir die Gehaltsliste der Fertigung vor:
+> Für den ersten Monat mit Talia Wilkens liegt dir die Gehaltsliste der Fertigung vor:
 >
 > ```beleg gehaltsliste
 > firma: saitgig
 > monat: Oktober {{GJ}}, Abteilung Fertigung
-> person: Babić, Goran | 4.620,00 | 652,00 | 52,16 | 981,75 | 970,20
-> person: Wolny, Tamara | 3.940,00 | 468,50 | 37,48 | 845,13 | 827,40
+> person: Moor, Goran | 4.620,00 | 652,00 | 52,16 | 981,75 | 970,20
+> person: Wilkens, Talia | 3.940,00 | 468,50 | 37,48 | 845,13 | 827,40
 > person: Gitarrenbau (6 Beschäftigte) | 19.380,00 | 1.934,00 | 154,72 | 4.108,56 | 4.069,80
 > ```
 >
 > 8. Bilde die Buchungssätze für den gesamten Personalaufwand der Fertigung. Die Gehälter werden vom Bankkonto überwiesen. **(6&nbsp;P)**
 > 9. Saitgig überweist die Beiträge zur Sozialversicherung an die Krankenkassen. Bilde den Buchungssatz. **(3&nbsp;P)**
 > 10. Berechne die gesamten Personalkosten der Fertigung in diesem Monat und um wie viel Prozent sie über dem Bruttoentgelt liegen. **(2&nbsp;P)**
-> 11. Tamara wundert sich: Jakob arbeitet jeden Tag im Betrieb, steht aber auf keiner Gehaltsliste. Begründe, warum das so ist. **(2&nbsp;P)**
+> 11. Talia wundert sich: Jakob arbeitet jeden Tag im Betrieb, steht aber auf keiner Gehaltsliste. Begründe, warum das so ist. **(2&nbsp;P)**
 >
 > <p style="margin-top:4mm">Jakob will wissen, was seine Arbeit wert ist. Miriam aus der Verwaltung hat dafür Zahlen gesammelt:</p>
 >
@@ -40,7 +40,7 @@
 > | Arbeitgeberanteil zur Sozialversicherung | 1.185,00 |
 > | Einkauf von Lebensmitteln in Jakobs Familie | 780,00 |
 >
-> 12. Berechne den angemessenen Unternehmerlohn für ein Jahr. Richte dich danach, was eine angestellte Leitung Saitgig kosten würde. **(2&nbsp;P)**
+> 12. Berechne das angemessene Arbeitsentgelt für Jakob für ein Jahr. Richte dich danach, was eine angestellte Leitung Saitgig kosten würde. **(2&nbsp;P)**
 
 > [!AUFGABEN|nr=1.8] Aufgabe 3: Was dem Unternehmer gehört (14 Punkte)
 > Saitgig steht im Handelsregister. Dazu kommen Zahlen aus dem vergangenen Jahr:
@@ -52,7 +52,7 @@
 >     **A** Saitgig ist ein Einzelunternehmen.\
 >     **B** Jakob braucht bei Entscheidungen keine Zustimmung von Gesellschaftern.\
 >     **C** Für Schulden von Saitgig haftet Jakob nur mit dem Geld, das er in den Betrieb gesteckt hat.
-> 14. Überprüfe rechnerisch, ob der Gewinn aus {{GJ-1}} Jakobs Arbeit, sein Kapital und sein Risiko deckt. Hast du in 1.8.12 kein Ergebnis, rechne mit 85.000,00 € Unternehmerlohn. **(4&nbsp;P)**
+> 14. Überprüfe rechnerisch, ob der Gewinn aus {{GJ-1}} Jakobs gesamten Unternehmerlohn deckt. Nimm das Arbeitsentgelt aus 1.8.12. Hast du dort kein Ergebnis, rechne mit 85.000,00 €. **(4&nbsp;P)**
 >
 > <p style="margin-top:4mm">Im laufenden Jahr landet auch Privates in der Buchhaltung:</p>
 >
@@ -82,7 +82,7 @@
 > |---|---|
 > | Summe der Privatentnahmen | 71.300,00 |
 > | Summe der Privateinlagen | 18.450,00 |
-> | Unternehmerlohn, mit dem Jakob rechnet | 86.400,00 |
+> | Unternehmerlohn, mit dem Jakob rechnet | 109.600,00 |
 > | Eigenkapital am 31.12.{{GJ}} | 387.900,00 |
 >
 > 19. Bilde den Buchungssatz für den Abschluss des Kontos `3001 P`. **(3&nbsp;P)**

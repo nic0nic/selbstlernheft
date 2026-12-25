@@ -7,13 +7,14 @@ Stelle zu jedem Vorgang zwei Fragen:
 1. **Passiert das für den Betrieb oder für Jakob und seine Familie?** Damit hast du die Zeile.
 2. **Hat Saitgig danach weniger oder mehr?** Damit hast du die Spalte. Auch Sachen zählen, nicht nur Geld.
 
-Zu den Namen: „Entnahme“ kommt von herausnehmen, „Einlage“ von hineinlegen. Aufwand und Ertrag kennst du schon vom Gewinn.
+Die vier Namen stehen im Merkkasten „Betrieblich oder privat?“ vor der Aufgabe.
 
 ### Hilfe 1.6.3 Die Seiten
 
 1. Frage dich: Macht eine Entnahme das Eigenkapital größer oder kleiner?
 2. Schau beim Konto `3000 EK` nach, auf welcher Seite das steht.
 3. Schreibe das Wort bei `3001 P` auf dieselbe Seite.
+4. Probe mit dem Hinweis: Aus der Kasse geht Geld hinaus, `2880 KA` steht also im Haben. Dann bleibt für `3001 P` die andere Seite.
 
 ### Hilfe 1.6.5 Jetzt du
 
@@ -27,9 +28,7 @@ Frage zuerst: **Kommt etwas in den Betrieb, oder geht etwas hinaus?**
 
 ### Lösung 1.6.1 Ist der Urlaub ein Aufwand?
 
-**a)** 100.000,00 – 1.800,00 = [[98.200,00]] €
-
-**b)** Richtig ist die **zweite** Antwort: [[Nein. Der Urlaub hat mit dem Gitarrenbau nichts zu tun.]]
+Richtig ist die **zweite** Antwort: [[Nein. Der Urlaub hat mit dem Gitarrenbau nichts zu tun.]]
 
 **Warum die anderen falsch sind:** Weniger Geld auf der Bank heißt nicht automatisch weniger Gewinn. Ein Aufwand entsteht nur, wenn etwas **für den Betrieb** verbraucht wird, zum Beispiel Holz oder Strom.
 
@@ -45,7 +44,7 @@ Frage zuerst: **Kommt etwas in den Betrieb, oder geht etwas hinaus?**
 - **B** Der Verkauf von Gitarren ist die Aufgabe des Betriebs.
 - **C** Die Erbschaft hat Saitgig nicht verdient. Sie ist deshalb kein Ertrag, obwohl das Eigenkapital steigt.
 - **D** Die Spende hilft der Musikschule. Saitgig bekommt nichts dafür. Bei einem Einzelunternehmen gilt sie als private Ausgabe des Inhabers.
-- **E** Lack wird für die Herstellung verbraucht.
+- **E** Der Betrieb braucht den Lack für die Herstellung. Werkstoffe buchst du schon beim Kauf als Aufwand.
 - **F** Auch eine Sache kann eine Einlage sein. Der Betrieb besitzt jetzt mehr.
 
 **Typischer Fehler:** D bei „Aufwand“ eingeordnet, weil Saitgig überweist. Es zählt nicht, von welchem Konto das Geld kommt, sondern **wofür** es ist.
@@ -59,6 +58,8 @@ Frage zuerst: **Kommt etwas in den Betrieb, oder geht etwas hinaus?**
 > | `3001 P` | [[Entnahmen]] | [[Einlagen]] |
 
 Eine Entnahme macht das Eigenkapital kleiner. Minderungen stehen beim Eigenkapital im Soll, also auch die Entnahmen. Bei den Einlagen ist es umgekehrt.
+
+**Zum Hinweis:** Nimmt Jakob 100,00 € aus der Kasse, wird `2880 KA` weniger und steht im Haben. `3001 P` steht dann im Soll.
 
 **Typischer Fehler:** Seiten vertauscht, weil bei `2800 BK` die Mehrung im Soll steht. Die Bank ist ein **aktives** Konto, das Eigenkapital ein **passives**. Dort ist alles spiegelverkehrt.
 

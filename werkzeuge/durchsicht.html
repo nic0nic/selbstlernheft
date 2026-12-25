@@ -3,21 +3,21 @@
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Selbstlernhefte BwR durchsehen</title>
 <style>
-:root{--tinte:#1d2733;--leise:#5d6b7a;--linie:#d5dbe1;--grund:#eef1f4;--karte:#fff;--akz:#0b5c8a;--akz-h:#e2eff7;--offen:#a34a00;--offen-h:#fdf0e3;--ich:#6a4bb0;--ich-h:#f0ebfa;--ok:#2c6e49}
+:root{--tinte:#1d2733;--leise:#5d6b7a;--rahmen:#d5dbe1;--grund:#eef1f4;--karte:#fff;--akz:#0b5c8a;--akz-h:#e2eff7;--offen:#a34a00;--offen-h:#fdf0e3;--ich:#6a4bb0;--ich-h:#f0ebfa;--ok:#2c6e49}
 .app,.app *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 .app{display:grid;grid-template:auto 1fr/280px minmax(0,1fr);height:100%;font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;color:var(--tinte);background:var(--grund)}
-.app button{font:inherit;color:inherit;background:var(--karte);border:1px solid var(--linie);border-radius:6px;padding:5px 11px;cursor:pointer}
+.app button{font:inherit;color:inherit;background:var(--karte);border:1px solid var(--rahmen);border-radius:6px;padding:5px 11px;cursor:pointer}
 .app button:hover{border-color:var(--akz)}
 .app button:focus-visible,.app textarea:focus-visible,.app a:focus-visible,.app summary:focus-visible{outline:2px solid var(--akz);outline-offset:1px}
 .app button.voll{background:var(--akz);border-color:var(--akz);color:#fff}
 .app button[disabled]{opacity:.4;cursor:default}
-.oben{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;background:var(--karte);border-bottom:1px solid var(--linie);z-index:5}
+.oben{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;background:var(--karte);border-bottom:1px solid var(--rahmen);z-index:5}
 .oben .wo{flex:1 1 220px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
 .oben .wo small{display:block;font-weight:400;color:var(--leise);overflow:hidden;text-overflow:ellipsis}
 #passt.an{background:var(--ok);border-color:var(--ok);color:#fff}
 #menue{display:none}
-.nav{overflow:auto;background:var(--karte);border-right:1px solid var(--linie);padding:10px 8px 40px;font-size:14px}
+.nav{overflow:auto;background:var(--karte);border-right:1px solid var(--rahmen);padding:10px 8px 40px;font-size:14px}
 .nav details{margin:0 0 2px}.nav summary{cursor:pointer;padding:5px 6px;border-radius:5px;font-weight:600}
 .nav summary:hover,.nav a:hover{background:var(--grund)}
 .nav h2{font-size:15px;margin:14px 6px 4px}
@@ -26,12 +26,12 @@ html,body{height:100%;margin:0}
 .nav a.hier{background:var(--akz-h);color:var(--akz)}
 .nav a span:first-child{flex:1;min-width:0}
 .nav .z{font-size:12px;border-radius:9px;padding:0 6px;background:var(--ich-h);color:var(--ich)}.nav .z.o{background:var(--offen-h);color:var(--offen)}.nav .h{color:var(--ok);font-weight:700}
-.filter{padding:6px;color:var(--leise);border-bottom:1px solid var(--linie);margin-bottom:4px}.filter label{display:block;padding:2px 0;cursor:pointer;color:var(--tinte)}
+.filter{padding:6px;color:var(--leise);border-bottom:1px solid var(--rahmen);margin-bottom:4px}.filter label{display:block;padding:2px 0;cursor:pointer;color:var(--tinte)}
 #rolle{overflow:auto;position:relative}
 #flaeche{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;max-width:1240px;margin:0 auto;padding:18px 18px 60vh}
 #inhalt{min-width:0;position:relative}
 #karten{position:relative}
-.karte{position:absolute;left:0;right:0;background:var(--karte);border:1px solid var(--linie);border-radius:8px;padding:7px 10px;font-size:13.5px;line-height:1.4;cursor:pointer;overflow-wrap:anywhere}
+.karte{position:absolute;left:0;right:0;background:var(--karte);border:1px solid var(--rahmen);border-radius:8px;padding:7px 10px;font-size:13.5px;line-height:1.4;cursor:pointer;overflow-wrap:anywhere}
 .karte.offen{background:var(--offen-h);border-color:#e8c39c}.karte.ich{background:var(--ich-h);border-color:#c9b9ea}
 .karte.aktiv{border-color:var(--akz);box-shadow:0 3px 14px #1d273333;z-index:2;cursor:default}
 .karte .k{display:flex;gap:6px;justify-content:space-between;font-size:12px;color:var(--leise)}
@@ -41,24 +41,25 @@ html,body{height:100%;margin:0}
 .karte .zu{display:none}
 .karte .mehr{display:none}.karte.aktiv .mehr{display:block;max-height:58vh;overflow:auto;overflow-wrap:anywhere}
 .karte .mehr p,.karte .mehr ul{margin:6px 0}.karte .mehr ul,.karte .mehr ol{padding-left:18px}
-.karte .mehr table{border-collapse:collapse;font-size:12px;margin:6px 0}.karte .mehr td,.karte .mehr th{border:1px solid var(--linie);padding:2px 5px;text-align:left;vertical-align:top}
-.karte .mehr blockquote{margin:6px 0;padding-left:8px;border-left:2px solid var(--linie)}
-.karte .antwort{border-top:1px solid var(--linie);margin-top:6px}
+.karte .mehr table{border-collapse:collapse;font-size:12px;margin:6px 0}.karte .mehr td,.karte .mehr th{border:1px solid var(--rahmen);padding:2px 5px;text-align:left;vertical-align:top}
+.karte .mehr blockquote{margin:6px 0;padding-left:8px;border-left:2px solid var(--rahmen)}
+.karte.ich.erledigt{background:#f3f7f1;border-color:#bcd3b4}.karte.ich .k b.ok{color:var(--ok)}
+.karte .antwort{border-top:1px solid var(--rahmen);margin-top:6px}
 .karte .text{white-space:pre-wrap;overflow-wrap:anywhere}.karte .zitat{color:var(--leise);font-style:italic;overflow-wrap:anywhere}
 .karte .kn{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.karte .kn button{padding:3px 9px;font-size:13px}
-.karte textarea{width:100%;min-height:84px;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--linie);border-radius:6px;resize:vertical;margin-top:6px;background:#fff;color:var(--tinte)}
+.karte textarea{width:100%;min-height:84px;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rahmen);border-radius:6px;resize:vertical;margin-top:6px;background:#fff;color:var(--tinte)}
 #plus{position:absolute;z-index:4;width:30px;height:30px;padding:0!important;border-radius:50%!important;font-size:19px!important;line-height:1;background:var(--ich)!important;color:#fff!important;border:0!important}
 #blase{position:fixed;z-index:11;background:var(--ich)!important;color:#fff!important;border:0!important;box-shadow:0 3px 12px #0005}
 [hidden]{display:none!important}
 .m-ich{box-shadow:inset 3px 0 0 var(--ich)}.m-offen{box-shadow:inset 3px 0 0 #d9822b}.m-aktiv{outline:2px solid var(--akz);outline-offset:2px}.m-hover{background-color:#6a4bb014}
 ::highlight(ich){background:#ddd0f7}
 #melde{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--tinte);color:#fff;padding:9px 16px;border-radius:7px;z-index:20;max-width:90vw}
-.text10{background:var(--karte);border:1px solid var(--linie);border-radius:8px;padding:26px 34px;line-height:1.55}
-.text10 h1{font-size:25px;line-height:1.25;margin:0 0 12px}.text10 h2{font-size:20px;margin:36px 0 10px;border-bottom:1px solid var(--linie);padding-bottom:4px}.text10 h3{font-size:17px;margin:28px 0 8px}
-.text10 table{border-collapse:collapse;margin:10px 0;font-size:14px;display:block;overflow-x:auto}.text10 td,.text10 th{border:1px solid var(--linie);padding:4px 8px;vertical-align:top;text-align:left}.text10 th{background:var(--grund)}
+.text10{background:var(--karte);border:1px solid var(--rahmen);border-radius:8px;padding:26px 34px;line-height:1.55}
+.text10 h1{font-size:25px;line-height:1.25;margin:0 0 12px}.text10 h2{font-size:20px;margin:36px 0 10px;border-bottom:1px solid var(--rahmen);padding-bottom:4px}.text10 h3{font-size:17px;margin:28px 0 8px}
+.text10 table{border-collapse:collapse;margin:10px 0;font-size:14px;display:block;overflow-x:auto}.text10 td,.text10 th{border:1px solid var(--rahmen);padding:4px 8px;vertical-align:top;text-align:left}.text10 th{background:var(--grund)}
 .text10 pre,.karte pre{overflow-x:auto;max-width:100%;font-size:13px;line-height:1.35}
 .text10 code,.karte code{background:#e9edf1;border-radius:3px;padding:0 3px;font-size:.92em}.text10 li{margin:3px 0}
-.app dialog{border:1px solid var(--linie);border-radius:10px;max-width:520px;padding:20px 24px;color:var(--tinte)}
+.app dialog{border:1px solid var(--rahmen);border-radius:10px;max-width:520px;padding:20px 24px;color:var(--tinte)}
 @media(max-width:1180px){.app{grid-template-columns:minmax(0,1fr)}#menue{display:inline-block}.nav{position:fixed;inset:0 auto 0 0;width:300px;max-width:88vw;z-index:12;transform:translateX(-102%);visibility:hidden}.nav.auf{transform:none;visibility:visible;box-shadow:0 0 40px #0006}}
 @media(max-width:860px){#flaeche{display:block;padding:10px 8px 50vh}.text10{padding:14px}
 #karten{position:static}.karte{display:none}.karte.aktiv{display:block;position:fixed;top:auto!important;bottom:0;left:0;right:0;border-radius:12px 12px 0 0;z-index:10;padding:12px 14px 16px}
@@ -111,6 +112,7 @@ const dokVon=i=>D.doks.find(d=>d.id===i);
 const BLOCK='.task,.bz,h1,h2,h3,p,li,tr,.fig,.beleg,.tsub,.allt,.uebt';
 const inh=$('inhalt'),rolle=$('rolle'),blocks=()=>inh.querySelectorAll(BLOCK);
 const antwortZu=id=>S.komm.filter(k=>k.zu===id);
+const antwortAn=c=>{const a=D.antworten[c.id];return a&&(!c.zeit||c.zeit<=a[2])?a:null}; // nach einer Änderung gilt die alte Antwort nicht mehr
 const notizOffen=n=>n.status==='offen'&&!antwortZu(n.id).length;
 
 /* ---------- Navigation ---------- */
@@ -126,9 +128,9 @@ function baueNav(){
     if(d.klasse+d.lb!==lb){lb=d.klasse+d.lb;const de=el('details');de.dataset.k=lb;de.append(el('summary','',d.lb));nav.append(de);box=de;
       de.open=offenVorher.has(lb)||(dok&&dok.klasse+dok.lb===lb)}
     const a=el('a','dok');a.href='#'+d.id;a.dataset.i=d.id;a.append(el('span','',d.titel));
-    const o=D.notizen.filter(n=>n.dok===d.id&&notizOffen(n)).length,m=S.komm.filter(k=>k.dok===d.id).length;
+    const o=D.notizen.filter(n=>n.dok===d.id&&notizOffen(n)).length,m=S.komm.filter(k=>k.dok===d.id&&!antwortAn(k)).length;
     if(o){const z=el('span','z o',o);z.title=o+' offene Fragen oder Hinweise';a.append(z)}
-    if(m){const z=el('span','z',m);z.title=m+' eigene Kommentare';a.append(z)}
+    if(m){const z=el('span','z',m);z.title=m+' eigene Kommentare ohne Antwort';a.append(z)}
     if(S.passt[d.id])a.append(el('span','h','✓'));
     box.append(a);
     for(const n of d.nav){if(n.ebene===1&&d.art==='md')continue;
@@ -201,7 +203,8 @@ function ankerKomm(k){
   if(k.zu){const n=D.notizen.find(n=>n.id===k.zu&&n.titel===k.zuTitel)||D.notizen.find(n=>n.titel===k.zuTitel);if(n)return ankerNotiz(n)}
   const b=blocks(),t=e=>norm(e.textContent).slice(0,90);
   if(b[k.nr]&&t(b[k.nr])===k.block)return b[k.nr];
-  return [...b].find(e=>t(e)===k.block)||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
+  const nr=(k.stelle||'').match(/^Aufgabe ([\d.]+)/),tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
+  return [...b].find(e=>t(e)===k.block)||(tn&&(tn.closest('.task')||tn.parentElement))||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
 }
 function bereich(e,zitat){
   if(!zitat)return null;const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);let s='',pos=[],n;
@@ -228,7 +231,8 @@ function karten(){
     k.append(kz,el('div','t',n.titel),m);setze(k,n.id,e);if(off)e.classList.add('m-offen');
   }
   for(const c of [...S.komm.filter(c=>c.dok===dok.id),...(entwurf&&entwurf.dok===dok.id?[entwurf]:[])]){
-    const e=ankerKomm(c),k=el('article','karte ich'),kz=el('div','k');kz.append(el('span','',c.zu?'Antwort auf „'+c.zuTitel+'“':c.stelle),el('b','','du'));k.append(kz);
+    const e=ankerKomm(c),k=el('article','karte ich'),kz=el('div','k');const re=antwortAn(c);
+    kz.append(el('span','',c.zu?'Antwort auf „'+c.zuTitel+'“':c.stelle),el('b',re&&re[0]==='umgesetzt'?'ok':'',re?NAME[re[0]]:'du'));k.append(kz);if(re)k.classList.add('erledigt');
     if(c.zitat)k.append(el('div','zitat','„'+(c.zitat.length>140?c.zitat.slice(0,140)+' …':c.zitat)+'“'));
     if(c.offen){
       const t=el('textarea');t.value=c.text;t.placeholder='Was soll anders werden? Was gefällt dir?';t.setAttribute('aria-label','Kommentar');t.oninput=()=>{c.neuText=t.value;sichere()};
@@ -238,7 +242,7 @@ function karten(){
       if(c.neuText!=null)t.value=c.neuText;const kn=el('div','kn');kn.append(knopf('Fertig',fertig,'voll'),knopf('Abbrechen',ab));k.append(t,kn);
       requestAnimationFrame(()=>t.focus({preventScroll:true}));
     }else{
-      k.append(el('div','text',c.text));const m=el('div','mehr'),kn=el('div','kn');
+      k.append(el('div','text',c.text));if(re){const a=el('div','antwort');a.append(el('b','','Claude: '),re[1]);k.append(a)}const m=el('div','mehr'),kn=el('div','kn');
       kn.append(knopf('Ändern',()=>{c.offen=true;karten()}),knopf('Löschen',()=>{const i=S.komm.indexOf(c);S.komm.splice(i,1);sichere();aktiv=null;baueNav();karten();melde('Kommentar gelöscht.')}));m.append(kn);k.append(m);
     }
     setze(k,c.id,e);e.classList.add('m-ich');const r=bereich(e,c.zitat);if(r)hl.push(r);
@@ -300,7 +304,7 @@ $('blase').onclick=()=>{const s=getSelection();if(!s.rangeCount)return;const r=s
 function bericht(mitDaten){
   let t='# Feedback zu den Selbstlernheften\n\nSeite vom '+D.stand+', gespeichert am '+new Date().toLocaleString('de-DE')+'\n';
   for(const d of D.doks){
-    const k=S.komm.filter(k=>k.dok===d.id),p=[d,...d.nav].filter(x=>S.passt[x.id]).map(x=>x===d?'ganzes Kapitel':x.text);
+    const k=S.komm.filter(k=>k.dok===d.id&&!antwortAn(k)),p=[d,...d.nav].filter(x=>S.passt[x.id]).map(x=>x===d?'ganzes Kapitel':x.text);
     if(!k.length&&!p.length)continue;t+='\n## '+d.klasse+' · '+d.lb+' · '+d.titel+'\n';
     if(p.length)t+='\n**Passt:** '+p.join('; ')+'\n';
     const pos=x=>{const i=d.nav.findIndex(n=>n.text===x.abschnitt);return i*1e5+(x.nr||0)};
@@ -313,7 +317,7 @@ function bericht(mitDaten){
   return t;
 }
 const leer=()=>{if(entwurf||S.komm.some(k=>k.offen))melde('Ein Kommentar ist noch offen und fehlt in der Ausgabe. Drücke dort „Fertig“.');
-  if(S.komm.length||Object.values(S.passt).some(Boolean))return false;melde('Noch kein Feedback vorhanden.');return true};
+  if(S.komm.some(k=>!antwortAn(k))||Object.values(S.passt).some(Boolean))return false;melde('Kein neues Feedback vorhanden.');return true};
 $('sichern').onclick=()=>{if(leer())return;const a=el('a');a.href=URL.createObjectURL(new Blob([bericht(true)],{type:'text/markdown'}));a.download='Feedback Selbstlernhefte '+new Date().toLocaleDateString('sv')+'.md';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 $('kopieren').onclick=async()=>{if(leer())return;const t=bericht(false);
   try{await navigator.clipboard.writeText(t)}catch(e){const x=el('textarea');x.value=t;document.body.append(x);x.select();const ok=document.execCommand('copy');x.remove();if(!ok){melde('Kopieren geht hier nicht. Nutze „Feedback speichern“.');return}}

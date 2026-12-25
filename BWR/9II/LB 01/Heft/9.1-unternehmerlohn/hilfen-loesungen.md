@@ -7,24 +7,25 @@
 
 ### Hilfe 1.5.4 Was der Gewinn decken muss
 
-1. ② ist der Unternehmerlohn für ein Jahr aus Aufgabe 1.5.3 b).
-2. ③ sind die Zinsen, die du bei a) berechnet hast.
-3. Zieh vom Gewinn alle drei Beträge nacheinander ab.
+1. Zinsen für ein Jahr: Eigenkapital mal Zinssatz, geteilt durch 100.
+2. ② ist das Arbeitsentgelt für ein Jahr aus Aufgabe 1.5.3 b). ③ sind die Zinsen aus a).
+3. Zähle bei b) alle drei Teile zusammen. Diese Summe ist der Unternehmerlohn ④.
+4. Zieh bei c) nur noch ④ vom Gewinn ab.
 
 ### Hilfe 1.5.6 Lottes Idee
 
 1. Wie viel Euro fehlen bei **einer** Gitarre, wenn sie 600,00 € statt 640,00 € kostet?
 2. Wie viel fehlt dann bei 1.100 Gitarren?
-3. Zieh das Ergebnis ④ vom bisherigen Gewinn ab.
-4. Der Unternehmerlohn ② steht in Aufgabe 1.5.3 b). Reicht der neue Gewinn dafür?
+3. Zieh das Ergebnis ⑤ vom bisherigen Gewinn ab.
+4. Der Unternehmerlohn ④ steht in Aufgabe 1.5.4 b). Reicht der neue Gewinn dafür?
 
 # Lösungen
 
-### Lösung 1.5.1 Wovon Jakob lebt
+### Lösung 1.5.1 Womit Jakobs Arbeit bezahlt wird
 
-Richtig ist die **zweite** Antwort: [[vom Gewinn, den Saitgig macht]].
+Richtig ist die **zweite** Antwort: [[mit einem Teil des Gewinns, da der Gewinn dem Inhaber gehört]].
 
-Gehalt bekommen nur Angestellte. Jakob ist der Inhaber. Er kann sich nicht selbst anstellen. Noras Gehalt hilft mit, reicht aber nicht. Das siehst du in Aufgabe 1.5.2.
+**Warum die anderen falsch sind:** Gehalt bekommen nur Angestellte. Jakob ist der Inhaber, er kann sich nicht selbst anstellen. Umsonst arbeitet er aber auch nicht: Was Saitgig nach allen Aufwendungen übrig behält, gehört ihm.
 
 ### Lösung 1.5.2 Was die Familie braucht
 
@@ -40,20 +41,15 @@ Gehalt bekommen nur Angestellte. Jakob ist der Inhaber. Er kann sich nicht selbs
 > | – | Noras Nettogehalt | 1.900,00 |
 > | **=** | **Existenzsicherung** ① | [[4.900,00]] |
 
-**Typische Fehler:** Hast du 8.700,00 € heraus? Dann hast du Noras Gehalt dazugezählt. Hast du 5.050,00 € beim Bedarf? Dann fehlen die beiden Versicherungen. Bei Angestellten zahlt der Arbeitgeber einen Teil davon mit. Jakob zahlt alles selbst, deshalb gehören sie hinein.
+**Typische Fehler:** Hast du 8.700,00 € heraus? Dann hast du Noras Gehalt dazugezählt. Hast du 5.050,00 € beim Bedarf? Dann fehlen Krankenversicherung und Altersvorsorge. Bei Angestellten zahlt der Arbeitgeber einen Teil davon mit. Jakob zahlt alles selbst, deshalb gehören sie hinein.
 
 ### Lösung 1.5.3 Was Jakobs Arbeit wert ist
 
-> [!RECHNUNG|zusammen|klasse=geld]
-> | | a) im Monat | € |
-> |---|---|---|
-> | | Kosten für die Betriebsleitung | 5.500,00 |
-> | – | Existenzsicherung ① aus Aufgabe 1.5.2 | [[4.900,00]] |
-> | **=** | **Unterschied** | [[600,00]] |
+**a)** pro Monat: 5.500,00 – 4.900,00 = [[600,00]] €
 
-**b)** im Jahr: 12 · 5.500,00 = [[66.000,00]] € ②
+**b)** pro Jahr: 12 · 5.500,00 = [[66.000,00]] € ②
 
-Die Betriebsleitung kostet im Monat 600,00 € mehr, als Jakob zur Existenzsicherung braucht. Von einem solchen Lohn kann die Familie also leben.
+Die Betriebsleitung kostet pro Monat 600,00 € mehr, als Jakob zur Existenzsicherung braucht. Von einem solchen Arbeitsentgelt kann die Familie also leben.
 
 **Typischer Fehler:** Monat und Jahr vermischt. Vergleiche immer Beträge für denselben Zeitraum. Der Gewinn gilt für ein Jahr, deshalb brauchst du gleich den Jahreswert.
 
@@ -62,42 +58,50 @@ Die Betriebsleitung kostet im Monat 600,00 € mehr, als Jakob zur Existenzsiche
 **a)** Zinsen: 312.000,00 · 4 : 100 = [[12.480,00]] € ③
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | b) im Jahr | € |
+> | | b) pro Jahr | € |
+> |---|---|---|
+> | | Arbeitsentgelt ② aus Aufgabe 1.5.3 | [[66.000,00]] |
+> | + | Verzinsung ③ | [[12.480,00]] |
+> | + | Risikoprämie | 12.000,00 |
+> | **=** | **Unternehmerlohn** ④ | [[90.480,00]] |
+
+> [!RECHNUNG|zusammen|klasse=geld]
+> | | c) pro Jahr | € |
 > |---|---|---|
 > | | Gewinn | 100.000,00 |
-> | – | Unternehmerlohn ② aus Aufgabe 1.5.3 | [[66.000,00]] |
-> | – | Verzinsung ③ | [[12.480,00]] |
-> | – | Risikoprämie | 12.000,00 |
-> | **=** | **Rest für neue Vorhaben** | [[9.520,00]] |
+> | – | Unternehmerlohn ④ | [[90.480,00]] |
+> | **=** | **Rest für Investitionen** | [[9.520,00]] |
 
-**Typische Fehler:** Hast du 70.000,00 € übrig oder mehr? Dann hast du den Lohn nur für einen Monat abgezogen. Hast du 22.000,00 €? Dann fehlen die Zinsen.
+**Typische Fehler:** Hast du bei b) 29.980,00 €? Dann hast du das Arbeitsentgelt nur für einen Monat genommen. Hast du bei c) 34.000,00 € übrig? Dann hast du nur das Arbeitsentgelt abgezogen. Verzinsung und Risikoprämie gehören auch zum Unternehmerlohn.
 
 **Was das bedeutet:** Von 100.000,00 € sind 90.480,00 € schon verplant. Nur mit dem Rest kann Jakob zum Beispiel eine neue Maschine ansparen.
 
 ### Lösung 1.5.5 Unternehmerlohn im Preis
 
-Du teilst den Unternehmerlohn ② aus Aufgabe 1.5.3 durch die Zahl der Instrumente:
+Du teilst den Unternehmerlohn ④ aus Aufgabe 1.5.4 durch die Zahl der Instrumente:
 
-[[66.000,00]] : 2.400 = [[27,50]] € je Instrument
+90.480,00 : 2.400 = [[37,70]] € je Instrument
 
-Das ist ein Durchschnitt über alle Gitarren und Bässe. Die 27,50 € stecken **schon im Preis**, nämlich im Gewinnzuschlag. Sie kommen nicht noch einmal dazu.
+Das ist ein Durchschnitt über alle Gitarren und Bässe. Die 37,70 € stecken **schon im Preis**, nämlich im Gewinnzuschlag. Sie kommen nicht noch einmal dazu.
+
+**Typischer Fehler:** Hast du 27,50 € heraus? Dann hast du nur das Arbeitsentgelt ② verteilt.
 
 ### Lösung 1.5.6 Lottes Idee
 
-**a)** Bei jeder Gitarre fehlen 640,00 – 600,00 = 40,00 €. Im Jahr: 1.100 · [[40,00]] = [[44.000,00]] € ④
+**a)** Bei jeder Gitarre fehlen 640,00 – 600,00 = 40,00 €. Pro Jahr: 1.100 · 40,00 = [[44.000,00]] € ⑤
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | b) im Jahr | € |
+> | | b) pro Jahr | € |
 > |---|---|---|
 > | | Gewinn bisher | 100.000,00 |
-> | – | fehlendes Geld ④ | [[44.000,00]] |
+> | – | fehlendes Geld ⑤ | [[44.000,00]] |
 > | **=** | **neuer Gewinn** | [[56.000,00]] |
 
-**c)** [[Nein. Der neue Gewinn deckt nicht einmal den Unternehmerlohn. Es fehlen 10.000,00 €.]]
+**c)** [[Jakob soll den Preis nicht senken. Der neue Gewinn von 56.000,00 € deckt den Unternehmerlohn von 90.480,00 € nicht. Es fehlen 34.480,00 €.]]
 
-**Das muss drinstehen:** der Vergleich mit dem Unternehmerlohn von 66.000,00 €. Nur „weil er weniger verdient“ reicht nicht.
+**Das muss drinstehen:** deine Entscheidung und der Vergleich mit dem Unternehmerlohn von 90.480,00 €. Nur „weil er weniger verdient“ reicht nicht.
 
-**Auch richtig:** Der Gewinn müsste 90.480,00 € decken (Aufgabe 1.5.4), es fehlen 34.480,00 €. Oder: 56.000,00 € liegen sogar unter der Existenzsicherung für ein Jahr (12 · 4.900,00 = 58.800,00 €).
+**Auch richtig:** Der neue Gewinn deckt nicht einmal das Arbeitsentgelt von 66.000,00 €. Er liegt sogar unter der Existenzsicherung für ein Jahr (12 · 4.900,00 = 58.800,00 €).
 
 **Typischer Fehler:** 40,00 € mit 2.400 malgenommen. Billiger wird nur die Riff One, und davon verkauft Saitgig 1.100 Stück.
 

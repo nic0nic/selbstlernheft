@@ -61,6 +61,20 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - Summen und Differenzen so anlegen, dass man wirklich **untereinander** rechnet.
 - **Ein Schema statt mehrerer:** Rückwärts oder in der Mitte rechnen die Schüler mit demselben Schema. Keine eigenen Schemata zum Auswendiglernen.
 
+## Rückmeldung der Lehrkraft zum Heft LB 01 (25.12.2026, gilt für alle Lernbereiche)
+
+- **Rechnungen nicht vorgeben:** Statt vorgedruckter Rechnung mit Lücken (`12 · 5.500,00 = …`) ein kariertes Feld mit 3 bis 4 Reihen.
+- **Operator statt Schreibanweisung:** Die Klasse soll sich an Operatoren gewöhnen. Keine Zusätze wie „Schreibe einen ganzen Satz nach diesem Muster“, keine vorformulierten Satzanfänge, dafür leere Zeilen. „Entscheide“ verlangt eine Begründung (beim ersten Mal darauf hinweisen). Aussagen: „Beurteile …“ bzw. „Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist.“ Teilaufgaben mit verschiedenen Anforderungen bekommen verschiedene Operatoren.
+- **Nichts Falsches ausrechnen lassen:** Eine falsche Buchung oder Rechnung wird nicht durchgerechnet, sonst wirkt sie wie ein Verfahren.
+- **Begriffe vor der Aufgabe:** Merkkasten zuerst, wenn die Aufgabe seine Begriffe benutzt.
+- **Fälle eindeutig machen:** Der Fall enthält so viel Zusammenhang, dass nur eine Lösung passt.
+- **Platz nutzen:** Lücken und Buchungssätze über die ganze Breite, auch große Schrift muss hineinpassen. Alle Schreiblinien sehen gleich aus (grau).
+- **Summen** in Konten mit Summenstrich wie beim Kontoabschluss.
+- **Hilfe** erscheint als Knopf an der Aufgabe, nicht als „(Hilfe)“ im Text. In der Quelle bleibt `**(Hilfe)**` stehen, die Werkzeuge machen daraus den Knopf.
+- **Unternehmerlohn** umfasst Arbeitsentgelt, Verzinsung des Eigenkapitals und Risikoprämie (wie AK9). Ersetzt die frühere Entscheidung, sie zu trennen. In 10.3 ist der *kalkulatorische* Unternehmerlohn nur das Entgelt für die Arbeit.
+- **Führungskräfte** tragen Namen mit Anspielung auf Gitarristen oder Bassistinnen (Jimmy Page → Jakob Seite, Carol Kaye → Carola Kain). Liste in `BWR/9II/Saitgig.md`.
+- „autoritär“ und „autoritativ“ werden gleichbedeutend verwendet, beide Wörter nennen.
+
 ## Wünsche der Lehrkraft vom 25.12.2026
 
 - **Eingeschränktes Vorwissen:** Die Hefte müssen auch mit lückenhaftem Stoff aus 7 und 8 machbar sein. Vorn steht deshalb „Kurz erinnert“ (`werkzeuge/kurz-erinnert.md`: Buchen, Umsatzsteuer, Ziel, Abschluss), in der HTML-Auswahl abwählbar. Beim ersten Buchungssatz eines Lernbereichs steht zusätzlich ein Dreizeiler (`klasse=vor` hält ihn bei der Aufgabe dahinter). Fachwörter beim ersten Vorkommen kurz erklären.

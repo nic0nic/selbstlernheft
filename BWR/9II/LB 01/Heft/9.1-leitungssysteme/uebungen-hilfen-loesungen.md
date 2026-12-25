@@ -26,7 +26,7 @@ Schau zuerst bei den Personen ganz unten: Wie viele Linien führen von ihnen nac
 
 **Typischer Fehler:** bei Betrieb 2 den Kasten an der Seite übersehen. Mit Stabsstelle heißt es Stabliniensystem.
 
-**Das muss drinstehen:** der Name des Systems und nach dem „da“ das, was man im Bild sieht (die Zahl der Linien nach oben, bei Betrieb 2 auch der Kasten, der zur Seite abzweigt).
+**Das muss bei a) drinstehen:** der Name des Systems und als Begründung das, was man im Bild sieht (die Zahl der Linien nach oben, bei Betrieb 2 auch der Kasten, der zur Seite abzweigt).
 
 ### Lösung 1.2.9 Vorteil Betrieb 1
 
@@ -51,7 +51,7 @@ Auch richtig: Die Leitung wird entlastet, weil Fragen nicht über sie laufen. Di
 
 ### Lösung 1.2.11 Organigramm eines Ladens
 
-Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparaturen) und Sina (Verkauf, eine Aushilfe). Eine angestellte Marketingberaterin berät nur Lea Roth.
+Carola Kain leitet den Laden, unter ihr Paul Kartner (Werkstatt, zwei Leute für Reparaturen) und Susi Vierer (Verkauf, eine Aushilfe). Eine angestellte Marketingberaterin berät nur Carola Kain.
 
 ![Organigramm des Ladens|88%](../../Ressources/uebung-organigramm-laden.svg)
 
@@ -59,8 +59,8 @@ Lea Roth leitet den Laden, unter ihr Paul (Werkstatt, zwei Leute für Reparature
 
 - Stehen auf Ebene 1 eine (ohne die Beraterin), auf Ebene 2 zwei und auf Ebene 3 drei Personen?
 - Führt von jedem unterhalb der Leitung genau eine Linie nach oben?
-- Zweigt die Linie der Marketingberaterin unter Lea Roth zur Seite ab, und führt von der Beraterin nichts nach unten?
+- Zweigt die Linie der Marketingberaterin unter Carola Kain zur Seite ab, und führt von der Beraterin nichts nach unten?
 
-Hast du die Beraterin direkt an den Kasten von Lea Roth gehängt, ist das auch richtig. Üblich ist die Linie darunter.
+Hast du die Beraterin direkt an den Kasten von Carola Kain gehängt, ist das auch richtig. Üblich ist die Linie darunter.
 
 Die Kästen dürfen auch anders angeordnet oder benannt sein.

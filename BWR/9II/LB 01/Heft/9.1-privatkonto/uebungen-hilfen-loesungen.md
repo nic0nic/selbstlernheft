@@ -31,7 +31,7 @@ Das Eigenkapital [[sinkt]] um 500,00 €. Der Gewinn [[bleibt gleich]].
 
 **Das muss drinstehen:** Das Eigenkapital sinkt, der Gewinn bleibt gleich.
 
-**Warum:** Der Betrieb bekommt für die Spende nichts. Sie ist deshalb kein Aufwand, sondern privat.
+**Warum:** Die Bescheinigung ist auf Jakob ausgestellt, der Betrieb bekommt für die Spende nichts. Sie ist deshalb kein Aufwand, sondern eine Privatentnahme. Auf der Notiz steht, dass vom Geschäftskonto bezahlt wurde, also `2800 BK`.
 
 ### Lösung 1.6.7 Kontoauszug
 
@@ -112,12 +112,12 @@ an 2800 BK | 1.190,00
 ### Lösung 1.6.10 Was ändert sich?
 
 > [!LÖSUNG|zusammen|klasse=liste]
-> | Vorgang | Gewinn | Eigenkapital |
+> | Geschäftsvorgang | Gewinn | Eigenkapital |
 > |---|---|---|
-> | A Bargeld entnommen | [[gleich]] | [[sinkt]] |
-> | B Lack verbraucht | [[sinkt]] | [[sinkt]] |
-> | C Geld eingelegt | [[gleich]] | [[steigt]] |
+> | A Bargeld für Privates entnommen | [[bleibt gleich]] | [[sinkt]] |
+> | B Lack gekauft | [[sinkt]] | [[sinkt]] |
+> | C privates Bargeld eingelegt | [[bleibt gleich]] | [[steigt]] |
 > | D Gitarren verkauft | [[steigt]] | [[steigt]] |
-> | E Rechnung bezahlt | [[gleich]] | [[gleich]] |
+> | E Rechnung bezahlt | [[bleibt gleich]] | [[bleibt gleich]] |
 
-**Merke:** Privates ändert nur das Eigenkapital. Aufwand und Ertrag ändern Gewinn **und** Eigenkapital. Bei E wird aus einer Forderung nur Bankguthaben, der Ertrag wurde schon beim Verkauf gebucht.
+**Merke:** Privates ändert nur das Eigenkapital. Aufwand und Ertrag ändern Gewinn **und** Eigenkapital. Den Lack bei B buchst du schon beim Kauf als Aufwand. Bei E wird aus einer Forderung nur Bankguthaben, der Ertrag wurde schon beim Verkauf gebucht.

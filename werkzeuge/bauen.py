@@ -20,7 +20,8 @@ umbruch-regel.js (Überschrift und Fall eines Abschnitts bleiben beim ersten Kas
 Bausteine in LB 0N/Heft/, je Abschnitt im Ordner <ID>/: erarbeitung.md, uebungen.md, dazu hilfen-loesungen.md
 (zur Erarbeitung) und uebungen-hilfen-loesungen.md (zu den Übungen). Je Bereich: bereich-<name>.md (Überschrift),
 zusammenfassung-<name>.md. In den Lösungsdateien trennt die Zeile „# Lösungen“ die Hilfen von den Lösungen.
-Aufgabennummern stehen fest in den Quellen und werden hier nur geprüft. Was noch fehlt, wird übersprungen.
+Aufgabennummern stehen fest in den Quellen und werden hier nur geprüft. Aus **(Hilfe)** in einer Aufgabe wird der
+Knopf „Hilfe“ an ihrer ersten Zeile (qr.py). Was noch fehlt, wird übersprungen.
 
 LB 0N/Heft/bereiche.json beschreibt den Lernbereich in der empfohlenen Reihenfolge:
   {"lernbereich": 2, "titel": "Anlagenbereich", "bereiche": [
@@ -56,6 +57,9 @@ def standard_gj():
 def finde_blatt():
     if os.environ.get('BLATT_JS'):
         return os.environ['BLATT_JS']
+    nebenan = HIER.parent.parent / 'vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js'
+    if nebenan.exists():                    # Repo neben diesem: immer der neueste Stand, die Kopie von claude.ai kann älter sein
+        return str(nebenan)
     treffer = glob.glob(str(Path.home() / '.claude/plugins/**/html-arbeitsblatt/scripts/blatt.js'), recursive=True)
     if not treffer:
         sys.exit('blatt.js nicht gefunden. Pfad in der Umgebungsvariablen BLATT_JS angeben.')
@@ -153,7 +157,8 @@ def main():
     fehler = pruefen(heft, hilfen, loesungen)
     if not o.ohne_qr:                       # nicht bei Prüfungen, sonst liegt die Lösung daneben
         teile = re.split(r'(?=^# Prüfung zu Lernbereich)', heft, maxsplit=1, flags=re.M)
-        heft = qr.einsetzen(teile[0], o.gj) + ''.join(teile[1:])
+        heft = qr.hilfe(qr.einsetzen(teile[0], o.gj), o.gj) + ''.join(teile[1:])
+    heft = qr.hilfe(heft)                   # ohne QR-Codes: Knopf ohne Link
 
     vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),

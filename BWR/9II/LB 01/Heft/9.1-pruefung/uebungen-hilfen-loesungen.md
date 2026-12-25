@@ -37,7 +37,7 @@ Den zweiten Punkt gibt es nur, wenn der Grund aus der Anzeige stammt. „Da der 
 ### Lösung 1.8.4 Führungstechnik (2 P)
 
 [[Es handelt sich um Management by Delegation,]] (1 P)\
-[[da Frau Wolny einen ganzen Bereich bekommt, in dem sie allein entscheidet und die Verantwortung trägt.]] (1 P)
+[[da Frau Wilkens einen ganzen Bereich bekommt, in dem sie allein entscheidet und die Verantwortung trägt.]] (1 P)
 
 **Typische Fehler:**
 
@@ -61,7 +61,7 @@ Gezählt wird von oben: Jakob 1, Abteilungsleiter 2, Stellvertretung und Qualit�
 ### Lösung 1.8.6 Ein Nachteil (2 P)
 
 [[Die Teams können widersprüchliche Weisungen bekommen.]] (1 P)\
-[[Zum Beispiel sagt Frau Wolny, die Gitarren müssen heute fertig werden, und die Qualitätsprüfung verlangt, alles noch einmal zu lackieren. Dann weiß das Team nicht, was gilt.]] (1 P)
+[[Zum Beispiel sagt Frau Wilkens, die Gitarren müssen heute fertig werden, und die Qualitätsprüfung verlangt, alles noch einmal zu lackieren. Dann weiß das Team nicht, was gilt.]] (1 P)
 
 Auch richtig: Die Zuständigkeit ist unklar. Bei einem Fehler schiebt eine Vorgesetzte die Schuld auf die andere.
 
@@ -70,7 +70,7 @@ Auch richtig: Die Zuständigkeit ist unklar. Bei einem Fehler schiebt eine Vorge
 ### Lösung 1.8.7 Bens Aussage (2 P)
 
 [[Die Aussage stimmt so nicht. Kein Führungsstil passt immer.]] (1 P)\
-[[Bei Gefahr oder wenn es schnell gehen muss, ist der autoritative Führungsstil besser, da für Besprechungen keine Zeit ist.]] (1 P)
+[[Bei Gefahr oder wenn es schnell gehen muss, ist der autoritative (autoritäre) Führungsstil besser, da für Besprechungen keine Zeit ist.]] (1 P)
 
 Du darfst auch schreiben, dass der kooperative Stil Vorteile hat, zum Beispiel mehr Ideen. Für den zweiten Punkt brauchst du aber eine Lage, in der er nicht passt.
 
@@ -93,7 +93,7 @@ Lohnsteuer und Kirchensteuer gehen beide an das Finanzamt: 3.054,50 + 244,36 = 3
 
 **Typische Fehler:**
 
-- nur die Zeile von Tamara Wolny gebucht. Gefragt ist der gesamte Personalaufwand, also die Summenzeile.
+- nur die Zeile von Talia Wilkens gebucht. Gefragt ist der gesamte Personalaufwand, also die Summenzeile.
 - den zweiten Buchungssatz vergessen
 - 18.705,70 € auf `6200 LG`. Das ist das Nettoentgelt.
 
@@ -129,14 +129,14 @@ punkte: 2
 ### Lösung 1.8.11 Warum Jakob fehlt (2 P)
 
 [[Jakob ist kein Angestellter, ihm gehört das Unternehmen.]] (1 P)\
-[[Er lebt vom Gewinn. Der Wert seiner Arbeit heißt Unternehmerlohn. Er ist beim Einzelunternehmen kein Aufwand und wird nicht gebucht.]] (1 P)
+[[Er lebt vom Gewinn. Das Entgelt für seine Arbeit gehört zum Unternehmerlohn. Der ist beim Einzelunternehmen kein Aufwand und wird nicht gebucht.]] (1 P)
 
 Für den zweiten Punkt genügt einer dieser Gedanken: Er lebt vom Gewinn. Oder: Der Unternehmerlohn wird nicht gebucht.
 
-### Lösung 1.8.12 Unternehmerlohn (2 P)
+### Lösung 1.8.12 Arbeitsentgelt (2 P)
 
 Kosten im Monat: 5.870,00 + 1.185,00 = [[7.055,00]] € (1 P)\
-Unternehmerlohn im Jahr: 7.055,00 · 12 = [[84.660,00]] € (1 P)
+Arbeitsentgelt im Jahr: 7.055,00 · 12 = [[84.660,00]] € (1 P)
 
 **Vorwissen aus der 8. Klasse:** Ein Angestellter kostet mehr als sein Bruttogehalt. Der Arbeitgeberanteil kommt dazu.
 
@@ -158,24 +158,25 @@ Unternehmerlohn im Jahr: 7.055,00 · 12 = [[84.660,00]] € (1 P)
 Verzinsung des Eigenkapitals: 298.000,00 · 3,5 : 100 = [[10.430,00]] € (1 P)
 
 > [!RECHNUNG|zusammen|klasse=geld]
-> | | Das muss der Gewinn decken | € |
+> | | Unternehmerlohn | € |
 > |---|---|---|
-> | | Unternehmerlohn für die Arbeit | 84.660,00 |
+> | | Arbeitsentgelt aus 1.8.12 | 84.660,00 |
 > | + | Verzinsung für das Kapital | [[10.430,00]] |
 > | + | Risikoprämie für das Risiko | 13.500,00 |
-> | **=** | **Summe**, 1 P | [[108.590,00]] |
+> | **=** | **Unternehmerlohn gesamt**, 1 P | [[108.590,00]] |
 
 Vergleich: 108.100,00 – 108.590,00 = [[–490,00]] € (1 P)
 
-[[Der Gewinn deckt nicht alles, es fehlen 490,00 €.]] (1 P)
+[[Der Gewinn deckt den Unternehmerlohn nicht ganz, es fehlen 490,00 €.]] (1 P)
 
 **Auch richtig:** 108.100,00 – 84.660,00 – 10.430,00 – 13.500,00 = –490,00 €. Das gibt ebenfalls 4 Punkte, wenn die Verzinsung und der Schluss dastehen.
 
-Mit dem Ersatzwert 85.000,00 € ist die Summe 108.930,00 €, es fehlen 830,00 €.
+Mit dem Ersatzwert 85.000,00 € beträgt der Unternehmerlohn 108.930,00 €, es fehlen 830,00 €.
 
 **Typische Fehler:**
 
-- die Privatentnahmen dazugezählt. Von ihnen lebt Jakob, das ist mit dem Unternehmerlohn schon berücksichtigt.
+- die Privatentnahmen dazugezählt. Von ihnen lebt Jakob, das ist mit dem Arbeitsentgelt schon berücksichtigt.
+- nur das Arbeitsentgelt mit dem Gewinn verglichen. Zum Unternehmerlohn gehören auch Verzinsung und Risikoprämie.
 - die Risikoprämie vergessen. Dann bleiben 13.010,00 € übrig und alles sieht gut aus.
 
 ### Lösung 1.8.15 Die Spende (3 P)

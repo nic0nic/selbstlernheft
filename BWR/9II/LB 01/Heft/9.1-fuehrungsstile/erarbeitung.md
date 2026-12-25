@@ -9,7 +9,8 @@
 > [!AUFGABEN|nr=1.3|zusammen] Was war anders?
 > 1. Berechne, was die Entscheidung in Protokoll A Saitgig zusätzlich kostet.
 >
->    [[30 · 45,00|40mm]] = [[1.350,00|32mm]] €
+>    [[karo 3]]
+>    Lösung: 30 · 45,00 = 1.350,00 €
 > 2. Vergleiche die beiden Protokolle. Fülle die Tabelle mit Stichworten. **(Hilfe)**
 >
 >    | | Protokoll A | Protokoll B |
@@ -21,12 +22,12 @@
 
 > [!NEUES WORT|zusammen] Führungsstil
 > Der **Führungsstil** beschreibt, wie Vorgesetzte mit ihren Mitarbeitern umgehen.\
-> **Autoritativ:** Der Chef entscheidet allein und ordnet an.\
+> **Autoritär** oder **autoritativ:** Der Chef entscheidet allein und ordnet an.\
 > **Kooperativ:** Der Chef bezieht seine Mitarbeiter in die Entscheidung ein.
 
 > [!AUFGABEN|nr=1.3|zusammen] Vom Text auf den Stil schließen
 > In der Prüfung sollst du oft aus einem Text auf den Führungsstil schließen. Dann gehört eine Begründung dazu, zum Beispiel: „In Protokoll A liegt ein autoritativer Führungsstil vor, **da** Jakob allein entscheidet.“
-> 3. Schließe aus Protokoll B auf den Führungsstil. Schreibe einen ganzen Satz nach diesem Muster.
+> 3. Schließe aus Protokoll B auf den Führungsstil.
 >
 >    [[linien 2]]
 >    Lösung: In Protokoll B liegt ein kooperativer Führungsstil vor, da Jakob zusammen mit fünf Beschäftigten entscheidet.
@@ -37,18 +38,18 @@
 > 4. Untersuche Protokoll C. **(Hilfe)**
 >    <div class="bz"><b>a)</b> Gib den Führungsstil an.</div>
 >
->    Gorans Führungsstil ist hier [[autoritativ|44mm]].
+>    [[linien 1]]
 >
 >    <div class="bz"><b>b)</b> Begründe, warum dieser Stil hier richtig ist.</div>
 >
 >    [[linien 2]]
 >    Lösung: Es besteht Gefahr, deshalb muss es schnell gehen. Für eine Besprechung ist keine Zeit.
-> 5. Wie viel durften die Mitarbeiter in den Protokollen mitbestimmen? Schreibe A, B und C an die passende Stelle unter den Balken. Mehrere Buchstaben dürfen an derselben Stelle stehen.
+> 5. Ordne die Protokolle A, B und C danach ein, wie viel die Mitarbeiter mitbestimmen durften. Schreibe die Buchstaben unter den Balken. Mehrere dürfen an derselben Stelle stehen.
 >
 >    ![Balken: links bestimmt der Chef, rechts bestimmen die Mitarbeiter mit|86%](../../Ressources/fuehrungsbalken.svg)
 
 > [!MERKE|zusammen] Führungsstile
-> | | autoritativ | kooperativ |
+> | | autoritär / autoritativ | kooperativ |
 > |---|---|---|
 > | **Merkmal** | Der Chef entscheidet **allein**, ordnet an und kontrolliert. | Der Chef **bezieht** die Mitarbeiter **ein** und geht partnerschaftlich mit ihnen um. Entschieden wird gemeinsam, oder der Chef entscheidet mit ihrer Meinung. |
 > | **Vorteile** | **+** schnelle Entscheidung<br>**+** klare Anweisungen, wichtig bei Gefahr | **+** mehr Fachwissen, bessere Ideen<br>**+** Mitarbeiter sind motiviert und stehen dahinter |
@@ -58,4 +59,4 @@
 >
 > **Kein Stil ist immer der beste.** Bei Gefahr oder Zeitdruck hilft der autoritative, bei neuen Ideen der kooperative.
 >
-> <p class="klein">Statt „autoritativ“ liest du auch „autoritär“. In BwR heißt beides: Der Chef entscheidet allein. In der Pädagogik haben die Wörter andere Bedeutungen.</p>
+> <p class="klein">„Autoritär“ und „autoritativ“ werden in der Wirtschaft gleichbedeutend verwendet.</p>

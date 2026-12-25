@@ -376,7 +376,10 @@ css = re.sub(r'(?m)(^|[},])\s*(?:html|body)(?=[{.\s])', r'\1&', css)
 for n in notizen:
     n['html'], n['antwort'], n['titel'] = jahre(n['html']), jahre(n['antwort']), jahre(n['titel'])
 
-daten = json.dumps(dict(stand=datetime.date.today().strftime('%d.%m.%Y'), doks=doks, notizen=notizen), ensure_ascii=False).replace('</', '<\\/')
+# Antworten auf Kommentare der Lehrkraft: {Kommentar-ID: [Status, Text, Zeit]}, liegt nicht im Repo
+antw = HIER / 'ausgabe/antworten.json'
+antworten = json.loads(lies(antw)) if antw.exists() else {}
+daten = json.dumps(dict(antworten=antworten, stand=datetime.date.today().strftime('%d.%m.%Y'), doks=doks, notizen=notizen), ensure_ascii=False).replace('</', '<\\/')
 vorlagen = '\n'.join(f'<template id="t-{i}">{h}</template>' for i, h in inhalt.items())
 seite = lies(HIER / 'durchsicht.html').replace('/*HEFTCSS*/', css).replace('/*DATEN*/', daten).replace('<!--VORLAGEN-->', vorlagen)
 ziel = Path(sys.argv[1]) if len(sys.argv) > 1 else HIER / 'ausgabe/Durchsicht.html'

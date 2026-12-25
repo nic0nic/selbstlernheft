@@ -155,10 +155,10 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 
 - **Voraussetzungen:** keine
 - **Problem:** Jakob kann nicht alles auf einmal bezahlen. Vier Kurznotizen liegen auf dem Tisch:
-  - Goran Babić: Die alte Fräse ist verschlissen, eine CNC-Fräse muss her.
+  - Goran Moor: Die alte Fräse ist verschlissen, eine CNC-Fräse muss her.
   - Eine Gitarrenbauerin: Holzstaub in der Lunge, bitte eine Absauganlage.
-  - Theresa Lugner: Wir brauchen ein zweites Holzlager, die Aufträge wachsen.
-  - Theresa Lugner: Ein Zuschnittautomat macht weniger Holzabfall und halbiert die Arbeitszeit.
+  - Theresa Weimut: Wir brauchen ein zweites Holzlager, die Aufträge wachsen.
+  - Theresa Weimut: Ein Zuschnittautomat macht weniger Holzabfall und halbiert die Arbeitszeit.
 - **Weg:** selbst erschließen, Alltagssprache reicht.
   1. Motiv in jeder Notiz markieren und mit dem Stichwort Geld, Menschen oder Umwelt versehen (Automat: zwei Motive).
   2. Fachbegriffe ökonomisch, sozial, ökologisch zuordnen.
@@ -212,7 +212,7 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 #### 7.4 `9.2-investitionsrechnung` · Billiger gekauft, teurer betrieben?
 
 - **Voraussetzungen:** 9.2-abschreibung-linear. Hilfreich: 9.2-investition
-- **Problem:** Ein zweites Angebot kostet nur 60.000,00 €. Jakob: „20.000,00 € gespart, Fall erledigt.“ Goran Babić: „Die braucht mehr Strom und Handarbeit.“
+- **Problem:** Ein zweites Angebot kostet nur 60.000,00 €. Jakob: „20.000,00 € gespart, Fall erledigt.“ Goran Moor: „Die braucht mehr Strom und Handarbeit.“
 - **Weg, Teil A: Was kosten beide im Jahr?** (Zinsformel selbst, Schema zeigen)
   1. Tippen, welches Angebot auf Dauer günstiger ist.
   2. Kosten sortieren: von der Stückzahl abhängig oder nicht? Fix und variabel je in einem Satz.

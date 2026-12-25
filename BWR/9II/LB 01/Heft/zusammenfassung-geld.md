@@ -1,11 +1,13 @@
 # Zusammenfassung: Geld des Unternehmers {neue-seite}
 
 > [!MERKE|zusammen|klasse=zf] 1.5 Unternehmerlohn
-> **Unternehmerlohn** ist der Wert der Arbeit des Unternehmers. Er ist angemessen, wenn er die **Existenz sichert** und so hoch ist wie die Kosten für eine angestellte Leitung. Existenzsicherung = Bedarf der Familie minus andere Einkommen.
+> **Unternehmerlohn = Arbeitsentgelt + Verzinsung des Eigenkapitals + Risikoprämie.** Der Rest des Gewinns bleibt für Investitionen.
 >
-> ![Balken: Gewinn 100.000 Euro, davon Unternehmerlohn 66.000, Verzinsung 12.480, Risikoprämie 12.000, Rest 9.520|82%](../../Ressources/gewinn-balken.svg)
+> ![Balken: Gewinn 100.000 Euro. Unternehmerlohn 90.480, davon Arbeitsentgelt 66.000, Verzinsung 12.480, Risikoprämie 12.000. Rest 9.520 für Investitionen|76%](../../Ressources/gewinn-balken.svg)
 >
-> Beim Einzelunternehmen ist er **kein Aufwand** und wird **nicht gebucht**. Er steckt im Gewinnzuschlag und damit im Verkaufspreis.
+> Das Arbeitsentgelt ist angemessen, wenn es die **Existenz sichert** und so hoch ist wie die Kosten für eine angestellte Leitung. Existenzsicherung = Bedarf der Familie (auch Altersvorsorge) minus andere Einkommen.
+>
+> Beim Einzelunternehmen ist der Unternehmerlohn **kein Aufwand** und wird **nicht gebucht**. Er steckt im Gewinnzuschlag und damit im Verkaufspreis.
 
 > [!MERKE|zusammen|klasse=zf] 1.6 Privatkonto
 > Aufwand ist nur, was **für den Betrieb** verbraucht wird. Privates ändert das Eigenkapital, aber **nicht den Gewinn**. Mit einer Entnahme nimmt der Unternehmer einen Teil des erwarteten Gewinns **vorweg**.

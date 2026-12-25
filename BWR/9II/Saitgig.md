@@ -25,12 +25,14 @@ Grundlage ist `assets/unternehmen.json` im Skill `bwr-ressourcen` (Adressen, IBA
 | Name | Aufgabe |
 |---|---|
 | Jakob Seite | Inhaber und Unternehmensleitung |
-| Miriam Achatz | Leitung Verwaltung (Buchhaltung, Personal) |
-| Goran Babić | Leitung Fertigung |
-| Theresa Lugner | Leitung Einkauf und Lager |
-| Emil Sandner | Leitung Verkauf und Marketing |
+| Miriam Furt | Leitung Verwaltung (Buchhaltung, Personal) |
+| Goran Moor | Leitung Fertigung |
+| Theresa Weimut | Leitung Einkauf und Lager |
+| Emil Klapp | Leitung Verkauf und Marketing |
 | Aylin Kurt | Buchhaltung |
 | Ben Hierl | Auszubildender |
+
+Namen von Führungskräften spielen auf Musikerinnen und Musiker an Gitarre oder Bass an: Jakob Seite (Jimmy Page), Miriam Furt (Mary Ford), Goran Moor (Gary Moore), Theresa Weimut (Tina Weymouth), Emil Klapp (Eric Clapton), Carola Kain (Carol Kaye, Leiterin eines Musikladens in LB 01), dazu Paul Kartner (Paul McCartney), Susi Vierer (Suzi Quatro) Abteilungsleiter Hendrich (Jimi Hendrix) der Gründer Markus Knopf (Mark Knopfler) in Übungen und Talia Wilkens (Tal Wilkenfeld, stellvertretende Leitung Fertigung) in der Prüfung von LB 01.
 
 Die übrigen sechs arbeiten in der Fertigung und bleiben namenlos („eine Gitarrenbauerin“). Jakobs Familie: Ehefrau Nora, Tochter Lotte (14).
 

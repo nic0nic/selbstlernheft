@@ -17,7 +17,7 @@
 
 30 Bässe müssen neu lackiert werden, für 45,00 € je Bass:
 
-[[30 · 45,00]] = [[1.350,00]] €
+[[30 · 45,00 = 1.350,00]] €
 
 ### Lösung 1.3.2 Zwei Protokolle
 
@@ -37,7 +37,7 @@ Andere Wörter sind auch richtig, wenn sie dasselbe sagen.
 
 [[In Protokoll B liegt ein kooperativer Führungsstil vor, da Jakob zusammen mit fünf Beschäftigten entscheidet.]]
 
-**Das muss drinstehen:** „kooperativ“ und nach dem „da“ eine Stelle aus dem Protokoll, die zeigt, dass die Mitarbeiter mitentscheiden oder einbezogen werden.
+**Das muss drinstehen:** „kooperativ“ und als Begründung eine Stelle aus dem Protokoll, die zeigt, dass die Mitarbeiter mitentscheiden oder einbezogen werden.
 
 **Reicht nicht:** „da alle zufrieden sind“. Das ist die Folge, nicht das Merkmal. Entscheidend ist, ob der Chef die Mitarbeiter **einbezieht**.
 
@@ -45,7 +45,7 @@ Andere Wörter sind auch richtig, wenn sie dasselbe sagen.
 
 In Protokoll C riecht es stark nach Lösemittel, und Goran ruft: „Alle raus, sofort!“
 
-**a)** Gorans Führungsstil ist hier [[autoritativ]]. Er entscheidet allein und ordnet an.
+**a)** [[autoritär (autoritativ)]]. Goran entscheidet allein und ordnet an. Eines der beiden Wörter genügt.
 
 **b)** [[Es besteht Gefahr, deshalb muss es schnell gehen. Für eine Besprechung ist keine Zeit.]]
 
@@ -53,7 +53,7 @@ In Protokoll C riecht es stark nach Lösemittel, und Goran ruft: „Alle raus, s
 
 ### Lösung 1.3.5 Der Balken
 
-![Balken: A und C stehen links bei autoritativ, B steht rechts bei kooperativ|86%](../../Ressources/fuehrungsbalken.svg)
+![Balken: A und C stehen links bei autoritär / autoritativ, B steht rechts bei kooperativ|86%](../../Ressources/fuehrungsbalken.svg)
 
 - **A** (Farbe für den E-Bass) gehört nach links: Jakob entscheidet allein.
 - **C** (Geruch in der Lackiererei) gehört nach links: Goran entscheidet allein.

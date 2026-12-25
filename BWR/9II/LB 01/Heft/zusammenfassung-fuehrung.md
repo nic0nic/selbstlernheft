@@ -1,7 +1,7 @@
 # Zusammenfassung: Führung {neue-seite}
 
-> [!MERKE|zusammen|klasse=zf] 1.1 Aufgaben der Unternehmensführung
-> ![Fünf Schritte: Ziele setzen, planen, entscheiden, realisieren, kontrollieren, dann von vorn. Bei jedem Schritt informieren und koordinieren.|76%](../../Ressources/fuehrungsaufgaben.svg)
+> [!MERKE|zusammen|klasse=zf] 1.1 Sieben Aufgaben der Unternehmensführung
+> ![Fünf Schritte: Ziele setzen, planen, entscheiden, realisieren, kontrollieren, dann von vorn. Zwei Aufgaben begleiten jeden Schritt: informieren und koordinieren.|76%](../../Ressources/fuehrungsaufgaben.svg)
 >
 > **Unternehmensphilosophie:** wofür ein Unternehmen auf Dauer steht und wie es mit Mitarbeitern, Kunden und Umwelt umgeht, auch wenn es dadurch weniger verdient. Das **Leitbild** schreibt sie auf.
 
@@ -19,7 +19,7 @@
 > „Es handelt sich um ein Mehrliniensystem, **da** ein Mitarbeiter mehrere direkte (unmittelbare) Vorgesetzte hat.“
 
 > [!MERKE|zusammen|klasse=zf] 1.3 Führungsstile
-> | | autoritativ | kooperativ |
+> | | autoritär / autoritativ | kooperativ |
 > |---|---|---|
 > | **Einbezogen?** | nein, der Chef entscheidet allein | ja, der Chef bezieht die Mitarbeiter ein |
 > | **Signalwörter** | ordnet an, kontrolliert | einbeziehen, partnerschaftlich |

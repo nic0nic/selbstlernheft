@@ -107,7 +107,7 @@ Obergrenze 25 gedruckte Seiten (15 + 8 + 2) eingehalten. „Lösungen“ meint d
 
 | Abschnitt | Erarbeitung | Übung |
 |---|---|---|
-| 1 | reihenfolge, Soll-Ist rechnen | erläutern mit Satzanfang, zuordnen |
+| 1 | reihenfolge, Soll-Ist rechnen | erläutern, zuordnen |
 | 2 | Weg einzeichnen, beschriften | Organigramm zeichnen, Aussagen zuordnen, „da“-Satz |
 | 3 | Tabelle aus Protokollen | markieren, schließen auf |
 | 4 | Entscheidungstabelle | Fälle zuordnen, Empfehlung mit einem Satz |
@@ -139,14 +139,15 @@ Steuern: je Vierteljahr 2.500,00 € Einkommensteuer und 200,00 € Kirchensteue
 | | |
 |---|---:|
 | Gewinn | 100.000,00 € |
-| – Unternehmerlohn (12 × 5.500,00 €) | 66.000,00 € |
+| – Arbeitsentgelt (12 × 5.500,00 €) | 66.000,00 € |
 | – Verzinsung des Eigenkapitals (4 % von 312.000,00 €) | 12.480,00 € |
 | – Risikoprämie | 12.000,00 € |
+| *Unternehmerlohn = diese drei zusammen* | *90.480,00 €* |
 | **= Gewinnrest für neue Vorhaben** | **9.520,00 €** |
 
 - 5.500,00 € würde eine angestellte Betriebsleitung das Unternehmen im Monat kosten (einschließlich Arbeitgeberanteil). Das liegt über der Existenzsicherung.
-- Je Instrument im Durchschnitt: 66.000,00 € : 2.400 Stück = 27,50 €.
-- „Riff One“ 40,00 € billiger bei gleichem Absatz: 1.100 × 40,00 € = 44.000,00 € weniger, Gewinn 56.000,00 €, also 10.000,00 € unter dem Unternehmerlohn.
+- Je Instrument im Durchschnitt: 90.480,00 € : 2.400 Stück = 37,70 €.
+- „Riff One“ 40,00 € billiger bei gleichem Absatz: 1.100 × 40,00 € = 44.000,00 € weniger, Gewinn 56.000,00 €, also 34.480,00 € unter dem Unternehmerlohn.
 
 **Privatkonto {{GJ}}**
 
@@ -183,14 +184,14 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
   4. Mahagoni-Fall: Ein Lieferer bietet Holz ohne Herkunftsnachweis 18 % billiger an. Jakob liest sein Leitbild (drei kurze Sätze: an Mitarbeiter, an Kunden, zur Umwelt) und lehnt ab. Welcher Satz war ausschlaggebend?
 - **Hilfe:** „Kann man über Bauweise A oder B entscheiden, bevor man die Kosten kennt?“
 - **Gesichertes Ergebnis:** Zeitleiste mit fünf Schritten und Rückpfeil, darunter ein durchgehender Balken „informieren und koordinieren“. Unternehmensphilosophie: wofür Saitgig auf Dauer steht und was es auch dann nicht tut, wenn es Geld bringen würde. Das Leitbild schreibt sie auf.
-- **Übungen:** „Erläutere zwei Aufgaben der Unternehmensführung am Beispiel eines Schulfests“ mit Satzanfängen, Lösung mit Pflichtinhalt; sechs Tätigkeiten den Aufgaben zuordnen.
+- **Übungen:** „Erläutere zwei Aufgaben der Unternehmensführung am Beispiel eines Schulfests“ ohne Satzanfänge, Lösung mit Pflichtinhalt; sieben Tätigkeiten den Aufgaben zuordnen.
 - **Erzwungener Platz:** Zeitleiste, Soll-Ist-Rechnung.
 - **AP-Verweis:** keiner (2023–2025 nicht geprüft). **Verknüpfung:** Unternehmensziele (7.2).
 
 ### 6.2 `9.1-leitungssysteme` – Wer sagt wem, was zu tun ist?
 
 - **Voraussetzungen:** keine. **Umfang:** E 2,75 · Ü 1,5 · L 2,25. **Zeit:** 90 min.
-- **Problem:** Eine Gitarrenbauerin braucht Klarlack aus dem Lager. Drei Meter weiter arbeitet Theresa. Trotzdem steht die Fertigung bis zum Nachmittag.
+- **Problem:** Einer Gitarrenbauerin gehen die Saiten aus, sie fragt nach dem Liefertermin. Die Antwort kommt erst am Nachmittag, weil jede Frage über Jakob läuft (Fall geändert nach Rückmeldung vom 25.12.2026).
 - **Weg: selbst erschließen.** Wege kann man zählen, die Vor- und Nachteile fallen dabei ab.
   1. Ein Satz Einstieg: Die **Aufbauorganisation** legt fest, wer wofür zuständig ist und wer wem Weisungen gibt; das **Organigramm** zeichnet sie auf. Organigramm ergänzen: Jakob → Miriam, Goran, Theresa, Emil → Aylin (Verwaltung), Gitarrenbauer (Fertigung), Ben (zurzeit Lager). Drei Hierarchieebenen beschriften, Ebene 1 ist oben.
   2. Regel: Fragen gehen nur über den eigenen Vorgesetzten. **Pfeile** einzeichnen und zählen, der erste ist vorgegeben: Gitarrenbauerin → Goran → Jakob → Theresa = 3 hin, 3 zurück = **6 Pfeile**. Neun solche Fragen am Tag, je 10 Minuten bei Jakob = 90 Minuten.
@@ -262,17 +263,17 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Weg: selbst erschließen, geführt.** Jeder Schritt ist eine kleine Rechnung mit prüfbarem Ergebnis.
   1. Gehaltsliste: Miriam, Goran, Theresa, Emil stehen darin, Jakob nicht. Er lebt vom Gewinn.
   2. **Existenzsicherung:** Schema aus Abschnitt 5 mit Zwischenzeilen: Bedarf 6.800,00 €, abzüglich Noras Gehalt → 4.900,00 € im Monat.
-  3. **Vergleich:** Eine angestellte Betriebsleitung würde 5.500,00 € kosten → 66.000,00 € im Jahr. Begriff: Unternehmerlohn.
-  4. Der Gewinn muss **zusätzlich** decken: Zinsen, die das Eigenkapital woanders brächte (12.480,00 €), und einen Ausgleich für Jakobs Haftung (Risikoprämie, angenommen 12.000,00 €).
+  3. **Vergleich:** Eine angestellte Betriebsleitung würde 5.500,00 € kosten → 66.000,00 € im Jahr. Begriff: Arbeitsentgelt, der erste Teil des Unternehmerlohns.
+  4. Zum **Unternehmerlohn** (90.480,00 €) gehören außerdem: Zinsen, die das Eigenkapital woanders brächte (12.480,00 €), und einen Ausgleich für Jakobs Haftung (Risikoprämie, angenommen 12.000,00 €).
   5. Rest 9.520,00 € berechnen, Balken beschriften.
-  6. Zurück zu Lotte: „Angenommen, Saitgig verkauft trotz des niedrigeren Preises nicht mehr Gitarren.“ Gewinn 56.000,00 €, nicht einmal der Lohn ist gedeckt.
-  7. Preisbezug als Mini-Schema: Selbstkosten + Gewinnzuschlag = Verkaufspreis (ohne Rabatt und Skonto). Im Gewinnzuschlag steckt Jakobs Lohn **schon drin**, im Durchschnitt 27,50 € je Instrument. Er wird nicht noch einmal aufgeschlagen.
+  6. Zurück zu Lotte: „Angenommen, Saitgig verkauft trotz des niedrigeren Preises nicht mehr Gitarren.“ Gewinn 56.000,00 €, der Unternehmerlohn ist nicht gedeckt.
+  7. Preisbezug als Mini-Schema: Selbstkosten + Gewinnzuschlag = Verkaufspreis (ohne Rabatt und Skonto). Im Gewinnzuschlag steckt Jakobs Lohn **schon drin**, im Durchschnitt 37,70 € je Instrument. Er wird nicht noch einmal aufgeschlagen.
 - **Hilfe:** Schema zu Schritt 2 mit den Vorzeichen; zu Schritt 6: „Wie viel fehlt je Gitarre, wie viel bei 1.100 Stück?“
 - **Gesichertes Ergebnis:**
-  - Balken Gewinn = Unternehmerlohn + Verzinsung + Risikoprämie + Rest.
+  - Balken Gewinn = Unternehmerlohn (Arbeitsentgelt + Verzinsung + Risikoprämie) + Rest.
   - Die Höhe des Unternehmerlohns richtet sich nach Existenzsicherung und Vergleichsgehalt (Verantwortung, Betriebsgröße).
   - Er ist beim Einzelunternehmen **kein Aufwand und wird nicht gebucht**.
-  - Hinweis: Manche Bücher rechnen auch Verzinsung und Risiko zum Unternehmerlohn. Dieses Heft trennt sie, weil es verschiedene Gründe sind: Lohn für Arbeit, Zins für Kapital, Ausgleich für Gefahr.
+  - Verknüpfung: Der *kalkulatorische* Unternehmerlohn in 10.3 ist nur das Entgelt für die Arbeit (66.000,00 €).
 - **Übungen:** „Was muss der Gewinn mindestens decken?“ für zwei Betriebe: Musikladen (Lohn 45.000,00, EK 100.000,00 zu 4 %, Risiko 3.000,00, Gewinn 42.000,00 → Bedarf 52.000,00, es fehlen 10.000,00 €) und Tonstudio (Lohn 48.000,00, EK 50.000,00 zu 4 %, Risiko 4.000,00, Gewinn 61.000,00 → Bedarf 54.000,00, Rest 7.000,00 €); danach die Aussage prüfen „Ein Gewinn zeigt immer, dass sich die Selbstständigkeit lohnt“; begründen, warum der Unternehmerlohn in den Preis gehört (Pflichtinhalt in der Lösung).
 - **Erzwungener Platz:** Existenzsicherung, Aufteilung, Preisrechnung.
 - **AP-Verweis:** keiner. 2024 HT 3.1.3 und 2024 NT 7.2.3 brauchen Stoff aus LB 10. **Verknüpfung:** Eigenkapitalrentabilität (10.2), kalkulatorische Kosten (10.3).
@@ -338,7 +339,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 
 | Frage | Entscheidung | Umgesetzt in |
 |---|---|---|
-| Unternehmerlohn und Risikoprämie | getrennt erklären | 6.5 |
+| Unternehmerlohn und Risikoprämie | 25.12.2026: Unternehmerlohn umfasst Arbeitsentgelt, Verzinsung und Risikoprämie (ersetzt „getrennt erklären“) | 6.5 |
 | Führungstechniken | alle drei knapp, dazu in der Übung ein Scherzkonzept (Ping-Pong) mit Empfehlung | 6.4 |
 | Stabliniensystem | kompakt als drittes System | 6.2 |
 

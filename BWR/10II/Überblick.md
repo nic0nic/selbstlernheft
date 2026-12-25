@@ -114,3 +114,8 @@ Etwa zwei Seiten je Unterrichtsstunde wie in Klasse 9, in LB 03 weniger. Gedruck
 | 03 | 30 | 48 | 42 |
 | 04 | 15 | 28 | 27 |
 | Summe | 72 | 128 | 119 |
+
+## Nachträge aus dem Feedback zu Klasse 9 (25.12.2026)
+
+- **Unternehmerlohn:** In 9.1 umfasst er jetzt Arbeitsentgelt, Verzinsung und Risikoprämie (90.480 €). In Klasse 10 heißt der Betrag von 66.000 € deshalb immer „**kalkulatorischer** Unternehmerlohn (nur Entgelt für die Arbeit)“. An den Zahlen ändert sich nichts. Beim Bau von LB 02 und LB 03 den Begriff an jeder Stelle so schreiben.
+- **Idee der Lehrkraft:** eigenes Kapitel „Zusammenhänge in BwR“ (z. B. wie Absatz, Selbstkosten, Preis und Gewinn zusammenhängen). Ersetzt die gestrichene Aufgabe 1.5.11 aus Klasse 9. Noch zu entscheiden.

@@ -224,8 +224,9 @@ input[type=number]{width:92px}
     return d;
   }
   const qrMerk = {};
+  const adresse = nr => `${D.adresse}#${nr}-${String(gj() % 100).padStart(2, '0')}`;
   function qrHtml(nr) {
-    const a = `${D.adresse}#${nr}-${String(gj() % 100).padStart(2, '0')}`;
+    const a = adresse(nr);
     qrMerk[a] = qrMerk[a] || qrPfad(a);
     return `<span class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zur Lösung ${nr}"><path d="${qrMerk[a]}"/></svg></span><span class="qrlink">${a.replace('https://', '')}</span>`;
   }
@@ -255,6 +256,10 @@ input[type=number]{width:92px}
         nr.forEach(t => { const n = D.platz[t.textContent] || 3; t.closest('.task').insertAdjacentHTML('beforeend', `${A.lineatur === 'karo' ? `<div class="karo" data-n="${Math.ceil(n * 1.5)}" style="height:${Math.ceil(n * 1.5) * 5}mm"></div>` : `<div class="ab" data-n="${n}" style="height:${n * 7.5}mm"></div>`}`); });
       }
       if (A.qr && ansicht === 'heft' && nr[0] && !PRUEFUNG.has(name.split('/')[0])) el.querySelector('.ak').innerHTML = el.querySelector('.ak').innerHTML.replace('</span> ', x => x + qrHtml(nr[0].textContent));
+      // Knopf „Hilfe“: Link zur Online-Hilfe der Aufgabe, wenn die QR-Codes dorthin führen
+      if (A.qr && !PRUEFUNG.has(name.split('/')[0])) el.querySelectorAll('.task .hk').forEach(h => {
+        const a = document.createElement('a'); a.className = 'hk'; a.href = adresse(h.closest('.task').querySelector('.tn').textContent); a.textContent = h.textContent; h.replaceWith(a);
+      });
       const k = nr[0] ? 'A' + nr[0].textContent : streu(el.textContent.slice(0, 80));
       if (el.matches('.keep') || el.getAttribute('style')) return kennung(el, k);
       [...el.children].forEach(c => { const t = c.querySelector('.tn'); kennung(c, c.matches('.ak') || !t ? k : 'T' + t.textContent); });

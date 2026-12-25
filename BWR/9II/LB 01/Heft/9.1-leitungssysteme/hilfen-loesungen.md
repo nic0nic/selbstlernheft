@@ -32,9 +32,9 @@ Der Pfeil gehört schon zur nächsten Aufgabe.
 
 **a)** Der Weg der Frage: Gitarrenbauerin, Goran, Jakob, Theresa.
 
-**b)** [[3]] Pfeile hin + [[3]] Pfeile zurück = [[6]] Pfeile. Die Antwort ist gestrichelt gezeichnet.
+**b)** [[6]] Pfeile: drei hin und drei zurück. Die Antwort ist gestrichelt gezeichnet.
 
-**c)** [[9 · 10]] = [[90]] Minuten am Tag. Jakob verbringt eineinhalb Stunden nur damit, Fragen weiterzugeben.
+**c)** [[9 · 10 = 90]] Minuten am Tag. Jakob verbringt eineinhalb Stunden nur damit, Fragen weiterzugeben.
 
 **Typischer Fehler:** einen Pfeil direkt von Goran zu Theresa gezeichnet. Goran darf Theresa keine Weisung geben, und fragen darf er nur Jakob.
 
@@ -44,7 +44,7 @@ Der Pfeil gehört schon zur nächsten Aufgabe.
 
 **a)** Die neuen Linien führen von Theresa und von Emil zum Gitarrenbau.
 
-**b)** hin: [[1]] + zurück: [[1]] = [[2]] Pfeile. Vorher waren es sechs. Jakob hat mit der Frage nichts mehr zu tun.
+**b)** [[2]] Pfeile: einer hin und einer zurück. Vorher waren es sechs. Jakob hat mit der Frage nichts mehr zu tun.
 
 ### Lösung 1.2.4 Zwei Zettel
 
@@ -56,7 +56,7 @@ Goran will zuerst die E-Gitarren, Emil zuerst die Akustikgitarren.
 
 ### Lösung 1.2.5 Nur durchgezogene Linien
 
-Er befolgt den Zettel von [[Goran]]: zuerst die E-Gitarren. Goran ist der einzige direkte Vorgesetzte der Gitarrenbauer.
+[[Goran]]: Der Gitarrenbauer baut zuerst die E-Gitarren. Goran ist der einzige direkte Vorgesetzte der Gitarrenbauer.
 
 **Und Emils Wunsch?** Emils Zettel ist jetzt keine Weisung mehr. Will Emil zuerst die Akustikgitarren, muss er sich an seinen Vorgesetzten Jakob wenden. Jakob entscheidet und sagt es Goran, Goran sagt es den Gitarrenbauern.
 
@@ -81,12 +81,12 @@ Er befolgt den Zettel von [[Goran]]: zuerst die E-Gitarren. Goran ist der einzig
 
 Die Qualitätsberaterin sagt zu einem Gitarrenbauer: „Sprühen Sie ab sofort dicker!“ Muss er das tun, und wie wird aus dem Rat eine Weisung?
 
-**a)** [[Nein]], da [[ihm nur Goran Weisungen geben darf]].
+**a)** [[Nein, da ihm nur Goran Weisungen geben darf.]]
 
 **Das muss drinstehen:** „Nein“ und ein Grund aus dem Organigramm. Auch richtig: da die Linie der Beraterin nur zur Seite abzweigt, da von ihr keine Linie nach unten führt oder da sie nur Jakob berät.
 
 **Typischer Fehler:** von der Beraterin über die senkrechte Linie zu Goran weitergegangen. Die waagrechte Linie zeigt nur, wen sie berät: die Leitung, also Jakob.
 
-**b)** Beraterin → [[Jakob]] → [[Goran]] → Gitarrenbauer
+**b)** [[Beraterin → Jakob → Goran → Gitarrenbauer]]
 
 Die Beraterin sagt Jakob, was ihr auffällt. Er entscheidet und gibt Goran die Weisung, Goran gibt sie weiter. So eine beratende Stelle heißt **Stabsstelle**.

@@ -7,6 +7,9 @@
   adresse('1.5.3', 2026)     https://vl.nimals.de/heft/bwr9/#1.5.3-26
   svg('1.5.3', 2026)         SVG-Text (ohne Ruhezone, die lässt das Heft rundherum frei)
   einsetzen(md, 2026)        setzt in jeden Aufgabenkasten den Code zur ersten Aufgabe (Aussehen: .qr und .qrlink in heft.css)
+  hilfe(md, 2026)            macht aus **(Hilfe)** in einer Aufgabe den Knopf .hk am rechten Rand ihrer ersten Zeile (bei einer
+                             Teilaufgabe „b)“: in deren Zeile), je Aufgabe einer, mit Link
+                             zur Online-Hilfe dieser Aufgabe (ohne Jahr: nur der Knopf, z. B. ohne QR-Codes und in auswahl.py)
   bloecke(md)                Aufgabenkästen einer Quelle: [(Titel, ['1.5.3', …])]
 
 „-26“ ist das Geschäftsjahr des gedruckten Hefts. Ohne den Zusatz nimmt die Seite das Jahr nach dem heutigen
@@ -54,6 +57,29 @@ def einsetzen(md, gj):
         link = adresse(nr[0], gj).removeprefix('https://')
         code = f'<span class="qr">{svg(nr[0], gj)}</span><span class="qrlink">{link}</span>'
         return f'{m[1]} {code}{m[2].strip()}\n{m[3]}'
+    return KASTEN.sub(kasten, md)
+
+
+def hilfe(md, gj=None):
+    def kasten(m):
+        p = re.search(r'\bnr=([\d.]+)', m[1])
+        out = []
+        for t in re.split(r'^(?=> \d+\. )', m[3], flags=re.M):
+            n = re.match(r'> (\d+)\. ', t)
+            if n and '(Hilfe)' in t:
+                z = t.split('\n')
+                # Steht (Hilfe) bei einer Teilaufgabe („b)“), kommt der Knopf in deren Zeile, sonst in die erste
+                stelle = wo = next(i for i, x in enumerate(z) if '(Hilfe)' in x)
+                anfang = re.match(r'>\s+(?:<div class="bz">)?(?=(?:\*\*|<b>)[a-z]\))', z[wo])
+                wo, anfang = (wo, anfang[0]) if anfang else (0, n[0])
+                # .hkp merkt sich die alte Stelle: Bräuchte die Aufgabe durch den Knopf eine Zeile mehr, rückt
+                # umbruch-regel.js ihn dorthin (rechter Rand der letzten Zeile)
+                z = [re.sub(r'[ \u00a0]*(?:\*\*\(Hilfe\)\*\*|<b>\(Hilfe\)</b>)', '<i class="hkp"></i>' if i == stelle else '', x) for i, x in enumerate(z)]
+                knopf = f'<a class="hk" href="{adresse(f"{p[1]}.{n[1]}", gj)}">Hilfe</a> ' if gj and p else '<span class="hk">Hilfe</span> '
+                z[wo] = anfang + knopf + z[wo][len(anfang):]
+                t = '\n'.join(z)
+            out.append(t)
+        return f'{m[1]}{m[2]}\n{"".join(out)}'
     return KASTEN.sub(kasten, md)
 
 

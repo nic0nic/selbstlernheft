@@ -18,7 +18,12 @@
 .bz{margin:1mm 0 .5mm}.task .buchungen{margin-left:11mm}
 .tk{table-layout:fixed}.tk tr td:nth-child(n){width:25%}.s .task .tk tr:not(.tt) td{height:7.5mm}.tk tr:not(.tt) td{vertical-align:bottom}.tk .a{font-size:8pt}
 .seiten .tk td{white-space:normal}.seiten.breit .tk tr:not(.tt) td{vertical-align:top}.seiten.breit{grid-template-columns:1fr}
-.s .task .tk tr:not(.tt) td{border-bottom:.4pt solid #999}
+.s .task .tk tr:not(.tt,.ts) td{border-bottom:calc(var(--linie-dicke,.26)*1mm) solid var(--linie,#7a7a7a)}
+/* Summenstrich wie beim Kontoabschluss (tkonto mit saldo: oder summe: ?) */
+.tk .ts td{border-top:1.5pt solid #000;border-bottom:3pt double #000}
+/* Buchungssatz zum Ausfüllen: ganze Breite, damit auch große Schrift hineinpasst. Feste Spalten, die Lücke füllt ihre Zelle */
+.buchungen:has(.lin){margin-left:0!important}.bs:has(.lin){width:100%;table-layout:fixed}.bs:has(.lin) tr:first-child>td:has(+.an),.bs:has(.lin) tr:first-child>.an~.r{width:21%}.bs:has(.lin) td.an{width:10mm}.bs:has(.lin) .bnr{width:9mm}
+.bs:has(.lin) td .a{display:block;min-width:0!important}
 .summen{display:grid;grid-template-columns:1fr 1fr;max-width:none;margin:0 0 2mm;font-size:9.5pt}.summen>span{text-align:right;padding-right:1mm}
 .vorg{columns:2;column-gap:7mm;margin:1.5mm 0 2mm}.vorg p{break-inside:avoid;padding-left:4mm;text-indent:-4mm;margin-bottom:1.2mm}
 .raster{display:grid;grid-template-columns:26mm 1fr 1fr;border:1pt solid #000;margin:0 0 2mm}.raster>*{padding:1.4mm 2.5mm;border:.6pt solid #000}.raster>b{background:#e6e6e6}.raster p{margin:1mm 0 1.6mm}
@@ -34,6 +39,13 @@ code{font-family:inherit;font-size:inherit;font-weight:bold;white-space:nowrap}
 /* QR-Code zur Online-Lösung: rechts neben Überschrift und Aufgabentext, davor in der Zeile der Überschrift der Link zum Abtippen */
 .qr{float:right;padding:0 0 1.5mm 2mm;position:relative;background:#fff}.qr svg{display:block;width:13mm;height:13mm}
 .qrlink{float:right;font:7pt/1 Arial,sans-serif;margin-top:2.2mm;white-space:nowrap}
+/* Schreiblinien direkt unter einer Lücke: gleicher Abstand wie zwischen den Linien */
+.task:has(>.a)>.ab,.task:has(>p:nth-last-child(2) .a)>p+.ab{margin-top:1.1mm}
+/* Knopf „Hilfe“ am rechten Rand der ersten Zeile einer Aufgabe, neben dem QR-Code. Nicht höher als eine Zeile und so breit wie
+   „(Hilfe)“ im Text, sonst brauchen Aufgaben eine Zeile mehr. hier = im Fließtext */
+.hk{float:right;box-sizing:border-box;height:4.6mm;margin:.1mm 0 0 .8mm;padding:0 1.1mm 0 .4mm;border:1pt solid #000;border-radius:2.3mm;background:#fff;color:#000;font:bold 8pt/4mm Arial,"Liberation Sans",sans-serif;text-decoration:none;text-indent:0;white-space:nowrap}
+.hk::before{content:"?";display:inline-block;width:2.9mm;height:2.9mm;margin-right:.6mm;border-radius:50%;background:#000;color:#fff;font-size:7pt;line-height:3mm;text-align:center;vertical-align:.1mm}
+.hk.hier{float:none;display:inline-block;margin:0 .5mm;vertical-align:-1mm}
 .ak,.aufgaben,.box,.kap,.h3{clear:right}
 /* Zettel, Protokolle, Abmachungen nebeneinander: k1 bis k3 Spalten */
 .karten{display:grid;gap:4mm;margin:1mm 0 2.5mm}.karten.k2{grid-template-columns:1fr 1fr}.karten.k3{grid-template-columns:repeat(3,1fr)}.karten>div{border:1pt solid #000;border-radius:1.5mm;padding:2mm 3mm;background:#fff}.karten p{margin:1mm 0 0}

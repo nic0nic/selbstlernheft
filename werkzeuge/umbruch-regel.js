@@ -5,6 +5,8 @@
  * 2. Eine Zwischenüberschrift („Lösung 3.2.4 …“) und ein kurzer Einleitungssatz bleiben beim nächsten Block.
  * 3. Ein kurzer Satz mit Doppelpunkt am Ende bleibt bei der Tabelle oder dem Kasten dahinter.
  * 4. Ein Kasten mit klasse=vor („Kurz erinnert“) bleibt bei der Aufgabe dahinter.
+ * Dazu die Knöpfe „Hilfe“ (.hk, aus qr.py): Bräuchte eine Aufgabe durch den Knopf in der ersten Zeile eine Zeile
+ * mehr, rückt er ans Ende des Satzes (.hkp), wieder an den rechten Rand.
  * Passt so eine Gruppe nicht mehr auf die Seite, wandert alles auf die nächste. Ist die Gruppe höher als eine ganze
  * Seite, gilt der normale Umbruch. Umbrüche von Hand (auswahl.html) gehen vor: class="pb" beendet die Gruppe,
  * data-umbruch="aus" am ersten Block schaltet die Regel dort ab.
@@ -38,9 +40,33 @@
     if (!seite.passt(gruppe)) seite.zurueck();
   }
 
+  /** Läuft einmal vor dem Umbruch, pc ist eine leere Seite. Mit der Überschrift davor messen, dort hängt der QR-Code. */
+  function knoepfe(bloecke, pc) {
+    bloecke.forEach((b, i) => {
+      const alle = [...b.querySelectorAll('.hk')];
+      if (!alle.length) return;
+      const kopf = i && bloecke[i - 1].matches('.ak') ? bloecke[i - 1] : null;
+      if (kopf) pc.appendChild(kopf);
+      pc.appendChild(b);
+      const hoehe = () => b.getBoundingClientRect().height;
+      alle.forEach(h => {
+        const ende = h.closest('.task') && h.closest('.task').querySelector('.hkp');
+        if (!ende) return;
+        const mit = hoehe();
+        h.style.display = 'none';
+        const ohne = hoehe();
+        h.style.display = '';
+        if (mit > ohne + 2) ende.before(h);
+      });
+      b.remove();
+      if (kopf) kopf.remove();
+    });
+  }
+
   // Verbindung zu den Namen im Umbruch von arbeitsblatt.js (blocks, k, pc, pages, neu, over, flaechen, kopfteil, sec)
   const ANKER = "if (b.classList.contains('pb') && !leerSeite()) neu(sec);";
   const AUFRUF = `
+        if (!k) (${knoepfe})(blocks, pc);
         { let alteSeite;
           (${abschnitt})(blocks, k, {
             hatInhalt: () => [...pc.children].some(c => !kopfteil(c) && !c.matches('.titel, .blattkopf')),

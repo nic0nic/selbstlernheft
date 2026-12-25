@@ -5,9 +5,9 @@
 >
 >    ![Organigramme zweier Betriebe|100%](../../Ressources/uebung-organigramme.svg)
 >
->    **a)** Gib für jeden Betrieb das Leitungssystem an und begründe mit einem „da“-Satz.\
+>    **a)** Entscheide für jeden Betrieb, welches Leitungssystem er hat. (Zu „Entscheide“ gehört immer eine Begründung.)\
 >    **b)** Gib an, wem in Betrieb 2 die Rechtsberatung Weisungen geben darf.\
->    **c)** Gib an, auf welcher Hierarchieebene die Montage steht.
+>    **c)** Benenne die Hierarchieebene, auf der die Montage steht.
 > 9. Erläutere einen Vorteil, den das Leitungssystem von Betrieb 1 hat.
 
 > [!AUFGABEN|nr=1.2|zusammen] Drei Systeme
@@ -22,7 +22,7 @@
 > [!AUFGABEN|nr=1.2|zusammen] Selbst zeichnen
 > 11. Saitgig plant einen Laden. Zeichne nur das Organigramm des Ladens, ohne Jakob, und nummeriere die Hierarchieebenen. Jeder bekommt Weisungen nur von der Person direkt über ihm. **(Hilfe)**
 >
->     - Lea Roth leitet den Laden.
->     - Unter ihr leiten Paul die Werkstatt und Sina den Verkauf.
+>     - Carola Kain leitet den Laden.
+>     - Unter ihr leiten Paul Kartner die Werkstatt und Susi Vierer den Verkauf.
 >     - In der Werkstatt arbeiten zwei Leute für Reparaturen, im Verkauf eine Aushilfe.
->     - Eine angestellte Marketingberaterin berät nur Lea Roth und darf niemandem Weisungen geben.
+>     - Eine angestellte Marketingberaterin berät nur Carola Kain und darf niemandem Weisungen geben.

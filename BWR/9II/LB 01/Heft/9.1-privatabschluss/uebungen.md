@@ -18,8 +18,6 @@
 >     haben: 8020 GUV | 62.000,00
 >     ```
 
-> [!AUFGABEN|nr=1.7|] Das Schema mit einer anderen leeren Zeile
+> [!AUFGABEN|nr=1.7] Das Schema mit einer anderen leeren Zeile
 > 13. Am 31.12.{{GJ-4}} betrug das Eigenkapital 240.000,00 €. In diesem Jahr gab es 52.000,00 € Gewinn, 38.000,00 € Entnahmen und 15.000,00 € Einlagen. Schreibe das Schema aus dem Merkkasten ab und trage die bekannten Beträge ein. Berechne das Eigenkapital am 01.01.{{GJ-4}}. **(Hilfe)**
-> 14. Im Jahr {{GJ-6}} ist das Eigenkapital von 150.000,00 € auf 156.000,00 € gestiegen. Die Entnahmen betrugen 18.000,00 €, die Einlagen 40.000,00 €. Ben sagt: „Das Eigenkapital ist gestiegen, also hat Saitgig Gewinn gemacht.“ Prüfe die Aussage mit dem Schema aus dem Merkkasten. Bilde den Buchungssatz, mit dem der Gewinn oder Verlust auf das Eigenkapital gebucht wird. **(Hilfe)**
-
-**Geschafft!** Jetzt kannst du Jakob sein Eigenkapital erklären.
+> 14. Im Jahr {{GJ-6}} ist das Eigenkapital von 150.000,00 € auf 156.000,00 € gestiegen. Die Entnahmen betrugen 18.000,00 €, die Einlagen 40.000,00 €. Ben sagt: „Das Eigenkapital ist gestiegen, also hat Saitgig Gewinn gemacht.“ Beurteile die Aussage anhand des Schemas aus dem Merkkasten. Bilde den Buchungssatz, mit dem der Gewinn oder Verlust auf das Eigenkapital gebucht wird. **(Hilfe)**

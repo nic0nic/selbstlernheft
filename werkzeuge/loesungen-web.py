@@ -11,7 +11,7 @@ erst nach dem Öffnen, weil sie etwas verraten könnten.
 Ergebnis: index.html (Vorlage loesungen-web.html, dazu die Übersicht) und je Lernbereich lbN.js, das erst bei Bedarf lädt.
 {{GJ}} bleibt stehen und wird im Browser eingesetzt.
 """
-import glob, hashlib, json, os, re, shutil, subprocess, sys
+import hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 import bauen, einstellungen, qr
@@ -19,14 +19,6 @@ import bauen, einstellungen, qr
 HIER = Path(__file__).resolve().parent
 QUELLE = HIER.parent / 'BWR/9II'
 ZIEL = HIER / 'ausgabe/heft/bwr9'
-
-
-def finde_blatt():
-    treffer = [os.environ['BLATT_JS']] if os.environ.get('BLATT_JS') else \
-        glob.glob(str(Path.home() / '.claude/plugins/**/html-arbeitsblatt/scripts/blatt.js'), recursive=True)
-    if not treffer or not Path(treffer[0]).exists():
-        sys.exit('blatt.js nicht gefunden. Pfad in der Umgebungsvariablen BLATT_JS angeben.')
-    return max(treffer, key=os.path.getmtime)
 
 
 def lies(p):
@@ -42,7 +34,7 @@ def schluessel(nr):
 
 
 def umwandeln(teile):
-    r = subprocess.run(['node', str(HIER / 'umwandeln.js'), finde_blatt()], input=json.dumps(teile), capture_output=True, text=True)
+    r = subprocess.run(['node', str(HIER / 'umwandeln.js'), bauen.finde_blatt()], input=json.dumps(teile), capture_output=True, text=True)
     if r.returncode:
         sys.exit('Umwandeln fehlgeschlagen: ' + r.stderr.strip())
     return json.loads(r.stdout)

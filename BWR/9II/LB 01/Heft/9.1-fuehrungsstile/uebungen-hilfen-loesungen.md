@@ -12,6 +12,8 @@
 > | C Aushang | [[autoritativ]] | [[„hat allein festgelegt“]] |
 > | D Notiz | [[kooperativ]] | [[„um Vorschläge“, „alle zusammen“]] |
 
+Statt „autoritativ“ ist auch „autoritär“ richtig, hier und in den nächsten Aufgaben.
+
 Andere Wörter aus demselben Text sind richtig, wenn sie zeigen, ob der Chef allein entscheidet oder die Mitarbeiter **einbezieht**.
 
 ### Lösung 1.3.7 Vorteil und Nachteil
@@ -27,9 +29,9 @@ Auch richtig sind als **Vorteil** des kooperativen Stils: mehr Fachwissen und be
 
 ### Lösung 1.3.8 Passender Stil
 
-**a)** Neuer Auszubildender an der Bandsäge: [[autoritativ]]. Merkmal: Es ist [[gefährlich]], und er hat noch keine Erfahrung.
+**a)** Auszubildender an der laufenden Bandsäge: [[autoritativ]]. Merkmal: Es besteht [[Gefahr]]. Goran muss sofort allein eingreifen: „Säge aus, Hände weg!“ Reden und einweisen kann er danach.
 
-**b)** Ideen für ein neues Modell: [[kooperativ]]. Merkmal: Man braucht [[das Wissen und die Ideen vieler]].
+**b)** Ideen für ein neues Modell: [[kooperativ]]. Merkmal: Man braucht [[das Wissen und die Ideen vieler]]. Zeit für Besprechungen ist da.
 
 **c)** Lieferung in einer Stunde: [[autoritativ]]. Merkmal: [[Zeitdruck]].
 
