@@ -30,6 +30,7 @@ input[type=checkbox],input[type=radio]{width:18px;height:18px;vertical-align:-3p
 .wahl{display:block;padding:4px 0}
 #reihe{list-style:none;margin:8px 0;padding:0}#reihe li{display:flex;gap:6px;align-items:center;padding:3px 0;border-top:1px solid #e6eaf1}#reihe span{flex:1}#reihe button{min-width:38px;padding:0}
 input[type=number]{width:92px}
+#inhalt .zliste td{padding:0 4px 6px 22px;text-align:left}#inhalt .zliste summary{cursor:pointer;font-size:.88rem;color:var(--akzent);padding:2px 0}#inhalt .zliste label{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:.88rem}#inhalt .zliste label:has(:disabled){opacity:.5;cursor:default}
 #leiste{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 14px;background:#fff;border-bottom:1px solid var(--linie)}
 #leiste [aria-pressed=true]{background:#dfe9f5;border-color:var(--akzent);font-weight:600}
 #leiste .rechts{margin-left:auto}
@@ -55,6 +56,7 @@ input[type=number]{width:92px}
 <div id="auswahl">
 <h2>Inhalt</h2>
 <label class="wahl"><input type="checkbox" id="erinnert"><b>Kurz erinnert</b><span class="leise" style="display:block;margin-left:27px">Eine Seite vorn: Buchen, Umsatzsteuer und Abschluss aus der 7. und 8. Klasse</span></label>
+<label class="wahl" id="zfeld"><input type="checkbox" id="zalle"><b>Zwischenaufgaben (Z)</b><span class="leise" style="display:block;margin-left:27px">Zusätzliche Aufgaben, die an ihre Stelle im Heft kommen. Einzeln wählst du sie unten beim Abschnitt.</span></label>
 <div id="inhalt"></div>
 <div class="knoepfe"><button type="button" id="alles">Alles wählen</button><button type="button" id="nichts">Nichts wählen</button></div>
 <h2>Reihenfolge</h2>
@@ -132,6 +134,10 @@ input[type=number]{width:92px}
   const LEHRPLAN = D.lbs.flatMap(lb => lb.lehrplan);
   const TEILE = [...ALLE.flatMap(i => [...AB[i].teile].map(t => i + '/' + t)), ...Object.values(BEREICH).filter(b => b.zf).map(b => b.key + '/zf')];
 
+  // Z-Aufgaben: {k: Kennung „Z1.5.1“ oder „1.5.2z0“, n: gedruckte Nummer, t: Titel, a: 'e' | 'u'}
+  const ZALLE = ALLE.flatMap(i => AB[i].z.map(z => z.k));
+  const kompakt = s => s.replace(/[\s\u00a0]/g, '');
+
   /* ---------- Auswahl ---------- */
   const ORTE = Object.assign(Object.create(null), {platz: 'an seinem Platz', abschnitt: 'ans Ende des Abschnitts', bereich: 'ans Ende des Bereichs'});
   // Prüfungen (Bereich mit „optional“) sind erst nach dem Anklicken dabei
@@ -140,9 +146,10 @@ input[type=number]{width:92px}
   const SCHALTER = ['erinnert', 'qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
   // merkblatt: eigener Ausdruck, mb…: Inhalt, Größe, jede Seite doppelt, Zusammenfassung nicht im Heft
   // teile: gewählte Stücke „9.1-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
+  // z: gewählte Z-Aufgaben oder 'alle' (dann sind später dazugekommene dabei)
   // gj: null = nach Datum; umbruch: {Kasten: 'ein' | 'aus'};
   // merke: Ort aller Merkkästen, merkkasten: {Kasten: Ort} für einzelne
-  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}});
+  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}, z: []});
   function pruefe(a) {                                      // fremde oder alte Daten auf das beschränken, was es hier gibt
     const s = standard();
     if (!a || typeof a !== 'object' || a.v !== 1 || !Array.isArray(a.teile)) return null;
@@ -152,6 +159,7 @@ input[type=number]{width:92px}
     s.reihe = [...r, ...ALLE.filter(x => !r.includes(x))];
     if (Number.isInteger(a.gj) && a.gj >= 2020 && a.gj <= 2099) s.gj = a.gj;
     for (const k of SCHALTER) if (typeof a[k] === 'boolean') s[k] = a[k];
+    if (a.z === 'alle') s.z = 'alle'; else if (Array.isArray(a.z)) s.z = ZALLE.filter(k => a.z.includes(k));
     if (ORTE[a.merke]) s.merke = a.merke;
     for (const [k, w] of Object.entries(a.merkkasten || {})) if (ORTE[w]) s.merkkasten[k] = w;
     for (const [k, w] of Object.entries(a.umbruch || {})) if (w === 'ein' || w === 'aus') s.umbruch[k] = w;
@@ -160,7 +168,7 @@ input[type=number]{width:92px}
   let A = standard(), ansicht = 'heft', fenster = null;
   const autoGj = () => { const h = new Date(); return h.getMonth() >= 7 ? h.getFullYear() : h.getFullYear() - 1; };
   const gj = () => A.gj || autoGj();
-  const hat = t => A.teile.includes(t);
+  const hat = t => A.teile.includes(t), hatZ = k => A.z === 'alle' || A.z.includes(k);
   const folge = () => A.folge === 'eigen' ? A.reihe : A.folge === 'lehrplan' ? LEHRPLAN : ALLE;
   const dabei = () => folge().filter(i => hat(i + '/e') || hat(i + '/u'));
   const merke = () => { try { localStorage.setItem(SPEICHER, JSON.stringify(A)); } catch (e) { /* ohne Speicher geht es auch */ } };
@@ -231,6 +239,28 @@ input[type=number]{width:92px}
     return `<span class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zur Lösung ${nr}"><path d="${qrMerk[a]}"/></svg></span><span class="qrlink">${a.replace('https://', '')}</span>`;
   }
 
+  /* ---------- Z-Aufgaben ---------- */
+  /** Nimmt nicht gewählte Z-Teile heraus (Markierungen aus zwischen.py), von den gewählten bleibt nur der Inhalt. */
+  function zwischen(el) {
+    const hier = w => [...(el.matches(w) ? [el] : []), ...el.querySelectorAll(w)];
+    hier('.task').forEach(t => { const n = kompakt(t.querySelector('.tn').textContent); if (n[0] === 'Z' && !hatZ(n)) t.remove(); });
+    hier('.zwz').forEach(m => { if (hatZ(m.dataset.z)) m.remove(); else m.closest('tr, li, p').remove(); });
+    hier('.zwo').forEach(m => {
+      const p = m.closest('p');
+      if (hatZ(m.dataset.z)) m.remove(); else m.replaceWith(...m.childNodes);
+      if (p && !p.childNodes.length) p.remove();
+    });
+    hier('.zwt').forEach(m => {
+      if (!m.dataset.z) { if (!hatZ(/ zk-(\S+)/.exec(m.className)[1])) { if (m === el) m.textContent = ''; m.remove(); } return; }
+      if (hatZ(m.dataset.z)) return m.replaceWith(...m.childNodes);
+      if (m.matches('span')) {                               // Punkt einer Liste: sein Zeilenumbruch geht mit
+        const br = [m.nextElementSibling, m.previousElementSibling].find(b => b && b.matches('br'));
+        if (br) br.remove();
+      }
+      m.remove();
+    });
+  }
+
   /* ---------- Stücke zusammensetzen ---------- */
   const jahre = s => s.replace(/\{\{GJ\s*([+-]\s*\d+)?\s*\}\}/g, (x, d) => gj() + (d ? +d.replace(/\s/g, '') : 0));
   function streu(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 ^ s.charCodeAt(i)) >>> 0; return h.toString(36); }
@@ -247,24 +277,39 @@ input[type=number]{width:92px}
     // Seitenumbruch „---“ gehört zum Block dahinter
     v.content.querySelectorAll('.umbruch').forEach(u => { if (u.nextElementSibling) u.nextElementSibling.classList.add('pb'); u.remove(); });
     v.content.querySelectorAll('.blattkopf').forEach(k => { if (k.matches('.pb')) k.nextElementSibling.classList.add('pb'); k.remove(); });   // leer, weil „kopf: nein“
-    const els = [...v.content.children];
-    els.forEach(el => {
-      if (!el.matches('.aufgaben')) return kennung(el, name === 'vorspann' ? 'v' : streu(D.block.reduce((t, [a, n]) => t.split(a).join(n), el.textContent.trim()).slice(0, 80)));
+    [...v.content.children].forEach(el => {
+      if (!el.matches('.aufgaben')) {
+        const ohne = el.cloneNode(true); ohne.querySelectorAll('.zwo').forEach(z => z.remove());      // Kennung unabhängig von den Z-Aufgaben
+        kennung(el, name === 'vorspann' ? 'v' : streu(D.block.reduce((t, [a, n]) => t.split(a).join(n), ohne.textContent.trim()).slice(0, 80)));
+        zwischen(el);
+        if (!el.textContent.trim() && !el.querySelector('svg, img')) el.remove();
+        return;
+      }
+      zwischen(el);
+      if (!el.querySelector('.task')) { if (el.matches('.pb') && el.nextElementSibling) el.nextElementSibling.classList.add('pb'); el.remove(); return; }
       const nr = el.querySelectorAll('.tn');
+      const erste = kompakt(([...nr].find(t => !t.matches('.z')) || nr[0]).textContent);      // wie qr.fuer_code
       if (A.platz && /\/u$/.test(name)) {
         el.classList.remove('keep');
-        nr.forEach(t => { const n = D.platz[t.textContent] || 3; t.closest('.task').insertAdjacentHTML('beforeend', `${A.lineatur === 'karo' ? `<div class="karo" data-n="${Math.ceil(n * 1.5)}" style="height:${Math.ceil(n * 1.5) * 5}mm"></div>` : `<div class="ab" data-n="${n}" style="height:${n * 7.5}mm"></div>`}`); });
+        nr.forEach(t => { const n = D.platz[kompakt(t.textContent)] || 3; t.closest('.task').insertAdjacentHTML('beforeend', `${A.lineatur === 'karo' ? `<div class="karo" data-n="${Math.ceil(n * 1.5)}" style="height:${Math.ceil(n * 1.5) * 5}mm"></div>` : `<div class="ab" data-n="${n}" style="height:${n * 7.5}mm"></div>`}`); });
       }
-      if (A.qr && ansicht === 'heft' && nr[0] && !PRUEFUNG.has(name.split('/')[0])) el.querySelector('.ak').innerHTML = el.querySelector('.ak').innerHTML.replace('</span> ', x => x + qrHtml(nr[0].textContent));
+      if (A.qr && ansicht === 'heft' && !PRUEFUNG.has(name.split('/')[0])) el.querySelector('.ak').innerHTML = el.querySelector('.ak').innerHTML.replace('</span> ', x => x + qrHtml(erste[0] === 'Z' && adresse(erste).length > 42 ? erste.slice(1).split('.').slice(0, 2).join('.') : erste));
       // Knopf „Hilfe“: Link zur Online-Hilfe der Aufgabe, wenn die QR-Codes dorthin führen
       if (A.qr && !PRUEFUNG.has(name.split('/')[0])) el.querySelectorAll('.task .hk').forEach(h => {
-        const a = document.createElement('a'); a.className = 'hk'; a.href = adresse(h.closest('.task').querySelector('.tn').textContent); a.textContent = h.textContent; h.replaceWith(a);
+        const a = document.createElement('a'); a.className = 'hk'; a.href = adresse(kompakt(h.closest('.task').querySelector('.tn').textContent)); a.textContent = h.textContent; h.replaceWith(a);
       });
-      const k = nr[0] ? 'A' + nr[0].textContent : streu(el.textContent.slice(0, 80));
+      const k = 'A' + erste;
       if (el.matches('.keep') || el.getAttribute('style')) return kennung(el, k);
-      [...el.children].forEach(c => { const t = c.querySelector('.tn'); kennung(c, c.matches('.ak') || !t ? k : 'T' + t.textContent); });
+      [...el.children].forEach(c => { const t = c.querySelector('.tn'); kennung(c, c.matches('.ak') || !t ? k : 'T' + kompakt(t.textContent)); });
     });
-    return els;
+    // Hilfen und Lösungen zu nicht gewählten Z-Aufgaben, dazu Überschriften, unter denen nichts mehr steht
+    [...v.content.children].filter(h => h.matches('.h3')).forEach(h => {
+      const m = /^(?:Hilfe|Lösung) (.+?)(?: |$)/.exec(h.textContent.trim().replace(/Z[ \u00a0]/, 'Z')), rest = [];
+      if (!m) return;
+      for (let e = h.nextElementSibling; e && !e.matches('.h3, .titel, .kap'); e = e.nextElementSibling) rest.push(e);
+      if ((m[1][0] === 'Z' && !hatZ(m[1])) || !rest.length) [h, ...rest].forEach(e => e.remove());
+    });
+    return [...v.content.children];
   }
   const html = h => { const t = document.createElement('template'); t.innerHTML = h; return t.content.firstElementChild; };
   const text = s => { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
@@ -285,7 +330,7 @@ input[type=number]{width:92px}
   }
 
   /** Wohin gehört ein Merkkasten? Einzelwahl vor Gesamteinstellung. Braucht ihn eine gewählte Aufgabe, bleibt er bei der Gesamteinstellung stehen. */
-  const brauchen = e => (e.dataset.braucht || '').split(' ').filter(n => n && A.teile.some(t => /\/[eu]$/.test(t) && D.teile[t].includes(`<b class="tn">${n}</b>`)));
+  const brauchen = e => (e.dataset.braucht || '').split(' ').filter(n => n && (n[0] !== 'Z' || hatZ(n)) && A.teile.some(t => /\/[eu]$/.test(t) && (D.teile[t].includes(`<b class="tn">${n}</b>`) || D.teile[t].includes(`<b class="tn z">${n.replace('Z', 'Z\u00a0')}</b>`))));
   const ort = e => A.merkkasten[e.dataset.kasten] || (brauchen(e).length ? 'platz' : A.merke);
   let warnungen = [];
   /** Verschiebt die Merkkästen eines Abschnitts, an der alten Stelle bleibt ein Verweis. Kästen fürs Ende des Bereichs kommen in sammlung. */
@@ -522,12 +567,12 @@ input[type=number]{width:92px}
       else if (j > i) out.push(`${a.nr} ${a.thema} baut auf ${b.nr} ${b.thema} auf. ${b.nr} steht aber erst danach.`);
     }));
     if (ansicht === 'heft') {
-      const doc = fenster.document, da = new Set([...doc.querySelectorAll('.tn')].map(e => e.textContent)), nrn = new Set(ids.map(i => AB[i].nr)), fehlt = {};
+      const doc = fenster.document, da = new Set([...doc.querySelectorAll('.tn')].map(e => kompakt(e.textContent))), nrn = new Set(ids.map(i => AB[i].nr)), fehlt = {};
       let wo = '';
       doc.querySelectorAll('.pc>*').forEach(e => {
         if (e.dataset.nr) wo = e.dataset.nr;
-        for (const m of e.textContent.matchAll(/(Aufgabe|Abschnitt)\s(\d+\.\d+(?:\.\d+)?)/g))
-          if (!(m[2].split('.').length > 2 ? da : nrn).has(m[2])) (fehlt[m[1] + ' ' + m[2]] = fehlt[m[1] + ' ' + m[2]] || new Set()).add(wo);
+        for (const m of e.textContent.matchAll(/(Aufgabe|Abschnitt)\s((?:Z\s?)?\d+\.\d+(?:\.\d+)*)/g))
+          if (!(m[2].split('.').length > 2 ? da : nrn).has(kompakt(m[2]))) (fehlt[m[1] + ' ' + m[2]] = fehlt[m[1] + ' ' + m[2]] || new Set()).add(wo);
       });
       Object.entries(fehlt).forEach(([z, w]) => out.push(`Abschnitt ${aufzaehlung([...w])} verweist auf ${z}, das ist nicht im Heft.`));
     }
@@ -552,7 +597,11 @@ input[type=number]{width:92px}
     passe();
   }
   function formular() {
-    $('inhalt').querySelectorAll('input').forEach(i => { i.checked = hat(i.value); });
+    $('inhalt').querySelectorAll('input:not([data-z])').forEach(i => { i.checked = hat(i.value); });
+    $('inhalt').querySelectorAll('[data-z]').forEach(i => { i.checked = hatZ(i.value); i.disabled = !hat(i.dataset.z); });
+    $('inhalt').querySelectorAll('.zliste').forEach(d => { const l = [...d.querySelectorAll('input')]; d.querySelector('summary').textContent = `Zwischenaufgaben: ${l.filter(i => i.checked).length} von ${l.length}`; });
+    const zn = ZALLE.filter(hatZ).length;
+    $('zfeld').hidden = !ZALLE.length; $('zalle').checked = zn > 0 && zn === ZALLE.length; $('zalle').indeterminate = zn > 0 && zn < ZALLE.length;
     Object.keys(WERTE).forEach(k => document.querySelectorAll(`[name=${k}]`).forEach(r => { r.checked = r.value === A[k]; }));
     document.querySelectorAll('[name=merke]').forEach(r => { r.checked = r.value === A.merke; });
     $('gj').value = gj(); $('gjauto').disabled = !A.gj;
@@ -585,9 +634,12 @@ input[type=number]{width:92px}
 
   $('inhalt').innerHTML = D.lbs.map(lb => `<h3>Lernbereich ${lb.lernbereich}: ${text(lb.titel)}</h3>` + lb.bereiche.map(b => b.optional ? b.abschnitte.map(x => `<label class="wahl"><input type="checkbox" value="${x.id}/u"><b>${text(b.titel)}</b><span class="leise" style="display:block;margin-left:27px">am Ende des Lernbereichs, ${text(x.thema.replace(/^Prüfung /, ''))}</span></label>`).join('') : `<table><thead><tr><th scope="col">${text(b.titel)}</th><th scope="col">Erarbeitung</th><th scope="col">Übungen</th></tr></thead><tbody>` +
     b.abschnitte.map(x => `<tr><th scope="row"><b>${x.nr}</b> ${text(x.thema)}</th>` + [['e', 'Erarbeitung'], ['u', 'Übungen']].map(([t, n]) =>
-      `<td>${x.teile.includes(t) ? `<label><input type="checkbox" value="${x.id}/${t}" aria-label="${x.nr} ${n}"></label>` : '–'}</td>`).join('') + '</tr>').join('') +
+      `<td>${x.teile.includes(t) ? `<label><input type="checkbox" value="${x.id}/${t}" aria-label="${x.nr} ${n}"></label>` : '–'}</td>`).join('') + '</tr>' +
+      (x.z.length ? `<tr class="zliste"><td colspan="3"><details><summary></summary>${x.z.map(z => `<label><input type="checkbox" value="${z.k}" data-z="${x.id}/${z.a}"><span><b>${z.n}</b> ${text(jahre(z.t))}</span></label>`).join('')}</details></td></tr>` : '')).join('') +
     (b.zf ? `<tr><th scope="row" colspan="3"><label><input type="checkbox" value="${b.key}/zf">Zusammenfassung</label></th></tr>` : '') + '</tbody></table>').join('')).join('');
-  $('inhalt').addEventListener('change', e => { A.teile = TEILE.filter(t => t === e.target.value ? e.target.checked : hat(t)); neu(); });
+  const setzeZ = l => { A.z = l.length && l.length === ZALLE.length ? 'alle' : l; neu(); };
+  $('zalle').onchange = () => setzeZ($('zalle').checked ? [...ZALLE] : []);
+  $('inhalt').addEventListener('change', e => { if (e.target.dataset.z) return setzeZ(ZALLE.filter(k => k === e.target.value ? e.target.checked : hatZ(k))); A.teile = TEILE.filter(t => t === e.target.value ? e.target.checked : hat(t)); neu(); });
   $('alles').onclick = () => { A.teile = [...TEILE]; neu(); };
   $('nichts').onclick = () => { A.teile = []; neu(); };
   document.querySelectorAll('[name=folge]').forEach(r => { r.onchange = () => { if (r.value === 'eigen') A.reihe = [...folge()]; A.folge = r.value; neu(); }; });

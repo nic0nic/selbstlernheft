@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Baut die Seite zum Durchsehen und Kommentieren: Konzepte 10 II, gebaute Hefte 9 II, dazu die dokumentierte Kritik.
-Aufruf: python3 werkzeuge/durchsicht.py [Ziel.html]   (vorher die Hefte mit bauen.py bauen)"""
+Aufruf: python3 werkzeuge/durchsicht.py [Ziel.html]   (vorher die Hefte mit bauen.py bauen, Lernbereiche mit Z-Aufgaben
+zusätzlich mit --z: Sie erscheinen hier mit allen Z-Aufgaben, gekennzeichnet)"""
 import collections, datetime, html, json, re, subprocess, sys
 from pathlib import Path
+
+import zwischen
 
 HIER = Path(__file__).resolve().parent
 BWR = HIER.parent / 'BWR'
@@ -20,7 +23,12 @@ def md(t):
     return re.sub(r'\[\[(.*?)\]\]', r'\1', h)
 
 
+# LB 01, Abschnitt 1.5 am 25.12.2026 neu nummeriert: Kritik von vorher steht an der neuen Aufgabe
+NEU_15 = {'1.5.2': 'Z 1.5.1', '1.5.11': '1.5', **{f'1.5.{n}': f'1.5.{n - 1}' for n in range(3, 11)}}
+
+
 def notiz(dok, anker, quelle, status, titel, text, antwort='', suche='', art='kritik'):
+    anker = NEU_15.get(anker, anker)
     notizen.append(dict(id=f'n{len(notizen)}', dok=dok, anker=anker, quelle=quelle, status=status, titel=titel,
                         html=md(text) if text else '', antwort=md(antwort) if antwort else '', suche=suche, art=art))
 
@@ -334,7 +342,7 @@ def kapitel_md(p, dok):
 
 
 def heft(p, dok, loesung=False):
-    h = lies(p)
+    h = kennzeichnen(lies(p))
     k = h[re.search(r'<body[^>]*>', h).end():h.index('</body>')]
     k = re.sub(r'<svg([^>]*crispEdges[^>]*)>.*?</svg>', r'<svg\1><rect width="29" height="29" fill="#ddd"/></svg>', k, flags=re.S)
     nav = []
@@ -350,6 +358,25 @@ def heft(p, dok, loesung=False):
     return f'<div class="{"l" if loesung else "s"}">{k}</div>', nav
 
 
+def kennzeichnen(h):
+    """Klasse zmark an Z-Aufgaben und Z-Teilen, das Aussehen steht in durchsicht.html. Der Text bleibt gleich, daran hängen die Kommentare."""
+    h = re.sub(r'<div class="(task[^"]*)"([^>]*)>(?=<b class="tn z">)', r'<div class="\1 zmark"\2>', h)
+    h = re.sub(r'<h3 class="h3([^"]*)"([^>]*)>(?=(?:Hilfe|Lösung) Z[ \u00a0])', r'<h3 class="h3\1 zmark"\2>', h)
+    h = re.sub(rf'<b>(?={zwischen.ZT}\)</b>)', '<b class="zmark">', h)
+    return re.sub(rf'<td>(?={zwischen.ZT}\))', '<td class="zmark">', h)
+
+
+def ausgabe(lb):
+    """Mit Z-Aufgaben gebaute Fassung, wenn der Lernbereich welche hat und sie aktuell ist"""
+    a, quellen = K9 / f'LB 0{lb}/Heft/Ausgabe', list((K9 / f'LB 0{lb}/Heft').glob('*/*.md'))
+    if not any(zwischen.liste(lies(p), '') for p in quellen):
+        return a
+    z = a / f'Z/html/LB 0{lb} Heft.html'
+    if not z.exists() or z.stat().st_mtime < max(p.stat().st_mtime for p in quellen):
+        sys.exit(f'LB {lb} hat Z-Aufgaben: zuerst bauen.py --lb {lb} --z laufen lassen.')
+    return a / 'Z'
+
+
 doks, inhalt = [], {}
 
 
@@ -362,9 +389,9 @@ dazu('k10-ue', '10 II', 'Überblick', 'Überblick und Entscheidungen', 'md', kap
 for lb, t in LB10.items():
     dazu(f'k10-{lb}', '10 II', f'LB {lb} {t}', 'Konzept', 'md', kapitel_md(K10 / f'LB 0{lb}/Konzept.md', f'k10-{lb}'))
 for lb, t in LB9.items():
-    a, n = K9 / f'LB 0{lb}/Heft/Ausgabe', f'LB 0{lb}'
-    dazu(f'h9-{lb}', '9 II', f'LB {lb} {t}', 'Heft', 's', heft(a / f'html/{n} Heft.html', f'h9-{lb}'))
-    dazu(f'h9-{lb}-l', '9 II', f'LB {lb} {t}', 'Hilfen und Lösungen', 'l', heft(a / f'html/{n} Hilfen und Lösungen.html', f'h9-{lb}-l', True))
+    a, n, az = K9 / f'LB 0{lb}/Heft/Ausgabe', f'LB 0{lb}', ausgabe(lb)
+    dazu(f'h9-{lb}', '9 II', f'LB {lb} {t}', 'Heft', 's', heft(az / f'html/{n} Heft.html', f'h9-{lb}'))
+    dazu(f'h9-{lb}-l', '9 II', f'LB {lb} {t}', 'Hilfen und Lösungen', 'l', heft(az / f'html/{n} Hilfen und Lösungen.html', f'h9-{lb}-l', True))
     dazu(f'h9-{lb}-p', '9 II', f'LB {lb} {t}', 'Prüfung', 's', heft(a / f'Prüfung/html/{n} Heft.html', f'h9-{lb}-p'))
     dazu(f'h9-{lb}-pl', '9 II', f'LB {lb} {t}', 'Prüfung: Lösungen', 'l', heft(a / f'Prüfung/html/{n} Hilfen und Lösungen.html', f'h9-{lb}-pl', True))
 

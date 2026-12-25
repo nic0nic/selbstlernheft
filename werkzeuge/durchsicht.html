@@ -68,6 +68,9 @@ html,body{height:100%;margin:0}
 @media(max-width:520px){.oben{gap:5px;padding:6px 8px}.app .oben button{padding:3px 8px;font-size:13px}.oben .wo{flex-basis:130px;font-size:14px}}
 .heft{
 /*HEFTCSS*/
+/* Z-Aufgaben: hier immer sichtbar, im Heft nur nach Auswahl */
+.task.zmark{background:#fff3d6;outline:1.5mm solid #fff3d6}b.zmark,.h3.zmark,td.zmark{background:#ffe3a1}
+:is(.tn.z,b.zmark,.h3.zmark)::after{content:"zuwählbar";font:600 7.5pt/1.3 Arial,sans-serif;background:#8a5a00;color:#fff;border-radius:1mm;padding:.2mm 1.2mm;margin-left:1.5mm;vertical-align:middle}
 }
 .heft{background:none!important}.heft .page{margin:0 auto 6mm!important;border:1px solid #c4ccd4}
 </style></head>
@@ -182,7 +185,7 @@ function ankerNotiz(n){
   if(dok.art!=='md'){
     const tn=[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===n.anker);
     if(tn)return tn.closest('.task')||tn.parentElement;
-    const ab=n.anker.split('.').slice(0,2).join('.');
+    const ab=n.anker.replace(/^Z /,'').split('.').slice(0,2).join('.');
     const h=[...inh.querySelectorAll('h2.kap .nr')].find(t=>norm(t.textContent)===ab);
     if(h)return h.parentElement;
     const nah=[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent).startsWith(ab+'.'));
@@ -203,7 +206,9 @@ function ankerKomm(k){
   if(k.zu){const n=D.notizen.find(n=>n.id===k.zu&&n.titel===k.zuTitel)||D.notizen.find(n=>n.titel===k.zuTitel);if(n)return ankerNotiz(n)}
   const b=blocks(),t=e=>norm(e.textContent).slice(0,90);
   if(b[k.nr]&&t(b[k.nr])===k.block)return b[k.nr];
-  const nr=(k.stelle||'').match(/^Aufgabe ([\d.]+)/),tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
+  const ohneNr=x=>x.replace(/^(?:Z )?\d+(?:\.\d+)+ /,''),alt=ohneNr(k.block); // neu nummerierte Aufgabe: am Text wiederfinden
+  if(alt!==k.block&&alt.length>20){const e=[...b].find(e=>ohneNr(norm(e.textContent)).startsWith(alt));if(e)return e}
+  const nr=(k.stelle||'').match(/^Aufgabe ((?:Z )?[\d.]+)/),tn=nr&&[...inh.querySelectorAll('.tn')].find(t=>norm(t.textContent)===nr[1]);
   return [...b].find(e=>t(e)===k.block)||(tn&&(tn.closest('.task')||tn.parentElement))||(k.abschnitt&&$((dok.nav.find(n=>n.text===k.abschnitt)||{}).id))||inh.querySelector('h1');
 }
 function bereich(e,zitat){

@@ -64,7 +64,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 ## Rückmeldung der Lehrkraft zum Heft LB 01 (25.12.2026, gilt für alle Lernbereiche)
 
 - **Rechnungen nicht vorgeben:** Statt vorgedruckter Rechnung mit Lücken (`12 · 5.500,00 = …`) ein kariertes Feld mit 3 bis 4 Reihen.
-- **Operator statt Schreibanweisung:** Die Klasse soll sich an Operatoren gewöhnen. Keine Zusätze wie „Schreibe einen ganzen Satz nach diesem Muster“, keine vorformulierten Satzanfänge, dafür leere Zeilen. „Entscheide“ verlangt eine Begründung (beim ersten Mal darauf hinweisen). Aussagen: „Beurteile …“ bzw. „Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist.“ Teilaufgaben mit verschiedenen Anforderungen bekommen verschiedene Operatoren.
+- **Operator statt Schreibanweisung:** Die Klasse soll sich an Operatoren gewöhnen. Keine Zusätze wie „Schreibe einen ganzen Satz nach diesem Muster“, keine vorformulierten Satzanfänge, dafür leere Zeilen. „Entscheide“ verlangt eine Begründung (beim ersten Mal darauf hinweisen). Aussagen: „Gib unter Angabe des Kennbuchstabens an, ob die Aussage richtig oder falsch ist.“ Teilaufgaben mit verschiedenen Anforderungen bekommen verschiedene Operatoren.
 - **Nichts Falsches ausrechnen lassen:** Eine falsche Buchung oder Rechnung wird nicht durchgerechnet, sonst wirkt sie wie ein Verfahren.
 - **Begriffe vor der Aufgabe:** Merkkasten zuerst, wenn die Aufgabe seine Begriffe benutzt.
 - **Fälle eindeutig machen:** Der Fall enthält so viel Zusammenhang, dass nur eine Lösung passt.
@@ -74,6 +74,24 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Unternehmerlohn** umfasst Arbeitsentgelt, Verzinsung des Eigenkapitals und Risikoprämie (wie AK9). Ersetzt die frühere Entscheidung, sie zu trennen. In 10.3 ist der *kalkulatorische* Unternehmerlohn nur das Entgelt für die Arbeit.
 - **Führungskräfte** tragen Namen mit Anspielung auf Gitarristen oder Bassistinnen (Jimmy Page → Jakob Seite, Carol Kaye → Carola Kain). Liste in `BWR/9II/Saitgig.md`.
 - „autoritär“ und „autoritativ“ werden gleichbedeutend verwendet, beide Wörter nennen.
+
+## Rückmeldung der Lehrkraft zum Heft LB 02 (25.12.2026, gilt für alle Lernbereiche)
+
+- **Richtig/Falsch-Aufgaben:** „Gib an, ob …“ oder „Kreuze für jede Aussage richtig oder falsch an.“ „Beurteile“ ist dafür der falsche Operator (ersetzt die Formulierung aus LB 01).
+- **Keine Ortsangabe „links“ oder „rechts“ für Eingabefelder neben Konten oder Buchungen**, sie wird mit Soll und Haben verwechselt. Erlaubt bleibt die Erklärung selbst (Soll ist die linke Seite des Kontos), z. B. in „Kurz erinnert“.
+- **Tabellen:** keine Schreiblinie hinter einer Zahl im Kreis, die Zelle ist das Feld. Lücken im Text brauchen Zeilenabstand für Handschrift.
+- **Keine Kontrollzahlen** und keine Lösungshinweise in der Aufgabe, sie gehören in die Online-Hilfe. Einfache Prozentrechnung kann die Klasse, nicht vormachen.
+- **Einführungsbeispiele ohne Zufallsgleichheit:** Zwei verschiedene Größen (z. B. Listenpreis und Anschaffungskosten) dürfen nicht denselben Betrag haben.
+- **Bestandskonten** enthalten im Betrieb mehrere Anlagen: nicht mit nur einer Anlage abschließen.
+- **Rechnungen als Bruch** schreiben, Prozentsatz mit `100 %` im Zähler. Abkürzungen (AK) in Aufgaben ausschreiben.
+- **Verweise eindeutig:** „die Tabelle aus 2.6.1“ statt „die Übersicht“.
+- **Schreibaufträge ohne Mehrwert für das Fach** weglassen.
+
+## Z-Aufgaben (Lehrkraft, 25.12.2026)
+
+- **Was beim Kürzen aus dem Pflichtweg fällt, bleibt als Z-Aufgabe (Zwischenaufgabe) erhalten**, außer es ist fachlich falsch oder überholt. Z-Aufgaben sind in der HTML-Auswahl zuwählbar, Standard ist aus.
+- **Nummern:** `Z 1.5.1` steht nach Aufgabe 1.5.1 (`Z 1.5.0` vor der ersten). Teilaufgaben: `z0)` vor a), `z1)` nach a), `z2)` nach b). Reihenfolge z0) a) z1) b) z2). Die normalen Nummern und Buchstaben sind gleich, ob Z-Aufgaben gewählt sind oder nicht.
+- Ohne Z-Aufgaben muss alles lösbar bleiben: Braucht eine normale Aufgabe ein Ergebnis daraus, steht der Wert in ihrer Angabe.
 
 ## Wünsche der Lehrkraft vom 25.12.2026
 

@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Online-Lösungen zum Selbstlernheft BwR 9 II, https://github.com/nic0nic/selbstlernheft
      Copyright (c) 2026 nic0nic. Inhalte: CC BY-SA 4.0, Code: GPL-3.0-or-later. Erzeugt mit werkzeuge/loesungen-web.py, nie von Hand ändern.
-     Adressen: #1.5.3 Aufgabe, #1.5 Abschnitt, ohne Nummer Übersicht. Geschäftsjahr: ?gj=2027, sonst #1.5.3-27 (QR-Code im Heft),
+     Adressen: #1.5.3 Aufgabe, #Z1.5.1 Z-Aufgabe (Zwischenaufgabe), #1.5 Abschnitt, ohne Nummer Übersicht. Geschäftsjahr: ?gj=2027, sonst #1.5.3-27 (QR-Code im Heft),
      sonst nach Datum (August bis Dezember aktuelles Jahr, Januar bis Juli Vorjahr). -->
 <html lang="de">
 <head>
@@ -41,6 +41,7 @@ footer{font-size:.82rem;color:var(--leise);padding-bottom:28px;border-top:1px so
 footer a{color:inherit;display:inline-block;padding:8px 12px 8px 0}
 /* Inhalte aus blatt.js */
 .inhalt ul,.inhalt ol{margin:0 0 10px;padding-left:1.4em}.inhalt li{margin-bottom:5px}
+.inhalt div.zwt{border-left:3px solid var(--linie);padding-left:10px;margin:0 0 10px}.inhalt div.zwt::before{content:"Zwischenaufgabe, nicht in jedem Heft";display:block;font-size:.82rem;color:var(--leise)}
 .inhalt code{font:inherit;font-weight:700;white-space:nowrap}
 .a{color:var(--blau);font-weight:700}
 .breit{display:block;overflow-x:auto;margin:0 0 12px}
@@ -101,10 +102,11 @@ var HEFT = (function () {
     return e;
   }
   function jahre(s) { return s.replace(/\{\{GJ\s*([+-]\s*\d+)?\s*\}\}/g, function (x, d) { return gj + (d ? +d.replace(/\s/g, '') : 0); }); }
+  function name(nr) { return nr.replace(/^Z/, 'Z\u00a0'); }
   function link(nr) { return '#' + nr + zusatz; }
   function marken(bl, jetzt) {
     var d = el('div', {class: 'marken'});
-    bl.nr.forEach(function (nr) { d.append(el('a', {href: link(nr), 'aria-current': nr === jetzt ? 'page' : null, 'aria-label': 'Aufgabe ' + nr}, nr)); });
+    bl.nr.forEach(function (nr) { d.append(el('a', {href: link(nr), 'aria-current': nr === jetzt ? 'page' : null, 'aria-label': (nr[0] === 'Z' ? 'Zwischenaufgabe ' : 'Aufgabe ') + name(nr)}, name(nr))); });
     return d;
   }
   function abschnitt(ab) {
@@ -113,7 +115,7 @@ var HEFT = (function () {
   function suche() {
     var i = el('input', {inputmode: 'decimal', placeholder: 'Nummer, z. B. ' + aufgaben[0].nr, 'aria-label': 'Nummer der Aufgabe', autocomplete: 'off'});
     var f = el('form', {}, i, el('button', {}, 'Öffnen'));
-    f.addEventListener('submit', function (e) { e.preventDefault(); if (i.value.trim()) location.hash = i.value.trim().replace(/[^\d.,]/g, '') + zusatz; });
+    f.addEventListener('submit', function (e) { e.preventDefault(); if (i.value.trim()) location.hash = i.value.trim().replace(/(\d)\s*[a-z]\d*\)?$/i, '$1').replace(/z/g, 'Z').replace(/[^Z\d.,]/g, '') + zusatz; });
     return f;
   }
 
@@ -131,11 +133,11 @@ var HEFT = (function () {
     var i = aufgaben.indexOf(a), davor = aufgaben[i - 1], danach = aufgaben[i + 1], platz = el('div', {}, el('p', {class: 'leise'}, 'Lädt …'));
     ansicht.append(
       el('nav', {class: 'oben', 'aria-label': 'Übersicht'}, el('a', {href: zusatz ? '#' + zusatz : '#'}, 'Übersicht'), el('a', {href: link(a.ab.nr)}, 'Abschnitt ' + a.ab.nr)),
-      el('h1', {tabindex: -1}, 'Aufgabe ' + a.nr), el('p', {class: 'leise'}, jahre(a.bl.titel)),
+      el('h1', {tabindex: -1}, 'Aufgabe ' + name(a.nr)), el('p', {class: 'leise'}, jahre(a.bl.titel) + (a.nr[0] === 'Z' ? ' · Zwischenaufgabe, nicht in jedem Heft' : '')),
       a.bl.nr.length > 1 ? marken(a.bl, a.nr) : '', platz,
       el('nav', {class: 'weiter', 'aria-label': 'Nachbaraufgaben'},
-        davor ? el('a', {href: link(davor.nr), 'aria-label': 'Zurück zu Aufgabe ' + davor.nr}, '← ' + davor.nr) : '',
-        danach ? el('a', {href: link(danach.nr), class: 'vor', 'aria-label': 'Weiter zu Aufgabe ' + danach.nr}, danach.nr + ' →') : ''));
+        davor ? el('a', {href: link(davor.nr), 'aria-label': 'Zurück zu Aufgabe ' + name(davor.nr)}, '← ' + name(davor.nr)) : '',
+        danach ? el('a', {href: link(danach.nr), class: 'vor', 'aria-label': 'Weiter zu Aufgabe ' + name(danach.nr)}, name(danach.nr) + ' →') : ''));
     function versuche() {
       hole(a.lb, function (ok) {
         platz.textContent = '';
@@ -179,7 +181,7 @@ var HEFT = (function () {
   function zeige() {
     var roh = location.hash.slice(1);
     try { roh = decodeURIComponent(roh); } catch (e) { /* kaputte Adresse: so lassen */ }
-    var m = /^\s*([\d.,]*?)[.,]*(?:-(\d\d))?\s*$/.exec(roh), nr = m ? m[1].replace(/,/g, '.') : roh;
+    var m = /^\s*((?:Z\s*)?[\d.,]*?)[.,]*(?:-(\d\d))?\s*$/i.exec(roh), nr = m ? m[1].replace(/,/g, '.').replace(/^z\s*/i, 'Z') : roh;
     var frage = /[?&]gj=(20\d\d)(?:&|$)/.exec(location.search), h = new Date();
     zusatz = m && m[2] ? '-' + m[2] : '';
     gj = frage ? +frage[1] : zusatz ? 2000 + +m[2] : h.getMonth() >= 7 ? h.getFullYear() : h.getFullYear() - 1;
@@ -191,8 +193,8 @@ var HEFT = (function () {
     else if (ab) {
       ansicht.append(el('nav', {class: 'oben'}, el('a', {href: zusatz ? '#' + zusatz : '#'}, 'Übersicht')), el('h1', {tabindex: -1}, ab.nr + ' ' + jahre(ab.titel)));
       ansicht.append.apply(ansicht, abschnitt(ab));
-    } else zeigeUebersicht(nr ? (/^[\d.]+$/.test(nr) ? 'Die Nummer ' + nr + ' gibt es hier nicht' : 'Diese Adresse gibt es hier nicht') : '');
-    document.title = (a ? 'Aufgabe ' + nr : ab ? 'Abschnitt ' + nr : 'Hilfen und Lösungen') + ' – BwR 9';
+    } else zeigeUebersicht(nr ? (/^Z?[\d.]+$/.test(nr) ? 'Die Nummer ' + name(nr) + ' gibt es hier nicht' : 'Diese Adresse gibt es hier nicht') : '');
+    document.title = (a ? 'Aufgabe ' + name(nr) : ab ? 'Abschnitt ' + nr : 'Hilfen und Lösungen') + ' – BwR 9';
   }
   window.addEventListener('hashchange', function () { zeige(); scrollTo(0, 0); ansicht.querySelector('h1').focus({preventScroll: true}); });
   zeige();
