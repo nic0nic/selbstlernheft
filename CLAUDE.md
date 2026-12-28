@@ -155,6 +155,7 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 
 - Skills `selbstlernheft-html` und `html-arbeitsblatt` (Quelle ist immer Markdown), Belege, Buchungen, T-Konten und Bilanzen mit `bwr-ressourcen`. Abweichung vom Skill: Lösungen sind eine eigene digitale Datei, keine Auslegeblätter im Klassenzimmer. Formulierungen wie „hole dir das Lösungsblatt“ vermeiden.
 - A4, schwarz-weiß, Standardlayout ohne Skin. Nur Lösungen sind blau.
+- **Deckblatt (Lehrkraft, 28.12.2026):** farbig als Standard, schwarz-weiß oder ohne zur Wahl (`--deckblatt`, in der HTML-Auswahl hinter dem Zahnrad). Es steht ungezählt vor Seite 1, außerhalb des Umbruchs: Aufgabennummern, QR-Adressen und Seitenzahlen ändern sich nie dadurch. Nur für Hefte aus einem Lernbereich, nicht für Lösungen, Merkblätter und einzelne Prüfungen. Gezeichnet in `werkzeuge/deckblatt.py`, in die Hefte kommen nur abgehakte (`DECKBLATT` in `einstellungen.py`). Text muss auch auf einem Schwarz-Weiß-Drucker lesbar sein (Kontrast mindestens 4,5 : 1).
 - Formeln untereinander, nie mit „·“ oder Komma in einer Zeile.
 - Konten mit Nummer und Kürzel (`2800 BK`) nach `kontenplan.md`. Beträge `1.250,00 €`.
 - Alle Zahlen per Skript nachrechnen, nach dem Bauen Überlauf und Vorschaubilder prüfen.

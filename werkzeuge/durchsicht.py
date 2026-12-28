@@ -341,9 +341,15 @@ def kapitel_md(p, dok):
     return re.sub(r'<h([1-3])>(.*?)</h\1>', f, h, flags=re.S), nav
 
 
+def ohne_deckblatt(h):
+    """Das Deckblatt gehört nicht zum Durchsehen (Schrift und Bild machen die Seite nur groß)."""
+    return re.sub(r'<div class="deckblatt">.*?</svg></div>', '', h, flags=re.S)
+
+
 def heft(p, dok, loesung=False, merkblatt=False):
     h = kennzeichnen(lies(p))
     k = h[re.search(r'<body[^>]*>', h).end():h.index('</body>')]
+    k = ohne_deckblatt(k)
     k = re.sub(r'<svg([^>]*crispEdges[^>]*)>.*?</svg>', r'<svg\1><rect width="29" height="29" fill="#ddd"/></svg>', k, flags=re.S)
     nav = []
 
@@ -397,7 +403,7 @@ for lb, t in LB9.items():
     dazu(f'h9-{lb}-p', '9 II', f'LB {lb} {t}', 'Prüfung', 's', heft(a / f'Prüfung/html/{n} Heft.html', f'h9-{lb}-p'))
     dazu(f'h9-{lb}-pl', '9 II', f'LB {lb} {t}', 'Prüfung: Lösungen', 'l', heft(a / f'Prüfung/html/{n} Hilfen und Lösungen.html', f'h9-{lb}-pl', True))
 
-roh = lies(K9 / 'LB 03/Heft/Ausgabe/html/LB 03 Heft.html')
+roh = re.sub(r'@font-face\{[^}]*\}', '', ohne_deckblatt(lies(K9 / 'LB 03/Heft/Ausgabe/html/LB 03 Heft.html')))
 css = ''.join(re.findall(r'<style[^>]*>(.*?)</style>', roh, re.S))
 css = re.sub(r'@page\s*\{[^}]*\}', '', css)
 css = re.sub(r'@media print\s*\{(?:[^{}]*\{[^}]*\})*[^{}]*\}', '', css)

@@ -71,6 +71,11 @@ input[type=number]{width:92px}
 <h2>Heft</h2>
 <label class="wahl">Geschäftsjahr <input type="number" id="gj" min="2020" max="2099"> <button type="button" id="gjauto">automatisch</button></label>
 <p class="leise">Das Jahr, in dem das Schuljahr beginnt.</p>
+<div role="radiogroup" aria-labelledby="dbt"><p class="gruppe" id="dbt">Deckblatt</p>
+<label class="wahl"><input type="radio" name="deckblatt" value="farbe">in Farbe</label>
+<label class="wahl"><input type="radio" name="deckblatt" value="sw">in Schwarz-Weiß, spart Toner</label>
+<label class="wahl"><input type="radio" name="deckblatt" value="ohne">ohne Deckblatt</label></div>
+<p class="leise" id="deckinfo"></p>
 <label class="wahl"><input type="checkbox" id="qr">QR-Codes zu den Online-Lösungen</label>
 <label class="wahl"><input type="checkbox" id="platz">Platz zum Schreiben bei Übungen</label>
 <div class="unter" id="lineaturen" role="radiogroup" aria-label="Lineatur">
@@ -143,7 +148,7 @@ input[type=number]{width:92px}
   const ORTE = Object.assign(Object.create(null), {platz: 'an seinem Platz', abschnitt: 'ans Ende des Abschnitts', bereich: 'ans Ende des Bereichs'});
   // Prüfungen (Bereich mit „optional“) sind erst nach dem Anklicken dabei
   const PRUEFUNG = new Set(ALLE.filter(i => AB[i].bereich.optional)), ANFANG = TEILE.filter(t => !PRUEFUNG.has(t.replace(/\/[eu]$/, '')));
-  const WERTE = {folge: ['empfohlen', 'lehrplan', 'eigen'], lineatur: ['linien', 'karo'], mbinhalt: ['zf', 'mk', 'beide'], mbformat: ['a5', 'a4']};
+  const WERTE = {deckblatt: ['farbe', 'sw', 'ohne'], folge: ['empfohlen', 'lehrplan', 'eigen'], lineatur: ['linien', 'karo'], mbinhalt: ['zf', 'mk', 'beide'], mbformat: ['a5', 'a4']};
   const SCHALTER = ['erinnert', 'qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
   // merkblatt: eigener Ausdruck, mb…: Inhalt, Größe, jede Seite doppelt, Zusammenfassung nicht im Heft
   // teile: gewählte Stücke „9.1.6-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
@@ -151,7 +156,7 @@ input[type=number]{width:92px}
   // z: gewählte Z-Aufgaben oder 'alle' (dann sind später dazugekommene dabei)
   // gj: null = nach Datum; umbruch: {Kasten: 'ein' | 'aus'};
   // merke: Ort aller Merkkästen, merkkasten: {Kasten: Ort} für einzelne
-  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}, z: [], zfheft: []});
+  const standard = () => ({v: 1, teile: [...ANFANG], deckblatt: 'farbe', folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}, z: [], zfheft: []});
   function pruefe(a) {                                      // fremde oder alte Daten auf das beschränken, was es hier gibt
     const s = standard();
     if (!a || typeof a !== 'object' || a.v !== 1 || !Array.isArray(a.teile)) return null;
@@ -454,7 +459,15 @@ input[type=number]{width:92px}
   function rahmenBauen(fertig) {
     const f = $('blatt');
     f.onload = () => { fenster = f.contentWindow; fertig(); };
-    f.srcdoc = `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Heft</title><style id="stil">${D.css}${ZUSATZ}</style></head><body><script>var umbrechen=${D.umbrechen};<\/script></body></html>`;
+    f.srcdoc = `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Heft</title><style id="stil">${D.css}${ZUSATZ}</style><style>${D.deckcss}</style></head><body><script>var umbrechen=${D.umbrechen};<\/script></body></html>`;
+  }
+
+  /** Lernbereich des Deckblatts, sonst ein Satz, warum es keins gibt. */
+  function deckblattFuer() {
+    const ids = dabei().filter(i => !PRUEFUNG.has(i)), l = [...new Set(ids.map(i => AB[i].bereich.lb))];
+    if (!l.length) return dabei().length ? 'Eine einzelne Prüfung bekommt kein Deckblatt.' : '';
+    if (l.length > 1) return 'Dein Heft mischt mehrere Lernbereiche und bekommt deshalb kein Deckblatt.';
+    return D.deck[l[0]] ? l[0] : `Für Lernbereich ${l[0]} gibt es noch kein Deckblatt.`;
   }
 
   let ergebnis = null;
@@ -482,6 +495,12 @@ input[type=number]{width:92px}
     ergebnis = fenster.umbrechen(`BwR 9 II, LB ${lbListe()}, ${NAME[ansicht]} · ${dabei().every(i => D.frei.includes(+AB[i].bereich.lb)) ? '' : 'Beta · '}${a5 ? D.fuss.replace(/ · https?:.*/, '') : D.fuss}`);
     // Rutscht „Jetzt lösbar“ allein auf die nächste Seite, sagt es dazu, zu welchem Abschnitt es gehört
     seitenListe().forEach(p => { const c = p.querySelector('.pc').firstElementChild; if (c && c.dataset.ap) c.querySelector('.ap').firstChild.data = `Nach ${c.dataset.ap} lösbar: `; });
+    // Deckblatt erst nach dem Umbruch: Seitenzahlen und Verweise ändern sich nicht
+    const deck = D.deck[deckblattFuer()];
+    if (ansicht === 'heft' && deck && A.deckblatt !== 'ohne') {
+      doc.body.insertAdjacentHTML('afterbegin', `<div class="deckblatt">${deck[A.deckblatt]}</div>`);
+      ergebnis.deckblatt = true;
+    }
     ergebnis.zuGross = ergebnis.zuGross.map(i => wer[i] || '');
     if (a5) boegen(doc);
     if (ansicht !== 'merkblatt') griffe(doc);
@@ -602,7 +621,7 @@ input[type=number]{width:92px}
     $('meldung').textContent = meldung || '';
     const h = hinweise();
     $('hinweise').innerHTML = h.length ? `<ul>${h.map(x => `<li>${text(jahre(x))}</li>`).join('')}</ul>` : '';
-    $('seiten').textContent = (ergebnis.seiten === 1 ? '1 Seite' : `${ergebnis.seiten} Seiten`) + (ergebnis.blaetter ? ` A5 auf ${ergebnis.blaetter} × A4 quer` : '');
+    $('seiten').textContent = (ergebnis.seiten === 1 ? '1 Seite' : `${ergebnis.seiten} Seiten`) + (ergebnis.deckblatt ? ' und Deckblatt' : '') + (ergebnis.blaetter ? ` A5 auf ${ergebnis.blaetter} × A4 quer` : '');
     $('drucken').disabled = !ergebnis.seiten;
     const n = Object.keys(A.umbruch).length;
     $('umbruchzahl').textContent = n ? `${n} von Hand geändert` : 'Keine von Hand geändert';
@@ -620,6 +639,8 @@ input[type=number]{width:92px}
     $('zfeld').hidden = !ZALLE.length; $('zalle').checked = zn > 0 && zn === ZALLE.length; $('zalle').indeterminate = zn > 0 && zn < ZALLE.length;
     Object.keys(WERTE).forEach(k => document.querySelectorAll(`[name=${k}]`).forEach(r => { r.checked = r.value === A[k]; }));
     document.querySelectorAll('[name=merke]').forEach(r => { r.checked = r.value === A.merke; });
+    const df = deckblattFuer();
+    $('deckinfo').textContent = typeof df === 'string' && A.deckblatt !== 'ohne' ? df : '';
     $('gj').value = gj(); $('gjauto').disabled = !A.gj;
     SCHALTER.forEach(k => { $(k).checked = A[k]; });
     $('lineaturen').hidden = !A.platz; $('merkblattwahl').hidden = !A.merkblatt; $('mbdoppelt').disabled = A.mbformat !== 'a5';
@@ -677,6 +698,7 @@ input[type=number]{width:92px}
   ['loesung', 'merkblatt'].forEach(k => { $(k).onchange = () => { A[k] = $(k).checked; ansicht = A[k] ? k : 'heft'; neu(); fenster.scrollTo(0, 0); }; });
   Object.keys(NAME).forEach(k => { $('zeig' + k).onclick = () => { ansicht = k; neu(); fenster.scrollTo(0, 0); }; });
   ['lineatur', 'mbinhalt', 'mbformat'].forEach(k => document.querySelectorAll(`[name=${k}]`).forEach(r => { r.onchange = () => { A[k] = r.value; if (k !== 'lineatur') ansicht = 'merkblatt'; neu(); }; }));
+  document.querySelectorAll('[name=deckblatt]').forEach(r => { r.onchange = () => { A.deckblatt = r.value; ansicht = 'heft'; neu(); fenster.scrollTo(0, 0); }; });
   $('rad').onclick = () => {
     const auf = $('einstellungen').hidden;
     $('einstellungen').hidden = !auf; $('auswahl').hidden = auf;
