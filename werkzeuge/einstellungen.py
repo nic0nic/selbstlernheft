@@ -9,8 +9,7 @@ HEFTE = Path(__file__).resolve().parent.parent / 'BWR/9II'
 FREI = [1, 2]
 
 # Lernbereiche mit freigegebenem Deckblatt (deckblatt.py). Alle anderen Hefte werden ohne gebaut.
-# LB 05: Entwurf liegt vor. Nach dem Haken der Lehrkraft hier die 5 ergänzen, mehr ist nicht nötig.
-DECKBLATT = [1, 2, 3, 4]
+DECKBLATT = [1, 2, 3, 4, 5]
 
 # Steht gedruckt auf Papier: nie ändern. Veröffentlichte Aufgabennummern nicht neu vergeben.
 ADRESSE = 'https://vl.nimals.de/heft/bwr9/'
