@@ -117,7 +117,7 @@ Rückwärts im Übungsfall, Preis der „Lagerfeuer“ gesucht: 105.000,00 – 8
 
 ## Nötiges Vorwissen
 
-Fixe und variable Kosten kennen sie aus der Kostenvergleichsrechnung (`9.2-investitionsrechnung`). Dazu Einkaufskalkulation (8.2), Marketing und Produktlebenszyklus (8.3). Aus LB 03 braucht man nur die Idee der Selbstkosten.
+Fixe und variable Kosten kennen sie aus der Kostenvergleichsrechnung (`9.2.04-investitionsrechnung`). Dazu Einkaufskalkulation (8.2), Marketing und Produktlebenszyklus (8.3). Aus LB 03 braucht man nur die Idee der Selbstkosten.
 
 ## Ideen für das Heft
 

@@ -14,7 +14,7 @@ Quelle: Skill `bwr-ap-lehrplan-mapping`, Angabe und Lösungsvorschlag im Wortlau
 | 2023 NT 3.2.2 | 2 | Goldene Finanzierungsregel an der CNC-Fräsmaschine erläutern | Nutzungsdauer 7 Jahre, Kreditlaufzeit 7 Jahre | finanzierungsregel |
 | 2023 NT 3.2.3 | 4 | 78.000 €, 2,3 %, 7 Jahre, Disagio 0,5 %: rechnerisch begründen | 2,38 % | effektivzins |
 | 2023 NT 3.2.4 | 3 | Darlehen aufnehmen | BK 77.610, ZAW 390 an LBKV 78.000 | kredite-buchen |
-| 2023 NT 3.2.5 | 2 | zeitanteilige Abschreibung der Fräse, Kauf im Juni | 77.610 : 7 · 7/12 = 6.467,50 € | entscheidung, zusätzlich `9.2-zeitanteilig`. Grundlage ist der Auszahlungsbetrag |
+| 2023 NT 3.2.5 | 2 | zeitanteilige Abschreibung der Fräse, Kauf im Juni | 77.610 : 7 · 7/12 = 6.467,50 € | entscheidung, zusätzlich `9.2.06-zeitanteilig`. Grundlage ist der Auszahlungsbetrag |
 | 2023 NT 7.2.2, 7.2.3 | 2 + 1 | Eigenkapitalquote berechnen, Vorteil nennen | 41,25 %; Kreditwürdigkeit | eigenkapitalquote |
 | 2023 NT 7.3 | 2 | Selbstfinanzierung von 45.000 € aufzeigen | Gewinn 120.000 € reicht, Thesaurierung | eigenfinanzierung |
 | 2024 HT 4.2 | 1 | Form der Eigenfinanzierung angeben | z. B. Privateinlage | eigenfinanzierung |

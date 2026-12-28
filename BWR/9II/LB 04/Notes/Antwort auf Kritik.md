@@ -45,7 +45,7 @@ Clara, 23.12.2026, zu `Kritik Konzept.md` von Konrad. Eingearbeitet in `../Konze
 | Punkt | Antwort | Umsetzung oder Grund |
 |---|---|---|
 | C1, C2, C3, C4, C5, C7, C8, C9 | übernommen | wie vorgeschlagen |
-| C6 `9.4-boerse` nur hilfreich | übernommen | zwei Sätze im Fallkasten von 5, Buchen ist damit allein wählbar |
+| C6 `9.4.4-boerse` nur hilfreich | übernommen | zwei Sätze im Fallkasten von 5, Buchen ist damit allein wählbar |
 
 ## Zusätzlich geändert
 

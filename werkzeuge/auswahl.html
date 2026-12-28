@@ -146,7 +146,7 @@ input[type=number]{width:92px}
   const WERTE = {folge: ['empfohlen', 'lehrplan', 'eigen'], lineatur: ['linien', 'karo'], mbinhalt: ['zf', 'mk', 'beide'], mbformat: ['a5', 'a4']};
   const SCHALTER = ['erinnert', 'qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
   // merkblatt: eigener Ausdruck, mb…: Inhalt, Größe, jede Seite doppelt, Zusammenfassung nicht im Heft
-  // teile: gewählte Stücke „9.1-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
+  // teile: gewählte Stücke „9.1.6-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
   // zfheft: Lernbereiche mit „merkblaetter“, deren Zusammenfassungen doch ins Heft sollen
   // z: gewählte Z-Aufgaben oder 'alle' (dann sind später dazugekommene dabei)
   // gj: null = nach Datum; umbruch: {Kasten: 'ein' | 'aus'};
@@ -155,6 +155,8 @@ input[type=number]{width:92px}
   function pruefe(a) {                                      // fremde oder alte Daten auf das beschränken, was es hier gibt
     const s = standard();
     if (!a || typeof a !== 'object' || a.v !== 1 || !Array.isArray(a.teile)) return null;
+    // bis 28.12.2026 hießen die Abschnitte ohne Nummer: 9.1-privatkonto statt 9.1.6-privatkonto
+    a = JSON.parse(JSON.stringify(a).replace(/9\.(\d)-([a-z-]+)/g, (m, l, n) => ALLE.find(i => i.startsWith(`9.${l}.`) && i.replace(/^[\d.]+-/, '') === n) || m));
     s.teile = TEILE.filter(t => a.teile.includes(t));
     for (const [k, w] of Object.entries(WERTE)) if (w.includes(a[k])) s[k] = a[k];
     const r = (Array.isArray(a.reihe) ? a.reihe : []).filter((x, i, l) => ALLE.includes(x) && l.indexOf(x) === i);

@@ -35,7 +35,7 @@ Nicht genannte Kommentare sind so umgesetzt, wie sie gemeint sind, und die Antwo
 
 **M2. 2.7.3 und 2.7.4 schließen `0700 MA` mit nur einer Maschine ab.**
 
-- Stelle: `9.2-abschreibung-buchen/erarbeitung.md` (Fall, 2.7.3, 2.7.4), Lösungen dazu, `zusammenfassung-jahresende.md` (2.7).
+- Stelle: `9.2.07-abschreibung-buchen/erarbeitung.md` (Fall, 2.7.3, 2.7.4), Lösungen dazu, `zusammenfassung-jahresende.md` (2.7).
 - Beleg: Die neue Regel sagt „nicht mit nur einer Anlage abschließen“. Der Zusatz „vereinfacht nur mit der CNC-Fräse“ entschuldigt den Verstoß nur. Außerdem widerspricht sich der Abschnitt: In 2.7.5 steht die alte Fräse mit 1,00 € in den Büchern, fehlt aber auf dem Konto. `6520 ABSA` wird in 2.7.4 mit 12.000,00 € und in 2.7.7 zum selben Tag mit 90.000,00 € abgeschlossen.
 - Ersatz mit Zahlen aus `Saitgig.md`, übrige Werte vorgedruckt, nur ①, die Salden und die Summen trägt der Schüler ein:
 
@@ -51,7 +51,7 @@ Nicht genannte Kommentare sind so umgesetzt, wie sie gemeint sind, und die Antwo
 
 **S1. 2.4.6 b): „dieses Jahr“ passt nicht zum Fall.**
 
-- Stelle: `9.2-investitionsrechnung/erarbeitung.md`, 2.4.6 b).
+- Stelle: `9.2.04-investitionsrechnung/erarbeitung.md`, 2.4.6 b).
 - Beleg: Die Fräse sei „schon seit dem Kauf bezahlt“. In 2.4.9 will Jakob sie aber erst „heute bestellen“. Im Jahr des Kaufs fließen 80.000,00 € ab. Außerdem stimmt „kein Geld fließt ab“ nur, wenn Jakob eigenes Geld nimmt. Bei einem Darlehen (LB 03) zahlt er Zinsen und Tilgung. Sonst ist die Begründung in 2.4.6 und 2.4.7 richtig.
 - Ersatz: „Stell dir ein Jahr nach dem Kauf vor. Die Fräse ist schon bezahlt, und zwar mit eigenem Geld. Einen Teil des Geldes der Kunden gibt Saitgig in diesem Jahr wieder aus, zum Beispiel für Strom. Male alle Teile an, für die in diesem Jahr **kein** Geld abfließt.“ Der Satz mit den drei Gründen kann weg, er steht vor 2.4.7. So verrät die Aufgabe ihre Lösung nicht, die Hilfe reicht.
 
@@ -65,7 +65,7 @@ Nicht genannte Kommentare sind so umgesetzt, wie sie gemeint sind, und die Antwo
 
 **S3. Im Angebot von 2.12 ist die Rabattzeile leer.**
 
-- Stelle: `9.2-gemischt/erarbeitung.md`, Beleg, `ohne: netto, rabatt, ust, brutto`.
+- Stelle: `9.2.12-gemischt/erarbeitung.md`, Beleg, `ohne: netto, rabatt, ust, brutto`.
 - Beleg: „– 10 % Rabatt“ ohne Betrag. Genau das sollte in 2.2 ausgefüllt werden.
 - Ersatz: `ohne: netto, ust, brutto`, dann stehen 2.500,00 € da. Die Anschaffungskosten von 24.000,00 € verrät das nicht.
 
@@ -88,7 +88,7 @@ Nicht genannte Kommentare sind so umgesetzt, wie sie gemeint sind, und die Antwo
 
 **S7. Der Rückfluss fehlt im Merkkasten von 2.4.**
 
-- Stelle: `9.2-investitionsrechnung/erarbeitung.md`, letzter Merkkasten, und `uebungen.md` vor 2.4.12.
+- Stelle: `9.2.04-investitionsrechnung/erarbeitung.md`, letzter Merkkasten, und `uebungen.md` vor 2.4.12.
 - Beleg: Seit der „Weg“ in 2.12.3 weg ist, verweist die Hilfe auf diesen Merkkasten. Er nennt „Rückfluss im Jahr“, aber nicht seine drei Teile. Vor 2.4.12 steht noch fast derselbe Satz, den die Lehrkraft in 2.12.3 gestrichen hat.
 - Ersatz im Merkkasten: „Rückfluss = Abschreibung + kalkulatorische Zinsen + zusätzlicher Gewinn“. Den Satz vor 2.4.12 streichen.
 

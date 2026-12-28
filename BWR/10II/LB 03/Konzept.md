@@ -97,15 +97,15 @@ Abweichung von der Sammlung: **Sondereinzelkosten** erscheinen schon in 1 (nur a
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `10.3-einzelkosten` | – | `9.1-unternehmerlohn`, `9.2-investitionsrechnung` |
-| `10.3-kostenstellen` | `10.3-einzelkosten` | `9.1-unternehmerlohn` |
+| `10.3-einzelkosten` | – | `9.1.5-unternehmerlohn`, `9.2.04-investitionsrechnung` |
+| `10.3-kostenstellen` | `10.3-einzelkosten` | `9.1.5-unternehmerlohn` |
 | `10.3-bab` | `10.3-einzelkosten`, `10.3-kostenstellen` | – |
 | `10.3-zuschlagssaetze` | `10.3-einzelkosten` | `10.3-bab` |
 | `10.3-bestandsveraenderung` | – | `10.3-zuschlagssaetze` |
 | `10.3-selbstkosten-umsatz` | `10.3-zuschlagssaetze`, `10.3-bestandsveraenderung` | `10.3-bab` |
 | `10.3-selbstkosten-stueck` | `10.3-zuschlagssaetze` | `10.3-selbstkosten-umsatz` |
 | `10.3-angebotspreis` | – | `10.3-selbstkosten-stueck` |
-| `10.3-kosten-aufwand` | – | `9.1-unternehmerlohn`, `9.2-abschreibung-linear`, `10.1-begriffe` |
+| `10.3-kosten-aufwand` | – | `9.1.5-unternehmerlohn`, `9.2.03-abschreibung-linear`, `10.1-begriffe` |
 | `10.3-ergebnisse` | `10.3-kosten-aufwand` | `10.3-selbstkosten-umsatz` |
 | `10.3-training` | Abschnitte 1 bis 7 | `10.3-angebotspreis` (nur für Übung 2) |
 

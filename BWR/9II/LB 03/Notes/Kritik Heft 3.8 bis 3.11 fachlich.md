@@ -6,8 +6,8 @@ Viktor, Fachprüfer, 24.12.2026. Geprüft: alle Quellen von 3.8 bis 3.11, `zusam
 
 ## Selbst berichtigt (voraussichtlich ohne zusätzliche Zeile, noch nicht neu gebaut)
 
-- **3.11.5, Vorspann** (`9.3-entscheidung/uebungen.md`): Für 5 a) und 5 b) fehlten die nötigen Abschnitte. Neu: „Vorher brauchst du: 3.3 für 5 a), 3.5 für 5 b), 3.6 für 5 c), 3.7 für 6, 3.9 für 7.“
-- **Lösung 3.11.8** (`9.3-entscheidung/uebungen-hilfen-loesungen.md`): „Grund“ → „Vorteil“, denn danach fragt die Aufgabe.
+- **3.11.5, Vorspann** (`9.3.11-entscheidung/uebungen.md`): Für 5 a) und 5 b) fehlten die nötigen Abschnitte. Neu: „Vorher brauchst du: 3.3 für 5 a), 3.5 für 5 b), 3.6 für 5 c), 3.7 für 6, 3.9 für 7.“
+- **Lösung 3.11.8** (`9.3.11-entscheidung/uebungen-hilfen-loesungen.md`): „Grund“ → „Vorteil“, denn danach fragt die Aufgabe.
 
 ## Sollte
 

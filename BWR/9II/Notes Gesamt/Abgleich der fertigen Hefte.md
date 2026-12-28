@@ -8,9 +8,9 @@ Helene, 24.12.2026. Alle fünf Hefte nacheinander gelesen wie ein Schüler, der 
 
 **F1. Entnahmen, Gewinn und Absauganlage in 3.3.6 widersprechen LB 01 und LB 02**
 
-- `LB 03/Heft/9.3-eigenfinanzierung/uebungen.md`, 3.3.6: im Jahr `{{GJ-1}}` 100.000,00 € Gewinn und 59.500,00 € Entnahmen, Absauganlage für 38.000,00 € „im neuen Jahr“
-- `LB 01/Heft/9.1-privatabschluss/uebungen.md`, 1.7.11 a: im selben Jahr 46.300,00 € Entnahmen. Die 59.500,00 € gehören zu `{{GJ}}` (1.7.2 bis 1.7.9). Auch der Gewinn passt nicht: Aus 1.7.12 und 1.7.11 folgen für `{{GJ-1}}` 61.800,00 €.
-- `LB 02/Heft/9.2-gemischt/erarbeitung.md`, 2.12: Die Absauganlage kommt schon im Oktober `{{GJ}}` und kostet 24.000,00 €.
+- `LB 03/Heft/9.3.03-eigenfinanzierung/uebungen.md`, 3.3.6: im Jahr `{{GJ-1}}` 100.000,00 € Gewinn und 59.500,00 € Entnahmen, Absauganlage für 38.000,00 € „im neuen Jahr“
+- `LB 01/Heft/9.1.7-privatabschluss/uebungen.md`, 1.7.11 a: im selben Jahr 46.300,00 € Entnahmen. Die 59.500,00 € gehören zu `{{GJ}}` (1.7.2 bis 1.7.9). Auch der Gewinn passt nicht: Aus 1.7.12 und 1.7.11 folgen für `{{GJ-1}}` 61.800,00 €.
+- `LB 02/Heft/9.2.12-gemischt/erarbeitung.md`, 2.12: Die Absauganlage kommt schon im Oktober `{{GJ}}` und kostet 24.000,00 €.
 
 Alt:
 > Saitgig hat im Geschäftsjahr {{GJ-1}} einen Gewinn von 100.000,00 € erzielt, Jakob hat davon 59.500,00 € entnommen. Im neuen Jahr soll eine Absauganlage für 38.000,00 € gekauft werden.
@@ -32,22 +32,22 @@ Dazu in `uebungen-hilfen-loesungen.md` die Überschriften „Hilfe 3.3.6“ und 
 
 Am einfachsten wandern die beiden Auszüge in LB 01 nach vorn, und LB 05 bekommt ein „Angenommen“. Kein Betrag ändert sich, auch die Lösungen nicht. Der 10. März ist ebenfalls ein Steuertermin.
 
-`LB 01/Heft/9.1-privatkonto/erarbeitung.md`, Fall:
+`LB 01/Heft/9.1.6-privatkonto/erarbeitung.md`, Fall:
 > Alt: `datum: 08.04.{{GJ}}` und `buchung: 07.04. | …`
 > Neu: `datum: 10.02.{{GJ}}` und `buchung: 09.02. | …`
 
-`LB 01/Heft/9.1-privatkonto/uebungen.md`, 1.6.7:
+`LB 01/Heft/9.1.6-privatkonto/uebungen.md`, 1.6.7:
 > Alt: `datum: 12.06.{{GJ}}`, Buchungen 02.06., 02.06., 05.06., 09.06., 10.06., 10.06.
 > Neu: `datum: 12.03.{{GJ}}`, Buchungen 02.03., 02.03., 05.03., 09.03., 10.03., 10.03.
 
-`LB 05/Heft/9.5-zahlungsverzug/erarbeitung.md`, Fall:
+`LB 05/Heft/9.5.1-zahlungsverzug/erarbeitung.md`, Fall:
 > Alt: Weil genau dieses Geld fehlt, muss Jakob sein Geschäftskonto überziehen. Die Bank verlangt dafür 9 % Zinsen im Jahr.
 > Neu: Angenommen, Jakob muss für genau diesen Betrag so lange sein Geschäftskonto überziehen. Die Bank verlangt dafür 9 % Zinsen im Jahr.
 
 **F3. Die CNC-Fräse ist gekauft und fällig, bevor das Darlehen kommt**
 
-- `LB 02/Heft/9.2-kauf-buchen/erarbeitung.md`, 2.5 (Fall): Rechnung und Lieferung 10.04., zahlbar in 30 Tagen, also bis 10.05.
-- `LB 03/Heft/9.3-kredite-buchen/erarbeitung.md`, 3.7 (Fall): Auszahlung des Darlehens für dieselbe Fräse erst am 01.07.
+- `LB 02/Heft/9.2.05-kauf-buchen/erarbeitung.md`, 2.5 (Fall): Rechnung und Lieferung 10.04., zahlbar in 30 Tagen, also bis 10.05.
+- `LB 03/Heft/9.3.07-kredite-buchen/erarbeitung.md`, 3.7 (Fall): Auszahlung des Darlehens für dieselbe Fräse erst am 01.07.
 
 Dazu kommt: Wer LB 02 hinter sich hat, liest in LB 03 in fast jedem Fall, dass Saitgig die CNC-Fräse erst noch braucht (3.1, 3.2, 3.3, 3.5, 3.10, 3.11), ohne dass jemand den Rückblick erklärt.
 
@@ -126,8 +126,8 @@ Regel in `CLAUDE.md`: Aufgaben mit Operatoren. In LB 01 bis 03 steht fast immer 
 
 **S4. „Liquidität“ bedeutet in LB 03 und LB 04 zweierlei, ohne Hinweis**
 
-- `LB 03/Heft/9.3-finanzierungsregel/erarbeitung.md`, 3.1, Neues Wort: Zahlungsfähigkeit des Unternehmens
-- `LB 04/Heft/9.4-magisches-dreieck/erarbeitung.md`, vor 4.1.6: wie schnell eine Anlage wieder Geld wird
+- `LB 03/Heft/9.3.01-finanzierungsregel/erarbeitung.md`, 3.1, Neues Wort: Zahlungsfähigkeit des Unternehmens
+- `LB 04/Heft/9.4.1-magisches-dreieck/erarbeitung.md`, vor 4.1.6: wie schnell eine Anlage wieder Geld wird
 
 Bei „Selbstfinanzierung“ (2.10 und 3.3) sagen beide Hefte, dass es zwei Bedeutungen gibt. Hier fehlt das.
 
@@ -139,8 +139,8 @@ Neu:
 
 **S5. Zinsformel und Zinstage in LB 04 anders als in LB 03 und LB 05**
 
-- `LB 03/Heft/9.3-zinsrechnung/erarbeitung.md`, 3.4, Merkkasten, und `LB 05/Heft/9.5-zahlungsverzug/erarbeitung.md`, vor 5.1.1: Z = K · p · t : (100 · 360), „Der erste Tag zählt nicht, der letzte zählt.“
-- `LB 04/Heft/9.4-zinsertraege/erarbeitung.md`, 4.2, Werkzeugkarte: „Zinsen = Kapital · Zinssatz · Tage …“, der letzte Tag wird nicht erwähnt. Dass es dieselbe Formel ist, steht nirgends.
+- `LB 03/Heft/9.3.04-zinsrechnung/erarbeitung.md`, 3.4, Merkkasten, und `LB 05/Heft/9.5.1-zahlungsverzug/erarbeitung.md`, vor 5.1.1: Z = K · p · t : (100 · 360), „Der erste Tag zählt nicht, der letzte zählt.“
+- `LB 04/Heft/9.4.2-zinsertraege/erarbeitung.md`, 4.2, Werkzeugkarte: „Zinsen = Kapital · Zinssatz · Tage …“, der letzte Tag wird nicht erwähnt. Dass es dieselbe Formel ist, steht nirgends.
 
 Alt (4.2, Werkzeugkarte):
 > **Zinstage zählen:** Jeder Monat hat 30 Tage. Der Tag der Einzahlung zählt nicht mit.
@@ -153,8 +153,8 @@ In `LB 04/Heft/zusammenfassung-anlegen.md`, 4.2: „der Tag der Einzahlung zähl
 
 **S6. 3.7 verschiebt in die 10. Klasse, was LB 02 schon gelehrt hat**
 
-- `LB 03/Heft/9.3-kredite-buchen/erarbeitung.md`, Zeile 88
-- `LB 02/Heft/9.2-abschreibung-linear/erarbeitung.md`, 2.3: verteilt die Kosten der Fräse auf fünf Jahre
+- `LB 03/Heft/9.3.07-kredite-buchen/erarbeitung.md`, Zeile 88
+- `LB 02/Heft/9.2.03-abschreibung-linear/erarbeitung.md`, 2.3: verteilt die Kosten der Fräse auf fünf Jahre
 
 Gemeint ist die Rechnungsabgrenzung (Lehrplan 10 II).
 
@@ -166,8 +166,8 @@ Neu:
 
 **S7. Dasselbe Factoring-Angebot zweimal, ohne Bezug**
 
-- `LB 03/Heft/9.3-alternativen/erarbeitung.md`, 3.10.5: Zupfinger, 47.600,00 €, 90 Tage, 3 %, Gebühr berechnen
-- `LB 05/Heft/9.5-factoring/erarbeitung.md`, 5.5 und 5.5.1: derselbe Fall, dieselbe Rechnung, Factoring wieder als „Neues Wort“
+- `LB 03/Heft/9.3.10-alternativen/erarbeitung.md`, 3.10.5: Zupfinger, 47.600,00 €, 90 Tage, 3 %, Gebühr berechnen
+- `LB 05/Heft/9.5.5-factoring/erarbeitung.md`, 5.5 und 5.5.1: derselbe Fall, dieselbe Rechnung, Factoring wieder als „Neues Wort“
 
 Die Teilung (Liquidität in LB 03, Ausfallrisiko in LB 05) ist entschieden. Es fehlt nur der Satz, der den Unterschied nennt.
 
@@ -190,12 +190,12 @@ In 2.4 tragen die Kästen die Namen („Teil A: Was kostet jede Fräse im Jahr?�
 | 5.3 | Teil A: Zurück zum Verkauf | Teil B: 10. Dezember: Ein Teil kommt doch |
 | 5.4 | Teil A: Der schlimmste Fall | Teil B: Auch einwandfreie Kunden zahlen manchmal nicht |
 
-In `LB 01/Heft/9.1-privatabschluss/erarbeitung.md` an allen Stellen „Teil 1“ → „Teil A“, „Teil 2“ → „Teil B“ (zwei Kastentitel, Pause, Merkkasten).
+In `LB 01/Heft/9.1.7-privatabschluss/erarbeitung.md` an allen Stellen „Teil 1“ → „Teil A“, „Teil 2“ → „Teil B“ (zwei Kastentitel, Pause, Merkkasten).
 
 **S9. Eine Firma aus Passau mietet einen Stellplatz in Regensburg**
 
-- `LB 02/Heft/9.2-gwg/uebungen.md`, 2.8.6: Klecks & Klammer, Dreiflüsseplatz 2, 94032 Passau
-- `LB 04/Heft/9.4-sachwerte/erarbeitung.md`, vor 4.3.5: Die Inhaberin möchte einen Stellplatz im Hof von Saitgig mieten
+- `LB 02/Heft/9.2.08-gwg/uebungen.md`, 2.8.6: Klecks & Klammer, Dreiflüsseplatz 2, 94032 Passau
+- `LB 04/Heft/9.4.3-sachwerte/erarbeitung.md`, vor 4.3.5: Die Inhaberin möchte einen Stellplatz im Hof von Saitgig mieten
 
 Alt:
 > Die Inhaberin von „Klecks & Klammer“, einem Laden für Bürobedarf, möchte ihn mieten.
@@ -239,8 +239,8 @@ LB 02 schreibt „Abschreibungssatz in % = Bruch“. Davon weichen ab:
 
 **K4. „Kreditwürdig“ und „Bonität“ sind nicht verbunden**
 
-- `LB 03/Heft/9.3-eigenkapitalquote/erarbeitung.md`, 3.2, Merkkasten: „kreditwürdig“
-- `LB 05/Heft/9.5-zweifelhaft/erarbeitung.md`, Zeile 29
+- `LB 03/Heft/9.3.02-eigenkapitalquote/erarbeitung.md`, 3.2, Merkkasten: „kreditwürdig“
+- `LB 05/Heft/9.5.2-zweifelhaft/erarbeitung.md`, Zeile 29
 
 Alt:
 > Wie sicher ein Kunde zahlen kann und zahlen wird, nennt man seine **Bonität**.
@@ -250,7 +250,7 @@ Neu:
 
 **K5. Verweis „aus der Unternehmensführung“ führt an die falsche Stelle**
 
-- `LB 05/Heft/9.5-zweifelhaft/erarbeitung.md`, Zeile 128
+- `LB 05/Heft/9.5.2-zweifelhaft/erarbeitung.md`, Zeile 128
 - Die Haftung steht in 1.5 (vor 1.5.4), also im Bereich „Geld des Unternehmers“, nicht im Bereich „Führung“.
 
 Alt:
@@ -261,7 +261,7 @@ Neu:
 
 **K6. Ben ist nur in LB 04 „Azubi“**
 
-`LB 04/Heft/9.4-magisches-dreieck/erarbeitung.md` und `9.4-sachwerte/erarbeitung.md`, jeweils im Fall. Alle anderen Hefte: „der Auszubildende“.
+`LB 04/Heft/9.4.1-magisches-dreieck/erarbeitung.md` und `9.4.3-sachwerte/erarbeitung.md`, jeweils im Fall. Alle anderen Hefte: „der Auszubildende“.
 
 Alt:
 > Ben, der Azubi
@@ -281,5 +281,5 @@ Neu:
 
 ## Nur die Lehrkraft kann entscheiden
 
-1. **AP 2023 NT 3.2.5 (Abschreibung der CNC-Fräse, Kauf im Juni) steht in keinem Heft.** Nach LB 02 und 03 fehlt kein Stoff mehr. Der Lösungsvorschlag nimmt aber den Auszahlungsbetrag des Darlehens (77.610,00 €) als Anschaffungskosten. Eintragen oder weglassen? Wenn ja: in `LB 03/Heft/bereiche.json` bei `9.3-entscheidung` ein eigener Eintrag „AP 2023 NT 3.2.5“ mit `braucht` `9.2-zeitanteilig` und `9.3-effektivzins`, dazu ein Satz zur Bemessungsgrundlage in der Lösungsdatei. Empfehlung: weglassen, `Abgleich.md` (Abschnitt 5, „steht mit Absicht in LB 03“) entsprechend berichtigen.
+1. **AP 2023 NT 3.2.5 (Abschreibung der CNC-Fräse, Kauf im Juni) steht in keinem Heft.** Nach LB 02 und 03 fehlt kein Stoff mehr. Der Lösungsvorschlag nimmt aber den Auszahlungsbetrag des Darlehens (77.610,00 €) als Anschaffungskosten. Eintragen oder weglassen? Wenn ja: in `LB 03/Heft/bereiche.json` bei `9.3.11-entscheidung` ein eigener Eintrag „AP 2023 NT 3.2.5“ mit `braucht` `9.2.06-zeitanteilig` und `9.3.06-effektivzins`, dazu ein Satz zur Bemessungsgrundlage in der Lösungsdatei. Empfehlung: weglassen, `Abgleich.md` (Abschnitt 5, „steht mit Absicht in LB 03“) entsprechend berichtigen.
 2. **Gebühr für das Factoring zweimal berechnen (3.10.5 a und 5.5.1)?** Mit S7 ist es eine Wiederholung mit Ansage. Soll sie wegfallen, bleibt die Nummer 5.5.1 und die Aufgabe heißt: „Von den 47.600,00 € behält der Factor 3 %, das sind 1.428,00 €. Berechne, wie viel Saitgig sofort bekommt.“ Empfehlung: so lassen, weil LB 05 auch ohne LB 03 bearbeitet werden kann.

@@ -2,7 +2,7 @@
 
 Ruth, Fachkritikerin, 23.12.2026. Stellen beziehen sich auf `Konzept.md`. Alle AP-Verweise wurden mit `show_ap.py --loesung` gelesen, alle Zahlen mit Python nachgerechnet.
 
-## Zuerst: `9.3-kontokorrent` als Prototyp (7.9)
+## Zuerst: `9.3.08-kontokorrent` als Prototyp (7.9)
 
 **Urteil:** Fall, Kontoverlauf und Beträge tragen. Vor dem Bau müssen K1 bis K5 erledigt sein. Kein Punkt verlangt einen neuen Fall.
 
@@ -26,8 +26,8 @@ Ruth, Fachkritikerin, 23.12.2026. Stellen beziehen sich auf `Konzept.md`. Alle A
 - Vorschlag: vier Stimmen ohne Wertung: Ben 525,00 €, Goran 210,00 €, Emil 140,00 €, Aylin 100,00 €. Die Beträge 525 und 210 stehen da, 140 und 100 rechnet der Schüler. Danach entscheidet der Kontoauszug.
 
 **K5 Allein gebaut fehlt die Voraussetzung**
-- `9.3-zinsrechnung` ist Pflicht, existiert beim Prototyp aber nicht.
-- Vorschlag: Werkzeugkarte „vom Jahr zum Tag“ in drei Zeilen. Die Zahlen gehen ohne Formel auf: 28.000,00 € zu 9 % = 2.520,00 € im Jahr = **7,00 € am Tag**. 12.000,00 € = 1.080,00 € im Jahr = **3,00 € am Tag**. 10 · 7 + 10 · 3 = 100. Auch Ben passt: 0,20 € am Tag. Dann wird `9.3-zinsrechnung` „hilfreich“. LB 04 macht es genauso (`LB 04/Konzept.md`, Abschnitt 4).
+- `9.3.04-zinsrechnung` ist Pflicht, existiert beim Prototyp aber nicht.
+- Vorschlag: Werkzeugkarte „vom Jahr zum Tag“ in drei Zeilen. Die Zahlen gehen ohne Formel auf: 28.000,00 € zu 9 % = 2.520,00 € im Jahr = **7,00 € am Tag**. 12.000,00 € = 1.080,00 € im Jahr = **3,00 € am Tag**. 10 · 7 + 10 · 3 = 100. Auch Ben passt: 0,20 € am Tag. Dann wird `9.3.04-zinsrechnung` „hilfreich“. LB 04 macht es genauso (`LB 04/Konzept.md`, Abschnitt 4).
 
 ### Sollte behoben werden
 
@@ -35,7 +35,7 @@ Ruth, Fachkritikerin, 23.12.2026. Stellen beziehen sich auf `Konzept.md`. Alle A
 
 **K7 „Noch verfügbar?“ wird nicht vorbereitet.** Die Bankansicht der AP ist eine Zahl im Minus, die Kontoauszüge in 2023 HT 2.3, 2024 HT, 2025 HT und 2025 NT zeigen „verfügbar“ bei Guthaben. Vorschlag: Frage am Diagramm „Wie viel darf Jakob am 05.04. noch ausgeben?“ (**42.000,00 €**) und am 25.04. (**88.000,00 €**). Die Übung nimmt einen anderen Betrag im Minus.
 
-**K8 „Kein eigenes Kreditkonto“ ist unbegründet** (Schritt 4). In der Bilanz steht 4200 KBKV, und 7.7 lehrt es. Vorschlag: „Das Konto 2800 BK heißt im Kontenplan Bank (Kontokorrentkonto). Der Kredit entsteht, wenn es ins Minus geht.“ Dazu eine Buchung ohne Kreditkonto: Kunde zahlt, 2800 BK an 2400 FO 16.000,00 €. 7510 ZAW und 6750 KGV hier einführen, weil `9.3-kredite-buchen` nur „hilfreich“ ist.
+**K8 „Kein eigenes Kreditkonto“ ist unbegründet** (Schritt 4). In der Bilanz steht 4200 KBKV, und 7.7 lehrt es. Vorschlag: „Das Konto 2800 BK heißt im Kontenplan Bank (Kontokorrentkonto). Der Kredit entsteht, wenn es ins Minus geht.“ Dazu eine Buchung ohne Kreditkonto: Kunde zahlt, 2800 BK an 2400 FO 16.000,00 €. 7510 ZAW und 6750 KGV hier einführen, weil `9.3.07-kredite-buchen` nur „hilfreich“ ist.
 
 **K9 Übung „wofür taugt der Kredit?“** braucht für die Fräse die Goldene Finanzierungsregel, die keine Voraussetzung ist. Vorschlag: mit Stoff des Abschnitts lösbar machen: 80.000,00 € liegen über der Linie, und 9 % über Jahre sind doppelt so teuer wie 4,5 %. Bei „Holz“ dazuschreiben, wann die Kunden zahlen, sonst gelten ja und nein.
 
@@ -53,7 +53,7 @@ Ruth, Fachkritikerin, 23.12.2026. Stellen beziehen sich auf `Konzept.md`. Alle A
 | E 2 | Werkzeugkarte (3 Zeilen), vier Stimmen, Rechnung mit 100,00 €, Merkmale, Kontoauszug mit zwei Buchungen, Dispo als Kasten (4 Zeilen, eine Rechnung) |
 | Ü | Bankansicht auswerten; Linie überschritten (K2); Kontoauszug buchen; Aussage beurteilen (Muster: „richtig, da …“); drei Verwendungen entscheiden |
 
-Die Zusammenfassung teilt sich der Abschnitt mit `9.3-lieferantenkredit`. Für den Prototyp nur die halbe Seite bauen. Nicht verloren gehen darf: Treppenbild, 525/210/140/100, Merkmale, verfügbarer Betrag, zwei Buchungen, Unterschied zum Dispo.
+Die Zusammenfassung teilt sich der Abschnitt mit `9.3.09-lieferantenkredit`. Für den Prototyp nur die halbe Seite bauen. Nicht verloren gehen darf: Treppenbild, 525/210/140/100, Merkmale, verfügbarer Betrag, zwei Buchungen, Unterschied zum Dispo.
 
 ## Schwerpunkt Umfang
 
@@ -115,7 +115,7 @@ Die Zusammenfassung teilt sich der Abschnitt mit `9.3-lieferantenkredit`. Für d
 
 **A5 AP-Verweis ohne Voraussetzung** (7.5)
 - 2025 NT 4.1 braucht Privateinlage und Thesaurierung aus 7.3. 7.5 hat aber keine Voraussetzung. Wer es einzeln wählt, steht vor einer unlösbaren Aufgabe. In den Folgen „empfohlen“ und „Lehrplan“ steht 7.3 davor, dort besteht das Problem nicht.
-- Vorschlag: Verweis nach 7.11 verschieben oder nur anzeigen, wenn `9.3-eigenfinanzierung` gewählt ist.
+- Vorschlag: Verweis nach 7.11 verschieben oder nur anzeigen, wenn `9.3.03-eigenfinanzierung` gewählt ist.
 
 **A6 Leasing: Laufzeit und Ereigniskarte** (7.8, 7.11)
 - 60 Monate sind genau die ganze Nutzungsdauer. Das ist die einzige Unstimmigkeit, die ich zur Laufzeit von 5 Jahren gefunden habe. Zahlen aus der Fassung mit 8 Jahren stehen nirgends mehr. Nach den Leasingregeln der Finanzverwaltung wird das Gut bei einer Grundmietzeit über 90 % der Nutzungsdauer in der Regel dem Leasingnehmer zugerechnet. Dann stimmt „Quote bleibt 30,00 %“ nicht. (Grenzwerte aus Sekundärquellen, Erlass vom 19.04.1971 nicht im Original gelesen.)
@@ -156,7 +156,7 @@ Die Zusammenfassung teilt sich der Abschnitt mit `9.3-lieferantenkredit`. Für d
 - **C1** 7.5: Unter „Fertig oder selbst?“ stehen drei Übungspläne, unter „Übungen“ zwei. Vereinheitlichen.
 - **C2** 7.6: Mit Disagio kommen weniger als 80.000,00 € an, die Fräse ist damit nicht ganz bezahlt. In Schritt 3 aussprechen: „Bei Flussperle fehlen 2.400,00 €, die muss Jakob selbst drauflegen.“ Das begründet auch, warum „gleich teuer“ nicht „gleich gut“ ist.
 - **C3** 7.10: „Rund 54 %“ rechnet mit dem Bruttoskonto. Mit dem Nettoskonto sind es rund 47 %. „Etwa 50 %“ schreiben oder in der Lösung erklären, sonst wirkt es wie ein Widerspruch zu Schritt 2.
-- **C4** 7.4: LB 04 wünscht `9.3-zinsrechnung` nur als „hilfreich“. Den Satz unter „Entscheidungen in Kürze“ anpassen.
+- **C4** 7.4: LB 04 wünscht `9.3.04-zinsrechnung` nur als „hilfreich“. Den Satz unter „Entscheidungen in Kürze“ anpassen.
 - **C5** 7.2: „Von 100 € gehören dem Inhaber“ passt nicht zur Moosrain GmbH. „… sind eigenes Geld“.
 
 ## Ohne Befund

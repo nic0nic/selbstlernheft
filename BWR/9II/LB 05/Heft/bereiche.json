@@ -2,13 +2,13 @@
   "lernbereich": 5,
   "titel": "Ausfall und Bewertung von Forderungen",
   "lehrplan": [
-    "9.5-zweifelhaft",
-    "9.5-zahlungsverzug",
-    "9.5-ausfall",
-    "9.5-wertberichtigung",
-    "9.5-factoring",
-    "9.5-kompass",
-    "9.5-pruefung"
+    "9.5.2-zweifelhaft",
+    "9.5.1-zahlungsverzug",
+    "9.5.3-ausfall",
+    "9.5.4-wertberichtigung",
+    "9.5.5-factoring",
+    "9.5.6-kompass",
+    "9.5.7-pruefung"
   ],
   "bereiche": [
     {
@@ -16,12 +16,12 @@
       "titel": "Vom Verzug zum Ausfall",
       "abschnitte": [
         {
-          "id": "9.5-zahlungsverzug",
+          "id": "9.5.1-zahlungsverzug",
           "nr": "5.1",
           "titel": "Darf Jakob fürs Warten Geld verlangen?",
           "thema": "Zahlungsverzug: Verzugszinsen und Mahngebühren",
           "voraussetzungen": [
-            "9.3-zinsrechnung"
+            "9.3.04-zinsrechnung"
           ],
           "hilfreich": [],
           "ap": [
@@ -29,25 +29,25 @@
           ]
         },
         {
-          "id": "9.5-zweifelhaft",
+          "id": "9.5.2-zweifelhaft",
           "nr": "5.2",
           "titel": "Auf welches Geld kann Jakob noch zählen?",
           "thema": "Zweifelhafte Forderungen und Insolvenz",
           "voraussetzungen": [],
           "hilfreich": [
-            "9.5-zahlungsverzug"
+            "9.5.1-zahlungsverzug"
           ],
           "ap": [
             "AP 2025 HT 6.1"
           ]
         },
         {
-          "id": "9.5-ausfall",
+          "id": "9.5.3-ausfall",
           "nr": "5.3",
           "titel": "Wie viel hat Jakob wirklich verloren?",
           "thema": "Forderungen fallen aus, ganz oder teilweise",
           "voraussetzungen": [
-            "9.5-zweifelhaft"
+            "9.5.2-zweifelhaft"
           ],
           "hilfreich": [],
           "ap": [
@@ -62,13 +62,13 @@
       "titel": "Jahresende und Vorsorge",
       "abschnitte": [
         {
-          "id": "9.5-wertberichtigung",
+          "id": "9.5.4-wertberichtigung",
           "nr": "5.4",
           "titel": "Was sind die Forderungen am 31.12. wert?",
           "thema": "Einzel- und Pauschalwertberichtigung",
           "voraussetzungen": [
-            "9.5-zweifelhaft",
-            "9.5-ausfall"
+            "9.5.2-zweifelhaft",
+            "9.5.3-ausfall"
           ],
           "hilfreich": [],
           "ap": [
@@ -81,14 +81,14 @@
           ]
         },
         {
-          "id": "9.5-factoring",
+          "id": "9.5.5-factoring",
           "nr": "5.5",
           "titel": "Kann man das Risiko verkaufen?",
           "thema": "Factoring gegen das Ausfallrisiko",
           "voraussetzungen": [],
           "hilfreich": [
-            "9.5-ausfall",
-            "9.3-alternativen"
+            "9.5.3-ausfall",
+            "9.3.10-alternativen"
           ],
           "ap": [
             "AP 2023 HT 7.4",
@@ -96,18 +96,18 @@
           ]
         },
         {
-          "id": "9.5-kompass",
+          "id": "9.5.6-kompass",
           "nr": "5.6",
           "titel": "Welcher Buchungssatz ist es?",
           "thema": "Buchungen unterscheiden, Training für die Prüfung",
           "voraussetzungen": [
-            "9.5-zahlungsverzug",
-            "9.5-zweifelhaft",
-            "9.5-ausfall",
-            "9.5-wertberichtigung"
+            "9.5.1-zahlungsverzug",
+            "9.5.2-zweifelhaft",
+            "9.5.3-ausfall",
+            "9.5.4-wertberichtigung"
           ],
           "hilfreich": [
-            "9.5-factoring"
+            "9.5.5-factoring"
           ],
           "ap": []
         }
@@ -119,22 +119,22 @@
       "optional": true,
       "abschnitte": [
         {
-          "id": "9.5-pruefung",
+          "id": "9.5.7-pruefung",
           "nr": "5.7",
           "titel": "Vom Verkauf bis zum Jahresabschluss",
           "thema": "Prüfung mit Vorwissen aus der 7. und 8. Klasse und Lernbereich 3",
           "voraussetzungen": [
-            "9.5-zahlungsverzug",
-            "9.5-zweifelhaft",
-            "9.5-ausfall",
-            "9.5-wertberichtigung",
-            "9.5-factoring"
+            "9.5.1-zahlungsverzug",
+            "9.5.2-zweifelhaft",
+            "9.5.3-ausfall",
+            "9.5.4-wertberichtigung",
+            "9.5.5-factoring"
           ],
           "hilfreich": [
-            "9.3-zinsrechnung",
-            "9.3-kontokorrent",
-            "9.3-lieferantenkredit",
-            "9.5-kompass"
+            "9.3.04-zinsrechnung",
+            "9.3.08-kontokorrent",
+            "9.3.09-lieferantenkredit",
+            "9.5.6-kompass"
           ],
           "ap": []
         }

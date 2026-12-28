@@ -8,20 +8,20 @@ E = Erarbeitung, Ü = Übungen, Z = Zusammenfassung (gedruckte Seiten). L = Hilf
 | Nr. | ID | Leitproblem | E | Ü | Z | L | Min. |
 |---:|---|---|---:|---:|---:|---:|---:|
 | | **Bereich A: Kapital und Eigenfinanzierung** | | **6** | **2** | **1** | **5,5** | **170** |
-| 1 | `9.3-finanzierungsregel` | Warum nicht einfach das Konto überziehen? | 2,5 | 0,5 | | 2 | 70 |
-| 2 | `9.3-eigenkapitalquote` | Wem gibt die Bank eher Geld? | 1,5 | 0,5 | | 1,5 | 40 |
-| 3 | `9.3-eigenfinanzierung` | Was kostet Geld ohne Zinsen? | 2 | 1 | | 2 | 60 |
+| 1 | `9.3.01-finanzierungsregel` | Warum nicht einfach das Konto überziehen? | 2,5 | 0,5 | | 2 | 70 |
+| 2 | `9.3.02-eigenkapitalquote` | Wem gibt die Bank eher Geld? | 1,5 | 0,5 | | 1,5 | 40 |
+| 3 | `9.3.03-eigenfinanzierung` | Was kostet Geld ohne Zinsen? | 2 | 1 | | 2 | 60 |
 | | **Bereich B: Bankkredit** | | **9** | **6** | **1** | **13** | **345** |
-| 4 | `9.3-zinsrechnung` | Was kostet ein Tag Kredit? | 2 | 1,5 | | 3 | 90 |
-| 5 | `9.3-darlehensarten` | Gleicher Kredit, drei Preise. Warum? | 2,5 | 1 | | 3,5 | 75 |
-| 6 | `9.3-effektivzins` | Gleich teuer. Auch gleich gut? | 3 | 2 | | 4 | 110 |
-| 7 | `9.3-kredite-buchen` | Warum 80.000,00 € Schulden, wenn 79.200,00 € ankamen? | 1,5 | 1,5 | | 2,5 | 70 |
+| 4 | `9.3.04-zinsrechnung` | Was kostet ein Tag Kredit? | 2 | 1,5 | | 3 | 90 |
+| 5 | `9.3.05-darlehensarten` | Gleicher Kredit, drei Preise. Warum? | 2,5 | 1 | | 3,5 | 75 |
+| 6 | `9.3.06-effektivzins` | Gleich teuer. Auch gleich gut? | 3 | 2 | | 4 | 110 |
+| 7 | `9.3.07-kredite-buchen` | Warum 80.000,00 € Schulden, wenn 79.200,00 € ankamen? | 1,5 | 1,5 | | 2,5 | 70 |
 | | **Bereich C: Kurzfristige Kredite** | | **4** | **3** | **1** | **5,5** | **145** |
-| 8 | `9.3-kontokorrent` | Löhne sind fällig, die Kunden zahlen später | 2 | 1 | | 2,5 | 65 |
-| 9 | `9.3-lieferantenkredit` | Ist „30 Tage Ziel“ geschenkt? | 2 | 2 | | 3 | 80 |
+| 8 | `9.3.08-kontokorrent` | Löhne sind fällig, die Kunden zahlen später | 2 | 1 | | 2,5 | 65 |
+| 9 | `9.3.09-lieferantenkredit` | Ist „30 Tage Ziel“ geschenkt? | 2 | 2 | | 3 | 80 |
 | | **Bereich D: Alternativen und Entscheidung** | | **4** | **3** | **1** | **6** | **135** |
-| 10 | `9.3-alternativen` | Geht es auch ohne normalen Bankkredit? | 2 | 1 | | 2 | 55 |
-| 11 | `9.3-entscheidung` | Wie finanziert Jakob die Fräse? | 2 | 2 | | 4 | 80 |
+| 10 | `9.3.10-alternativen` | Geht es auch ohne normalen Bankkredit? | 2 | 1 | | 2 | 55 |
+| 11 | `9.3.11-entscheidung` | Wie finanziert Jakob die Fräse? | 2 | 2 | | 4 | 80 |
 | | **Summe: 41 gedruckte Seiten** | | **23** | **14** | **4** | **30** | **795** |
 
 - **Seiten:** Jeder Bereich ergibt volle Seiten (9, 16, 8, 8), weil nur Bereiche und Zusammenfassungen auf neuer Seite beginnen. Deshalb weichen Nr. 1 (Ü 0,5) und Nr. 9 (Ü 2) um je eine halbe Seite vom Vorschlag der Kritik ab.
@@ -31,7 +31,7 @@ E = Erarbeitung, Ü = Übungen, Z = Zusammenfassung (gedruckte Seiten). L = Hilf
 - **Leitfrage:** Die computergesteuerte Oberfräse (CNC-Fräse) trägt acht Abschnitte (1–3, 5–7, 10, 11). Zinsrechnung, Kontokorrent und Lieferantenkredit haben eigene kleine Fälle, weil die Fräse dort künstlich wäre.
 - **Darlehensarten vor dem Effektivzins**, anders als AK9 (Abschnitt 4).
 - **Kurzfristige Kredite vor den Alternativen**, sonst wäre Bereich D zerrissen (Abschnitt 4).
-- **Zinsrechnung:** für LB 05 (`9.5-zahlungsverzug`) Voraussetzung, für LB 04 nur hilfreich. LB 04 bringt eine eigene Werkzeugkarte mit.
+- **Zinsrechnung:** für LB 05 (`9.5.1-zahlungsverzug`) Voraussetzung, für LB 04 nur hilfreich. LB 04 bringt eine eigene Werkzeugkarte mit.
 - **Factoring:** hier nur die Liquidität, das Ausfallrisiko steht in LB 05 (entschieden).
 - **Stiller Gesellschafter:** Beteiligungsfinanzierung (Entscheidung der Lehrkraft, 23.12.2026). Der Konflikt mit AK9 steht in `BWR/Abweichungen.md`.
 - **Tilgungspläne** sind meist fertig, gerechnet werden nur aussagekräftige Zeilen.
@@ -117,17 +117,17 @@ Ausgewertet sind 6 Prüfungen im Wortlaut. P = Punkte im Lösungsvorschlag.
 ### Voraussetzungen
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `9.3-finanzierungsregel` | – | Anschaffungskosten (LB 02) |
-| `9.3-eigenkapitalquote` | – | `9.3-finanzierungsregel` |
-| `9.3-eigenfinanzierung` | – | `9.3-eigenkapitalquote`, Privatkonto (LB 01) |
-| `9.3-zinsrechnung` | – | – |
-| `9.3-darlehensarten` | – | `9.3-zinsrechnung` |
-| `9.3-effektivzins` | `9.3-zinsrechnung` | `9.3-darlehensarten` |
-| `9.3-kredite-buchen` | `9.3-darlehensarten` | `9.3-effektivzins` |
-| `9.3-kontokorrent` | – | `9.3-zinsrechnung`, `9.3-kredite-buchen` |
-| `9.3-lieferantenkredit` | `9.3-zinsrechnung`, `9.3-kontokorrent` | Skonto (8 II, LB 2) |
-| `9.3-alternativen` | – | `9.3-darlehensarten`, `9.3-kontokorrent` |
-| `9.3-entscheidung` | `9.3-finanzierungsregel`, `9.3-eigenfinanzierung`, `9.3-darlehensarten`, `9.3-alternativen` | `9.3-eigenkapitalquote`, `9.3-kontokorrent`; für das AP-Training `9.3-effektivzins`, `9.3-kredite-buchen`, `9.3-lieferantenkredit` |
+| `9.3.01-finanzierungsregel` | – | Anschaffungskosten (LB 02) |
+| `9.3.02-eigenkapitalquote` | – | `9.3.01-finanzierungsregel` |
+| `9.3.03-eigenfinanzierung` | – | `9.3.02-eigenkapitalquote`, Privatkonto (LB 01) |
+| `9.3.04-zinsrechnung` | – | – |
+| `9.3.05-darlehensarten` | – | `9.3.04-zinsrechnung` |
+| `9.3.06-effektivzins` | `9.3.04-zinsrechnung` | `9.3.05-darlehensarten` |
+| `9.3.07-kredite-buchen` | `9.3.05-darlehensarten` | `9.3.06-effektivzins` |
+| `9.3.08-kontokorrent` | – | `9.3.04-zinsrechnung`, `9.3.07-kredite-buchen` |
+| `9.3.09-lieferantenkredit` | `9.3.04-zinsrechnung`, `9.3.08-kontokorrent` | Skonto (8 II, LB 2) |
+| `9.3.10-alternativen` | – | `9.3.05-darlehensarten`, `9.3.08-kontokorrent` |
+| `9.3.11-entscheidung` | `9.3.01-finanzierungsregel`, `9.3.03-eigenfinanzierung`, `9.3.05-darlehensarten`, `9.3.10-alternativen` | `9.3.02-eigenkapitalquote`, `9.3.08-kontokorrent`; für das AP-Training `9.3.06-effektivzins`, `9.3.07-kredite-buchen`, `9.3.09-lieferantenkredit` |
 
 Was nur „hilfreich“ ist, erklärt ein Satz im Fallkasten (z. B. „Disagio: Die Bank behält einen Teil des Kredits gleich ein“). **AP-Verweise und Trainingsaufgaben mit weiterer Voraussetzung** erscheinen nur, wenn auch dieser Abschnitt gewählt ist.
 
@@ -150,7 +150,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - Seitenangabe je Abschnitt: E + Ü (L).
 
 ### Bereich A: Kapital und Eigenfinanzierung
-#### 7.1 `9.3-finanzierungsregel` · 2,5 + 0,5 (L 2) · 70 min
+#### 7.1 `9.3.01-finanzierungsregel` · 2,5 + 0,5 (L 2) · 70 min
 - **Problem:** Die computergesteuerte Oberfräse (CNC-Fräse) kostet 80.000,00 €. Auf dem Bankkonto liegen 39.000,00 €, bis 70.000,00 € darf Jakob überziehen. „Dann bezahle ich sie doch einfach vom Konto!“ Im Kasten: „Die Umsatzsteuer lassen wir weg. Sie würde die Lücke vorübergehend noch vergrößern.“
 - **Weg: selbst erschließen.** Die Regel ist aus einer Bilanz gut ablesbar.
   1. Verfügbar 39.000 + 70.000 = 109.000,00 €, nach dem Kauf 29.000,00 €. In zehn Tagen sind 40.000,00 € Löhne, Gehälter und Abgaben fällig, Kunden zahlen später: Es fehlen **11.000,00 €**. Begriff **Liquidität** sichern.
@@ -171,7 +171,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - **AP:** 2023 NT 3.2.2
 - **Verknüpfung:** Anlagendeckung II (10 II, LB 2); Anschaffungskosten (LB 02).
 
-#### 7.2 `9.3-eigenkapitalquote` · 1,5 + 0,5 (L 1,5) · 40 min
+#### 7.2 `9.3.02-eigenkapitalquote` · 1,5 + 0,5 (L 1,5) · 40 min
 - **Problem:** Saitgig und die Moosrain Gitarrenbau GmbH wollen einen Kredit. Die Bank ist bei Moosrain großzügiger, obwohl Moosrain weniger Eigenkapital hat.
 - **Weg: selbst erschließen**, die Formel ist eine Prozentrechnung.
   1. Zwei Bilanzbalken: Saitgig 312.000 von 1.040.000 €, Moosrain 240.000 von 600.000 €. „Von 100 € Kapital sind … eigenes Geld“: **30 €** gegen **40 €**. Daraus die Formel in Worten.
@@ -182,7 +182,7 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
 - **AP:** 2023 NT 7.2.2, 7.2.3; 2025 HT 5.3.1; 2025 NT 7.3.3, 7.3.4, 7.3.5
 - **Verknüpfung:** Kennzahlen im Jahresabschluss (10 II, LB 2).
 
-#### 7.3 `9.3-eigenfinanzierung` · 2 + 1 (L 2) · 60 min
+#### 7.3 `9.3.03-eigenfinanzierung` · 2 + 1 (L 2) · 60 min
 - **Problem:** Jakob will für die CNC-Fräse keine Zinsen zahlen. Nora schlägt Ersparnisse vor, Helga Brandner möchte sich mit 80.000,00 € beteiligen: „Zinsen will ich keine, sondern 8 % vom Gewinn. Läuft es schlecht, trage ich 8 % vom Verlust.“
 - **Weg: gemischt.** Kosten selbst berechnen, Formen kurz auf Karten zeigen. Rechtliche Merkmale kann man nicht entdecken.
   1. Drei Karten:
@@ -204,14 +204,14 @@ Was aus den neun Kapiteln und dem übrigen eigenen Material übernommen, geände
   4. **AG-Fall:** Die Isarwerk Automation AG hat 500.000 Aktien, eine Großaktionärin besitzt 255.000 (**51 %**). 100.000 junge Aktien zu je 24,00 € kommen dazu, sie kauft keine. Zufluss **2.400.000,00 €**, ihr Anteil sinkt auf **42,5 %**. Auch das ist Beteiligungsfinanzierung. Den Nachteil finden die Schüler selbst.
 - **Schreibplatz:** Tabelle zu 2, Vergleichstabelle, Rechnung zu 4.
 - **Übungen:** fünf Aussagen den AP-Wörtern zuordnen (Selbstfinanzierung/Thesaurierung, Privateinlage, stiller Gesellschafter, junge Aktien, Fremdfinanzierung); aufzeigen, ob ein Gewinn für eine Anschaffung reicht (AP-Form); einen Grund für Eigenfinanzierung nennen. Einlagen- und Beteiligungsfinanzierung werden nie als Falle gegeneinander gestellt. Wo ein Oberbegriff vorkommt, erkennt die Lösung beide an.
-- **AP:** 2023 HT 4.2; 2023 NT 7.3; 2024 HT 4.2; 2023 NT 3.1 (nur mit `9.3-eigenkapitalquote`). Die digitale Datei erklärt zu 3.1 C die engere Unterscheidung: Einlage = Inhaber, Beteiligung = neuer Gesellschafter.
+- **AP:** 2023 HT 4.2; 2023 NT 7.3; 2024 HT 4.2; 2023 NT 3.1 (nur mit `9.3.02-eigenkapitalquote`). Die digitale Datei erklärt zu 3.1 C die engere Unterscheidung: Einlage = Inhaber, Beteiligung = neuer Gesellschafter.
 - **Verknüpfung:** Privateinlage buchen (LB 01), Aktien aus Sicht des Anlegers (LB 04).
 
 #### Zusammenfassung A (1 Seite)
 Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Branchenvergleich der Quote; Formen der Eigenfinanzierung mit AP-Wörtern; Eigen- gegen Fremdfinanzierung.
 
 ### Bereich B: Bankkredit
-#### 7.4 `9.3-zinsrechnung` · 2 + 1,5 (L 3) · 90 min
+#### 7.4 `9.3.04-zinsrechnung` · 2 + 1,5 (L 3) · 90 min
 - **Problem:** Holz ist gerade günstig. Die Bank leiht Jakob 24.000,00 € zu 6 % p. a. bis zu einem Jahr. Er braucht das Geld nur 75 Tage. Was zahlt er?
 - **Weg: selbst erschließen.** Mit diesen Zahlen führt der Weg ohne Bruch vom Jahr zum Tag.
   1. Treppe: Jahr 24.000 · 6 : 100 = **1.440,00 €**, Monat **120,00 €**, Tag (360 im Bankjahr) **4,00 €**, 75 Tage **300,00 €**.
@@ -235,7 +235,7 @@ Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Br
 - **AP:** keine eigene Aufgabe, deshalb kein Verweis im Heft. Werkzeug für Nr. 6 und 9.
 - **Verknüpfung:** dieselbe Formel bei Geldanlagen (LB 04) und Verzugszinsen (LB 05).
 
-#### 7.5 `9.3-darlehensarten` · 2,5 + 1 (L 3,5) · 75 min
+#### 7.5 `9.3.05-darlehensarten` · 2,5 + 1 (L 3,5) · 75 min
 - **Problem:** Die Donau-Kreditbank bietet Jakob für die CNC-Fräse 80.000,00 € für 5 Jahre zu 4,5 % p. a. in drei Varianten. Gleicher Betrag, gleicher Zinssatz, trotzdem zwischen 10.800,00 € und 18.000,00 € Zinsen. Woran liegt das?
 - **Weg: selbst erschließen** an drei unbenannten Plänen (X, Y, Z) mit Säulenbild.
   1. Ankreuzen: Was bleibt gleich, was steigt, was sinkt (Zinsen, Tilgung, Rate)?
@@ -258,7 +258,7 @@ Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Br
 - **AP:** 2023 NT 3.2.1; 2025 NT 4.3.3
 - **Verknüpfung:** Die Tilgung von 16.000,00 € ist so hoch wie die Abschreibung im Jahr (LB 02). Hauskredit im Alltag.
 
-#### 7.6 `9.3-effektivzins` · 3 + 2 (L 4) · 110 min
+#### 7.6 `9.3.06-effektivzins` · 3 + 2 (L 4) · 110 min
 - **Titel im Heft und im Inhaltsverzeichnis:** „Welcher Kredit ist wirklich günstig?“. Der Name „effektiver Zinssatz“ und die Zielformel kommen erst nach Schritt 5.
 - **Problem:** Drei Banken bieten für die CNC-Fräse 80.000,00 € für 5 Jahre (1.800 Tage), Tilgung am Ende. „Ich nehme die mit 3,9 %“, sagt Jakob. Im Heft stehen nur Zinssatz, Disagio in Prozent und Laufzeit:
 
@@ -290,7 +290,7 @@ Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Br
 - **AP:** 2023 NT 3.2.3; 2024 HT 4.3.1; 2025 NT 4.3.1
 - **Verknüpfung:** Handy „für 1 €“ mit teurem Vertrag.
 
-#### 7.7 `9.3-kredite-buchen` · 1,5 + 1,5 (L 2,5) · 70 min
+#### 7.7 `9.3.07-kredite-buchen` · 1,5 + 1,5 (L 2,5) · 70 min
 - **Problem:** Kontoauszug: Gutschrift Darlehen für die CNC-Fräse 79.200,00 €. Kreditvertrag: 80.000,00 €. Zwei Zahlen für denselben Kredit. Welche gehört auf das Schuldenkonto? Im ganzen Abschnitt derselbe Kredit: Abzahlungsdarlehen 80.000,00 €, 4,5 %, 5 Jahre, 1 % Disagio.
 - **Weg: selbst erschließen über das T-Konto**, danach zügig üben. Neu sind nur die Konten.
   1. T-Konto 4250 LBKV mit 79.200,00 € im Haben, dagegen fünf Tilgungen zu 16.000,00 €: Es geht nicht auf, 800,00 € zu viel getilgt. Also muss der volle Betrag ins Haben.
@@ -312,7 +312,7 @@ Bilanzbild mit Fristensatz und Ungleichung; Liquidität; Formel, Vorteile und Br
 Tageszinsformel mit Zinstagen; drei Säulenbilder mit Merkmalen; Effektivzins in drei Schritten an einem Beispiel; Buchung von Auszahlung, Zinsen, Tilgung. Die Tabelle K, p, t und die Fehlerlisten stehen digital, weil die Seite sonst zu eng wird.
 
 ### Bereich C: Kurzfristige Kredite
-#### 7.8 `9.3-kontokorrent` · 2 + 1 (L 2,5) · 65 min
+#### 7.8 `9.3.08-kontokorrent` · 2 + 1 (L 2,5) · 65 min
 - **Problem:** Am 05.04. sind 40.000,00 € Löhne, Gehälter und Abgaben fällig, auf dem Konto liegen 12.000,00 €. Zwei Kunden zahlen erst später.
 - **Weg: alles an einem Kontoverlauf.** Merkmale erst, nachdem man sie am Bild gesehen hat.
   1. **Treppenbild zeichnen.** Skala von +20.000 bis –70.000 (10.000 € = 0,8 cm, 1 Tag = 0,5 cm, also 7,2 × 15 cm). Vorgedruckt: Linie bei –70.000,00 €, Verlauf 01. bis 05.04. und erster Sprung. „Der Kontostand bleibt gleich, bis wieder etwas gebucht wird.“
@@ -340,7 +340,7 @@ Tageszinsformel mit Zinstagen; drei Säulenbilder mit Merkmalen; Effektivzins in
 - **AP:** 2024 NT 1.5.1
 - **Verknüpfung:** Goldene Finanzierungsregel; Girokonto im Alltag.
 
-#### 7.9 `9.3-lieferantenkredit` · 2 + 2 (L 3) · 80 min
+#### 7.9 `9.3.09-lieferantenkredit` · 2 + 2 (L 3) · 80 min
 - **Problem:** Rechnung von `tonholz`: 8.000,00 € netto, 9.520,00 € brutto. 3 % Skonto bei Zahlung in 10 Tagen, sonst 30 Tage Ziel. Das Konto ist leer. Ein Blatt, zwei Zahlungstermine: Lohnt es sich, für den früheren Geld zu leihen?
 - **Weg: selbst erschließen**, danach geführtes Schema, weil die AP genau dieses verlangt.
   1. Zeitstrahl Tag 0, 10, 30: Wann zahlt Jakob welchen Betrag? Der Unterschied ist der Preis für 20 Tage.
@@ -359,7 +359,7 @@ Tageszinsformel mit Zinstagen; drei Säulenbilder mit Merkmalen; Effektivzins in
 Beschriftetes Treppenbild mit vier Merkmalen; Zinsen und Kontoführung buchen; Kontokorrent und Dispo; Skontovergleich in drei Schritten; Entscheidungsregel.
 
 ### Bereich D: Alternativen und Entscheidung
-#### 7.10 `9.3-alternativen` · 2 + 1 (L 2) · 55 min
+#### 7.10 `9.3.10-alternativen` · 2 + 1 (L 2) · 55 min
 Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewertung erschließen:** Was Leasing ist, muss man sagen. Ob es sich lohnt, kann man rechnen.
 - **a) Leasing: rechnen, dann abwägen.** Die Eulenried Leasing GmbH bietet die CNC-Fräse **48 Monate zu 2.000,00 €**. „Danach geht die CNC-Fräse zurück.“ „Tausch gegen ein neues Modell nach 36 Monaten möglich.“
   - Leasing **96.000,00 €** gegen Abzahlungsdarlehen 80.000,00 + 10.800,00 = **90.800,00 €**, Unterschied **5.200,00 €**. Die gekaufte CNC-Fräse gehört Saitgig und läuft ein fünftes Jahr.
@@ -372,7 +372,7 @@ Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewert
 - **Verknüpfung:** Factoring gegen Forderungsausfall (LB 05), dort auch 2023 HT 7.4 und 2025 HT 6.2.
 - **Grenze:** keine Buchungen, Umsatzsteuer auf Raten und Gebühr bleibt weg (Hinweis im Heft).
 
-#### 7.11 `9.3-entscheidung` · 2 + 2 (L 4) · 80 min
+#### 7.11 `9.3.11-entscheidung` · 2 + 2 (L 4) · 80 min
 - **Problem:** Vier Karten zur CNC-Fräse liegen auf Jakobs Tisch. Welche empfiehlst du?
 
   | | Konto überziehen | Abzahlungsdarlehen | Helga Brandner, still | Leasing |
@@ -398,9 +398,9 @@ Drei kurze Fälle mit bewusst verschiedenen Zugängen. **Begriffe zeigen, Bewert
 - **Übungen (AP-Training, zwei Seiten):** ein neuer Fall mit gemischten Teilaufgaben: Form der Eigenfinanzierung angeben, Darlehensarten abgrenzen, effektiven Zinssatz berechnen, Auszahlung buchen, Skontovergleich, Leasing.
 - **Schreibplatz:** Tabelle zu 2, Empfehlung (drei Zeilen).
 - **AP:** 2025 NT 4.1. Ganze Aufgaben:
-  - 2023 NT 3: zusätzlich nötig `9.3-eigenkapitalquote` (3.1 B), `9.3-effektivzins` (3.2.3), `9.3-kredite-buchen` (3.2.4), `9.2-zeitanteilig` (3.2.5, Grundlage ist dort der Auszahlungsbetrag)
-  - 2024 HT 4: zusätzlich nötig `9.2-investition` (4.1), `9.3-effektivzins` (4.3.1), `9.3-kredite-buchen` (4.3.2), `9.2-kauf-buchen` (4.5, Werbefolie auf 6870 WER, Jgst. 8)
-  - 2025 NT 4: zusätzlich nötig `9.3-effektivzins` (4.3.1), `9.3-kredite-buchen` (4.3.2). 4.2 bucht eine Steuerberaterrechnung auf 6770 RBK, Jgst. 8
+  - 2023 NT 3: zusätzlich nötig `9.3.02-eigenkapitalquote` (3.1 B), `9.3.06-effektivzins` (3.2.3), `9.3.07-kredite-buchen` (3.2.4), `9.2.06-zeitanteilig` (3.2.5, Grundlage ist dort der Auszahlungsbetrag)
+  - 2024 HT 4: zusätzlich nötig `9.2.01-investition` (4.1), `9.3.06-effektivzins` (4.3.1), `9.3.07-kredite-buchen` (4.3.2), `9.2.05-kauf-buchen` (4.5, Werbefolie auf 6870 WER, Jgst. 8)
+  - 2025 NT 4: zusätzlich nötig `9.3.06-effektivzins` (4.3.1), `9.3.07-kredite-buchen` (4.3.2). 4.2 bucht eine Steuerberaterrechnung auf 6770 RBK, Jgst. 8
 - **Verknüpfung:** Investitionsentscheidung (LB 02).
 
 #### Zusammenfassung D (1 Seite)

@@ -1,6 +1,6 @@
 # Kritik: Prüfungen LB 03 bis 05
 
-Ines, Fachprüferin, 25.12.2026. Geprüft: `9.3-pruefung`, `9.4-pruefung`, `9.5-pruefung` mit `bereich-pruefung.md` und den Einträgen in `bereiche.json` (Arbeitsstand, noch nicht committet). Nichts geändert. Pfade ab `BWR/9II/`. „Angabe“ ist `uebungen.md`, „Lösung“ ist `uebungen-hilfen-loesungen.md`.
+Ines, Fachprüferin, 25.12.2026. Geprüft: `9.3.12-pruefung`, `9.4.8-pruefung`, `9.5.7-pruefung` mit `bereich-pruefung.md` und den Einträgen in `bereiche.json` (Arbeitsstand, noch nicht committet). Nichts geändert. Pfade ab `BWR/9II/`. „Angabe“ ist `uebungen.md`, „Lösung“ ist `uebungen-hilfen-loesungen.md`.
 
 **Urteil:** Alle Zahlen, Buchungssätze und Punkte stimmen. Aufbau, Operatoren und Anspruch passen zur AP. **0 Fehler, 8 Sollte, 8 Kleinigkeiten.** Die meisten Punkte betreffen richtige Antworten, die die Lösung nicht anerkennt.
 

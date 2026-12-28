@@ -104,7 +104,7 @@ Ein Vorgang kann beides zugleich sein (Barverkauf) oder nichts davon (Barabhebun
 
 ## Nötiges Vorwissen
 
-Buchungssatz, Aufwands- und Ertragskonten, brutto → netto, Monate zählen. Das zeitanteilige Rechnen kennen sie aus der Abschreibung (`9.2-zeitanteilig`).
+Buchungssatz, Aufwands- und Ertragskonten, brutto → netto, Monate zählen. Das zeitanteilige Rechnen kennen sie aus der Abschreibung (`9.2.06-zeitanteilig`).
 
 ## Ideen für das Heft
 

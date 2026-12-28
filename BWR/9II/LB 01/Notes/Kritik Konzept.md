@@ -31,7 +31,7 @@ Ruth, Fachkritikerin, 23.12.2026. Stellen beziehen sich auf `Konzept.md`. Alle A
 | 6.7 + 6.8 zusammen | 4,5/2,5/2 | 3,5/2/1,5 | 2 | siehe unten | beide Abschlussfälle, Rückrechnung |
 | **Summe** | **35,5** | **28** | **7,5** | dazu 6 Seiten Zusammenfassungen = **13,5** | |
 
-**6.7 und 6.8 zusammenlegen** (z. B. `9.1-privatabschluss`, „Hat sich Miriam verrechnet?“): Einstieg mit der Frage nach den 65.000,00 €, dann Konto `3001 P` (Fall 1 geführt), Konto `3000 EK`, Schema, Fall 2 selbst, Umkehrung.
+**6.7 und 6.8 zusammenlegen** (z. B. `9.1.7-privatabschluss`, „Hat sich Miriam verrechnet?“): Einstieg mit der Frage nach den 65.000,00 €, dann Konto `3001 P` (Fall 1 geführt), Konto `3000 EK`, Schema, Fall 2 selbst, Umkehrung.
 - Entfällt: zweiter Einstieg, doppelter Ausschnitt `3000 EK`, Merkhilfe, „falscher Abschluss über `8020 GUV`“, eine der drei Rückrechnungen (die Falle mit dem Verlust behalten).
 - Preis: Der Eigenkapitalvergleich ist nicht mehr einzeln abwählbar. Der Abschnitt dauert über 90 Minuten und braucht nach dem Buchungssatz zu Fall 1 eine sichtbare Pausenstelle.
 - AP-Verweise danach: 2024 NT 6.3.3 · 2025 HT 5.2.1 · 2023 HT 5.2.1.
@@ -95,7 +95,7 @@ Vorschlag: Mini-Schema Selbstkosten + Gewinnzuschlag = Preis, darin „enthält 
 Vorschlag: Alle Posten einordnen, buchen nur die privaten. Oder einen einfachen betrieblichen Posten nehmen, z. B. Zinsen mit `7510 ZAW`.
 
 **B8 Unnötige und fehlende Voraussetzungen.**
-- 6.4 verlangt `9.1-fuehrungsstile` nur wegen des Kreuzworträtsels und eines Satzes der Zusammenfassung. Wer 6.3 abwählt, bekommt grundlos eine Warnung. Vorschlag: auf „empfohlen“ stufen, Kreuzworträtsel streichen, den Satz zum kooperativen Stil als Verknüpfung.
+- 6.4 verlangt `9.1.3-fuehrungsstile` nur wegen des Kreuzworträtsels und eines Satzes der Zusammenfassung. Wer 6.3 abwählt, bekommt grundlos eine Warnung. Vorschlag: auf „empfohlen“ stufen, Kreuzworträtsel streichen, den Satz zum kooperativen Stil als Verknüpfung.
 - 6.2 Schritt 6 verweist auf Abschnitt 4. Ist der abgewählt, läuft der Verweis ins Leere. Vorschlag: „Wie er sich trotzdem entlastet, ist eine andere Frage“ oder ein bedingter Verweis.
 - Die Problemkette (Abschnitt 3: jeder Abschnitt beantwortet, was der vorige offen lässt) widerspricht der freien Reihenfolge. Vorschlag: Überleitungen nur als abschaltbaren Kasten, jede Einstiegsszene aus sich heraus verständlich.
 - Beim Vorwissen fehlen: 6.5 Einzelunternehmen und Haftung (7.2) sowie Eigenkapital (7.4); 6.6 Vorsteuer (7.4); 6.7 und 6.8 Kontonummern und Abschluss über `8020`/`8010` (8.1).

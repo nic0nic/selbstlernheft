@@ -4,7 +4,7 @@
 
   python3 bauen.py --lb 2                           alles, was es gibt
   python3 bauen.py --lb 2 --gj 2027                 anderes Geschäftsjahr
-  python3 bauen.py --lb 1 --nur 9.1-privatkonto     nur diese Abschnitte (Komma trennt)
+  python3 bauen.py --lb 1 --nur 9.1.6-privatkonto     nur diese Abschnitte (Komma trennt)
   python3 bauen.py --lb 2 --ohne uebungen           Teile weglassen: erarbeitung, uebungen, zusammenfassung
   python3 bauen.py --lb 2 --lehrkraft               zusätzlich das Heft mit ausgefüllten Lücken
   python3 bauen.py --lb 2 --pruefung                mit der Prüfung am Ende (Bereich mit "optional": true)
@@ -35,7 +35,7 @@ Aufbau:
     {"name": "kauf",                 wie in bereich-kauf.md
      "titel": "Vor dem Kauf",
      "abschnitte": [
-       {"id": "9.2-investition",     Ordner
+       {"id": "9.2.01-investition",     Ordner
         "nr": "2.1",                 fest, wird nie neu vergeben
         "titel": "…",                genau wie in „## 2.1 …“, wird geprüft
         "thema": "…",                Fachbegriff für Inhaltsverzeichnis und Auswahl

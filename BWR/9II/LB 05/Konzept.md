@@ -6,13 +6,13 @@ BwR 9 II, ca. 14 Std. Stand 23.12.2026, nur Konzept, nach der ersten Kritik übe
 
 | Nr. | ID | Abschnitt | Leitfrage | Erarb. | Übung | Druck | Min. | Lösungen (digital) |
 |---:|---|---|---|---:|---:|---:|---:|---:|
-| 1 | `9.5-zahlungsverzug` | Zahlungsverzug | Darf Jakob fürs Warten Geld verlangen? | 2,5 | 1 | 3,5 | 80 | 1,5 |
-| 2 | `9.5-zweifelhaft` | Zweifelhafte Forderungen und Insolvenz | Auf welches Geld kann Jakob noch zählen? | 4,5 | 1,5 | 6 | 115 | 2 |
-| 3 | `9.5-ausfall` | Forderungsausfall (ganz, teilweise, spätere Zahlung) | Wie viel hat Jakob wirklich verloren? | 4,5 | 2 | 6,5 | 135 | 2,5 |
+| 1 | `9.5.1-zahlungsverzug` | Zahlungsverzug | Darf Jakob fürs Warten Geld verlangen? | 2,5 | 1 | 3,5 | 80 | 1,5 |
+| 2 | `9.5.2-zweifelhaft` | Zweifelhafte Forderungen und Insolvenz | Auf welches Geld kann Jakob noch zählen? | 4,5 | 1,5 | 6 | 115 | 2 |
+| 3 | `9.5.3-ausfall` | Forderungsausfall (ganz, teilweise, spätere Zahlung) | Wie viel hat Jakob wirklich verloren? | 4,5 | 2 | 6,5 | 135 | 2,5 |
 | | *Bereich A* | | | | | *16* | | |
-| 4 | `9.5-wertberichtigung` | Einzel- und Pauschalwertberichtigung | Was sind die Forderungen am 31.12. wert? | 3,5 | 2 | 5,5 | 105 | 2 |
-| 5 | `9.5-factoring` | Factoring | Kann man das Risiko verkaufen? | 1 | 0,5 | 1,5 | 35 | 0,5 |
-| 6 | `9.5-kompass` | Buchungen unterscheiden, AP-Training | Welcher Buchungssatz ist es? | 1,5 | 1,5 | 3 | 60 | 1,5 |
+| 4 | `9.5.4-wertberichtigung` | Einzel- und Pauschalwertberichtigung | Was sind die Forderungen am 31.12. wert? | 3,5 | 2 | 5,5 | 105 | 2 |
+| 5 | `9.5.5-factoring` | Factoring | Kann man das Risiko verkaufen? | 1 | 0,5 | 1,5 | 35 | 0,5 |
+| 6 | `9.5.6-kompass` | Buchungen unterscheiden, AP-Training | Welcher Buchungssatz ist es? | 1,5 | 1,5 | 3 | 60 | 1,5 |
 | | *Bereich B* | | | | | *10* | | |
 | | **Summe** | | | **17,5** | **8,5** | **26** | **530** | 10 |
 
@@ -116,12 +116,12 @@ Sie sind nicht amtlich, stimmen hier aber untereinander und mit der ISB-Handreic
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `9.5-zahlungsverzug` | `9.3-zinsrechnung` | – |
-| `9.5-zweifelhaft` | – | `9.5-zahlungsverzug` |
-| `9.5-ausfall` | `9.5-zweifelhaft` | – |
-| `9.5-wertberichtigung` | `9.5-zweifelhaft`, `9.5-ausfall` | – |
-| `9.5-factoring` | – | `9.5-ausfall`, `9.3-alternativen` |
-| `9.5-kompass` | `9.5-zahlungsverzug`, `9.5-zweifelhaft`, `9.5-ausfall`, `9.5-wertberichtigung` | `9.5-factoring` (für die AP-Aufgaben) |
+| `9.5.1-zahlungsverzug` | `9.3.04-zinsrechnung` | – |
+| `9.5.2-zweifelhaft` | – | `9.5.1-zahlungsverzug` |
+| `9.5.3-ausfall` | `9.5.2-zweifelhaft` | – |
+| `9.5.4-wertberichtigung` | `9.5.2-zweifelhaft`, `9.5.3-ausfall` | – |
+| `9.5.5-factoring` | – | `9.5.3-ausfall`, `9.3.10-alternativen` |
+| `9.5.6-kompass` | `9.5.1-zahlungsverzug`, `9.5.2-zweifelhaft`, `9.5.3-ausfall`, `9.5.4-wertberichtigung` | `9.5.5-factoring` (für die AP-Aufgaben) |
 
 Vorwissen aus Jgst. 7/8 ohne ID: Ausgangsrechnung buchen, Zahllast, netto aus brutto.
 
@@ -129,8 +129,8 @@ Vorwissen aus Jgst. 7/8 ohne ID: Ausgangsrechnung buchen, Zahllast, netto aus br
 
 | Thema | LB 03 | LB 05 |
 |---|---|---|
-| Verzugszinsen | gar nicht | ganz. Die Tageszinsformel kommt aus `9.3-zinsrechnung`, hier nur als Erinnerungskasten (zwei Zeilen) |
-| Factoring | Ablauf und schneller Geldeingang (`9.3-alternativen`) | Ausfallrisiko, Diskussion, beide AP-Verweise. Die Definition wird in zwei Sätzen wiederholt |
+| Verzugszinsen | gar nicht | ganz. Die Tageszinsformel kommt aus `9.3.04-zinsrechnung`, hier nur als Erinnerungskasten (zwei Zeilen) |
+| Factoring | Ablauf und schneller Geldeingang (`9.3.10-alternativen`) | Ausfallrisiko, Diskussion, beide AP-Verweise. Die Definition wird in zwei Sätzen wiederholt |
 
 Beide Lernbereiche nutzen dieselben Zahlen: Zupfinger 47.600,00 €, 90 Tage, 3 % Gebühr. Das ist mit der überarbeiteten Fassung von LB 03 (7.10 c) abgeglichen: Gebühr 1.428,00 €, Auszahlung 46.172,00 €.
 
@@ -226,7 +226,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **Zahlen im Kreis:** Wandert ein Wert zwischen Text, Tabelle, Rechnung und Buchung, trägt er überall dieselbe Kreiszahl. Wo das nötig ist, steht im Bauplan „Kreiszahlen“.
 - **Lücken** nur, wo die Antwort aus dem Heft bis dahin folgt. Sonst steht dort eine Aufgabe mit Operator, ein Infotext oder ein Wortspeicher.
 
-### 7.1 `9.5-zahlungsverzug` · 2,5 + 1
+### 7.1 `9.5.1-zahlungsverzug` · 2,5 + 1
 
 - **Problem:** 10.06.{{GJ}}. Dreiklinger schuldet 14.280,00 € seit dem 25.04. Jakob überzieht deshalb sein Geschäftskonto zu 9 %. Er will fürs Warten nicht auch noch draufzahlen.
 - **Weg: Schaden selbst berechnen, Zinssatz-Regel aus vier Zahlen ablesen, Pauschale zeigen.** Gesetzliche Werte kann niemand herleiten, das Muster schon.
@@ -243,7 +243,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **AP:** 2023 HT 7.1.1, 7.1.2, 7.2
 - **Verknüpfung:** Zinsrechnung und Kontokorrentkredit (LB 03).
 
-### 7.2 `9.5-zweifelhaft` · 4,5 + 1,5
+### 7.2 `9.5.2-zweifelhaft` · 4,5 + 1,5
 
 - **Problem:** 15.06.{{GJ}}. Vier offene Rechnungen, zusammen 53.786,35 €. Jakob will mit dem Geld Holz bezahlen. Aylin: „Auf dem Papier.“
 - **Teil a, Forderungen einschätzen (2 S.). Selbst erschließen,** gelingt mit gesundem Menschenverstand.
@@ -270,7 +270,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **AP:** 2025 HT 6.1.1, 6.1.2, 6.1.3
 - **Verknüpfung:** Haftung des Einzelunternehmers (LB 01), Zielverkauf (8 II, LB 4).
 
-### 7.3 `9.5-ausfall` · 4,5 + 2
+### 7.3 `9.5.3-ausfall` · 4,5 + 2
 
 - **Problem:** 20.07.{{GJ}}. Der Antrag gegen Ottenhofer ist mangels Masse abgewiesen. „Auch der Inhaber, der privat haften muss, hat kein Vermögen mehr.“ Ben: „9.520,00 € verloren.“ Aylin: „Nein, 8.000,00 €.“ Wer hat recht?
 - **Teil a, vollständiger Ausfall (2 S.). Selbst erschließen.** Das ist die wichtigste Erkenntnis des Lernbereichs.
@@ -306,7 +306,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **AP:** 2023 HT 7.3; 2025 HT 6.3
 - **Verknüpfung:** Zahllast (8 II, LB 6); auch bei Skonto des Kunden wird die Umsatzsteuer korrigiert (8 II, LB 4).
 
-### 7.4 `9.5-wertberichtigung` · 3,5 + 2
+### 7.4 `9.5.4-wertberichtigung` · 3,5 + 2
 
 - **Problem:** 31.12.{{GJ}}. In die Bilanz sollen 171.360,00 € Forderungen. Miriam: „So viel kommt nie herein. Fest steht aber auch noch kein Verlust. Was sind die Forderungen wert?“
 - **Teil a, EWB (2 S.). Tabelle geführt, Buchung selbst begründen.**
@@ -331,7 +331,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **AP:** 2023 HT 7.5; 2023 NT 7.1.2; 2024 HT 5.2.2; 2024 NT 7.1.5; 2025 HT 6.4.1, 6.4.2; 2025 NT 7.2
 - **Verknüpfung:** direkte Abschreibung von Anlagen (LB 02), vorbereitende Abschlussbuchungen (10 II, LB 1).
 
-### 7.5 `9.5-factoring` · 1 + 0,5
+### 7.5 `9.5.5-factoring` · 1 + 0,5
 
 - **Problem:** Zupfinger kauft für 47.600,00 € und zahlt erst in 90 Tagen. „Und wenn er gar nicht zahlt?“, fragt Jakob. Die Eulenried Factoring GmbH bietet ihm sofort 46.172,00 € und übernimmt das Ausfallrisiko.
 - **Weg: Begriff zeigen, Nutzen rechnen.**
@@ -345,7 +345,7 @@ Jeder Abschnitt beginnt mit einem Kasten „Das ist der Fall“ mit allen nötig
 - **AP:** 2023 HT 7.4; 2025 HT 6.2
 - **Verknüpfung:** Factoring als Finanzierung (LB 03).
 
-### 7.6 `9.5-kompass` · 1,5 + 1,5
+### 7.6 `9.5.6-kompass` · 1,5 + 1,5
 
 - **Problem:** Zum Jahresende liegen acht Vorgänge auf Bens Tisch. Wie in der Prüfung steht nicht dabei, zu welchem Kapitel sie gehören.
 - **Weg: Baum aus Bekanntem ergänzen** wie in Kapitel 6: Karten lesen, Begründung zuordnen, vier Enden füllen. Die Antworten stehen in der Tabelle mit den acht Karten direkt darüber, vier davon sind im Baum schon vergeben. Der fertige Baum steht in der Lösung und in Zusammenfassung B.

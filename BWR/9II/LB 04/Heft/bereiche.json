@@ -1,14 +1,14 @@
 {
   "lernbereich": 4,
   "titel": "Kapitalanlage",
-  "lehrplan": ["9.4-magisches-dreieck", "9.4-sachwerte", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf", "9.4-entscheidung", "9.4-pruefung"],
+  "lehrplan": ["9.4.1-magisches-dreieck", "9.4.3-sachwerte", "9.4.2-zinsertraege", "9.4.4-boerse", "9.4.5-aktienkauf", "9.4.6-aktienverkauf", "9.4.7-entscheidung", "9.4.8-pruefung"],
   "bereiche": [
     {
       "name": "anlegen",
       "titel": "Geld anlegen",
       "abschnitte": [
         {
-          "id": "9.4-magisches-dreieck",
+          "id": "9.4.1-magisches-dreieck",
           "nr": "4.1",
           "titel": "30.000,00 € übrig: Gibt es die perfekte Geldanlage?",
           "thema": "Anlagearten und magisches Dreieck",
@@ -17,21 +17,21 @@
           "ap": ["AP 2023 HT 2.2.1", "AP 2024 NT 2.1"]
         },
         {
-          "id": "9.4-zinsertraege",
+          "id": "9.4.2-zinsertraege",
           "nr": "4.2",
           "titel": "Was bringen neun Monate Festgeld?",
           "thema": "Zinserträge berechnen und buchen",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-zinsrechnung", "9.4-magisches-dreieck"],
+          "hilfreich": ["9.3.04-zinsrechnung", "9.4.1-magisches-dreieck"],
           "ap": ["AP 2025 HT 2.4"]
         },
         {
-          "id": "9.4-sachwerte",
+          "id": "9.4.3-sachwerte",
           "nr": "4.3",
           "titel": "Gold verliert nie?",
           "thema": "Gold, Immobilien und Mieterträge",
           "voraussetzungen": [],
-          "hilfreich": ["9.4-magisches-dreieck", "9.2-immobilie"],
+          "hilfreich": ["9.4.1-magisches-dreieck", "9.2.09-immobilie"],
           "ap": ["AP 2023 HT 2.1"]
         }
       ]
@@ -41,12 +41,12 @@
       "titel": "Börse und Streuung",
       "abschnitte": [
         {
-          "id": "9.4-boerse",
+          "id": "9.4.4-boerse",
           "nr": "4.4",
           "titel": "Die Börse ist im Plus, die Aktie im Minus. Geht das?",
           "thema": "Börse, Index und Streuung",
           "voraussetzungen": [],
-          "hilfreich": ["9.4-magisches-dreieck", "9.3-eigenfinanzierung"],
+          "hilfreich": ["9.4.1-magisches-dreieck", "9.3.03-eigenfinanzierung"],
           "ap": ["AP 2024 NT 2.2.3"]
         }
       ]
@@ -56,30 +56,30 @@
       "titel": "Aktien rechnen und buchen",
       "abschnitte": [
         {
-          "id": "9.4-aktienkauf",
+          "id": "9.4.5-aktienkauf",
           "nr": "4.5",
           "titel": "3.600,00 € bestellt, 3.636,00 € abgebucht",
           "thema": "Aktien kaufen, Dividende, Depotgebühr",
           "voraussetzungen": [],
-          "hilfreich": ["9.4-boerse", "9.2-kauf-buchen"],
+          "hilfreich": ["9.4.4-boerse", "9.2.05-kauf-buchen"],
           "ap": ["AP 2023 HT 2.2.2 und 2.3", "AP 2024 NT 2.3.1, 2.3.2 und 2.4"]
         },
         {
-          "id": "9.4-aktienverkauf",
+          "id": "9.4.6-aktienverkauf",
           "nr": "4.6",
           "titel": "200 · 7,00 € = 1.400,00 € Gewinn?",
           "thema": "Aktien mit Gewinn und Verlust verkaufen",
-          "voraussetzungen": ["9.4-aktienkauf"],
+          "voraussetzungen": ["9.4.5-aktienkauf"],
           "hilfreich": [],
           "ap": ["AP 2023 HT 2.4", "AP 2024 NT 2.5"]
         },
         {
-          "id": "9.4-entscheidung",
+          "id": "9.4.7-entscheidung",
           "nr": "4.7",
           "titel": "Hat sich das gelohnt?",
           "thema": "Geldanlagen vergleichen und beraten",
-          "voraussetzungen": ["9.4-magisches-dreieck", "9.4-zinsertraege", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf"],
-          "hilfreich": ["9.4-sachwerte"],
+          "voraussetzungen": ["9.4.1-magisches-dreieck", "9.4.2-zinsertraege", "9.4.4-boerse", "9.4.5-aktienkauf", "9.4.6-aktienverkauf"],
+          "hilfreich": ["9.4.3-sachwerte"],
           "ap": ["AP 2025 HT 2"]
         }
       ]
@@ -90,12 +90,12 @@
       "optional": true,
       "abschnitte": [
         {
-          "id": "9.4-pruefung",
+          "id": "9.4.8-pruefung",
           "nr": "4.8",
           "titel": "Der Erfolg der neuen Gitarre",
           "thema": "Prüfung mit Vorwissen aus der 8. Klasse und den Lernbereichen 1 und 3",
-          "voraussetzungen": ["9.4-magisches-dreieck", "9.4-zinsertraege", "9.4-sachwerte", "9.4-boerse", "9.4-aktienkauf", "9.4-aktienverkauf"],
-          "hilfreich": ["9.4-entscheidung", "9.1-privatkonto", "9.3-kontokorrent"],
+          "voraussetzungen": ["9.4.1-magisches-dreieck", "9.4.2-zinsertraege", "9.4.3-sachwerte", "9.4.4-boerse", "9.4.5-aktienkauf", "9.4.6-aktienverkauf"],
+          "hilfreich": ["9.4.7-entscheidung", "9.1.6-privatkonto", "9.3.08-kontokorrent"],
           "ap": []
         }
       ]

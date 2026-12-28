@@ -1,39 +1,39 @@
 {
   "lernbereich": 3,
   "titel": "Möglichkeiten der Finanzierung",
-  "lehrplan": ["9.3-eigenkapitalquote", "9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-zinsrechnung", "9.3-alternativen", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-entscheidung", "9.3-pruefung"],
+  "lehrplan": ["9.3.02-eigenkapitalquote", "9.3.01-finanzierungsregel", "9.3.03-eigenfinanzierung", "9.3.05-darlehensarten", "9.3.04-zinsrechnung", "9.3.10-alternativen", "9.3.06-effektivzins", "9.3.07-kredite-buchen", "9.3.08-kontokorrent", "9.3.09-lieferantenkredit", "9.3.11-entscheidung", "9.3.12-pruefung"],
   "bereiche": [
     {
       "name": "kapital",
       "titel": "Kapital und Eigenfinanzierung",
       "abschnitte": [
         {
-          "id": "9.3-finanzierungsregel",
+          "id": "9.3.01-finanzierungsregel",
           "nr": "3.1",
           "titel": "Warum nicht einfach das Konto überziehen?",
           "thema": "Goldene Finanzierungsregel",
           "voraussetzungen": [],
-          "hilfreich": ["9.2-anschaffungskosten"],
+          "hilfreich": ["9.2.02-anschaffungskosten"],
           "ap": ["AP 2023 NT 3.2.2"]
         },
         {
-          "id": "9.3-eigenkapitalquote",
+          "id": "9.3.02-eigenkapitalquote",
           "nr": "3.2",
           "titel": "Wem gibt die Bank eher Geld?",
           "thema": "Eigenkapitalquote",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-finanzierungsregel"],
+          "hilfreich": ["9.3.01-finanzierungsregel"],
           "ap": ["AP 2023 NT 7.2.2 und 7.2.3", "AP 2025 HT 5.3.1", "AP 2025 NT 7.3.3 bis 7.3.5"]
         },
         {
-          "id": "9.3-eigenfinanzierung",
+          "id": "9.3.03-eigenfinanzierung",
           "nr": "3.3",
           "titel": "Was kostet Geld ohne Zinsen?",
           "thema": "Eigenfinanzierung",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-eigenkapitalquote", "9.1-privatkonto"],
+          "hilfreich": ["9.3.02-eigenkapitalquote", "9.1.6-privatkonto"],
           "ap": ["AP 2023 HT 4.2", "AP 2023 NT 7.3", "AP 2024 HT 4.2"],
-          "ap_mit": [{"ap": "AP 2023 NT 3.1", "braucht": ["9.3-eigenkapitalquote"]}]
+          "ap_mit": [{"ap": "AP 2023 NT 3.1", "braucht": ["9.3.02-eigenkapitalquote"]}]
         }
       ]
     },
@@ -42,7 +42,7 @@
       "titel": "Bankkredit",
       "abschnitte": [
         {
-          "id": "9.3-zinsrechnung",
+          "id": "9.3.04-zinsrechnung",
           "nr": "3.4",
           "titel": "Was kostet ein Tag Kredit?",
           "thema": "Tageszinsen",
@@ -51,30 +51,30 @@
           "ap": []
         },
         {
-          "id": "9.3-darlehensarten",
+          "id": "9.3.05-darlehensarten",
           "nr": "3.5",
           "titel": "Gleicher Kredit, drei Preise. Warum?",
           "thema": "Darlehensarten",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-zinsrechnung"],
+          "hilfreich": ["9.3.04-zinsrechnung"],
           "ap": ["AP 2023 NT 3.2.1", "AP 2025 NT 4.3.3"]
         },
         {
-          "id": "9.3-effektivzins",
+          "id": "9.3.06-effektivzins",
           "nr": "3.6",
           "titel": "Welcher Kredit ist wirklich günstig?",
           "thema": "Kreditvergleich",
-          "voraussetzungen": ["9.3-zinsrechnung"],
-          "hilfreich": ["9.3-darlehensarten"],
+          "voraussetzungen": ["9.3.04-zinsrechnung"],
+          "hilfreich": ["9.3.05-darlehensarten"],
           "ap": ["AP 2023 NT 3.2.3", "AP 2024 HT 4.3.1", "AP 2025 NT 4.3.1"]
         },
         {
-          "id": "9.3-kredite-buchen",
+          "id": "9.3.07-kredite-buchen",
           "nr": "3.7",
           "titel": "Zwei Zahlen für einen Kredit",
           "thema": "Kredite buchen",
-          "voraussetzungen": ["9.3-darlehensarten"],
-          "hilfreich": ["9.3-effektivzins"],
+          "voraussetzungen": ["9.3.05-darlehensarten"],
+          "hilfreich": ["9.3.06-effektivzins"],
           "ap": ["AP 2023 NT 3.2.4", "AP 2024 HT 4.3.2", "AP 2025 NT 4.3.2"]
         }
       ]
@@ -84,41 +84,41 @@
       "titel": "Kurzfristige Kredite und Alternativen",
       "abschnitte": [
         {
-          "id": "9.3-kontokorrent",
+          "id": "9.3.08-kontokorrent",
           "nr": "3.8",
           "titel": "Löhne sind fällig, die Kunden zahlen später",
           "thema": "Kontokorrentkredit",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-zinsrechnung", "9.3-kredite-buchen"],
+          "hilfreich": ["9.3.04-zinsrechnung", "9.3.07-kredite-buchen"],
           "ap": ["AP 2024 NT 1.5.1"]
         },
         {
-          "id": "9.3-lieferantenkredit",
+          "id": "9.3.09-lieferantenkredit",
           "nr": "3.9",
           "titel": "Ist „30 Tage Ziel“ geschenkt?",
           "thema": "Lieferantenkredit",
-          "voraussetzungen": ["9.3-zinsrechnung", "9.3-kontokorrent"],
+          "voraussetzungen": ["9.3.04-zinsrechnung", "9.3.08-kontokorrent"],
           "hilfreich": [],
           "ap": ["AP 2024 NT 1.5.2 und 1.6", "AP 2025 HT 1.3"]
         },
         {
-          "id": "9.3-alternativen",
+          "id": "9.3.10-alternativen",
           "nr": "3.10",
           "titel": "Geht es auch ohne normalen Bankkredit?",
           "thema": "Leasing, Förderprogramme, Factoring",
           "voraussetzungen": [],
-          "hilfreich": ["9.3-darlehensarten", "9.3-kontokorrent"],
+          "hilfreich": ["9.3.05-darlehensarten", "9.3.08-kontokorrent"],
           "ap": ["AP 2024 HT 4.4", "AP 2025 NT 4.4"]
         },
         {
-          "id": "9.3-entscheidung",
+          "id": "9.3.11-entscheidung",
           "nr": "3.11",
           "titel": "Wie finanziert Saitgig die Fräse?",
           "thema": "Finanzierung empfehlen",
-          "voraussetzungen": ["9.3-alternativen"],
-          "hilfreich": ["9.3-finanzierungsregel", "9.3-eigenfinanzierung", "9.3-darlehensarten", "9.3-eigenkapitalquote", "9.3-kontokorrent", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-lieferantenkredit"],
+          "voraussetzungen": ["9.3.10-alternativen"],
+          "hilfreich": ["9.3.01-finanzierungsregel", "9.3.03-eigenfinanzierung", "9.3.05-darlehensarten", "9.3.02-eigenkapitalquote", "9.3.08-kontokorrent", "9.3.04-zinsrechnung", "9.3.06-effektivzins", "9.3.07-kredite-buchen", "9.3.09-lieferantenkredit"],
           "ap": [],
-          "ap_mit": [{"ap": "AP 2025 NT 4.1", "braucht": ["9.3-eigenfinanzierung", "9.3-darlehensarten"]}, {"ap": "AP 2023 NT 3.1 bis 3.2.4", "braucht": ["9.3-finanzierungsregel", "9.3-eigenkapitalquote", "9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-darlehensarten", "9.3-effektivzins", "9.3-kredite-buchen"]}, {"ap": "AP 2024 HT 4.2 bis 4.4", "braucht": ["9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen"]}]
+          "ap_mit": [{"ap": "AP 2025 NT 4.1", "braucht": ["9.3.03-eigenfinanzierung", "9.3.05-darlehensarten"]}, {"ap": "AP 2023 NT 3.1 bis 3.2.4", "braucht": ["9.3.01-finanzierungsregel", "9.3.02-eigenkapitalquote", "9.3.03-eigenfinanzierung", "9.3.04-zinsrechnung", "9.3.05-darlehensarten", "9.3.06-effektivzins", "9.3.07-kredite-buchen"]}, {"ap": "AP 2024 HT 4.2 bis 4.4", "braucht": ["9.3.03-eigenfinanzierung", "9.3.04-zinsrechnung", "9.3.06-effektivzins", "9.3.07-kredite-buchen"]}]
         }
       ]
     },
@@ -128,12 +128,12 @@
       "optional": true,
       "abschnitte": [
         {
-          "id": "9.3-pruefung",
+          "id": "9.3.12-pruefung",
           "nr": "3.12",
           "titel": "Ein Großauftrag braucht Holz und Geld",
           "thema": "Prüfung mit Vorwissen aus der 8. Klasse und den Lernbereichen 1 und 2",
-          "voraussetzungen": ["9.3-finanzierungsregel", "9.3-eigenkapitalquote", "9.3-eigenfinanzierung", "9.3-zinsrechnung", "9.3-effektivzins", "9.3-kredite-buchen", "9.3-kontokorrent", "9.3-lieferantenkredit", "9.3-alternativen"],
-          "hilfreich": ["9.3-entscheidung", "9.1-privatkonto", "9.2-zeitanteilig", "9.2-abschreibung-buchen"],
+          "voraussetzungen": ["9.3.01-finanzierungsregel", "9.3.02-eigenkapitalquote", "9.3.03-eigenfinanzierung", "9.3.04-zinsrechnung", "9.3.06-effektivzins", "9.3.07-kredite-buchen", "9.3.08-kontokorrent", "9.3.09-lieferantenkredit", "9.3.10-alternativen"],
+          "hilfreich": ["9.3.11-entscheidung", "9.1.6-privatkonto", "9.2.06-zeitanteilig", "9.2.07-abschreibung-buchen"],
           "ap": []
         }
       ]

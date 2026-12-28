@@ -78,7 +78,7 @@ Vorschlag: Schlusszeile 171.360,00 – 10.900,00 = **160.460,00 €**. Dazu: Die
 - Beide Musterlösungen zu 2025 HT 6.2 nennen die **belastete Kundenbeziehung**. Der Weg behandelt nur Gebühr, Risiko und Liquidität. Der Nachteil taucht höchstens in Übung 1 auf.
 - Vorschlag: in der Musterantwort als Gegenargument verwenden und in einem Satz erklären (Zupfinger bekommt plötzlich Post vom Factor).
 
-**B8 `9.5-factoring` braucht `9.5-ausfall` oder einen Satz mehr**
+**B8 `9.5.5-factoring` braucht `9.5.3-ausfall` oder einen Satz mehr**
 - „Nach dem Fall Ottenhofer“ und „40.000,00 € Verlust“ bei einer Forderung von 47.600,00 € versteht nur, wer Abschnitt 3 kennt. Eingetragen ist er nur als hilfreich, es kommt also keine Warnung.
 - Vorschlag: Einstieg ohne Ottenhofer und Zusatz „Die 7.600,00 € Umsatzsteuer bekommt Jakob bei einem Ausfall zurück“. Dann stimmt „hilfreich“.
 - Die übrigen Voraussetzungen passen, keine ist unnötig.

@@ -33,6 +33,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 LB 01 mit Z-Aufgaben ist auf `main` (4157bcd), Online-Lösungen in vibe-learning committet (e66ad56), beides nicht gepusht.
 **LB 02 gekürzt (25.12.2026, auf `beta`):** 30 statt 40 Seiten, Zusammenfassungen als eigene Merkblätter (3 Seiten), 17 Z-Aufgaben, neu nummeriert. Geprüft von Konrad (fachlich) und Noah (Schülersicht), Kritik eingearbeitet (Paula). Auswahl, Durchsicht-Seite und PDFs liegen im Austausch, Online-Lösungen in vibe-learning committet (2748d10), nicht gepusht.
 LB 02 ist freigegeben, als Nächstes sieht die Lehrkraft LB 03 bis 05 durch. Bekannt: Mit allen Z-Aufgaben zählt die Auswahl 36 Seiten, `bauen.py` 35.
+**Ordner nummeriert (28.12.2026):** Abschnittsordner heißen jetzt `9.1.5-unternehmerlohn` (Regel in `CLAUDE.md`), gemeinsame Notizen liegen in `BWR/`. Inhalte unverändert.
 **Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.

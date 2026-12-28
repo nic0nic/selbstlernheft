@@ -75,11 +75,11 @@ BwR 10 II, ca. 10 Std. (450 Min.). Stand 25.12.2026, nur Konzept, nach der erste
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `10.1-begriffe` | – | `9.1-privatkonto`, `9.2-abschreibung-linear` |
-| `10.1-aufteilen` | – | `10.1-begriffe`, `9.2-zeitanteilig` |
+| `10.1-begriffe` | – | `9.1.6-privatkonto`, `9.2.03-abschreibung-linear` |
+| `10.1-aufteilen` | – | `10.1-begriffe`, `9.2.06-zeitanteilig` |
 | `10.1-ara` | `10.1-aufteilen` | `10.1-begriffe` |
 | `10.1-brutto` | `10.1-ara` | – |
-| `10.1-pra` | `10.1-ara`, `10.1-brutto` | `9.4-sachwerte` |
+| `10.1-pra` | `10.1-ara`, `10.1-brutto` | `9.4.3-sachwerte` |
 | `10.1-rueckstellung` | – | `10.1-aufteilen` |
 | `10.1-aufloesung` | `10.1-rueckstellung` | `10.1-brutto` |
 | `10.1-kompass` | `10.1-ara`, `10.1-brutto`, `10.1-pra`, `10.1-rueckstellung` | `10.1-aufloesung` |

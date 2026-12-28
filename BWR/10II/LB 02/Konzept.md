@@ -77,13 +77,13 @@ BwR 10 II, ca. 17 Std. (765 Min.). Moritz, 25.12.2026, nur Konzept, nach der ers
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `10.2-geschaeftsgang` | – | `10.1-ara`, `10.1-rueckstellung`, `9.5-wertberichtigung`, `9.2-abschreibung-buchen`, `9.1-privatkonto` |
-| `10.2-abschluss` | – | `10.2-geschaeftsgang`, `9.1-privatabschluss` |
-| `10.2-aufbereiten` | – | `10.2-abschluss`, `9.3-finanzierungsregel` |
-| `10.2-vergleichen` | – | `9.3-eigenkapitalquote`, `10.2-aufbereiten` |
+| `10.2-geschaeftsgang` | – | `10.1-ara`, `10.1-rueckstellung`, `9.5.4-wertberichtigung`, `9.2.07-abschreibung-buchen`, `9.1.6-privatkonto` |
+| `10.2-abschluss` | – | `10.2-geschaeftsgang`, `9.1.7-privatabschluss` |
+| `10.2-aufbereiten` | – | `10.2-abschluss`, `9.3.01-finanzierungsregel` |
+| `10.2-vergleichen` | – | `9.3.02-eigenkapitalquote`, `10.2-aufbereiten` |
 | `10.2-liquiditaet` | `10.2-vergleichen` | `10.2-aufbereiten` |
-| `10.2-anlagendeckung` | `10.2-vergleichen` | `9.3-finanzierungsregel`, `10.2-aufbereiten` |
-| `10.2-rentabilitaet` | `10.2-vergleichen` | `9.1-unternehmerlohn`, `9.1-privatabschluss` |
+| `10.2-anlagendeckung` | `10.2-vergleichen` | `9.3.01-finanzierungsregel`, `10.2-aufbereiten` |
+| `10.2-rentabilitaet` | `10.2-vergleichen` | `9.1.5-unternehmerlohn`, `9.1.7-privatabschluss` |
 | `10.2-kreditgespraech` | `10.2-liquiditaet`, `10.2-anlagendeckung`, `10.2-rentabilitaet` | – |
 
 Reihenfolge „Lehrplan“ für die HTML-Auswahl: wie empfohlen.

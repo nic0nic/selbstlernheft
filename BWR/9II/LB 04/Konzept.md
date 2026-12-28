@@ -15,15 +15,15 @@ Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (
 | Nr. | ID | Leitproblem | Erarb. | Übung | Zeit | *Lösung digital* |
 |---:|---|---|---:|---:|---:|---:|
 | | **Bereich A: Geld anlegen** | | | | | |
-| 1 | `9.4-magisches-dreieck` | 30.000,00 € übrig: Gibt es die perfekte Geldanlage? | 4 | 1,5 | 100 min | *2* |
-| 2 | `9.4-zinsertraege` | Was bringen neun Monate Festgeld? | 2 | 1,5 | 75 min | *1,5* |
-| 3 | `9.4-sachwerte` | Gold verliert nie? | 2 | 1 | 50 min | *1* |
+| 1 | `9.4.1-magisches-dreieck` | 30.000,00 € übrig: Gibt es die perfekte Geldanlage? | 4 | 1,5 | 100 min | *2* |
+| 2 | `9.4.2-zinsertraege` | Was bringen neun Monate Festgeld? | 2 | 1,5 | 75 min | *1,5* |
+| 3 | `9.4.3-sachwerte` | Gold verliert nie? | 2 | 1 | 50 min | *1* |
 | | **Bereich B: Börse und Streuung** | | | | | |
-| 4 | `9.4-boerse` | Die Börse ist im Plus, die Aktie im Minus. Geht das? | 4 | 2 | 105 min | *2* |
+| 4 | `9.4.4-boerse` | Die Börse ist im Plus, die Aktie im Minus. Geht das? | 4 | 2 | 105 min | *2* |
 | | **Bereich C: Aktien rechnen und buchen** | | | | | |
-| 5 | `9.4-aktienkauf` | 3.600,00 € bestellt, 3.636,00 € abgebucht | 4,5 | 2 | 115 min | *2,5* |
-| 6 | `9.4-aktienverkauf` | 200 × 7,00 € = 1.400,00 € Gewinn? | 4,5 | 2 | 125 min | *3* |
-| 7 | `9.4-entscheidung` | Hat sich das gelohnt? Beraten und AP-Training | 1,5 | 1,5 | 90 min | *1,5* |
+| 5 | `9.4.5-aktienkauf` | 3.600,00 € bestellt, 3.636,00 € abgebucht | 4,5 | 2 | 115 min | *2,5* |
+| 6 | `9.4.6-aktienverkauf` | 200 × 7,00 € = 1.400,00 € Gewinn? | 4,5 | 2 | 125 min | *3* |
+| 7 | `9.4.7-entscheidung` | Hat sich das gelohnt? Beraten und AP-Training | 1,5 | 1,5 | 90 min | *1,5* |
 | | **Summe** | | **22,5** | **11,5** | **660 min** | *13,5* |
 
 **Gedruckt: 37 Seiten** = 22,5 Erarbeitung + 11,5 Übungen + 3 Zusammenfassung (je Bereich eine). Obergrenze 39, die zwei Seiten Luft bleiben als Reserve für den Bau. Hilfen und Lösungen liegen digital bei. 660 min für die Abschnitte und 30 min für die drei Zusammenfassungen, zusammen 690 min, sind gut 15 der 19 Stunden. Der Rest ist Puffer. Seiten und Zeiten sind geschätzt, ohne „dickes Heft“.
@@ -126,25 +126,25 @@ Jgst. 9 II, ca. 19 Std. Phase 1, noch kein Heft. Überarbeitet nach der Kritik (
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `9.4-magisches-dreieck` | – | – |
-| `9.4-zinsertraege` | – | `9.3-zinsrechnung`, `9.4-magisches-dreieck` |
-| `9.4-sachwerte` | – | `9.4-magisches-dreieck`, `9.2-immobilie` |
-| `9.4-boerse` | – | `9.4-magisches-dreieck`, `9.3-eigenfinanzierung` |
-| `9.4-aktienkauf` | – | `9.4-boerse`, `9.2-kauf-buchen` |
-| `9.4-aktienverkauf` | `9.4-aktienkauf` | – |
-| `9.4-entscheidung` | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | `9.4-sachwerte` |
+| `9.4.1-magisches-dreieck` | – | – |
+| `9.4.2-zinsertraege` | – | `9.3.04-zinsrechnung`, `9.4.1-magisches-dreieck` |
+| `9.4.3-sachwerte` | – | `9.4.1-magisches-dreieck`, `9.2.09-immobilie` |
+| `9.4.4-boerse` | – | `9.4.1-magisches-dreieck`, `9.3.03-eigenfinanzierung` |
+| `9.4.5-aktienkauf` | – | `9.4.4-boerse`, `9.2.05-kauf-buchen` |
+| `9.4.6-aktienverkauf` | `9.4.5-aktienkauf` | – |
+| `9.4.7-entscheidung` | `9.4.1-magisches-dreieck`, `9.4.2-zinsertraege`, `9.4.4-boerse`, `9.4.5-aktienkauf`, `9.4.6-aktienverkauf` | `9.4.3-sachwerte` |
 
 ## 4 Zinsrechnung: ohne Doppelung, aber auch ohne LB 03
 
-LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3-zinsrechnung`).
+LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3.04-zinsrechnung`).
 
 **Vorschlag:** LB 04 bringt nur eine **Werkzeugkarte** mit (halbe Seite): Dreisatz Jahr → Tag, die fertige Formel, ein Zinstage-Beispiel. Wer LB 03 hatte, überspringt sie („Kennst du die Tageszinsformel? Weiter bei Schritt 3“). Die Zahlen gehen im Kopf auf: 12.000,00 € zu 3 % = 360,00 € im Jahr = **1,00 € am Tag**.
 
-**Folge:** `9.3-zinsrechnung` ist hilfreich, nicht nötig. LB 03 gibt das ebenso an. Verworfen: ein zweiter Abschnitt „Zinsformel“ (Doppelung) und eine Oder-Bedingung in der HTML-Auswahl (mehr Technik, kein Gewinn).
+**Folge:** `9.3.04-zinsrechnung` ist hilfreich, nicht nötig. LB 03 gibt das ebenso an. Verworfen: ein zweiter Abschnitt „Zinsformel“ (Doppelung) und eine Oder-Bedingung in der HTML-Auswahl (mehr Technik, kein Gewinn).
 
 ## 5 Der Fall und seine Zahlen
 
-**Zeitpunkt: September {{GJ}}.** Das Sommergeschäft ist bezahlt, Löhne und Rechnungen der nächsten Monate sind eingeplant, 30.000,00 € bleiben übrig. So passt es zu `9.3-kontokorrent`, wo im **April** 28.000,00 € für die Löhne fehlen: im Frühjahr knapp, im Herbst Überschuss. Genau deshalb legt Jakob zuerst eine Reserve an.
+**Zeitpunkt: September {{GJ}}.** Das Sommergeschäft ist bezahlt, Löhne und Rechnungen der nächsten Monate sind eingeplant, 30.000,00 € bleiben übrig. So passt es zu `9.3.08-kontokorrent`, wo im **April** 28.000,00 € für die Löhne fehlen: im Frühjahr knapp, im Herbst Überschuss. Genau deshalb legt Jakob zuerst eine Reserve an.
 
 **Tragen die 30.000,00 €?** Der Betrag ja, das Wort „vorübergehend“ nein: Aktien auf `1500 WP` sind Anlagevermögen, sie sollen dem Betrieb dauernd dienen (§ 247 Abs. 2 HGB). Geld, das Jakob bald braucht, gehört nicht in Aktien. Deshalb wird geteilt:
 
@@ -193,7 +193,7 @@ LB 03 entwickelt Tageszinsformel, Zinstage und Umstellen ausführlich (`9.3-zins
 
 E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digitale Datei, Verweis über die Aufgabennummer). Vorwissen aus Klasse 7/8 hat keine ID.
 
-### 6.1 `9.4-magisches-dreieck` – Gibt es die perfekte Geldanlage?
+### 6.1 `9.4.1-magisches-dreieck` – Gibt es die perfekte Geldanlage?
 
 - **Umfang:** E 4 · Ü 1,5 · L 2. **Zeit:** 100 min.
 - **Problem:** 30.000,00 € liegen ohne Zinsen auf dem Geschäftskonto. Ben: „Gold!“ Aylin: „Tagesgeld.“ Emil: „Aktien, mein Schwager hat sein Geld verdoppelt.“ Wer hat recht? (Am Ende: jeder ein bisschen, es kommt auf den Topf an.)
@@ -230,7 +230,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 - **AP:** 2023 HT 2.2.1 · 2024 NT 2.1.
 - **Verknüpfung:** Leitbild (LB 01), Investitionsziele (LB 02), Liquidität (LB 03).
 
-### 6.2 `9.4-zinsertraege` – Was bringen neun Monate Festgeld?
+### 6.2 `9.4.2-zinsertraege` – Was bringen neun Monate Festgeld?
 
 - **Umfang:** E 2 · Ü 1,5 · L 1,5. **Zeit:** 75 min (mit LB 03 etwa 55).
 - **Problem:** Topf B, 12.000,00 €, wird in neun Monaten gebraucht. Angebot 1: neun Monate zu 3 % p. a. Angebot 2: zwölf Monate zu 3,2 % p. a. Welches passt, und wie viel Zinsen kommen dann aufs Konto?
@@ -246,7 +246,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 - **AP:** 2025 HT 2.4.
 - **Verknüpfung:** Zinsen als Aufwand (LB 03), Verzugszinsen auf demselben Konto (LB 05).
 
-### 6.3 `9.4-sachwerte` – Gold verliert nie?
+### 6.3 `9.4.3-sachwerte` – Gold verliert nie?
 
 - **Umfang:** E 2 · Ü 1 · L 1. **Zeit:** 50 min.
 - **Problem:** Ben: „Gold kann nicht an Wert verlieren. Und mit einer Wohnung verdient man im Schlaf.“
@@ -264,7 +264,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 
 **Zusammenfassung Bereich A (1 Seite):** kleines Dreieck; Bewertungstabelle mit Spalte „größter Nachteil“ (Gold: Aufbewahrungskosten, keine Zinsen; Wohnung: viel Kapital gebunden); drei Nachhaltigkeitskriterien in einer Zeile; Zinsformel; Buchungen zu Zinsen und Miete; Muster „Im Vordergrund steht die Liquidität, weil …“.
 
-### 6.4 `9.4-boerse` – Börse, Index und Streuung
+### 6.4 `9.4.4-boerse` – Börse, Index und Streuung
 
 - **Umfang:** E 4 · Ü 2 · L 2. **Zeit:** 105 min.
 - **Problem:** Einige Wochen vor dem Kauf. Emils App meldet „Börse im Plus“. Die Isarwerk-Aktie ist am selben Tag gefallen. Spinnt die App?
@@ -293,7 +293,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 
 **Zusammenfassung Bereich B (1 Seite):** Aktie, Börse, Kurs, Index je ein Satz; Prozentformel für Zuwachs; Streuung als Balken; Fonds und ETF mit Vorteilen und Grenze.
 
-### 6.5 `9.4-aktienkauf` – Woher kommen die 36,00 €?
+### 6.5 `9.4.5-aktienkauf` – Woher kommen die 36,00 €?
 
 - **Umfang:** E 4,5 · Ü 2 · L 2,5. **Zeit:** 115 min.
 - **Fallkasten:** Was eine Aktie und eine AG ist, in zwei Sätzen, damit der Abschnitt ohne 4 läuft. „Jakob möchte Unternehmen auswählen, die er kennt. Ein ETF (Fonds, der einen Index nachbildet) wäre breiter gestreut.“
@@ -313,7 +313,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 - **AP:** 2023 HT 2.2.2, 2.3 · 2024 NT 2.3.1, 2.3.2, 2.4 (*vor dem Bau prüfen:* Kursdiagramm).
 - **Verknüpfung:** Fracht als Teil der Anschaffungskosten (LB 02), Kosten des Geldverkehrs (LB 03).
 
-### 6.6 `9.4-aktienverkauf` – 200 × 7,00 € = 1.400,00 € Gewinn?
+### 6.6 `9.4.6-aktienverkauf` – 200 × 7,00 € = 1.400,00 € Gewinn?
 
 - **Umfang:** E 4,5 · Ü 2 · L 3. **Zeit:** 125 min, zwei Etappen mit Pausenmarke.
 - **Problem:** „Stell dir vor, zwei Jahre sind vergangen.“ Das Dach der Werkstatt muss erneuert werden, Jakob verkauft Aktien. Alpenquell ist von 18,00 auf 25,00 € gestiegen. Lotte rechnet: 200 × 7,00 € = 1.400,00 € Gewinn. Aylin sagt: „Es ist weniger.“ Warum?
@@ -335,7 +335,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 - **AP:** 2023 HT 2.4 · 2024 NT 2.5 (*vor dem Bau prüfen:* braucht den Wert aus 2.4).
 - **Verknüpfung:** Erträge und Aufwendungen im GUV (7.5).
 
-### 6.7 `9.4-entscheidung` – Hat sich das gelohnt?
+### 6.7 `9.4.7-entscheidung` – Hat sich das gelohnt?
 
 - **Umfang:** E 1,5 · Ü 1,5 · L 1,5. **Zeit:** 90 min, davon etwa 25 für die Generalprobe.
 - **Problem:** Jakob zieht Bilanz über Topf C: „Hätte ich lieber alles als Festgeld angelegt?“
@@ -343,7 +343,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
   1. 1.314,00 – 1.486,00 + Dividenden 396,00 – Depotgebühren 60,00 = **+164,00 €** in zwei Jahren (Dividenden: 258,00 im ersten, 138,00 im zweiten Jahr). Satz dazu: „Donautal ist noch nicht verkauft. Ob hier Gewinn oder Verlust entsteht, zeigt sich erst beim Verkauf.“
   2. Festgeld auf 11.918,00 € zu angenommen 3 %, zweimal Jahreszinsen: **715,08 €**. Diesmal gewinnt das Festgeld.
   3. „Was wäre, wenn …?“ Isarwerk noch bei 25,00 €: Verlust 100,00 statt 1.486,00 €, Ergebnis **+1.550,00 €**. Eine einzige Aktie dreht das Urteil. Genau dagegen hilft Streuung, etwa mit einem ETF. Ein Rückblick beweist nichts für die Zukunft.
-- **Übungen:** drei Beratungen (Miriam: 3.000,00 € Notgroschen; Goran: 10.000,00 € für 15 Jahre, verträgt Schwankungen; Großeltern: 5.000,00 € für Lottes Führerschein in vier Jahren). Zwei Wörter aus Liquidität, Sicherheit, Rendite, Streuung müssen vorkommen. Die Lösung nennt je Fall passende Anlagen und **eine unpassende mit Grund**; gemischtes Journal mit acht Vorgängen. Teile zu Miete, Gold oder Immobilien erscheinen nur, wenn `9.4-sachwerte` gewählt ist.
+- **Übungen:** drei Beratungen (Miriam: 3.000,00 € Notgroschen; Goran: 10.000,00 € für 15 Jahre, verträgt Schwankungen; Großeltern: 5.000,00 € für Lottes Führerschein in vier Jahren). Zwei Wörter aus Liquidität, Sicherheit, Rendite, Streuung müssen vorkommen. Die Lösung nennt je Fall passende Anlagen und **eine unpassende mit Grund**; gemischtes Journal mit acht Vorgängen. Teile zu Miete, Gold oder Immobilien erscheinen nur, wenn `9.4.3-sachwerte` gewählt ist.
 - **Schreibplatz:** Rückblickrechnung.
 - **Hilfen:** „Welche Beträge kamen dazu, welche gingen weg?“ · Beratung: „Wann wird das Geld gebraucht?“
 - **AP, Generalprobe:** 2025 HT 2 (ganze Aufgabe).
@@ -364,7 +364,7 @@ E = Erarbeitung, Ü = Übungen (beide gedruckt). L = Hilfen und Lösungen (digit
 Die Bilanz bleibt unverändert, Wertpapiere stehen am 01.01.{{GJ}} nicht darin.
 
 **An die Organisation**
-- **Abgleich mit LB 03:** Freies Geld im September (LB 04) und Engpass im April (LB 03) nicht zusammenlegen. Isarwerk kostet hier 25,00 €, dazu passen die jungen Aktien zu 24,00 € in `9.3-eigenfinanzierung`. `9.3-zinsrechnung` ist für LB 04 nur hilfreich.
+- **Abgleich mit LB 03:** Freies Geld im September (LB 04) und Engpass im April (LB 03) nicht zusammenlegen. Isarwerk kostet hier 25,00 €, dazu passen die jungen Aktien zu 24,00 € in `9.3.03-eigenfinanzierung`. `9.3.04-zinsrechnung` ist für LB 04 nur hilfreich.
 - **Vor dem Bau prüfen:** Ist das Kursdiagramm zu 2024 NT 2.4 in der veröffentlichten Prüfung abgedruckt? Wenn nicht, entfallen 2.4 und 2.5. Dann bekommt 6 den Verweis 2025 HT 2.1 zurück.
 - **Fehlender Baustein:** `bwr-ressourcen` hat keinen Beleg „Wertpapierabrechnung“ (Kauf und Verkauf). Er sollte vor dem Bau von 5 bis 7 entstehen und ein Datum nur mit Monat zulassen.
 - **Diagramme** (Kurslinie, Säulen, Kreis, Balken) als eigene SVG.

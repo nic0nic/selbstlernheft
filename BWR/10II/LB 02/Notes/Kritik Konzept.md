@@ -9,7 +9,7 @@ Bruno, 25.12.2026. Geprüft ist `Konzept.md` gegen Stammdaten, Lehrplan, AP-Orig
 ## Schwer
 
 **1. Abschnitt 1 ist viel zu knapp geplant (7.1, Tabelle in 1)**
-- Beleg: Auf 5 Seiten sollen Einstieg, Streifen, ein Beispiel mit T-Konten (elf Konten kommen vor), zwei Belege, fünf Karten, sieben Buchungssätze, vier T-Konten, eine Tabelle mit zehn Zeilen, GUV-Rechnung, Bilanz mit 28 Posten und fünf Abschlussbuchungen. Zum Vergleich: `9.1-privatabschluss` schließt im Kern nur `3001 P` und `3000 EK` ab und ist mit 3,5 Seiten Erarbeitung und 110 Minuten geplant.
+- Beleg: Auf 5 Seiten sollen Einstieg, Streifen, ein Beispiel mit T-Konten (elf Konten kommen vor), zwei Belege, fünf Karten, sieben Buchungssätze, vier T-Konten, eine Tabelle mit zehn Zeilen, GUV-Rechnung, Bilanz mit 28 Posten und fünf Abschlussbuchungen. Zum Vergleich: `9.1.7-privatabschluss` schließt im Kern nur `3001 P` und `3000 EK` ab und ist mit 3,5 Seiten Erarbeitung und 110 Minuten geplant.
 - Meine Schätzung: 7 Seiten Erarbeitung, etwa 180 Minuten mit den Pflichtübungen. Das Heft hätte dann 32 statt 30 Seiten, also keine Reserve mehr. Dabei bringt der ganze Geschäftsgang in der AP keine Punkte im Bereich LB 02.
 - Vorschlag: In zwei Abschnitte mit eigener ID teilen: „Buchen bis zum 31.12.“ (① bis ⑧) und „Konten abschließen“ (T-Konten, GUV-Rechnung, Bilanz). Der Stand aller 14 Konten nach ⑧ steht am Anfang des zweiten Teils im Heft, nicht nur in der Hilfe. Das kleine Beispiel auf eine halbe Seite kürzen (Tabelle aus 5.1, nur `2800 BK` und `3000 EK` als T-Konto). Zeit und Seiten neu ansetzen.
 
@@ -25,7 +25,7 @@ Bruno, 25.12.2026. Geprüft ist `Konzept.md` gegen Stammdaten, Lehrplan, AP-Orig
 - Vorschlag: ① bis ③ sofort in `2800 BK`, `2400 FO` und `3001 P` eintragen lassen und den Saldo bilden. Danach die Karten, ⑦ und ⑧ verweisen mit Zahl im Kreis auf diese Salden.
 
 **4. Privatkonto wird vorausgesetzt, steht aber nur in „Kurz erinnert“ (7.1 ③, 9)**
-- Beleg: ③ ist ein Buchungssatz ohne Karte. Was eine Privatentnahme ist und dass `3001 P` im Soll wächst, soll laut Kapitel 9 vorn stehen. Der Teil ist abwählbar. Im kleinen Beispiel kommt sie vor, das darf man aber überspringen. `9.1-privatabschluss` ist nur „hilfreich“.
+- Beleg: ③ ist ein Buchungssatz ohne Karte. Was eine Privatentnahme ist und dass `3001 P` im Soll wächst, soll laut Kapitel 9 vorn stehen. Der Teil ist abwählbar. Im kleinen Beispiel kommt sie vor, das darf man aber überspringen. `9.1.7-privatabschluss` ist nur „hilfreich“.
 - Vorschlag: Vor ③ ein Satz zu `3001 P` (Unterkonto von `3000 EK`, Entnahme im Soll, Einlage im Haben, kein Aufwand).
 
 **5. Verlust wird geübt, aber nie gezeigt (7.1, Übungen 1 und 4)**

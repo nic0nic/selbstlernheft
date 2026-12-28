@@ -8,9 +8,9 @@ Fertig ist 3.4 Zinsrechnung (Erarbeitung, Hilfen, Lösungen). Es fehlen 3.5 Darl
 - **3.7:** Titelvorschlag „Zwei Zahlen für einen Kredit“, weil die Frage im Konzept die Antwort verrät. Für `4200 KBKV` im Heft 10.000,00 € und 6 Monate nehmen, 12.000,00 € und 9 Monate gehören zur Übung.
 
 **Einträge in bereiche.json, erst wenn der Abschnitt fertig ist**
-- 3.5: hilfreich `9.3-zinsrechnung`
-- 3.6: braucht `9.3-zinsrechnung`, hilfreich `9.3-darlehensarten`
-- 3.7: braucht `9.3-darlehensarten`, hilfreich `9.3-effektivzins`
+- 3.5: hilfreich `9.3.04-zinsrechnung`
+- 3.6: braucht `9.3.04-zinsrechnung`, hilfreich `9.3.05-darlehensarten`
+- 3.7: braucht `9.3.05-darlehensarten`, hilfreich `9.3.06-effektivzins`
 
 **Technik:** Lücken in Brüchen genau wie in 3.4.2 schreiben (`class="a"` mit `height:6.5mm;border:0;margin:0`), sonst entstehen doppelte Linien. Brüche mit Lücken nicht in Tabellen setzen.
 

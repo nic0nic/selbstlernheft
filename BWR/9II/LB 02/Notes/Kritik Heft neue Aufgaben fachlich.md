@@ -8,7 +8,7 @@ Ines, Fachprüferin, 24.12.2026. Geprüft: nur 2.5.1, 2.5.3, 2.5.5, 2.8.5, 2.9.8
 
 **F1. 2.10.6 E: Die Lösung nennt einen Satz richtig, der wörtlich nicht stimmt.**
 
-- Stelle: `9.2-kreislauf/uebungen.md`, Zeile 10. Lösung: `9.2-kreislauf/uebungen-hilfen-loesungen.md`, Zeile 17.
+- Stelle: `9.2.10-kreislauf/uebungen.md`, Zeile 10. Lösung: `9.2.10-kreislauf/uebungen-hilfen-loesungen.md`, Zeile 17.
 - Beleg: „Ist eine Anlage ganz abgeschrieben, senkt **sie** den Gewinn nicht mehr.“ Die Anlage senkt den Gewinn weiter, nämlich durch Strom, Wartung, Reparatur und Versicherung (Kosten in 2.4.3, Aufwand in 2.11). Nur ihre Abschreibung fällt weg. Wer so denkt und „falsch“ schreibt, hat recht und bekommt es als Fehler angezeigt.
 - Ersatz Aufgabe:
   > **E** Läuft eine Fräse weiter, obwohl sie ganz abgeschrieben ist, fällt der Gewinn höher aus als vorher, wenn sonst alles gleich bleibt.
@@ -18,7 +18,7 @@ Ines, Fachprüferin, 24.12.2026. Geprüft: nur 2.5.1, 2.5.3, 2.5.5, 2.8.5, 2.9.8
 
 **S1. 2.8.5 widerspricht 2.8.4.**
 
-- Stelle: `9.2-gwg/erarbeitung.md`, Zeile 63 (Zeile 46 zum Vergleich).
+- Stelle: `9.2.08-gwg/erarbeitung.md`, Zeile 63 (Zeile 46 zum Vergleich).
 - Beleg: In 2.8.4 wird `0890 GWG` am 31.12.{{GJ}} mit 1.591,00 € abgeschlossen. In 2.8.5 kauft Saitgig „im Dezember **noch** zwei Geräte“, auch im Jahr {{GJ}}. Der Schwingschleifer ist ein GWG und müsste dann in 2.8.4 mit auf dem Konto stehen: 1.591,00 + 780,00 = 2.371,00 €.
 - Ersatz (behebt auch K1):
   > 5\. Ein neuer Fall: Saitgig kauft im Dezember zwei Geräte. Berechne, wie viel Aufwand jedes in diesem Jahr bringt. Bei normalen Anlagen gilt: Preis geteilt durch Nutzungsdauer, und es zählen nur die Monate ab dem Kauf. Der Kaufmonat zählt ganz. **(Hilfe)**
@@ -26,25 +26,25 @@ Ines, Fachprüferin, 24.12.2026. Geprüft: nur 2.5.1, 2.5.3, 2.5.5, 2.8.5, 2.9.8
 
 **S2. 2.5.5: Die Tabelle verrät einen der zwei Fehler.**
 
-- Stelle: `9.2-kauf-buchen/erarbeitung.md`, Zeile 73, im PDF S. 17.
+- Stelle: `9.2.05-kauf-buchen/erarbeitung.md`, Zeile 73, im PDF S. 17.
 - Beleg: In der Spalte „Berichtigung“ sind alle Felder leer, nur bei den Anschaffungskosten sind eine Schreiblinie und „€“ gedruckt. Damit steht fest, dass diese Zeile falsch ist. Bei „Konto“ ist das Feld richtig leer, weil dort nur die Lücke steht.
 - Ersatz: `[[80.000,00 €|42mm]]` statt `[[80.000,00|32mm]] €`. Nach dem Bauen am Bild prüfen.
 
 **S3. 2.11.5 A ist nicht eindeutig.**
 
-- Stelle: `9.2-laufende-kosten/uebungen.md`, Zeile 28. Lösung: `9.2-laufende-kosten/uebungen-hilfen-loesungen.md`, Zeile 33.
+- Stelle: `9.2.11-laufende-kosten/uebungen.md`, Zeile 28. Lösung: `9.2.11-laufende-kosten/uebungen-hilfen-loesungen.md`, Zeile 33.
 - Beleg: „Fracht beim Kauf einer Bohrmaschine“ ohne Preis. In 2.8 ist ein Akkuschrauber (540,00 €) und in 2.8.9 B ein Bohrhammer (390,00 €) ein GWG. Wer das gelernt hat, kann mit gutem Grund `0890 GWG` angeben, die Lösung lässt nur `0700 MA` gelten.
 - Ersatz: „**A** Fracht beim Kauf einer Hobelmaschine für 14.000,00 €“. Die Lösung kann bleiben.
 
 ## Kleinigkeiten
 
-**K1. 2.8.5, Kaufmonat:** `9.2-gwg/erarbeitung.md`, Zeile 63. „Nur die Monate ab dem Kauf“ sagt nicht, dass der Dezember ganz zählt. Die Regel steht in 2.6, 2.6 ist für 2.8 aber weder Voraussetzung noch „hilfreich“. In 2.8.7 steht sie dabei. Im Ersatztext von S1 ist sie ergänzt.
+**K1. 2.8.5, Kaufmonat:** `9.2.08-gwg/erarbeitung.md`, Zeile 63. „Nur die Monate ab dem Kauf“ sagt nicht, dass der Dezember ganz zählt. Die Regel steht in 2.6, 2.6 ist für 2.8 aber weder Voraussetzung noch „hilfreich“. In 2.8.7 steht sie dabei. Im Ersatztext von S1 ist sie ergänzt.
 
-**K2. 2.11.5 B:** `9.2-laufende-kosten/uebungen.md`, Zeile 28. „In der Werkstatt“ heißt im Heft sonst immer Saitgigs eigene Werkstatt (2.5, 2.7, 2.10.3, 2.12). Dann wäre es keine Fremdinstandhaltung. Ersatz: „Ölwechsel beim Lieferwagen im Autohaus“.
+**K2. 2.11.5 B:** `9.2.11-laufende-kosten/uebungen.md`, Zeile 28. „In der Werkstatt“ heißt im Heft sonst immer Saitgigs eigene Werkstatt (2.5, 2.7, 2.10.3, 2.12). Dann wäre es keine Fremdinstandhaltung. Ersatz: „Ölwechsel beim Lieferwagen im Autohaus“.
 
-**K3. 2.12.3, Verweis auf die Formeln:** `9.2-gemischt/erarbeitung.md`, Zeile 24. „Die Formeln stehen im Merkkasten von Abschnitt 2.4.“ Dort stehen nur die Formeln für die kalkulatorischen Zinsen und die Amortisationszeit, die für die Abschreibung steht im Merkkasten 2.3. Ersatz: „Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3.“
+**K3. 2.12.3, Verweis auf die Formeln:** `9.2.12-gemischt/erarbeitung.md`, Zeile 24. „Die Formeln stehen im Merkkasten von Abschnitt 2.4.“ Dort stehen nur die Formeln für die kalkulatorischen Zinsen und die Amortisationszeit, die für die Abschreibung steht im Merkkasten 2.3. Ersatz: „Die Formeln für die Zinsen und die Amortisationszeit stehen im Merkkasten von Abschnitt 2.4, die für die Abschreibung in 2.3.“
 
-**K4. Hilfe 2.10.6 passt nicht zu E:** `9.2-kreislauf/uebungen-hilfen-loesungen.md`, Zeile 5. „Verfolge **jedes Mal** den Weg des Geldes“ führt bei E in die Irre, dort geht es um Aufwand und Gewinn. Ersatz: „Verfolge bei A bis D den Weg des Geldes: Fließt überhaupt etwas, wohin kommt es und wer kann es ausgeben? Überlege bei E, welcher Aufwand wegfällt.“
+**K4. Hilfe 2.10.6 passt nicht zu E:** `9.2.10-kreislauf/uebungen-hilfen-loesungen.md`, Zeile 5. „Verfolge **jedes Mal** den Weg des Geldes“ führt bei E in die Irre, dort geht es um Aufwand und Gewinn. Ersatz: „Verfolge bei A bis D den Weg des Geldes: Fließt überhaupt etwas, wohin kommt es und wer kann es ausgeben? Überlege bei E, welcher Aufwand wegfällt.“
 
 ## Geprüft, ohne Befund
 

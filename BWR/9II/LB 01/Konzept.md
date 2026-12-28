@@ -7,15 +7,15 @@ Jgst. 9 II, ca. 12 Std. Dritte Fassung: Kritik eingearbeitet (`Notes/Antwort auf
 | Nr. | ID | Thema | Erarb. | Übung | Gedruckt | Lösungen | Zeit |
 |---|---|---|---:|---:|---:|---:|---:|
 | | **Bereich „Führung“** | | | | | | |
-| 1 | `9.1-fuehrungsaufgaben` | Aufgaben der Unternehmensführung, Philosophie | 1,25 | 0,5 | 1,75 | 1 | 40 min |
-| 2 | `9.1-leitungssysteme` | Organigramm, Einlinien-, Mehrlinien- und Stabliniensystem | 2,75 | 1,5 | 4,25 | 2,25 | 90 min |
-| 3 | `9.1-fuehrungsstile` | autoritativ und kooperativ | 2 | 1 | 3 | 1,5 | 55 min |
-| 4 | `9.1-fuehrungstechniken` | Management by Exception, Delegation, Objectives | 1 | 0,5 | 1,5 | 1,25 | 35 min |
+| 1 | `9.1.1-fuehrungsaufgaben` | Aufgaben der Unternehmensführung, Philosophie | 1,25 | 0,5 | 1,75 | 1 | 40 min |
+| 2 | `9.1.2-leitungssysteme` | Organigramm, Einlinien-, Mehrlinien- und Stabliniensystem | 2,75 | 1,5 | 4,25 | 2,25 | 90 min |
+| 3 | `9.1.3-fuehrungsstile` | autoritativ und kooperativ | 2 | 1 | 3 | 1,5 | 55 min |
+| 4 | `9.1.4-fuehrungstechniken` | Management by Exception, Delegation, Objectives | 1 | 0,5 | 1,5 | 1,25 | 35 min |
 | | Zusammenfassung „Führung“ | | | | 1 | | 10 min |
 | | **Bereich „Geld des Unternehmers“** | | | | | | |
-| 5 | `9.1-unternehmerlohn` | angemessener Unternehmerlohn, Preisgestaltung | 2 | 1 | 3 | 1,5 | 60 min |
-| 6 | `9.1-privatkonto` | Privatentnahmen und Privateinlagen buchen | 2,5 | 1,5 | 4 | 2,5 | 80 min |
-| 7 | `9.1-privatabschluss` | Konto 3001 P abschließen, Eigenkapitalveränderung | 3,5 | 2 | 5,5 | 3 | 110 min |
+| 5 | `9.1.5-unternehmerlohn` | angemessener Unternehmerlohn, Preisgestaltung | 2 | 1 | 3 | 1,5 | 60 min |
+| 6 | `9.1.6-privatkonto` | Privatentnahmen und Privateinlagen buchen | 2,5 | 1,5 | 4 | 2,5 | 80 min |
+| 7 | `9.1.7-privatabschluss` | Konto 3001 P abschließen, Eigenkapitalveränderung | 3,5 | 2 | 5,5 | 3 | 110 min |
 | | Zusammenfassung „Geld“ | | | | 1 | | 10 min |
 | | **Summe** | | **15** | **8** | **25** | **13** | **490 min** |
 
@@ -85,7 +85,7 @@ Obergrenze 25 gedruckte Seiten (15 + 8 + 2) eingehalten. „Lösungen“ meint d
 - Reihenfolge „Lehrplan“ für die HTML-Auswahl: 1 bis 7, gleich der empfohlenen. Sie löst keine Warnung aus.
 - Jede Einstiegsszene ist aus sich heraus verständlich. Kein Abschnitt verweist im Text auf einen anderen.
 - Ein Überleitungssatz am Ende erscheint nur, wenn der vorgesehene nächste Abschnitt direkt folgt.
-- Echte Voraussetzung gibt es nur eine: `9.1-privatkonto` vor `9.1-privatabschluss`. „Empfohlen“ löst keine Warnung aus.
+- Echte Voraussetzung gibt es nur eine: `9.1.6-privatkonto` vor `9.1.7-privatabschluss`. „Empfohlen“ löst keine Warnung aus.
 
 ## 4 Textthemen für Alleinlerner
 
@@ -168,7 +168,7 @@ Saldo 35.000,00 € (Entnahmen überwiegen). EK 31.12.: 312.000,00 + 100.000,00 
 
 E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). „Vorwissen“ sind frühere Jahrgangsstufen, dafür gibt es keine IDs und keine Warnung.
 
-### 6.1 `9.1-fuehrungsaufgaben` – Was macht eigentlich ein Chef?
+### 6.1 `9.1.1-fuehrungsaufgaben` – Was macht eigentlich ein Chef?
 
 - **Voraussetzungen:** keine. **Umfang:** E 1,25 · Ü 0,5 · L 1. **Zeit:** 40 min.
 - **Problem:** Ben: „Jakob baut keine einzige Gitarre. Was macht der eigentlich?“ Auf Jakobs Schreibtisch liegen fünf Zettel zu einem neuen Modell, völlig durcheinander.
@@ -188,7 +188,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Erzwungener Platz:** Zeitleiste, Soll-Ist-Rechnung.
 - **AP-Verweis:** keiner (2023–2025 nicht geprüft). **Verknüpfung:** Unternehmensziele (7.2).
 
-### 6.2 `9.1-leitungssysteme` – Wer sagt wem, was zu tun ist?
+### 6.2 `9.1.2-leitungssysteme` – Wer sagt wem, was zu tun ist?
 
 - **Voraussetzungen:** keine. **Umfang:** E 2,75 · Ü 1,5 · L 2,25. **Zeit:** 90 min.
 - **Problem:** Einer Gitarrenbauerin gehen die Saiten aus, sie fragt nach dem Liefertermin. Die Antwort kommt erst am Nachmittag, weil jede Frage über Jakob läuft (Fall geändert nach Rückmeldung vom 25.12.2026).
@@ -208,7 +208,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Erzwungener Platz:** ein großes Organigramm, Zähltabelle, Vergleichstabelle. Das kleine Organigramm zum Stab ist fertig gezeichnet.
 - **AP-Verweise:** AP 2023 NT 2.2 · AP 2024 NT 6.1.1, 6.1.2, 6.1.3. **Verknüpfung:** Einzelunternehmen (7.2).
 
-### 6.3 `9.1-fuehrungsstile` – Allein entscheiden oder gemeinsam?
+### 6.3 `9.1.3-fuehrungsstile` – Allein entscheiden oder gemeinsam?
 
 - **Voraussetzungen:** keine. **Umfang:** E 2 · Ü 1 · L 1,5. **Zeit:** 55 min.
 - **Problem:** 30 frisch lackierte Bässe „Tiefgang“ in Nachtblau matt müssen nachlackiert werden, 45,00 € je Stück. Eine Gitarrenbauerin: „Das hätte ich euch vorher sagen können. Mich hat keiner gefragt.“
@@ -224,9 +224,9 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Erzwungener Platz:** Vergleichstabelle, Balken, erster „da“-Satz.
 - **AP-Verweise:** AP 2023 HT 3.4.3 · AP 2023 NT 2.1 · AP 2024 HT 2.1.3 · AP 2024 NT 6.2 · AP 2025 HT 3.3.1. **Verknüpfung:** Stellenanzeige (8.5).
 
-### 6.4 `9.1-fuehrungstechniken` – Abgeben, aber wie?
+### 6.4 `9.1.4-fuehrungstechniken` – Abgeben, aber wie?
 
-- **Voraussetzungen:** keine (empfohlen nach `9.1-fuehrungsstile`). **Umfang:** E 1 · Ü 0,5 · L 1,25. **Zeit:** 35 min.
+- **Voraussetzungen:** keine (empfohlen nach `9.1.3-fuehrungsstile`). **Umfang:** E 1 · Ü 0,5 · L 1,25. **Zeit:** 35 min.
 - **Problem:** Jakob will abends zu Lottes Auftritt, aber fünf Anfragen warten auf seine Antwort. Drei Abmachungen sollen das künftig verhindern.
 - **Weg: Abmachungen zeigen, Unterschied selbst finden.** Die englischen Namen kann man nicht herleiten, den Unterschied schon.
   1. Drei Zettel nebeneinander:
@@ -256,7 +256,7 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - Drei Techniken als drei Zeilen: Grenze, Bereich, Ziel. Dieser Block entfällt, wenn 6.4 abgewählt ist.
 - Beide Musterantworten mit „da“.
 
-### 6.5 `9.1-unternehmerlohn` – Ist Jakob mit 100.000,00 € Gewinn reich?
+### 6.5 `9.1.5-unternehmerlohn` – Ist Jakob mit 100.000,00 € Gewinn reich?
 
 - **Voraussetzungen:** keine. Vorwissen: Gewinn (7.5), Eigenkapital (7.4), Einzelunternehmen und Haftung (7.2), Kalkulation (8.4). **Umfang:** E 2 · Ü 1 · L 1,5. **Zeit:** 60 min.
 - **Problem:** Lotte: „100.000 Euro Gewinn! Dann können wir die Riff One doch billiger machen.“ Die Konkurrenz verlangt 600,00 € netto, Saitgig 640,00 € netto.
@@ -278,9 +278,9 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Erzwungener Platz:** Existenzsicherung, Aufteilung, Preisrechnung.
 - **AP-Verweis:** keiner. 2024 HT 3.1.3 und 2024 NT 7.2.3 brauchen Stoff aus LB 10. **Verknüpfung:** Eigenkapitalrentabilität (10.2), kalkulatorische Kosten (10.3).
 
-### 6.6 `9.1-privatkonto` – Darf der Urlaub vom Geschäftskonto bezahlt werden?
+### 6.6 `9.1.6-privatkonto` – Darf der Urlaub vom Geschäftskonto bezahlt werden?
 
-- **Voraussetzungen:** keine (empfohlen nach `9.1-unternehmerlohn`). Vorwissen: passive Bestandskonten, Aufwand und Ertrag, Vorsteuer (7.4, 7.5). **Umfang:** E 2,5 · Ü 1,5 · L 2,5. **Zeit:** 80 min.
+- **Voraussetzungen:** keine (empfohlen nach `9.1.5-unternehmerlohn`). Vorwissen: passive Bestandskonten, Aufwand und Ertrag, Vorsteuer (7.4, 7.5). **Umfang:** E 2,5 · Ü 1,5 · L 2,5. **Zeit:** 80 min.
 - **Problem:** Aylin bucht den Kontoauszug und stockt bei „Reisebüro, Familie Seite, 1.800,00 €“. Ben: „Kosten halt. Reisekosten.“ (Der Urlaub zählt nicht zu den Jahreszahlen.)
 - **Weg: selbst erschließen bis zur Kontenseite, erste Buchung geführt.**
   1. Bens Vorschlag durchrechnen: Gewinn 100.000,00 → 98.200,00 €. Hat Saitgig schlechter gewirtschaftet? Nein. Also kein Aufwand, obwohl das Geld weg ist.
@@ -298,9 +298,9 @@ E = Erarbeitung, Ü = Übungen (gedruckt), L = Hilfen und Lösungen (digital). �
 - **Erzwungener Platz:** Raster, drei Buchungssätze der Erarbeitung.
 - **AP-Verweise:** AP 2024 NT 6.3.1, 6.3.2. **Verknüpfung:** Einkommensteuer (8.6), Betriebsversicherung (LB 02), Privateinlage als Eigenfinanzierung (LB 03).
 
-### 6.7 `9.1-privatabschluss` – Hat sich Miriam verrechnet?
+### 6.7 `9.1.7-privatabschluss` – Hat sich Miriam verrechnet?
 
-- **Voraussetzungen:** `9.1-privatkonto`. Vorwissen: Abschluss über `8020 GUV` und `8010 SBK` (7.5, 8.1). **Umfang:** E 3,5 · Ü 2 · L 3. **Zeit:** 110 min in zwei Teilen (50 + 60).
+- **Voraussetzungen:** `9.1.6-privatkonto`. Vorwissen: Abschluss über `8020 GUV` und `8010 SBK` (7.5, 8.1). **Umfang:** E 3,5 · Ü 2 · L 3. **Zeit:** 110 min in zwei Teilen (50 + 60).
 - **Problem:** Jakob: „312.000,00 € Eigenkapital am Anfang, 100.000,00 € Gewinn. Miriam schreibt aber nur 377.000,00 € in die Bilanz. Hat sie sich verrechnet?“
 - **Weg: Fall 1 geführt, Schema selbst erschließen, Fall 2 selbst.** Eine Rechnung in drei Formen: Konto, Schema, Rückrechnung.
 

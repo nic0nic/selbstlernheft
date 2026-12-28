@@ -64,6 +64,6 @@ Alle 17 Teilaufgaben (Lernbereich 9.5 im Skill `bwr-ap-lehrplan-mapping`) mit L�
 
 ## 4. Rechnen
 
-- Alle Betr채ge mit Python (Decimal, kaufm채nnisch gerundet) nachgerechnet. Zinsen 30/360, der erste Tag z채hlt nicht, der letzte z채hlt (wie `9.3-zinsrechnung`).
+- Alle Betr채ge mit Python (Decimal, kaufm채nnisch gerundet) nachgerechnet. Zinsen 30/360, der erste Tag z채hlt nicht, der letzte z채hlt (wie `9.3.04-zinsrechnung`).
 - Der Basiszinssatz 2,00 % ist eine Annahme nahe am Wert ab 01.01.2027 und ergibt glatte Verzugszinsen.
 - Firmennamen: Websuche am 23.12.2026 ohne Treffer. Das Handelsregister ist nicht gepr체ft.

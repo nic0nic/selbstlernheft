@@ -22,7 +22,7 @@ Schwere: **blockiert** = allein mit dem Heft nicht sicher lösbar. **stört** = 
 
 ### Blockiert
 
-**1. `9.1-privatkonto/erarbeitung.md`, 1.6.4 a) und b)**
+**1. `9.1.6-privatkonto/erarbeitung.md`, 1.6.4 a) und b)**
 "`2800 BK` ist ein aktives Bestandskonto. Es steht im ___."
 Ich weiß nicht mehr, wo ein aktives Konto abnimmt, und auch nicht, was im Buchungssatz vor und hinter "an" steht. Im Heft steht es nirgends, nur in Hilfe 1.6.5. Das gilt dann auch für 1.6.5 bis 1.6.9, 1.7 und LB 02.
 Neu, vor Aufgabe 1.6.4:
@@ -33,7 +33,7 @@ Neu, vor Aufgabe 1.6.4:
 
 ### Stört
 
-**2. `9.1-privatabschluss/erarbeitung.md`, 1.7.2**
+**2. `9.1.7-privatabschluss/erarbeitung.md`, 1.7.2**
 "Schreibe das Gegenkonto davor"
 "Gegenkonto" kenne ich nicht sicher. Erklärt wird es erst in LB 02, Hilfe 2.7.3.
 Neu: "Schreibe vor jeden Betrag das **Gegenkonto**, also das andere Konto aus dem Buchungssatz. Du erkennst es an der Spalte „Weg“."
@@ -58,21 +58,21 @@ Neu, nach "Aus + wird –, aus – wird +.": "Mit kleinen Zahlen: 10 + ▢ – 3
 Nach Teil A will ich dann nicht mehr. Teil B rechnet außerdem die 35.000 und 377.000 noch mehrmals.
 Neu: "Teil B dauert ungefähr 60 Minuten, nach Aufgabe 1.7.8 kannst du noch einmal Pause machen." Dazu nach 1.7.8 eine Pausenzeile: "**Jakobs Frage ist geklärt.** 1.7.9 und 1.7.10 üben zwei Sonderfälle."
 
-**7. `9.1-privatabschluss/uebungen.md`, 1.7.14**
+**7. `9.1.7-privatabschluss/uebungen.md`, 1.7.14**
 "den Buchungssatz, mit dem der Erfolg auf das Eigenkapital gebucht wird"
 "Erfolg" heißt für mich Gewinn. Herauskommt aber ein Verlust.
 Neu: "Bilde den Buchungssatz, mit dem der Gewinn oder Verlust auf das Eigenkapital gebucht wird."
 
-**8. `9.1-privatkonto/uebungen.md`, 1.6.7**
+**8. `9.1.6-privatkonto/uebungen.md`, 1.6.7**
 "09.03. | Musikhaus Notenschlüssel OHG | Zahlung unserer Rechnung | 3.808,00"
 Wessen Rechnung? "unserer" schreibt der Zahler, also klingt es, als hätten wir bezahlt. Der Betrag ist aber positiv.
 Neu: "Ihre Rechnung an uns, vielen Dank"
 
-**9. `9.1-leitungssysteme/erarbeitung.md`, 1.2.2 c)**
+**9. `9.1.2-leitungssysteme/erarbeitung.md`, 1.2.2 c)**
 Der Fall fragt nach fast fünf Stunden, am Ende stehen 6 Pfeile und 90 Minuten. Warum es fünf Stunden waren, sagt niemand.
 Neu, nach der Rechnung: "Bei jedem Pfeil muss die Frage warten, bis jemand Zeit hat. So werden aus drei Metern fünf Stunden."
 
-**10. `9.1-fuehrungstechniken/erarbeitung.md`, Merkkasten**
+**10. `9.1.4-fuehrungstechniken/erarbeitung.md`, Merkkasten**
 "Schafft es Jakob zum Konzert?" wird nie beantwortet.
 Neu, erster Satz: "**Jakob schafft es zum Konzert: Nur zwei von fünf Anfragen muss er selbst beantworten.** Mit guten Abmachungen muss der Chef nur noch wenig entscheiden."
 
@@ -83,15 +83,15 @@ Neu unter "Geld des Unternehmers": "Die Führung ist geschafft. Jetzt: Wovon leb
 
 ### Klein
 
-**12. `9.1-unternehmerlohn/erarbeitung.md`, 1.5.5:** "(ohne Skonto und Rabatt gerechnet)" verunsichert. Neu: "(Nachlässe für Kunden lassen wir hier weg)".
+**12. `9.1.5-unternehmerlohn/erarbeitung.md`, 1.5.5:** "(ohne Skonto und Rabatt gerechnet)" verunsichert. Neu: "(Nachlässe für Kunden lassen wir hier weg)".
 
 **13. ebenda, 1.5.6:** Dass der Gewinn um genau 44.000 sinkt, ist nicht selbstverständlich. Ergänzen nach "1.100 Stück im Jahr.": "Die Kosten bleiben gleich."
 
-**14. `9.1-fuehrungsstile/erarbeitung.md`, 1.3.5:** A und C gehören beide nach links, "an die passende Stelle" klingt nach drei verschiedenen. Ergänzen: "Zwei dürfen nebeneinander stehen."
+**14. `9.1.3-fuehrungsstile/erarbeitung.md`, 1.3.5:** A und C gehören beide nach links, "an die passende Stelle" klingt nach drei verschiedenen. Ergänzen: "Zwei dürfen nebeneinander stehen."
 
-**15. `9.1-leitungssysteme/erarbeitung.md`, Merkkasten:** "Dienstwege" kommt neu. Neu: "kurze Dienstwege (Wege für Fragen und Weisungen)".
+**15. `9.1.2-leitungssysteme/erarbeitung.md`, Merkkasten:** "Dienstwege" kommt neu. Neu: "kurze Dienstwege (Wege für Fragen und Weisungen)".
 
-**16. `9.1-privatabschluss/uebungen.md`, Ende:** Kein Abschluss des Lernbereichs. Ergänzen: "**Geschafft!** Du kannst Jakob jetzt erklären, wohin sein Gewinn geht."
+**16. `9.1.7-privatabschluss/uebungen.md`, Ende:** Kein Abschluss des Lernbereichs. Ergänzen: "**Geschafft!** Du kannst Jakob jetzt erklären, wohin sein Gewinn geht."
 
 ## LB 02
 
@@ -106,7 +106,7 @@ Neu unter "Geld des Unternehmers": "Die Führung ist geschafft. Jetzt: Wovon leb
 
 ### Blockiert
 
-**1. `9.2-abschreibung-buchen/erarbeitung.md`, 2.7.1**
+**1. `9.2.07-abschreibung-buchen/erarbeitung.md`, 2.7.1**
 "Auf einem Aufwandskonto kommt ein Aufwand dazu. Soll/Haben"
 Ich rate. Dass Aufwand im Soll steht, steht weder hier noch vorher in LB 02 (Hilfe 2.7.1 erklärt nur das Bestandskonto). 2.7.2 bis 2.7.4 hängen daran.
 Neu, als Kasten vor 2.7.1 (nötig auch, wenn LB 02 allein gewählt wird):
@@ -117,29 +117,29 @@ Neu, als Kasten vor 2.7.1 (nötig auch, wenn LB 02 allein gewählt wird):
 
 Dann wird 2.7.1 zum Nachschlagen. Das ist in Ordnung.
 
-**2. `9.2-gwg/erarbeitung.md`, 2.8.3 A (auch Übung 2.8.8)**
+**2. `9.2.08-gwg/erarbeitung.md`, 2.8.3 A (auch Übung 2.8.8)**
 "Bandschleifer, 821,10 € mit 19 % Umsatzsteuer"
 Ich ziehe 19 % von 821,10 ab und bekomme 665,09. Der richtige Weg steht nur in Hilfe 2.8.3.
 Neu, nach "und für ein Stück.": "Ist die Umsatzsteuer schon enthalten, sind das 119 %. Beispiel: 238,00 € : 1,19 = 200,00 €."
 
 ### Stört
 
-**3. `9.2-kauf-buchen/erarbeitung.md`, 2.5.3**
+**3. `9.2.05-kauf-buchen/erarbeitung.md`, 2.5.3**
 "Beim Einkauf von Werkstoffen auf Ziel buchst du ..."
 "Auf Ziel" und "4400 VE" kenne ich nicht sicher. Ein Beispiel hilft mehr als der Satz.
 Neu: "**Auf Ziel** heißt: Saitgig bezahlt erst später und hat bis dahin Verbindlichkeiten (`4400 VE`). So buchst du Holz für 100,00 € netto: `6000 AWR` 100,00 und `2600 VORST` 19,00 an `4400 VE` 119,00. Bei einer Anlage steht statt des Aufwandskontos das Konto der Anlage."
 
-**4. `9.2-abschreibung-buchen/erarbeitung.md`, vor 2.7.3**
+**4. `9.2.07-abschreibung-buchen/erarbeitung.md`, vor 2.7.3**
 "über `8010 SBK`, Aufwandskonten über `8020 GUV`"
 "wie in der 7. Klasse" hilft mir nicht, die habe ich verpasst.
 Neu: "Am Jahresende schließt du die Konten ab. Der Saldo (Unterschied der Seiten) eines Bestandskontos geht auf `8010 SBK` (Schlussbilanzkonto), der eines Aufwandskontos auf `8020 GUV` (Gewinn und Verlust)."
 
-**5. `9.2-laufende-kosten/erarbeitung.md`, Merkkasten; `uebungen.md`, 2.11.5 B**
+**5. `9.2.11-laufende-kosten/erarbeitung.md`, Merkkasten; `uebungen.md`, 2.11.5 B**
 "Ölwechsel beim Lieferwagen"
 Gelernt habe ich nur Reparatur. Dass Wartung auch auf `6160 FRI` kommt, steht erst in der Zusammenfassung des Bereichs.
 Neu im Merkkasten: "**Was eine Anlage nur erhält (Reparatur und Wartung: `6160 FRI`), mietet oder versichert, ist Aufwand.**"
 
-**6. `9.2-investitionsrechnung/erarbeitung.md`, 2.4.7 b)**
+**6. `9.2.04-investitionsrechnung/erarbeitung.md`, 2.4.7 b)**
 "Berechne genauso, nach wie vielen Jahren die AK ... wieder da sind."
 Das Wort "Amortisationszeit" kommt erst im Merkkasten, und ab 2.4.12 wird es vorausgesetzt.
 Neu: "... wieder da sind. Diese Zeit heißt **Amortisationszeit**."
@@ -149,7 +149,7 @@ Neu: "... wieder da sind. Diese Zeit heißt **Amortisationszeit**."
 Zwei lange Schritte in einem Block, ich lese ihn dreimal.
 Neu: "Am Anfang stecken 80.000,00 € in der Fräse, am Ende nichts mehr. Die Verkaufspreise bringen das Geld nach und nach zurück. Die Zinsen rechnet man deshalb vom **Durchschnitt**. Das ist der Betrag nach der halben Zeit."
 
-**8. `9.2-kauf-buchen/erarbeitung.md`, 2.5.1 b)**
+**8. `9.2.05-kauf-buchen/erarbeitung.md`, 2.5.1 b)**
 "Vergleiche ① mit dem Listenpreis."
 Das habe ich gerade in 2.2.4 geklärt, und die 80.000 rechne ich zum dritten Mal. Zäh.
 Neu: 2.5.1 b) samt Linie streichen.
@@ -161,28 +161,28 @@ Neu, je ein erster Punkt im Kasten:
 "Die Fräse ist ausgesucht. Jetzt: kaufen, buchen, am 31.12. abschreiben. Zum Schluss: Was ist mit Kleinigkeiten?"
 "Rund um Anlagen: ein Gebäude kaufen, das Geld für Ersatz, laufende Kosten. Am Ende ein Auftrag mit allem."
 
-**10. `9.2-anschaffungskosten/erarbeitung.md`, Fall**
+**10. `9.2.02-anschaffungskosten/erarbeitung.md`, Fall**
 "Jakob ersetzt zuerst die alte Fräse."
 In 2.1.6 habe ich vielleicht die Absauganlage vorgeschlagen. Mein Vorschlag verpufft.
 Neu: "Du hattest die Wahl, Jakob hat sich so entschieden: Zuerst wird die alte Fräse ersetzt, ohne sie steht die Werkstatt. Die Absauganlage kommt am Ende des Heftteils." (Der Verweis stimmt: 2.12.)
 
-**11. `9.2-investitionsrechnung/erarbeitung.md`, Teil B**
+**11. `9.2.04-investitionsrechnung/erarbeitung.md`, Teil B**
 Nach Teil A folgen wieder zwei Tabellen mit fast denselben Zahlen. Ein Zwischenerfolg fehlt.
 Neu, vor der Pause: "**Geschafft:** Die billigere Fräse ist in Wahrheit die teurere. Hattest du richtig getippt?"
 
-**12. `9.2-gemischt/erarbeitung.md`, Ende**
+**12. `9.2.12-gemischt/erarbeitung.md`, Ende**
 Nach dem Selbsttest hört der Lernbereich einfach auf.
 Neu: "**Geschafft!** Du hast eine Anlage vom Wunschzettel bis in die Bilanz begleitet. Bei acht oder mehr richtigen Sätzen sitzt der Stoff."
 
 ### Klein
 
-**13. `9.2-anschaffungskosten/erarbeitung.md`, Merkkasten:** "Rabatt, Skonto", Skonto ist nie erklärt. Neu: "Rabatt, Skonto (Nachlass für schnelles Zahlen)".
+**13. `9.2.02-anschaffungskosten/erarbeitung.md`, Merkkasten:** "Rabatt, Skonto", Skonto ist nie erklärt. Neu: "Rabatt, Skonto (Nachlass für schnelles Zahlen)".
 
-**14. `9.2-anschaffungskosten/uebungen.md`, 2.2.5:** "Überführung" ergänzen: "Überführung (Transport zu Saitgig) 900,00 €".
+**14. `9.2.02-anschaffungskosten/uebungen.md`, 2.2.5:** "Überführung" ergänzen: "Überführung (Transport zu Saitgig) 900,00 €".
 
-**15. `9.2-investitionsrechnung/erarbeitung.md`, 2.4.6:** Die 63.200,00 € stehen nur im Bild. Neu vor dem Bild: "Angenommen, die Kunden zahlen für das Fräsen 63.200,00 € im Jahr. Bei Angebot 1 verteilt sich das Geld so:"
+**15. `9.2.04-investitionsrechnung/erarbeitung.md`, 2.4.6:** Die 63.200,00 € stehen nur im Bild. Neu vor dem Bild: "Angenommen, die Kunden zahlen für das Fräsen 63.200,00 € im Jahr. Bei Angebot 1 verteilt sich das Geld so:"
 
-**16. `9.2-gwg/erarbeitung.md`, 2.8.4:** "trage Gegenkonto und Betrag ein": Das Gegenkonto ist nur im Einleitungstext genannt. Neu: "... und trage rechts das Aufwandskonto und den Betrag ein."
+**16. `9.2.08-gwg/erarbeitung.md`, 2.8.4:** "trage Gegenkonto und Betrag ein": Das Gegenkonto ist nur im Einleitungstext genannt. Neu: "... und trage rechts das Aufwandskonto und den Betrag ein."
 
 ## Umgesetzt (25.12.2026, Paula)
 

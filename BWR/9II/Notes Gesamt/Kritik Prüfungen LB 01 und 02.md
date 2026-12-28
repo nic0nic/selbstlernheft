@@ -1,6 +1,6 @@
 # Kritik: Prüfungen LB 01 und 02
 
-Viktor, Fachprüfer, 25.12.2026. Geprüft: `9.1-pruefung` (1.8) und `9.2-pruefung` (2.13) mit `bereich-pruefung.md`, `pruefung-organigramm.svg` und `pruefung-holz.svg` (Arbeitsstand, noch nicht committet). Nichts geändert. „Angabe“ ist `uebungen.md`, „Lösung“ ist `uebungen-hilfen-loesungen.md`.
+Viktor, Fachprüfer, 25.12.2026. Geprüft: `9.1.8-pruefung` (1.8) und `9.2.13-pruefung` (2.13) mit `bereich-pruefung.md`, `pruefung-organigramm.svg` und `pruefung-holz.svg` (Arbeitsstand, noch nicht committet). Nichts geändert. „Angabe“ ist `uebungen.md`, „Lösung“ ist `uebungen-hilfen-loesungen.md`.
 
 **Urteil:** Alle Ergebnisse, Buchungssätze und Punkte stimmen. Anspruch und Operatoren passen zur AP, der Stoff bleibt im Rahmen. **0 Fehler, 5 Sollte, 6 Kleinigkeiten.** Am wichtigsten ist S1: Dort streicht sich ein Schüler sonst eine vertretbare Buchung an.
 

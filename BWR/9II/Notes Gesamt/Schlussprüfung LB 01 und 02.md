@@ -12,7 +12,7 @@ Keine.
 
 **S1. 2.7.7: ① und ② stehen für andere Beträge als vorher im selben Abschnitt**
 
-`LB 02/Heft/9.2-abschreibung-buchen/uebungen.md`, Zeile 4 und 7, dazu `uebungen-hilfen-loesungen.md`, Lösung 2.7.7 b).
+`LB 02/Heft/9.2.07-abschreibung-buchen/uebungen.md`, Zeile 4 und 7, dazu `uebungen-hilfen-loesungen.md`, Lösung 2.7.7 b).
 
 `bereich-jahresende.md` sagt: „Überall, wo im selben Abschnitt wieder ① steht, gehört derselbe Betrag hin.“ In 2.7.2 und 2.7.3 ist ① = 12.000,00 € und ② = 68.000,00 € (CNC-Fräse). In 2.7.7 ist ① = 2.500,00 € und ② = 33.500,00 € (Kombi). Bei „Nenne den Restbuchwert ②“ müsste der Schüler nach der Regel 68.000,00 € hinschreiben.
 
@@ -33,7 +33,7 @@ Alle anderen Kreiszahlen in LB 01 und LB 02 halten die Regel ein.
 
 **S2. 2.4.11 b): „Übersicht“ meint zwei verschiedene Tabellen**
 
-`LB 02/Heft/9.2-investitionsrechnung/uebungen.md`, Aufgabe 11, und `uebungen-hilfen-loesungen.md`, Zeile mit „Typische Fehler“.
+`LB 02/Heft/9.2.04-investitionsrechnung/uebungen.md`, Aufgabe 11, und `uebungen-hilfen-loesungen.md`, Zeile mit „Typische Fehler“.
 
 Teil a) nennt die Kostentabelle „Übersicht“ („Ergänze die Übersicht“, Kasten „Eine halb fertige Übersicht“). Teil b) verlangt „zwei Gründe aus der Übersicht“ und meint die Tabelle darunter. Wer aus der Kostentabelle „A kostet 250,00 € weniger“ nimmt (49.500,00 – 49.250,00), hat die Aufgabe wörtlich erfüllt. Die Lösung sagt ihm aber: „es steht aber nicht in der Übersicht“. Das stimmt so nicht.
 
@@ -55,10 +55,10 @@ Regel in `CLAUDE.md`: Merkkästen, die man für eine Aufgabe braucht, tragen `br
 
 | Datei in `LB 01/Heft/` | Was nur im Kasten steht | Kopfzeile alt | Kopfzeile neu |
 |---|---|---|---|
-| `9.1-leitungssysteme/erarbeitung.md`, Zeile 74 | Die Namen „Stabliniensystem“ und „Stabsstelle“, Zählen der Ebenen ohne Stab | `[!MERKE\|zusammen\|klasse=drittel]` | `[!MERKE\|zusammen\|klasse=drittel\|braucht=1.2.8, 1.2.10]` |
-| `9.1-unternehmerlohn/erarbeitung.md`, Zeile 91 | nicht gebucht, kein Aufwand, steigt mit der Verantwortung | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.5.10]` |
-| `9.1-privatkonto/erarbeitung.md`, Zeile 86 | Einkommen- und Kirchensteuer sind privat, keine Vorsteuer bei privaten Käufen | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.6.7, 1.6.9]` |
-| `9.1-privatabschluss/erarbeitung.md`, Zeile 171 | Buchung bei Verlust. 1.7.13 und 1.7.14 verlangen ausdrücklich „das Schema aus dem Merkkasten“ | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.7.13, 1.7.14]` |
+| `9.1.2-leitungssysteme/erarbeitung.md`, Zeile 74 | Die Namen „Stabliniensystem“ und „Stabsstelle“, Zählen der Ebenen ohne Stab | `[!MERKE\|zusammen\|klasse=drittel]` | `[!MERKE\|zusammen\|klasse=drittel\|braucht=1.2.8, 1.2.10]` |
+| `9.1.5-unternehmerlohn/erarbeitung.md`, Zeile 91 | nicht gebucht, kein Aufwand, steigt mit der Verantwortung | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.5.10]` |
+| `9.1.6-privatkonto/erarbeitung.md`, Zeile 86 | Einkommen- und Kirchensteuer sind privat, keine Vorsteuer bei privaten Käufen | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.6.7, 1.6.9]` |
+| `9.1.7-privatabschluss/erarbeitung.md`, Zeile 171 | Buchung bei Verlust. 1.7.13 und 1.7.14 verlangen ausdrücklich „das Schema aus dem Merkkasten“ | `[!MERKE\|zusammen]` | `[!MERKE\|zusammen\|braucht=1.7.13, 1.7.14]` |
 
 Die `\|` sind nur wegen dieser Tabelle maskiert, in der Datei steht ein einfaches `|`.
 
@@ -66,7 +66,7 @@ Die `\|` sind nur wegen dieser Tabelle maskiert, in der Datei steht ein einfache
 
 **K1. Lösung 2.8.6: Der typische Fehler ist nicht nachvollziehbar**
 
-`LB 02/Heft/9.2-gwg/uebungen-hilfen-loesungen.md`. 640,00 € liegen unter 800,00 €. Auch wer beide Stühle zusammenrechnet, kommt also auf `0890 GWG`. Die Begründung erklärt den Fehler nicht.
+`LB 02/Heft/9.2.08-gwg/uebungen-hilfen-loesungen.md`. 640,00 € liegen unter 800,00 €. Auch wer beide Stühle zusammenrechnet, kommt also auf `0890 GWG`. Die Begründung erklärt den Fehler nicht.
 
 Alt:
 > **Typischer Fehler:** Die 640,00 € für beide Stühle auf `0870 BGA`, weil 640,00 nahe an der Grenze wirkt. Es zählt der Preis für **einen** Stuhl.
@@ -76,7 +76,7 @@ Neu:
 
 **K2. 2.10.7: Die Trockenkammer hält 5 Jahre, in 2.3.7 sind es 16**
 
-`LB 02/Heft/9.2-kreislauf/uebungen.md`, Zeile 12 und 13. In 2.3.7 wird eine Trockenkammer mit 6,25 % abgeschrieben, also 100 : 6,25 = 16 Jahre. Die Rechnungen stimmen beide, nur passen die Angaben nicht zusammen. Am einfachsten bekommt 2.10.7 eine andere Anlage, die Beträge bleiben (30.000,00 : 5 = 6.000,00 €, davon 30 % = 1.800,00 €).
+`LB 02/Heft/9.2.10-kreislauf/uebungen.md`, Zeile 12 und 13. In 2.3.7 wird eine Trockenkammer mit 6,25 % abgeschrieben, also 100 : 6,25 = 16 Jahre. Die Rechnungen stimmen beide, nur passen die Angaben nicht zusammen. Am einfachsten bekommt 2.10.7 eine andere Anlage, die Beträge bleiben (30.000,00 : 5 = 6.000,00 €, davon 30 % = 1.800,00 €).
 
 Alt:
 > Steuern bei der Trockenkammer
@@ -92,7 +92,7 @@ Dazu die Überschrift in `uebungen-hilfen-loesungen.md`: „Lösung 2.10.7 Trock
 
 **K3. Hilfe 2.6.9: falsches Wort**
 
-`LB 02/Heft/9.2-zeitanteilig/uebungen-hilfen-loesungen.md`. „Vom Ende“ klingt, als solle man ab dort zählen. Gemeint sind die 5 + 5 · 12 = 65 Monate bis dahin.
+`LB 02/Heft/9.2.06-zeitanteilig/uebungen-hilfen-loesungen.md`. „Vom Ende“ klingt, als solle man ab dort zählen. Gemeint sind die 5 + 5 · 12 = 65 Monate bis dahin.
 
 Alt:
 > Zähle wie in Aufgabe 2.6.6, wie viele Monate vom Ende des sechsten Kalenderjahrs schon verbraucht sind.
@@ -102,11 +102,11 @@ Neu:
 
 **K4. 1.2.10: Der Buchstabe E ist doppelt belegt**
 
-`LB 01/Heft/9.1-leitungssysteme/uebungen.md`, Aufgabe 10. **E** ist das Einliniensystem und zugleich die fünfte Aussage. Auf dem Block steht dann „C: E“ und „E: S“. Die Aussagen besser mit **1** bis **5** statt **A** bis **E** bezeichnen, ebenso in der Tabelle der Lösung 1.2.10.
+`LB 01/Heft/9.1.2-leitungssysteme/uebungen.md`, Aufgabe 10. **E** ist das Einliniensystem und zugleich die fünfte Aussage. Auf dem Block steht dann „C: E“ und „E: S“. Die Aussagen besser mit **1** bis **5** statt **A** bis **E** bezeichnen, ebenso in der Tabelle der Lösung 1.2.10.
 
 **K5. Lösung 2.7.7 b): Das Gegenkonto der AK ist nicht angegeben**
 
-`LB 02/Heft/9.2-abschreibung-buchen/uebungen-hilfen-loesungen.md`. Im T-Konto steht `4400 VE` im Soll. Die Aufgabe sagt aber nicht, wie der Kombi bezahlt wurde. Wer `2800 BK` schreibt, hält das für einen Fehler.
+`LB 02/Heft/9.2.07-abschreibung-buchen/uebungen-hilfen-loesungen.md`. Im T-Konto steht `4400 VE` im Soll. Die Aufgabe sagt aber nicht, wie der Kombi bezahlt wurde. Wer `2800 BK` schreibt, hält das für einen Fehler.
 
 Neu, unter dem T-Konto:
 > Vor den 36.000,00 € darf auch `2800 BK` stehen. Die Aufgabe sagt nicht, wie der Kombi bezahlt wurde.

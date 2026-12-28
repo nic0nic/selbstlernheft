@@ -108,10 +108,10 @@ Viktor, 24.12.2026. Geprüft: Quellen und PDFs vom 24.12., 09:26 Uhr (13 Seiten 
 
 | Datei | Stelle | Änderung |
 |---|---|---|
-| `9.1-unternehmerlohn/hilfen-loesungen.md` | Lösung 1.5.3, 1.5.4, 1.5.5 | bei ① und ② die Aufgabe ergänzt, aus der die Zahl stammt |
-| `9.1-privatabschluss/hilfen-loesungen.md` | Lösung 1.7.8 | bei ② und ③ „aus Aufgabe 1.7.3“ ergänzt |
-| `9.1-unternehmerlohn/erarbeitung.md` | 1.5.5 | ② fehlte am Rechenfeld |
-| `9.1-privatabschluss/uebungen-hilfen-loesungen.md` | Hilfe und Lösung 1.7.14 | Kurztitel „Gestiegen und trotzdem schlecht?“ verriet den Verlust, jetzt „Bens Aussage prüfen“ |
+| `9.1.5-unternehmerlohn/hilfen-loesungen.md` | Lösung 1.5.3, 1.5.4, 1.5.5 | bei ① und ② die Aufgabe ergänzt, aus der die Zahl stammt |
+| `9.1.7-privatabschluss/hilfen-loesungen.md` | Lösung 1.7.8 | bei ② und ③ „aus Aufgabe 1.7.3“ ergänzt |
+| `9.1.5-unternehmerlohn/erarbeitung.md` | 1.5.5 | ② fehlte am Rechenfeld |
+| `9.1.7-privatabschluss/uebungen-hilfen-loesungen.md` | Hilfe und Lösung 1.7.14 | Kurztitel „Gestiegen und trotzdem schlecht?“ verriet den Verlust, jetzt „Bens Aussage prüfen“ |
 | `bereich-geld.md` | erster Punkt | „Alle Aufgaben“ stimmte nicht (Musikladen, Tonstudio, Laden der Schwester), jetzt „Fast alle“ |
 | `Konzept.md` | 6.7 und Zusammenfassung „Geld“ | ein Schema statt „vorwärts und rückwärts“ |
 

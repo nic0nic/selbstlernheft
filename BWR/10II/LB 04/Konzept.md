@@ -87,7 +87,7 @@ Alles ist Schätzung, bis gesetzt wird.
 
 | ID | nötig (sonst Warnung) | hilfreich |
 |---|---|---|
-| `10.4-kosten` | – | `9.2-investitionsrechnung`, `10.3-einzelkosten`, `10.3-selbstkosten-stueck` |
+| `10.4-kosten` | – | `9.2.04-investitionsrechnung`, `10.3-einzelkosten`, `10.3-selbstkosten-stueck` |
 | `10.4-zusatzauftrag` | `10.4-kosten` | – |
 | `10.4-betriebsergebnis` | `10.4-zusatzauftrag` | – |
 | `10.4-gewinnschwelle` | `10.4-zusatzauftrag` | `10.4-betriebsergebnis` |

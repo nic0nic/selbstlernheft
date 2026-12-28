@@ -1,6 +1,6 @@
 # Konzept: Prüfungen auf AP-Niveau
 
-Jonas, 25.12.2026. Eine Prüfung je Lernbereich, wahlweise am Ende. Grundlage ist der Wunsch der Lehrkraft. Er geht für Prüfungen den Regeln „ohne Punkte“, „nur Stoff des Lernbereichs“ und „keine Wiederholung aus 7/8“ in `CLAUDE.md` vor. Muster: `BWR/9II/LB 05/Heft/9.5-pruefung/`.
+Jonas, 25.12.2026. Eine Prüfung je Lernbereich, wahlweise am Ende. Grundlage ist der Wunsch der Lehrkraft. Er geht für Prüfungen den Regeln „ohne Punkte“, „nur Stoff des Lernbereichs“ und „keine Wiederholung aus 7/8“ in `CLAUDE.md` vor. Muster: `BWR/9II/LB 05/Heft/9.5.7-pruefung/`.
 
 ## 1. So sind die echten Prüfungen (2023–2025, HT und NT)
 
@@ -54,7 +54,7 @@ Die Teilaufgaben hängen selten voneinander ab.
 - **Punkte** stehen hinter jeder Teilaufgabe. Das weicht von AP und ISB-Handreichung ab, hilft aber beim Einteilen der Zeit und beim Selbstkorrigieren. Vergabe nach Skill `bwr-bewertung-musterloesung`.
 - **Anrede** du, sonst Wortlaut der AP. Keine AP-Aufgabe abschreiben, keine Zahl aus den Heften wiederholen (mit `grep` prüfen). Zahlen, die den Stammdaten nahekommen, gelten nur für die Prüfung (Satz im Kopfkasten).
 - **Lösung** je Teilaufgabe: Musterlösung mit (1 P) am Schritt, bei Buchungen `punkte: n`, typische Fehler mit dem falschen Ergebnis, bei Vorwissen ein Satz, was man wissen muss. Bei Textaufgaben steht, wofür es den Punkt gibt. In der letzten Lösung folgt die Tabelle „Punkte fehlen bei … das wiederholst du“, keine Noten. Bei Stoff aus 7 und 8 nennt sie den Kasten „Kurz erinnert“ oder den Fachbegriff zum Nachschlagen.
-- **Technik:** Ordner `9.N-pruefung` mit `uebungen.md` und `uebungen-hilfen-loesungen.md`, dazu `bereich-pruefung.md` und der letzte Bereich in `bereiche.json` mit `"optional": true`. Aufgaben mit Material `|zusammen` setzen, wenn sie auf eine Seite passen. Text nach einer Teilaufgabe, der zur nächsten gehört, als `<p style="margin-top:4mm">`.
+- **Technik:** Ordner `9.N.n-pruefung` mit `uebungen.md` und `uebungen-hilfen-loesungen.md`, dazu `bereich-pruefung.md` und der letzte Bereich in `bereiche.json` mit `"optional": true`. Aufgaben mit Material `|zusammen` setzen, wenn sie auf eine Seite passen. Text nach einer Teilaufgabe, der zur nächsten gehört, als `<p style="margin-top:4mm">`.
 
 ## 3. Die fünf Prüfungen
 

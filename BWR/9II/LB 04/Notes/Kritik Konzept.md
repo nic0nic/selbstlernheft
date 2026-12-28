@@ -117,7 +117,7 @@ Vorschlag: auf den Belegen nur „Februar {{GJ}}“ und „Februar {{GJ+2}}“. 
 **B10 Ben irrt in fünf von sieben Abschnitten** (6.1, 6.2, 6.3, 6.5 zweimal, 6.6). Aylin hat fast immer recht. Der Schüler weiß die Antwort, bevor er rechnet. Dasselbe wurde bei LB 02 bemängelt.
 Vorschlag: Ben höchstens zweimal. In 6.5 die Vorschläge „A“ und „B“ nennen, in 6.2 schätzt Jakob selbst, in 6.6 Emil.
 
-**B11 „Zuerst tilgen?“ passt nicht zum Fall** (6.2). Saitgig hat 30.000,00 € übrig und zugleich ein Konto mit 5.000,00 € im Minus. In LB 03 (`9.3-kontokorrent`) fehlen Jakob außerdem am 05.04. 28.000,00 € für Löhne.
+**B11 „Zuerst tilgen?“ passt nicht zum Fall** (6.2). Saitgig hat 30.000,00 € übrig und zugleich ein Konto mit 5.000,00 € im Minus. In LB 03 (`9.3.08-kontokorrent`) fehlen Jakob außerdem am 05.04. 28.000,00 € für Löhne.
 Vorschlag: Aufgabe einem anderen Betrieb geben (z. B. Gitarrenstube Wiesgruber). Für den Abgleich aller Konzepte notieren: Reserve in LB 04 und Kontokorrent in LB 03 nicht ins selbe Jahr legen. Der Satz „vorzeitige Tilgung nicht vereinbart“ steht nur im Konzept, ihm fehlt ein Platz im Heft.
 
 **B12 Rückblick zählt Donautal nur halb** (6.7). Die Dividenden der Donautal-Aktien (96,00 €) sind drin, die Kaufspesen (32,00 €) nicht. Bei einem Verkauf zu 80,00 € entstünden 64,00 € Verlust, das Ergebnis wäre 88,00 €. Die 152,00 € sind als gebuchtes Ergebnis richtig und bleiben.
@@ -136,7 +136,7 @@ Vorschlag: Bewertungstabelle um eine Spalte „größter Nachteil“ ergänzen, 
 - **C3 (6.4/6.5)** Isarwerk fällt in 6.4 von 25,00 auf 24,00 € und kostet beim Kauf wieder 25,00 €. In 6.4 „einige Wochen vor dem Kauf“ ergänzen.
 - **C4 (6.4)** Der Mini-Index ist ein einfacher Durchschnitt. Ein Satz: „Im DAX zählen große Unternehmen mehr.“ Die Erklärung steht bisher nur in `Recherche.md`.
 - **C5 (6.3)** Das Goldbeispiel zeigt nur einen Verlust. Ergänzen, ab wann es sich gelohnt hätte: Der Ankaufspreis müsste um rund 11,6 % steigen (3.180,00 : 2.850,00). Bei „Leerstand“ dazusagen, dass die Kosten gleich bleiben.
-- **C6 (6.5)** `9.4-boerse` ist nur nötig, weil dort „Aktie“ erklärt wird. Mit zwei Sätzen im Fallkasten reicht „hilfreich“, und das Buchen wäre allein wählbar.
+- **C6 (6.5)** `9.4.4-boerse` ist nur nötig, weil dort „Aktie“ erklärt wird. Mit zwei Sätzen im Fallkasten reicht „hilfreich“, und das Buchen wäre allein wählbar.
 - **C7 (6.6)** Übungen verwenden „Buchwert“, die Wortliste in Abschnitt 2 nicht. Im Heft „stehen mit … zu Buche“ schreiben.
 - **C8 (6.3)** Edelmetalle: ein Halbsatz „ähnlich bei Silber und Platin“ genügt.
 - **C9 (8)** Alle drei offenen Fragen sind entschieden und können entfallen.

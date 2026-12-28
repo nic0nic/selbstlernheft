@@ -28,7 +28,7 @@ Neu:
 
 **K2. Gebautes Lösungsheft LB 04 ist einen Satz älter als die Quelle**
 
-`LB 04/Heft/Ausgabe/html/LB 04 Hilfen und Lösungen.html` (und das PDF daneben), Hilfe 4.2.6. Die Quelle `9.4-zinsertraege/uebungen-hilfen-loesungen.md` wurde 24.12., 19:13:00 Uhr gespeichert, gebaut wurde um 19:12:37 Uhr.
+`LB 04/Heft/Ausgabe/html/LB 04 Hilfen und Lösungen.html` (und das PDF daneben), Hilfe 4.2.6. Die Quelle `9.4.2-zinsertraege/uebungen-hilfen-loesungen.md` wurde 24.12., 19:13:00 Uhr gespeichert, gebaut wurde um 19:12:37 Uhr.
 
 Im gebauten Heft steht:
 > Bei C zählst du zuerst die Zinstage: Jeder Monat hat 30 Tage, der Tag der Einzahlung zählt nicht mit.
