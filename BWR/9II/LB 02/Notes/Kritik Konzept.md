@@ -44,7 +44,7 @@ Gezählt wird nach der neuen Regel in `CLAUDE.md`: nur gedruckte Seiten, ohne L�
 | 7.13 gemischt | 0/2 | 0/2 | 0 | Selbsttest kürzen, falls die Kette mehr Platz braucht | AP-Kette vom Ziel bis zur Abschreibung (24 NT, 25 HT) |
 | **Summe** | **27/23** | **20/16** | **14** | dazu 9 Seiten Zusammenfassungen = **23** | |
 
-**7.4 und 7.5 zusammenlegen** (z. B. `9.2-investitionsrechnung`, „Billiger gekauft, teurer betrieben?“): eine Angebotstabelle, erst Gesamtkosten, dann Rückfluss.
+**7.4 und 7.5 zusammenlegen** (z. B. `9.2.04-investitionsrechnung`, „Billiger gekauft, teurer betrieben?“): eine Angebotstabelle, erst Gesamtkosten, dann Rückfluss.
 - Entfällt: zweiter Einstieg, zweite Tabelle, Hochdruckreiniger auf zwei Zeilen, Widerspruch der Angebote (B1), zweiter Fehler-Fall.
 - Preis: Der Kostenvergleich ist nicht mehr einzeln wählbar. 7.5 setzt ihn aber ohnehin voraus. Der Abschnitt dauert über 90 Minuten und braucht nach der Entscheidung im Kostenvergleich eine sichtbare Pausenstelle.
 - AP: 2023 HT 4.4.1, 4.4.2; 2024 NT 5.2.1, 5.2.2; 2025 HT 4.3.
@@ -63,9 +63,9 @@ Gezählt wird nach der neuen Regel in `CLAUDE.md`: nur gedruckte Seiten, ohne L�
 - Vorschlag: vierter Wunsch von Theresa Lugner: Zuschnittautomat, der weniger Holzabfall macht (ökologisch) und den Zuschnitt in halber Zeit schafft (Rationalisierung). Die Frage nach der Art nur zu Fräse, Lager und Automat stellen.
 
 **A2 Anlagenkarte: fehlende Voraussetzungen** (7.6, 7.7, 7.9)
-- Problem: 7.6 lässt die Karte ausfüllen, verlangt aber nur `9.2-anschaffungskosten`. Zur Karte gehören Nutzungsdauer, Satz und Verfahren (Karte in 2024 NT 5.3), das ist Stoff von 7.3. 7.7 führt die Karte „bis zum Ende“, verlangt aber nur 7.3, obwohl die Karte in 7.6 eingeführt wird.
+- Problem: 7.6 lässt die Karte ausfüllen, verlangt aber nur `9.2.02-anschaffungskosten`. Zur Karte gehören Nutzungsdauer, Satz und Verfahren (Karte in 2024 NT 5.3), das ist Stoff von 7.3. 7.7 führt die Karte „bis zum Ende“, verlangt aber nur 7.3, obwohl die Karte in 7.6 eingeführt wird.
 - Folge: Bei eigener Auswahl warnt das Programm nicht, und der Schüler steht vor einer unbekannten Karte.
-- Vorschlag: In 7.6 nur Kopfdaten aus dem Beleg eintragen (Bezeichnung, Konto, Lieferer, Datum, AK), Nutzungsdauer und Satz vorgedruckt. In 7.7 die Karte mit fertigem Kopf abdrucken und in einem Satz erklären. Dann stimmen die Voraussetzungen. Der Verweis „Restbuchwerte folgen in `9.2-zeitanteilig`“ muss bei Abwahl verschwinden.
+- Vorschlag: In 7.6 nur Kopfdaten aus dem Beleg eintragen (Bezeichnung, Konto, Lieferer, Datum, AK), Nutzungsdauer und Satz vorgedruckt. In 7.7 die Karte mit fertigem Kopf abdrucken und in einem Satz erklären. Dann stimmen die Voraussetzungen. Der Verweis „Restbuchwerte folgen in `9.2.06-zeitanteilig`“ muss bei Abwahl verschwinden.
 
 **A3 Prüffragen zu den Anschaffungskosten geben falsche Ergebnisse** (7.2, Schritt 1–2, Übung Kombi)
 - Problem: „Einmalig?“ und „Braucht man es, damit die Fräse betriebsbereit ist?“ Schmieröl (300,00 €) kann man beide Male mit „ja“ beantworten: einmal gekauft, ohne Öl läuft sie nicht. Beim Kombi gilt das noch deutlicher für die Tankfüllung.

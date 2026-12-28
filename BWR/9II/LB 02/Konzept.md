@@ -54,7 +54,7 @@ Stand 23.12.2026, zweite Fassung nach der Kritik. Nur Konzept, noch kein Heft. A
 | Richtig/falsch, Textlücken | 3 | „Geben Sie unter Angabe des Kennbuchstabens an“ |
 
 **Folgerungen**
-- Feste Kette: 23 HT, 24 NT und 25 HT gehen vom Ziel über den Vergleich zum Kauf, die letzten beiden weiter bis zum Restbuchwert. Dafür gibt es den Abschnitt `9.2-gemischt`.
+- Feste Kette: 23 HT, 24 NT und 25 HT gehen vom Ziel über den Vergleich zum Kauf, die letzten beiden weiter bis zum Restbuchwert. Dafür gibt es den Abschnitt `9.2.12-gemischt`.
 - Tiefe bei Zielen, Investitionsrechnung, Kauf, zeitanteiliger Abschreibung und GWG.
 - **Nicht belegt** und deshalb knapp: Kreislauf, Steuerersparnis, degressive Abschreibung, Kleingüter bis 250,00 €. Die Aufteilung der Nebenkosten steht in der ISB-Handreichung (S. 38 f.), deshalb dort mehr Raum.
 
@@ -151,7 +151,7 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 
 ### Bereich 1: Vor dem Kauf
 
-#### 7.1 `9.2-investition` · Vier Wünsche, ein Konto
+#### 7.1 `9.2.01-investition` · Vier Wünsche, ein Konto
 
 - **Voraussetzungen:** keine
 - **Problem:** Jakob kann nicht alles auf einmal bezahlen. Vier Kurznotizen liegen auf dem Tisch:
@@ -170,7 +170,7 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 - **Verknüpfung:** 9.3 (Womit bezahlen?)
 - **Umfang:** 2 + 1 Seiten, digital 2, 50 min
 
-#### 7.2 `9.2-anschaffungskosten` · Was kostet die Fräse wirklich?
+#### 7.2 `9.2.02-anschaffungskosten` · Was kostet die Fräse wirklich?
 
 - **Voraussetzungen:** keine
 - **Problem:** Das Angebot von `kolbinger` endet mit 95.200,00 € brutto. Jakob: „Also kostet sie 95.200,00 €.“ Ben nennt 80.000,00 €. Wer hat recht? Einer von beiden, nämlich Ben.
@@ -191,9 +191,9 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 - **Verknüpfung:** 8.2 (Bezugskalkulation)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 2,5, 60 min
 
-#### 7.3 `9.2-abschreibung-linear` · Die Fräse verliert Wert
+#### 7.3 `9.2.03-abschreibung-linear` · Die Fräse verliert Wert
 
-- **Voraussetzungen:** keine. Hilfreich: 9.2-anschaffungskosten
+- **Voraussetzungen:** keine. Hilfreich: 9.2.02-anschaffungskosten
 - **Problem:** Aylin Kurt: „Buchen wir 80.000,00 € in einem Jahr als Aufwand, sieht dieses Jahr schrecklich aus und die nächsten viel zu gut.“ Wie verteilt man gerecht?
 - **Weg:** Betrag und Satz selbst, Tabelle und Methodenvergleich zeigen.
   1. Drei Ursachen mit je einem Beispielsatz verbinden: natürlicher Verschleiß, technischer Fortschritt, außergewöhnliche Umstände.
@@ -209,9 +209,9 @@ Seiten: Erarbeitung + Übungen (gedruckt), dahinter Hilfen und Lösungen (digita
 - **Verknüpfung:** 7.5 (Aufwand mindert Gewinn)
 - **Umfang:** 2 + 1 Seiten, digital 2,5, 65 min
 
-#### 7.4 `9.2-investitionsrechnung` · Billiger gekauft, teurer betrieben?
+#### 7.4 `9.2.04-investitionsrechnung` · Billiger gekauft, teurer betrieben?
 
-- **Voraussetzungen:** 9.2-abschreibung-linear. Hilfreich: 9.2-investition
+- **Voraussetzungen:** 9.2.03-abschreibung-linear. Hilfreich: 9.2.01-investition
 - **Problem:** Ein zweites Angebot kostet nur 60.000,00 €. Jakob: „20.000,00 € gespart, Fall erledigt.“ Goran Moor: „Die braucht mehr Strom und Handarbeit.“
 - **Weg, Teil A: Was kosten beide im Jahr?** (Zinsformel selbst, Schema zeigen)
   1. Tippen, welches Angebot auf Dauer günstiger ist.
@@ -243,9 +243,9 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 
 ### Bereich 2: Kauf und Jahresende
 
-#### 7.5 `9.2-kauf-buchen` · Die Rechnung kommt
+#### 7.5 `9.2.05-kauf-buchen` · Die Rechnung kommt
 
-- **Voraussetzungen:** 9.2-anschaffungskosten
+- **Voraussetzungen:** 9.2.02-anschaffungskosten
 - **Problem:** Am 10.04.{{GJ}} wird geliefert. Auf der Rechnung stehen Maschine, Rabatt, Fracht und Montage. Für Frachten kennt Aylin ein eigenes Aufwandskonto. Kommt alles auf das Konto der Maschine oder wird aufgeteilt?
 - **Weg:** Kontenwahl selbst, Begriff zeigen.
   1. Zwei Buchungen nebeneinander: die Fracht als Aufwand wie bei Ausgangsfrachten oder auf dem Konto der Maschine. Bei welcher stehen die vollen AK von 80.000,00 € auf dem Konto?
@@ -264,9 +264,9 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 - **Verknüpfung:** 8.2 (Einkauf auf Ziel)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 3, 60 min
 
-#### 7.6 `9.2-zeitanteilig` · Acht Monate oder neun?
+#### 7.6 `9.2.06-zeitanteilig` · Acht Monate oder neun?
 
-- **Voraussetzungen:** 9.2-abschreibung-linear
+- **Voraussetzungen:** 9.2.03-abschreibung-linear
 - **Problem:** Die CNC-Fräse kam am 10.04.{{GJ}}. Wie viel Abschreibung gehört in dieses Jahr? Jakob zählt acht Monate, „der April war ja schon angebrochen“. Ben zählt neun.
 - **Weg:** ganz selbst, die Regel lässt sich aus Beispielen lesen.
   1. Fertige Fälle, Jahresbetrag immer 12.000,00 €: Kauf 03.01. → 12.000,00; 28.04. → 9.000,00; 20.12. → 1.000,00; 05.09. → ?
@@ -285,9 +285,9 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 - **Verknüpfung:** 10.1 (Monate abgrenzen)
 - **Umfang:** 1,5 + 1,5 Seiten, digital 3, 65 min
 
-#### 7.7 `9.2-abschreibung-buchen` · Der Wertverlust kommt ins Buch
+#### 7.7 `9.2.07-abschreibung-buchen` · Der Wertverlust kommt ins Buch
 
-- **Voraussetzungen:** 9.2-kauf-buchen, 9.2-zeitanteilig
+- **Voraussetzungen:** 9.2.05-kauf-buchen, 9.2.06-zeitanteilig
 - **Problem:** Auf 0700 MA stehen 80.000,00 €, die CNC-Fräse ist aber nur noch 68.000,00 € wert. Die Bilanz wäre falsch.
 - **Weg:** vormachen und begründen lassen, weil das Konto 6520 festgelegt ist.
   1. Zwei Fragen: Was geschieht mit dem Bestand (sinkt → Haben)? Ist Wertverlust Aufwand oder Ertrag (Aufwand → Soll)?
@@ -301,9 +301,9 @@ Drei Ziele mit Musterantwort, drei Arten, Schema der AK, Jahresbetrag und Satz, 
 - **Verknüpfung:** 7.5 (Kontenabschluss)
 - **Umfang:** 2 + 1 Seiten, digital 2,5, 65 min
 
-#### 7.8 `9.2-gwg` · Fünf Jahre rechnen für einen Akkuschrauber?
+#### 7.8 `9.2.08-gwg` · Fünf Jahre rechnen für einen Akkuschrauber?
 
-- **Voraussetzungen:** 9.2-kauf-buchen, 9.2-abschreibung-buchen (6540 an 0890 folgt demselben Muster)
+- **Voraussetzungen:** 9.2.05-kauf-buchen, 9.2.07-abschreibung-buchen (6540 an 0890 folgt demselben Muster)
 - **Problem:** Beginnt direkt mit der Liste: sechs gebuchte Käufe, drei verschiedene Konten. Nach welcher Regel hat Aylin gebucht?
 - **Weg:** Grenzen selbst finden.
   1. Netto je Stück: 180,00 → 6800; 250,00 → 6800; 251,00 → 0890; 540,00 → 0890; 800,00 → 0890; 801,00 → 0870. Grenzen 250,00 und 800,00 auf dem Zahlenstrahl eintragen.
@@ -327,9 +327,9 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 
 ### Bereich 3: Rund um die Anlagen
 
-#### 7.9 `9.2-immobilie` · Ein Holzlager in Musterau
+#### 7.9 `9.2.09-immobilie` · Ein Holzlager in Musterau
 
-- **Voraussetzungen:** 9.2-anschaffungskosten, 9.2-kauf-buchen, 9.2-zeitanteilig, 9.2-abschreibung-buchen
+- **Voraussetzungen:** 9.2.02-anschaffungskosten, 9.2.05-kauf-buchen, 9.2.06-zeitanteilig, 9.2.07-abschreibung-buchen
 - **Problem:** „Angenommen, Saitgig kauft im September ein Grundstück mit Holzlager.“ Zum Kaufpreis kommen 10.000,00 € Nebenkosten. Im Kaufvertrag stehen zwei Preise, einer für das Grundstück und einer für das Gebäude. Auf den Rechnungen für die Nebenkosten steht nur ein Betrag. Wohin damit?
 - **Weg:** Aufteilung selbst erschließen, sie folgt aus dem fairen Anteil.
   1. Was nutzt sich ab? Nur das Gebäude. Deshalb zählt die Aufteilung.
@@ -347,9 +347,9 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 - **Verknüpfung:** 8.6 (Grunderwerbsteuer), 9.4 (Immobilie als Geldanlage)
 - **Umfang:** 2,5 + 1,5 Seiten, digital 3, 85 min
 
-#### 7.10 `9.2-kreislauf` · Woher kommt das Geld für die nächste Fräse?
+#### 7.10 `9.2.10-kreislauf` · Woher kommt das Geld für die nächste Fräse?
 
-- **Voraussetzungen:** 9.2-abschreibung-linear
+- **Voraussetzungen:** 9.2.03-abschreibung-linear
 - **Problem:** In fünf Jahren ist die CNC-Fräse abgenutzt. Muss Jakob dann wieder zur Bank?
 - **Weg:** Kern selbst über einen Geldvergleich, Kreislauf an einer einzelnen Gitarre zeigen.
   1. Zwei Spalten für ein normales Jahr: links Aufwand, rechts „Geld geht dafür vom Konto“. Umsatz 1.334.000,00; Werkstoffe 470.000,00, Personal 480.000,00, Zinsen 28.000,00, Übrige 166.000,00, Abschreibungen 90.000,00. Gedruckt: „Vereinfacht: Alles wird sofort bezahlt. Entnahmen und Tilgung lassen wir weg.“
@@ -364,9 +364,9 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 - **Verknüpfung:** 9.3 (Selbstfinanzierung), 9.1 (Einkommensteuer ist privat)
 - **Umfang:** 1,5 + 0,5 Seiten, digital 1,5, 45 min
 
-#### 7.11 `9.2-laufende-kosten` · Drei Belege, drei neue Konten
+#### 7.11 `9.2.11-laufende-kosten` · Drei Belege, drei neue Konten
 
-- **Voraussetzungen:** 9.2-kauf-buchen
+- **Voraussetzungen:** 9.2.05-kauf-buchen
 - **Problem:** Bandsäge repariert, Gabelstapler für drei Tage gemietet, Maschinen versichert. Kommt das alles auf 0700 MA?
 - **Weg:** kurz zeigen, nur drei Konten sind neu. Eigenleistung: herausfinden, welchem Beleg die Umsatzsteuer fehlt.
   1. Prüffrage: Hat Saitgig danach eine Anlage mehr? Nein → Aufwand.
@@ -380,9 +380,9 @@ Buchungskette Kauf → Abschreibung → Abschluss mit den Fräsen-Zahlen, Monats
 - **Verknüpfung:** 10.1 (Zahlung im Voraus)
 - **Umfang:** 1 + 1 Seiten, digital 1,5, 40 min
 
-#### 7.12 `9.2-gemischt` · Die Absauganlage kommt doch
+#### 7.12 `9.2.12-gemischt` · Die Absauganlage kommt doch
 
-- **Voraussetzungen:** 9.2-investition, 9.2-anschaffungskosten, 9.2-investitionsrechnung, 9.2-kauf-buchen, 9.2-zeitanteilig, 9.2-abschreibung-buchen
+- **Voraussetzungen:** 9.2.01-investition, 9.2.02-anschaffungskosten, 9.2.04-investitionsrechnung, 9.2.05-kauf-buchen, 9.2.06-zeitanteilig, 9.2.07-abschreibung-buchen
 - **Teile:** nur Übungen und Lösungen. Letzter Abschnitt des Bereichs 3, wiederholt die Kette aus Bereich 1 und 2.
 - **Kernzahlen:** 25.000,00 – 10 % + Montage 1.500,00 = 24.000,00. 6 Jahre, 4.000,00 im Jahr. Zinsen 3 % = 360,00, Gewinn 3.640,00, Rückfluss 8.000,00 → 3,00 Jahre. Buchung 24.000,00 + 4.560,00 = 28.560,00. Kauf Oktober: 3 Monate = 1.000,00, Restbuchwert 23.000,00.
 - **Kette (AP-Form):** Ziel ableiten → AK → Amortisation → Kriterium nennen → Kauf buchen → Restbuchwert → Abschreibung buchen. Bei jeder Teilaufgabe stehen nötige Vorwerte noch einmal, damit ein Fehler nicht weiterläuft.
@@ -399,20 +399,20 @@ Aufteilungstabelle mit Rechenweg und Buchungen, „Grundstück: nie planmäßig 
 
 | Nr. | ID | Voraussetzungen | Erarb. | Übung | Zusf. | Digital | Min. |
 |---:|---|---|---:|---:|---:|---:|---:|
-| 1 | 9.2-investition | – | 2 | 1 | | 2 | 50 |
-| 2 | 9.2-anschaffungskosten | – | 1,5 | 1,5 | | 2,5 | 60 |
-| 3 | 9.2-abschreibung-linear | – (hilfreich 2) | 2 | 1 | | 2,5 | 65 |
-| 4 | 9.2-investitionsrechnung | 3 (hilfreich 1) | 3 | 2 | | 4 | 115 |
+| 1 | 9.2.01-investition | – | 2 | 1 | | 2 | 50 |
+| 2 | 9.2.02-anschaffungskosten | – | 1,5 | 1,5 | | 2,5 | 60 |
+| 3 | 9.2.03-abschreibung-linear | – (hilfreich 2) | 2 | 1 | | 2,5 | 65 |
+| 4 | 9.2.04-investitionsrechnung | 3 (hilfreich 1) | 3 | 2 | | 4 | 115 |
 | | **Vor dem Kauf** | | 8,5 | 5,5 | 1 | 11 | 305 |
-| 5 | 9.2-kauf-buchen | 2 | 1,5 | 1,5 | | 3 | 60 |
-| 6 | 9.2-zeitanteilig | 3 | 1,5 | 1,5 | | 3 | 65 |
-| 7 | 9.2-abschreibung-buchen | 5, 6 | 2 | 1 | | 2,5 | 65 |
-| 8 | 9.2-gwg | 5, 7 | 1,5 | 1,5 | | 2,5 | 65 |
+| 5 | 9.2.05-kauf-buchen | 2 | 1,5 | 1,5 | | 3 | 60 |
+| 6 | 9.2.06-zeitanteilig | 3 | 1,5 | 1,5 | | 3 | 65 |
+| 7 | 9.2.07-abschreibung-buchen | 5, 6 | 2 | 1 | | 2,5 | 65 |
+| 8 | 9.2.08-gwg | 5, 7 | 1,5 | 1,5 | | 2,5 | 65 |
 | | **Kauf und Jahresende** | | 6,5 | 5,5 | 1 | 11 | 270 |
-| 9 | 9.2-immobilie | 2, 5, 6, 7 | 2,5 | 1,5 | | 3 | 85 |
-| 10 | 9.2-kreislauf | 3 | 1,5 | 0,5 | | 1,5 | 45 |
-| 11 | 9.2-laufende-kosten | 5 | 1 | 1 | | 1,5 | 40 |
-| 12 | 9.2-gemischt | 1, 2, 4, 5, 6, 7 | 0 | 2 | | 3 | 60 |
+| 9 | 9.2.09-immobilie | 2, 5, 6, 7 | 2,5 | 1,5 | | 3 | 85 |
+| 10 | 9.2.10-kreislauf | 3 | 1,5 | 0,5 | | 1,5 | 45 |
+| 11 | 9.2.11-laufende-kosten | 5 | 1 | 1 | | 1,5 | 40 |
+| 12 | 9.2.12-gemischt | 1, 2, 4, 5, 6, 7 | 0 | 2 | | 3 | 60 |
 | | **Rund um die Anlagen** | | 5 | 5 | 1 | 9 | 245 |
 | | **Summe** | | **20** | **16** | **3** | **31** | **820** |
 

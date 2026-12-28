@@ -13,53 +13,53 @@ E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht�
 | ID | Bereich | E | Ü | gedruckt | Min. | Pflichtvoraussetzungen | hilfreich |
 |---|---|---:|---:|---:|---:|---|---|
 | **LB 01** | | | | | | | |
-| `9.1-fuehrungsaufgaben` | Führung | 1,25 | 0,5 | 1,75 | 40 | – | – |
-| `9.1-leitungssysteme` | Führung | 2,75 | 1,5 | 4,25 | 90 | – | – |
-| `9.1-fuehrungsstile` | Führung | 2 | 1 | 3 | 55 | – | – |
-| `9.1-fuehrungstechniken` | Führung | 1 | 0,5 | 1,5 | 35 | – | `9.1-fuehrungsstile` |
-| `9.1-unternehmerlohn` | Geld des Unternehmers | 2 | 1 | 3 | 60 | – | – |
-| `9.1-privatkonto` | Geld des Unternehmers | 2,5 | 1,5 | 4 | 80 | – | `9.1-unternehmerlohn` |
-| `9.1-privatabschluss` | Geld des Unternehmers | 3,5 | 2 | 5,5 | 110 | `9.1-privatkonto` | – |
+| `9.1.1-fuehrungsaufgaben` | Führung | 1,25 | 0,5 | 1,75 | 40 | – | – |
+| `9.1.2-leitungssysteme` | Führung | 2,75 | 1,5 | 4,25 | 90 | – | – |
+| `9.1.3-fuehrungsstile` | Führung | 2 | 1 | 3 | 55 | – | – |
+| `9.1.4-fuehrungstechniken` | Führung | 1 | 0,5 | 1,5 | 35 | – | `9.1.3-fuehrungsstile` |
+| `9.1.5-unternehmerlohn` | Geld des Unternehmers | 2 | 1 | 3 | 60 | – | – |
+| `9.1.6-privatkonto` | Geld des Unternehmers | 2,5 | 1,5 | 4 | 80 | – | `9.1.5-unternehmerlohn` |
+| `9.1.7-privatabschluss` | Geld des Unternehmers | 3,5 | 2 | 5,5 | 110 | `9.1.6-privatkonto` | – |
 | **LB 02** | | | | | | | |
-| `9.2-investition` | Vor dem Kauf | 2 | 1 | 3 | 50 | – | – |
-| `9.2-anschaffungskosten` | Vor dem Kauf | 1,5 | 1,5 | 3 | 60 | – | – |
-| `9.2-abschreibung-linear` | Vor dem Kauf | 2 | 1 | 3 | 65 | – | `9.2-anschaffungskosten` |
-| `9.2-investitionsrechnung` | Vor dem Kauf | 3 | 2 | 5 | 115 | `9.2-abschreibung-linear` | `9.2-investition` |
-| `9.2-kauf-buchen` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 60 | `9.2-anschaffungskosten` | – |
-| `9.2-zeitanteilig` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2-abschreibung-linear` | – |
-| `9.2-abschreibung-buchen` | Kauf und Jahresende | 2 | 1 | 3 | 65 | `9.2-kauf-buchen`, `9.2-zeitanteilig` | – |
-| `9.2-gwg` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2-kauf-buchen`, `9.2-abschreibung-buchen` | – |
-| `9.2-immobilie` | Rund um die Anlagen | 2,5 | 1,5 | 4 | 85 | `9.2-anschaffungskosten`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
-| `9.2-kreislauf` | Rund um die Anlagen | 1,5 | 0,5 | 2 | 45 | `9.2-abschreibung-linear` | – |
-| `9.2-laufende-kosten` | Rund um die Anlagen | 1 | 1 | 2 | 40 | `9.2-kauf-buchen` | – |
-| `9.2-gemischt` | Rund um die Anlagen | 0 | 2 | 2 | 60 | `9.2-investition`, `9.2-anschaffungskosten`, `9.2-investitionsrechnung`, `9.2-kauf-buchen`, `9.2-zeitanteilig`, `9.2-abschreibung-buchen` | – |
+| `9.2.01-investition` | Vor dem Kauf | 2 | 1 | 3 | 50 | – | – |
+| `9.2.02-anschaffungskosten` | Vor dem Kauf | 1,5 | 1,5 | 3 | 60 | – | – |
+| `9.2.03-abschreibung-linear` | Vor dem Kauf | 2 | 1 | 3 | 65 | – | `9.2.02-anschaffungskosten` |
+| `9.2.04-investitionsrechnung` | Vor dem Kauf | 3 | 2 | 5 | 115 | `9.2.03-abschreibung-linear` | `9.2.01-investition` |
+| `9.2.05-kauf-buchen` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 60 | `9.2.02-anschaffungskosten` | – |
+| `9.2.06-zeitanteilig` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2.03-abschreibung-linear` | – |
+| `9.2.07-abschreibung-buchen` | Kauf und Jahresende | 2 | 1 | 3 | 65 | `9.2.05-kauf-buchen`, `9.2.06-zeitanteilig` | – |
+| `9.2.08-gwg` | Kauf und Jahresende | 1,5 | 1,5 | 3 | 65 | `9.2.05-kauf-buchen`, `9.2.07-abschreibung-buchen` | – |
+| `9.2.09-immobilie` | Rund um die Anlagen | 2,5 | 1,5 | 4 | 85 | `9.2.02-anschaffungskosten`, `9.2.05-kauf-buchen`, `9.2.06-zeitanteilig`, `9.2.07-abschreibung-buchen` | – |
+| `9.2.10-kreislauf` | Rund um die Anlagen | 1,5 | 0,5 | 2 | 45 | `9.2.03-abschreibung-linear` | – |
+| `9.2.11-laufende-kosten` | Rund um die Anlagen | 1 | 1 | 2 | 40 | `9.2.05-kauf-buchen` | – |
+| `9.2.12-gemischt` | Rund um die Anlagen | 0 | 2 | 2 | 60 | `9.2.01-investition`, `9.2.02-anschaffungskosten`, `9.2.04-investitionsrechnung`, `9.2.05-kauf-buchen`, `9.2.06-zeitanteilig`, `9.2.07-abschreibung-buchen` | – |
 | **LB 03** | | | | | | | |
-| `9.3-finanzierungsregel` | A Kapital und Eigenfinanzierung | 2,5 | 0,5 | 3 | 70 | – | `9.2-anschaffungskosten` |
-| `9.3-eigenkapitalquote` | A Kapital und Eigenfinanzierung | 1,5 | 0,5 | 2 | 40 | – | `9.3-finanzierungsregel` |
-| `9.3-eigenfinanzierung` | A Kapital und Eigenfinanzierung | 2 | 1 | 3 | 60 | – | `9.3-eigenkapitalquote`, `9.1-privatkonto` |
-| `9.3-zinsrechnung` | B Bankkredit | 2 | 1,5 | 3,5 | 90 | – | – |
-| `9.3-darlehensarten` | B Bankkredit | 2,5 | 1 | 3,5 | 75 | – | `9.3-zinsrechnung` |
-| `9.3-effektivzins` | B Bankkredit | 3 | 2 | 5 | 110 | `9.3-zinsrechnung` | `9.3-darlehensarten` |
-| `9.3-kredite-buchen` | B Bankkredit | 1,5 | 1,5 | 3 | 70 | `9.3-darlehensarten` | `9.3-effektivzins` |
-| `9.3-kontokorrent` | C Kurzfristige Kredite | 2 | 1 | 3 | 65 | – | `9.3-zinsrechnung`, `9.3-kredite-buchen` |
-| `9.3-lieferantenkredit` | C Kurzfristige Kredite | 2 | 2 | 4 | 80 | `9.3-zinsrechnung`, `9.3-kontokorrent` | – |
-| `9.3-alternativen` | D Alternativen und Entscheidung | 2 | 1 | 3 | 55 | – | `9.3-darlehensarten`, `9.3-kontokorrent` |
-| `9.3-entscheidung` | D Alternativen und Entscheidung | 2 | 2 | 4 | 80 | `9.3-finanzierungsregel`, `9.3-eigenfinanzierung`, `9.3-darlehensarten`, `9.3-alternativen` | `9.3-eigenkapitalquote`, `9.3-kontokorrent`, `9.3-effektivzins`, `9.3-kredite-buchen`, `9.3-lieferantenkredit` |
+| `9.3.01-finanzierungsregel` | A Kapital und Eigenfinanzierung | 2,5 | 0,5 | 3 | 70 | – | `9.2.02-anschaffungskosten` |
+| `9.3.02-eigenkapitalquote` | A Kapital und Eigenfinanzierung | 1,5 | 0,5 | 2 | 40 | – | `9.3.01-finanzierungsregel` |
+| `9.3.03-eigenfinanzierung` | A Kapital und Eigenfinanzierung | 2 | 1 | 3 | 60 | – | `9.3.02-eigenkapitalquote`, `9.1.6-privatkonto` |
+| `9.3.04-zinsrechnung` | B Bankkredit | 2 | 1,5 | 3,5 | 90 | – | – |
+| `9.3.05-darlehensarten` | B Bankkredit | 2,5 | 1 | 3,5 | 75 | – | `9.3.04-zinsrechnung` |
+| `9.3.06-effektivzins` | B Bankkredit | 3 | 2 | 5 | 110 | `9.3.04-zinsrechnung` | `9.3.05-darlehensarten` |
+| `9.3.07-kredite-buchen` | B Bankkredit | 1,5 | 1,5 | 3 | 70 | `9.3.05-darlehensarten` | `9.3.06-effektivzins` |
+| `9.3.08-kontokorrent` | C Kurzfristige Kredite | 2 | 1 | 3 | 65 | – | `9.3.04-zinsrechnung`, `9.3.07-kredite-buchen` |
+| `9.3.09-lieferantenkredit` | C Kurzfristige Kredite | 2 | 2 | 4 | 80 | `9.3.04-zinsrechnung`, `9.3.08-kontokorrent` | – |
+| `9.3.10-alternativen` | D Alternativen und Entscheidung | 2 | 1 | 3 | 55 | – | `9.3.05-darlehensarten`, `9.3.08-kontokorrent` |
+| `9.3.11-entscheidung` | D Alternativen und Entscheidung | 2 | 2 | 4 | 80 | `9.3.01-finanzierungsregel`, `9.3.03-eigenfinanzierung`, `9.3.05-darlehensarten`, `9.3.10-alternativen` | `9.3.02-eigenkapitalquote`, `9.3.08-kontokorrent`, `9.3.06-effektivzins`, `9.3.07-kredite-buchen`, `9.3.09-lieferantenkredit` |
 | **LB 04** | | | | | | | |
-| `9.4-magisches-dreieck` | A Geld anlegen | 4 | 1,5 | 5,5 | 100 | – | – |
-| `9.4-zinsertraege` | A Geld anlegen | 2 | 1,5 | 3,5 | 75 | – | `9.3-zinsrechnung`, `9.4-magisches-dreieck` |
-| `9.4-sachwerte` | A Geld anlegen | 2 | 1 | 3 | 50 | – | `9.4-magisches-dreieck`, `9.2-immobilie` |
-| `9.4-boerse` | B Börse und Streuung | 4 | 2 | 6 | 105 | – | `9.4-magisches-dreieck`, `9.3-eigenfinanzierung` |
-| `9.4-aktienkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 115 | – | `9.4-boerse`, `9.2-kauf-buchen` |
-| `9.4-aktienverkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 125 | `9.4-aktienkauf` | – |
-| `9.4-entscheidung` | C Aktien rechnen und buchen | 1,5 | 1,5 | 3 | 90 | `9.4-magisches-dreieck`, `9.4-zinsertraege`, `9.4-boerse`, `9.4-aktienkauf`, `9.4-aktienverkauf` | `9.4-sachwerte` |
+| `9.4.1-magisches-dreieck` | A Geld anlegen | 4 | 1,5 | 5,5 | 100 | – | – |
+| `9.4.2-zinsertraege` | A Geld anlegen | 2 | 1,5 | 3,5 | 75 | – | `9.3.04-zinsrechnung`, `9.4.1-magisches-dreieck` |
+| `9.4.3-sachwerte` | A Geld anlegen | 2 | 1 | 3 | 50 | – | `9.4.1-magisches-dreieck`, `9.2.09-immobilie` |
+| `9.4.4-boerse` | B Börse und Streuung | 4 | 2 | 6 | 105 | – | `9.4.1-magisches-dreieck`, `9.3.03-eigenfinanzierung` |
+| `9.4.5-aktienkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 115 | – | `9.4.4-boerse`, `9.2.05-kauf-buchen` |
+| `9.4.6-aktienverkauf` | C Aktien rechnen und buchen | 4,5 | 2 | 6,5 | 125 | `9.4.5-aktienkauf` | – |
+| `9.4.7-entscheidung` | C Aktien rechnen und buchen | 1,5 | 1,5 | 3 | 90 | `9.4.1-magisches-dreieck`, `9.4.2-zinsertraege`, `9.4.4-boerse`, `9.4.5-aktienkauf`, `9.4.6-aktienverkauf` | `9.4.3-sachwerte` |
 | **LB 05** | | | | | | | |
-| `9.5-zahlungsverzug` | A Vom Verzug zum Ausfall | 2,5 | 1 | 3,5 | 80 | `9.3-zinsrechnung` | – |
-| `9.5-zweifelhaft` | A Vom Verzug zum Ausfall | 4,5 | 1,5 | 6 | 115 | – | `9.5-zahlungsverzug` |
-| `9.5-ausfall` | A Vom Verzug zum Ausfall | 4,5 | 2 | 6,5 | 135 | `9.5-zweifelhaft` | – |
-| `9.5-wertberichtigung` | B Jahresende und Vorsorge | 3,5 | 2 | 5,5 | 105 | `9.5-zweifelhaft`, `9.5-ausfall` | – |
-| `9.5-factoring` | B Jahresende und Vorsorge | 1 | 0,5 | 1,5 | 35 | – | `9.5-ausfall`, `9.3-alternativen` |
-| `9.5-kompass` | B Jahresende und Vorsorge | 1,5 | 1,5 | 3 | 60 | `9.5-zahlungsverzug`, `9.5-zweifelhaft`, `9.5-ausfall`, `9.5-wertberichtigung` | `9.5-factoring` |
+| `9.5.1-zahlungsverzug` | A Vom Verzug zum Ausfall | 2,5 | 1 | 3,5 | 80 | `9.3.04-zinsrechnung` | – |
+| `9.5.2-zweifelhaft` | A Vom Verzug zum Ausfall | 4,5 | 1,5 | 6 | 115 | – | `9.5.1-zahlungsverzug` |
+| `9.5.3-ausfall` | A Vom Verzug zum Ausfall | 4,5 | 2 | 6,5 | 135 | `9.5.2-zweifelhaft` | – |
+| `9.5.4-wertberichtigung` | B Jahresende und Vorsorge | 3,5 | 2 | 5,5 | 105 | `9.5.2-zweifelhaft`, `9.5.3-ausfall` | – |
+| `9.5.5-factoring` | B Jahresende und Vorsorge | 1 | 0,5 | 1,5 | 35 | – | `9.5.3-ausfall`, `9.3.10-alternativen` |
+| `9.5.6-kompass` | B Jahresende und Vorsorge | 1,5 | 1,5 | 3 | 60 | `9.5.1-zahlungsverzug`, `9.5.2-zweifelhaft`, `9.5.3-ausfall`, `9.5.4-wertberichtigung` | `9.5.5-factoring` |
 
 **Summen**
 
@@ -75,7 +75,7 @@ E und Ü sind Seiten, „gedruckt“ = E + Ü ohne Zusammenfassung. „Pflicht�
 **Reihenfolgen, per Skript geprüft (beide ohne Warnung)**
 - Empfohlen: LB 01 bis 05, in jedem LB wie in der Tabelle.
 - Lehrplan: LB 01 wie empfohlen · LB 02 abschreibung-linear, kreislauf, investition, investitionsrechnung, anschaffungskosten, kauf-buchen, zeitanteilig, abschreibung-buchen, immobilie, gwg, laufende-kosten, gemischt · LB 03 Nr. 2, 1, 3, 5, 4, 10, 6, 7, 8, 9, 11 · LB 04 Nr. 1, 3, 2, 4, 5, 6, 7 · LB 05 Nr. 2, 1, 3, 4, 5, 6.
-- Einzige Pflicht über LB-Grenzen: `9.3-zinsrechnung` für `9.5-zahlungsverzug`.
+- Einzige Pflicht über LB-Grenzen: `9.3.04-zinsrechnung` für `9.5.1-zahlungsverzug`.
 
 ## 2. Zeitleiste
 
@@ -127,10 +127,10 @@ Keiner mehr offen. Erledigt am 24.12.2026:
 - **K5** LB 03 sagt überall „CNC-Fräse“, außer in Überschriften.
 - **K6** LB 02 bis 05 verwenden dieselben Wörter: hilfreich, Übungen, Schreibplatz, Kasten „Das ist der Fall“. Das Konzept LB 01 ist freigegeben und bleibt, wie es ist.
 - **K7** Aufgabennummern sind Lernbereich.Abschnitt.Aufgabe und werden nie neu vergeben.
-- **K8** `9.2-gemischt` gehört zum Bereich „Rund um die Anlagen“ und steht vor dessen Zusammenfassung.
+- **K8** `9.2.12-gemischt` gehört zum Bereich „Rund um die Anlagen“ und steht vor dessen Zusammenfassung.
 - **K9** Sechs Einstiege sind ausgetauscht. Mit Irrtum oder Zweifel beginnen noch 12 von 43 Abschnitten (LB 01 3, LB 02 3, LB 03 2, LB 04 3, LB 05 1).
 - **K10** Ben irrt noch sechsmal statt neunmal.
-- **K11** `9.4-sachwerte` ist für `9.4-entscheidung` nur noch hilfreich.
+- **K11** `9.4.3-sachwerte` ist für `9.4.7-entscheidung` nur noch hilfreich.
 
 ## 5. Geprüft, stimmt überein
 
@@ -138,7 +138,7 @@ Keiner mehr offen. Erledigt am 24.12.2026:
 - **Doppelungen:** Die Zinsrechnung wird nur in LB 03 entwickelt, LB 04 hat eine Werkzeugkarte, LB 05 einen Erinnerungskasten. Factoring ist wie entschieden geteilt. Zinstage überall 30/360, Starttag zählt nicht.
 - **Konten:** Alle Nummern und Kürzel stehen so in `kontenplan.md`.
 - **Lehrplan:** Zwischen den LB fällt nichts durch. Die praxisorientierte Maßnahme kommt auf Entscheidung der Lehrkraft nicht ins Heft (S7 geschlossen).
-- **AP doppelt:** Jede Teilaufgabe steht in genau einem Abschnitt. Gewollt doppelt sind nur ganze Aufgaben zum Training: 2023 NT 3, 2024 HT 4, 2025 NT 4 in `9.3-entscheidung` und 2023 HT 7, 2025 HT 6 in `9.5-kompass`. 2025 HT 2 steht ganz in `9.4-entscheidung`, davor nur 2.4 in `9.4-zinsertraege`.
+- **AP doppelt:** Jede Teilaufgabe steht in genau einem Abschnitt. Gewollt doppelt sind nur ganze Aufgaben zum Training: 2023 NT 3, 2024 HT 4, 2025 NT 4 in `9.3.11-entscheidung` und 2023 HT 7, 2025 HT 6 in `9.5.6-kompass`. 2025 HT 2 steht ganz in `9.4.7-entscheidung`, davor nur 2.4 in `9.4.2-zinsertraege`.
 - **AP-Zahl in LB 02** (früher K10): 2023 HT 6.4 zählt im Skill zu einem anderen LB, 2023 NT 3.2.5 steht mit Absicht in keinem Heft (Entscheidung 24.12.2026): Der Lösungsvorschlag nimmt den Auszahlungsbetrag des Darlehens als Anschaffungskosten. Kein Fehler.
 - **Entscheidungen der Lehrkraft:** alle umgesetzt.
 
@@ -176,7 +176,7 @@ Keiner mehr offen. Erledigt am 24.12.2026:
 | 04 | Ein Schema | Aktienkauf, Aktienverkauf und Rückwärtsrechnung mit demselben Schema; gesichert wird nur die Tageszinsformel |
 | 04 | Kreiszahlen | 6.5, 6.6 |
 | 04 | Einstiege | 6.2 und 6.5 ohne Irrtum, neue Überschrift „Woher kommen die 36,00 €?“ |
-| 04 | Auswahl, Zeit | `9.4-sachwerte` nur hilfreich, 30 min für Zusammenfassungen |
+| 04 | Auswahl, Zeit | `9.4.3-sachwerte` nur hilfreich, 30 min für Zusammenfassungen |
 | 05 | Lücken | Schaubild zur Insolvenz fertig beschriftet, dazu drei Wege einzeichnen; Entscheidungsbaum bleibt, die Antworten stehen direkt darüber |
 | 05 | Ein Schema | vollständiger und teilweiser Ausfall mit demselben Schema; Kurzfassung des Baums gestrichen |
 | 05 | Kreiszahlen | 7.1, 7.3 |

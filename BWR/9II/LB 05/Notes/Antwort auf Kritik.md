@@ -27,7 +27,7 @@ Anton, 23.12.2026. Bezug: `Kritik Konzept.md` (Ruth). Jeder Punkt wurde nachgepr
 | B5 Vier-Jahres-Tabelle | übernommen, andere Zahlen | zwei Jahre, Zeile „einwandfreie“. Statt zweimal genau 1 % jetzt 810,00 und 1.190,00, sonst wäre „im Schnitt“ überflüssig |
 | B6 Leitfrage offen | übernommen | Schlussrechnung 160.460,00 € |
 | B7 Kundenbeziehung | übernommen | eigener Schritt und Teil der Musterantwort |
-| B8 Voraussetzung Factoring | übernommen | Einstieg ohne Ottenhofer, Satz zur Umsatzsteuer. `9.5-ausfall` bleibt „hilfreich“ |
+| B8 Voraussetzung Factoring | übernommen | Einstieg ohne Ottenhofer, Satz zur Umsatzsteuer. `9.5.3-ausfall` bleibt „hilfreich“ |
 | B9 Zeitfolge | übernommen und ergänzt | Dreiklinger fällig 25.04., Mahnung 10.06. (weiter 45 Tage), spätere Zahlung 20.12. Folge, die in der Kritik fehlt: Am 15.06. enthält seine Forderung schon Zinsen und Gebühren, also 14.516,35 €. Summe der Akten jetzt 53.786,35 € |
 | B10 AP-Training doppelt | übernommen | offen benannt als „noch einmal am Stück“. Weglassen in den Abschnitten abgelehnt, weil dort sonst der AP-Verweis fehlt |
 | B11 Ben, Fehlersuche | übernommen | Fehlersuche nur in 7.6. Ben irrt nur noch in 7.3, in 7.4 fragt Aylin |
@@ -48,5 +48,5 @@ Anton, 23.12.2026. Bezug: `Kritik Konzept.md` (Ruth). Jeder Punkt wurde nachgepr
 
 ## Abgleich mit LB 03 (überarbeitete Fassung)
 
-- Factoring in `9.3-alternativen`: 47.600,00 €, 90 Tage, 3 % = 1.428,00 €, Auszahlung 46.172,00 €. **Keine Abweichung.**
-- `9.3-zinsrechnung`: Zinstage nach derselben Regel, umgestellte Formel für p vorhanden (gebraucht in 7.1, Übung 3). LB 03 nennt den Abschnitt ebenfalls als Voraussetzung für `9.5-zahlungsverzug`.
+- Factoring in `9.3.10-alternativen`: 47.600,00 €, 90 Tage, 3 % = 1.428,00 €, Auszahlung 46.172,00 €. **Keine Abweichung.**
+- `9.3.04-zinsrechnung`: Zinstage nach derselben Regel, umgestellte Formel für p vorhanden (gebraucht in 7.1, Übung 3). LB 03 nennt den Abschnitt ebenfalls als Voraussetzung für `9.5.1-zahlungsverzug`.

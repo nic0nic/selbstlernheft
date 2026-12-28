@@ -47,7 +47,7 @@ Lösung: falsch. Ohne Abschreibung entsteht kein Aufwand mehr. Wer die Merkkäst
 - 2.5: „Jakob gibt dir einen Auftrag: ‚Klär bitte, ob das alles auf ein Konto kommt oder ob wir die Fracht extra buchen.‘“
 - 2.10: „Jakob gibt dir einen Auftrag: ‚Finde heraus, ob ich dann wieder zur Bank muss oder ob das Geld bis dahin schon im Betrieb ist.‘“ In 2.10.4 b) dann „Antworte Jakob in einem Satz.“
 
-**K4. `bereiche.json`, 2.7:** AP 2025 HT 4.5.2 braucht den zeitanteiligen Betrag (3 Monate). Wer 2.6 abwählt, kann sie nicht lösen. Besser unter `ap_mit` mit `"braucht": ["9.2-zeitanteilig"]`.
+**K4. `bereiche.json`, 2.7:** AP 2025 HT 4.5.2 braucht den zeitanteiligen Betrag (3 Monate). Wer 2.6 abwählt, kann sie nicht lösen. Besser unter `ap_mit` mit `"braucht": ["9.2.06-zeitanteilig"]`.
 
 **K5. 2.9.4, Gebäudeabschreibung:** 3 % gelten nur, wenn der Bauantrag nach dem 31.03.1985 gestellt wurde (steht in `Recherche.md`). Länge fast gleich: „Das Steuerrecht gibt den Satz vor, **hier 3 % der AK im Jahr**.“
 

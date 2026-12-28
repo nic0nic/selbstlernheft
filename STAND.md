@@ -33,6 +33,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 LB 01 mit Z-Aufgaben ist auf `main` (4157bcd), Online-Lösungen in vibe-learning committet (e66ad56), beides nicht gepusht.
 **LB 02 gekürzt (25.12.2026, auf `beta`):** 30 statt 40 Seiten, Zusammenfassungen als eigene Merkblätter (3 Seiten), 17 Z-Aufgaben, neu nummeriert. Geprüft von Konrad (fachlich) und Noah (Schülersicht), Kritik eingearbeitet (Paula). Auswahl, Durchsicht-Seite und PDFs liegen im Austausch, Online-Lösungen in vibe-learning committet (2748d10), nicht gepusht.
 LB 02 ist freigegeben, als Nächstes sieht die Lehrkraft LB 03 bis 05 durch. Bekannt: Mit allen Z-Aufgaben zählt die Auswahl 36 Seiten, `bauen.py` 35.
+**Ordner nummeriert (28.12.2026):** Abschnittsordner heißen jetzt `9.1.5-unternehmerlohn` (Regel in `CLAUDE.md`), gemeinsame Notizen liegen in `BWR/`. Inhalte unverändert.
 **Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.
@@ -76,7 +77,7 @@ Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schri
 - **LB 03:** Factoring aufteilen (LB 03 Liquidität, LB 05 Ausfallrisiko). Die drei umgestellten Zinsformeln (K, p, t) nebeneinander, damit die Parallelen sichtbar werden. In Übungen verschiedene Größen suchen lassen, Schwerpunkt wie in der AP.
 - **LB 04:** Mieterträge mit 19 % Umsatzsteuer wie im Schulbuch, Fall ist ein Stellplatz (AP 2024 NT 7.1.2 nennt nur eine „Nettomiete“, keinen Steuersatz), steuerfreie Vermietung nur als Hinweis im Kasten. Tagesgeld zählt zu den Sichteinlagen. Ergebnis des Aktienfalls (152 € statt 715 €) bleibt.
 - **LB 01:** Stabliniensystem kompakt als drittes System (Organigramm, Merkmal, je ein Vor- und Nachteil, eine Aufgabe, etwa eine Drittelseite), dafür an anderer Stelle kürzen. In der AP 2023–2025 kam es nicht vor, AK9 behandelt es.
-- **LB 03:** Aufnahme eines stillen Gesellschafters = Beteiligungsfinanzierung. Der Konflikt mit AK9 steht in `BWR/9II/Abweichungen.md`.
+- **LB 03:** Aufnahme eines stillen Gesellschafters = Beteiligungsfinanzierung. Der Konflikt mit AK9 steht in `BWR/Abweichungen.md`.
 - **LB 03:** Beide Reihenfolgen (kurzfristige Kredite oder Alternativen zuerst) sind möglich. Die Reihenfolge im Unterricht hatte nur mit einer Ex zu tun. Es bleibt beim Konzept: Kredite zuerst.
 - **Praxisorientierte Maßnahme** (Lehrplan, z. B. Erkundung eines Kreditinstituts): kommt nicht ins Heft, auch kein „Bank-Check“ in LB 04.
 

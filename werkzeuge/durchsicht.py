@@ -260,7 +260,7 @@ def kritik9(p, name, lb=None, feste=None):
             continue
         if re.match(r'(Alt|Neu|Rechnungen|Andere Antworten|Urteil)', kurz) or re.match(r'\*\*(Alt|Neu)', text):
             continue
-        nrn = stellen(text.split('\n')[0], lbn) or stellen(text, lbn) or ([str(m2[1]) + '.' + '1'] if (m2 := re.search(r'9\.([1-5])-', text)) else [])
+        nrn = stellen(text.split('\n')[0], lbn) or stellen(text, lbn) or ([f'{m2[1]}.{int(m2[2])}'] if (m2 := re.search(r'9\.([1-5])\.(\d+)-', text)) else [])
         if 'LB 01 Kritik Heft ' in name and 'Führung' not in name:
             nrn = [NEU_NR.get(n, n) for n in nrn]
         schl = f'{lbn}-{kurz}' if 'Lernsicht LB 01' in name else kurz

@@ -12,7 +12,7 @@ Viktor, Fachprüfer, 24.12.2026. Geprüft: Quellen zu 1.1 bis 1.4, Vorspann, Zus
 
 | Stelle | Neuer Text |
 |---|---|
-| `9.1-fuehrungstechniken/erarbeitung.md`, Karte Emil | „Emil führt den Onlineshop selbstständig. Alles rund um den Shop entscheidet er und trägt dafür die Verantwortung.“ |
+| `9.1.4-fuehrungstechniken/erarbeitung.md`, Karte Emil | „Emil führt den Onlineshop selbstständig. Alles rund um den Shop entscheidet er und trägt dafür die Verantwortung.“ |
 | 1.4.1, vierte Anfrage (ja) | Emil: „Wir brauchen einen neuen Lieferwagen. Soll ich einen kaufen?“ |
 | Hilfe 1.4.1 | Emil: Geht es um den Shop oder um etwas anderes? |
 | Lösung 1.4.1, vierte Zeile | „Lieferwagen kaufen“, ja, „Das gehört nicht zum Onlineshop.“ |

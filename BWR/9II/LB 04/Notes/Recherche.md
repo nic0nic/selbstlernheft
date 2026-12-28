@@ -59,7 +59,7 @@ Quelle: Skill `bwr-ap-lehrplan-mapping`, Angabe und Lösung im Volltext gelesen.
 | Miete | 19 % USt. Die Beträge passen nicht zusammen: 700,00 € netto ergeben 833,00 €, nicht 835,00 € | 19 % USt, 750,00 € netto | 19 % nach Entscheidung der Lehrkraft, Fall: Stellplatz; Steuerfreiheit nur im Kasten |
 | Zinsrechnung | fehlt | Beispiel nennt 1,5 %, rechnet aber mit 6 % | eigene Zahlen |
 | Kursverlust | Kurs stark gefallen | gleicher Kurs, Verlust nur durch Spesen | gespiegelte Kurse; Spesenverlust als Knobelaufgabe |
-| Fonds, ETF, Börse, Indizes | fehlen | eigene Kapitel | knapp in `9.4-boerse` |
+| Fonds, ETF, Börse, Indizes | fehlen | eigene Kapitel | knapp in `9.4.4-boerse` |
 
 Gelesen: AK9 LB4 hoch und quer ganz (Text); Conto S. 114 f., 122–129, 134 f., 138 f., 144–151 und Inhaltsverzeichnis.
 

@@ -11,15 +11,19 @@ Rolle und Ablauf einer Sitzung stehen in `PROMPT.md`, der aktuelle Stand in `STA
 ```
 Fach/Jgst+Zweig/Lernbereich      z. B. BWR/9II/LB 03/
 WR/                              Sammelstelle für Inhalte aus Wirtschaft und Recht, die in BwR auffallen
-BWR/10II/                        Klasse 10 II: Überblick.md, Saitgig.md, Abgleich.md, je Lernbereich Sammlung.md und Konzept.md (Freigabe offen)
+BWR/10II/                        Klasse 10 II: Überblick.md, Abgleich.md, je Lernbereich Sammlung.md und Konzept.md (Freigabe offen)
+BWR/Saitgig.md                   Stammdaten des Unternehmens für alle Jahrgangsstufen
+BWR/Abweichungen.md              bewusste Abweichungen von AK9 und AP-Lösungen
+BWR/Notes/                       Notizen für mehrere Jahrgangsstufen (z. B. Konzept Prüfungen.md)
 BWR/Lehrplan/                    Lehrpläne als Markdown (7–10 II, 7–8 IIIa), README.md mitlesen
-BWR/9II/Saitgig.md               Stammdaten des Unternehmens (gilt für alle LB)
 BWR/9II/LB 0N/Konzept.md         Analyse und Bauplan des Lernbereichs
 BWR/9II/LB 0N/Notes/             Notizen für spätere Sitzungen (Recherche, Kritik, Entscheidungen)
 BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 ```
 
+- **Ablage (Lehrkraft, 28.12.2026):** Notizen und Ressourcen liegen so hoch wie nötig. Was zu mehreren Jahrgangsstufen eines Faches passt, kommt in den Ordner des Faches (`BWR/`, `BWR/Notes/`, bei Bedarf `BWR/Ressources/`), was nur eine Klasse betrifft, in den Klassenordner, der Rest zum Lernbereich.
 - BwR ohne genannten Zweig heißt immer **Zweig II**.
+- **Abschnittsordner sind nummeriert (Lehrkraft, 28.12.2026):** `9.1.5-unternehmerlohn` ist Abschnitt 1.5 im Heft, die Ordner stehen also in der Reihenfolge des Hefts. Ab zehn Abschnitten im Lernbereich zweistellig (`9.2.05-kauf-buchen`), damit die Sortierung stimmt. Der Ordnername ist zugleich die ID in `bereiche.json`. Ändert sich eine Abschnittsnummer, werden Ordner, ID und Verweise mitgeändert. Klasse 10 genauso, sobald gebaut wird.
 - LB-Nummern folgen dem **LehrplanPLUS**. Achtung: Bei den Verlagsblättern AK9 sind LB 2 und LB 3 vertauscht (AK9-LB2 = Finanzierung = unser LB 03, AK9-LB3 = Anlagenbereich = unser LB 02).
 
 ## Rechte und Quellen
@@ -41,7 +45,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Keine langen Schreibaufträge.** Jede Aufgabe muss der Schüler anhand der Lösung selbst prüfen können. Kurze Begründungen sind erlaubt, wenn die Lösung zeigt, was enthalten sein muss.
 - Aufgaben mit Operatoren, auf AP-Niveau hinführend, ohne Punkte. Skills: `bwr-aufgabenstellungen-afb`, `bwr-uebungsaufgaben`.
 - **Nur Stoff des Lernbereichs.** Keine Wiederholungskapitel aus 7/8. Verknüpfungen mit anderem Stoff in Übungen und als kleiner Kasten am Rand („Verknüpfung: …“).
-- Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/9II/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
+- Unternehmen ist immer **Saitgig** (Gitarren, Kürzel `saitgig` in `bwr-ressourcen`). Zahlen und Personen nach `BWR/Saitgig.md`; begründete Abweichungen sind erlaubt, wenn sie der Erarbeitung helfen. Privates (Zinsen, Geldanlage, Handyvertrag) darf aus dem Alltag kommen.
 - Zeitabhängige Werte (Basiszinssatz, GWG-Grenzen, Steuersätze) recherchieren und mit Stand in `Notes/` festhalten.
 
 ## Rückmeldung der Lehrkraft zu LB 01 (24.12.2026, gilt für alle Lernbereiche)
@@ -72,7 +76,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 - **Summen** in Konten mit Summenstrich wie beim Kontoabschluss.
 - **Hilfe** erscheint als Knopf an der Aufgabe, nicht als „(Hilfe)“ im Text. In der Quelle bleibt `**(Hilfe)**` stehen, die Werkzeuge machen daraus den Knopf.
 - **Unternehmerlohn** umfasst Arbeitsentgelt, Verzinsung des Eigenkapitals und Risikoprämie (wie AK9). Ersetzt die frühere Entscheidung, sie zu trennen. In 10.3 ist der *kalkulatorische* Unternehmerlohn nur das Entgelt für die Arbeit.
-- **Führungskräfte** tragen Namen mit Anspielung auf Gitarristen oder Bassistinnen (Jimmy Page → Jakob Seite, Carol Kaye → Carola Kain). Liste in `BWR/9II/Saitgig.md`.
+- **Führungskräfte** tragen Namen mit Anspielung auf Gitarristen oder Bassistinnen (Jimmy Page → Jakob Seite, Carol Kaye → Carola Kain). Liste in `BWR/Saitgig.md`.
 - „autoritär“ und „autoritativ“ werden gleichbedeutend verwendet, beide Wörter nennen.
 
 ## Rückmeldung der Lehrkraft zum Heft LB 02 (25.12.2026, gilt für alle Lernbereiche)
@@ -97,7 +101,7 @@ BWR/9II/LB 0N/Ressources/        Bilder, Belege, SVG
 
 - **Eingeschränktes Vorwissen:** Die Hefte müssen auch mit lückenhaftem Stoff aus 7 und 8 machbar sein. Vorn steht deshalb „Kurz erinnert“ (`werkzeuge/kurz-erinnert.md`: Buchen, Umsatzsteuer, Ziel, Abschluss), in der HTML-Auswahl abwählbar. Beim ersten Buchungssatz eines Lernbereichs steht zusätzlich ein Dreizeiler (`klasse=vor` hält ihn bei der Aufgabe dahinter). Fachwörter beim ersten Vorkommen kurz erklären.
 - **Motivation und roter Faden:** Jeder Bereich sagt am Anfang, worum es geht. Fragen aus dem Fall werden beantwortet. Wiederholende Übungen als freiwilliges Training kennzeichnen.
-- **Prüfungen auf AP-Niveau** am Ende jedes Lernbereichs, wahlweise (`"optional": true`, Ordner `9.N-pruefung`). Für sie gelten eigene Regeln: Punkte, Vorwissen aus 7, 8 und früheren Lernbereichen, Operatoren und Anspruch wie in der AP, keine Hilfen, kein QR-Code. Format und Belege: `BWR/9II/Notes Gesamt/Konzept Prüfungen.md`.
+- **Prüfungen auf AP-Niveau** am Ende jedes Lernbereichs, wahlweise (`"optional": true`, Ordner `9.N.n-pruefung`). Für sie gelten eigene Regeln: Punkte, Vorwissen aus 7, 8 und früheren Lernbereichen, Operatoren und Anspruch wie in der AP, keine Hilfen, kein QR-Code. Format und Belege: `BWR/Notes/Konzept Prüfungen.md`.
 - **HTML-Auswahl:** Einstellungen hinter dem Zahnrad. Merkblätter als eigener Ausdruck, A4 oder A5 (zwei nebeneinander auf A4 quer).
 
 ## Bausteine je Abschnitt
@@ -145,7 +149,7 @@ Zwischen Erarbeitung und Übungen darf verschoben werden, die Obergrenze gilt. T
 - **Seitenumbrüche von Hand (Lehrkraft, 24.12.2026):** Beim Zusammenstellen kann man in der Vorschau vor jedem Kasten einen Seitenumbruch einfügen oder einen vorhandenen entfernen. Danach wird neu umbrochen. Ohne Eingriff gilt die Regel aus `werkzeuge/umbruch-regel.js`. Ein entfernter Umbruch kann nur wirken, wenn der Inhalt noch auf die Seite passt, sonst sagt die Seite das. Die Einstellungen gehören zur Auswahl und lassen sich zurücksetzen.
 - **Merkkästen verschieben (Lehrkraft, 24.12.2026):** Option mit drei Stellungen: an ihrem Platz (Standard), ans Ende des Abschnitts (hinter die Übungen) oder ans Ende des Bereichs. Zusätzlich ist jeder Merkkasten einzeln entscheidbar. An der alten Stelle steht ein Verweis mit Seitenzahl. Merkkästen, die man für eine Aufgabe braucht, sind in der Quelle gekennzeichnet: Sie bleiben bei der Gesamteinstellung stehen, lassen sich einzeln verschieben und zeigen dann eine Warnung.
 - Seitenzahlen, Inhaltsverzeichnis und Verweise passen sich der Auswahl an.
-- Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
+- Dafür braucht jeder Abschnitt im Konzept eine feste **ID** (z. B. `9.3.06-effektivzins`) und eine Liste seiner **Voraussetzungen** (IDs).
 
 ## Gestaltung und Technik
 
