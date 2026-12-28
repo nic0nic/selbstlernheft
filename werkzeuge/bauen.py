@@ -15,11 +15,13 @@
   python3 bauen.py --lb 2 --z Z2.1.3,2.1.4z1        nur mit diesen
 
   python3 bauen.py --lb 2 --zf-im-heft              Zusammenfassungen im Heft, auch wenn sie sonst Merkblätter sind
+  python3 bauen.py --lb 2 --deckblatt sw            Deckblatt in Schwarz-Weiß, farbe (Standard) oder ohne
   python3 bauen.py --lb 2 --ohne-erinnert           ohne die Seite „Kurz erinnert“ (Grundwissen aus 7 und 8)
 
 Für alle Lernbereiche gelten vorspann.md und kurz-erinnert.md (einmal je Datei, nach der ersten Überschrift), heft.css und
 umbruch-regel.js (Überschrift und Fall eines Abschnitts bleiben beim ersten Kasten).
 „Beta“ in der Fußzeile und die Adresse der Online-Lösungen stehen in einstellungen.py.
+Das Deckblatt (deckblatt.py) steht vor Seite 1 und zählt nicht mit. Es gibt es für die Lernbereiche unter DECKBLATT in einstellungen.py.
 
 Bausteine in LB 0N/Heft/, je Abschnitt im Ordner <ID>/: erarbeitung.md, uebungen.md, dazu hilfen-loesungen.md
 (zur Erarbeitung) und uebungen-hilfen-loesungen.md (zu den Übungen). Je Bereich: bereich-<name>.md (Überschrift),
@@ -51,7 +53,7 @@ from pathlib import Path
 HIER = Path(__file__).resolve().parent
 HEFTE = HIER.parent / 'BWR/9II'
 sys.path.insert(0, str(HIER))
-import einstellungen, qr, zwischen
+import deckblatt, einstellungen, qr, zwischen
 
 FUSS = 'CC BY-SA 4.0 · nic0nic · https://github.com/nic0nic/selbstlernheft'
 
@@ -99,6 +101,7 @@ def main():
     a.add_argument('--ohne', default='')
     a.add_argument('--lehrkraft', action='store_true')
     a.add_argument('--pruefung', action='store_true')
+    a.add_argument('--deckblatt', choices=['farbe', 'sw', 'ohne'], default='farbe')
     a.add_argument('--ohne-erinnert', action='store_true')
     a.add_argument('--zf-im-heft', action='store_true')
     a.add_argument('--ohne-qr', action='store_true')
@@ -197,17 +200,25 @@ def main():
         dateien[f'{name} Merkblätter'] = (vor % 'Merkblätter' + zwischen.anwenden('\n\n'.join(merkblaetter) + '\n', z), 'schueler')
     if o.lehrkraft:
         dateien[f'{name} Heft ausgefüllt'] = (vor % 'Heft ausgefüllt' + heft, 'loesung')
+    # Kein Deckblatt auf einzelnen Prüfungen, Lösungen und Merkblättern
+    deck = '' if o.deckblatt == 'ohne' or dabei <= wahlfrei else deckblatt.fertig(o.lb, daten['titel'], o.deckblatt)
+    if not deck and o.deckblatt != 'ohne' and not dabei <= wahlfrei:
+        print(f'Ohne Deckblatt: Für Lernbereich {o.lb} ist noch keins freigegeben (DECKBLATT in einstellungen.py).')
     aus = Path(o.o).resolve() if o.o else lb / 'Ausgabe' / ('Z' if o.z else '')
     aus.mkdir(parents=True, exist_ok=True)
     code = 1 if fehler else 0
     # Die Quelle liegt kurz neben den Bausteinen, damit ../../Ressources/ stimmt
     tmp = Path(tempfile.mkdtemp(prefix='_bau', dir=lb))
+    umgebung = {k: v for k, v in os.environ.items() if k != 'DECKBLATT'}
     try:
+        if deck:
+            (tmp / 'deckblatt.json').write_text(json.dumps({'svg': deck, 'css': deckblatt.schrift_css() + deckblatt.CSS}), encoding='utf-8')
         for datei, (text, fassung) in dateien.items():
             md = tmp / f'{datei}.md'
             md.write_text(text + '\n', encoding='utf-8')
             code |= subprocess.run(['nice', '-n', '19', 'node', '-r', str(HIER / 'umbruch.js'), finde_blatt(), str(md), '--nur', fassung, '--nacheinander',
-                                    '--skin', str(HIER / 'heft.css'), '-o', str(aus), *(['--vorschau'] if o.vorschau else [])]).returncode
+                                    '--skin', str(HIER / 'heft.css'), '-o', str(aus), *(['--vorschau'] if o.vorschau else [])],
+                                   env={**umgebung, 'DECKBLATT': str(tmp / 'deckblatt.json')} if deck and datei.startswith(f'{name} Heft') else umgebung).returncode
             # blatt.js hängt an die Lösungsfassung „_Loesung“ an
             for alt in aus.glob(f'*/{datei}_Loesung*'):
                 alt.replace(alt.with_name(alt.name.replace('_Loesung', '', 1)))

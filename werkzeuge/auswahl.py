@@ -18,12 +18,13 @@ Ein Bereich mit "optional": true (Prüfung am Ende des Lernbereichs) ist zuerst 
 Z-Aufgaben (zwischen.py) sind alle enthalten und markiert, der Browser nimmt heraus, was nicht gewählt ist.
 "merkblaetter": true: Die Zusammenfassungen des Lernbereichs sind zuerst ein eigener Ausdruck statt im Heft (wie bei bauen.py).
 "bereich_im_vorspann": true: „Für diesen Bereich“ steht in „So arbeitest du“, wenn das Heft mit diesem Bereich beginnt.
+Deckblätter kommen aus deckblatt.py, in Farbe und Schwarz-Weiß. Der Browser setzt sie nach dem Umbruch vor Seite 1.
 Schreibplatz bei Übungen: Die Zahl der Zeilen wird aus dem Umfang der Lösung geschätzt (platz).
 """
 import json, re, subprocess, sys
 from pathlib import Path
 
-import bauen, einstellungen, qr, zwischen
+import bauen, deckblatt, einstellungen, qr, zwischen
 
 HIER = Path(__file__).resolve().parent
 ZIEL = HIER / 'ausgabe/Heft zusammenstellen BwR 9 II.html'
@@ -177,7 +178,9 @@ def main():
     if laengste > 42:
         sys.exit(f'Adresse mit {laengste} Zeichen passt nicht in den QR-Code (höchstens 42).')
 
-    daten = {'lbs': lbs, 'teile': fertig, 'platz': plaetze, 'block': BLOCK, 'adresse': einstellungen.ADRESSE, 'fuss': bauen.FUSS, 'frei': einstellungen.FREI, **huelle()}
+    deck = {l['lernbereich']: {art: deckblatt.fertig(l['lernbereich'], l['titel'], art) for art in ('farbe', 'sw')}
+            for l in lbs if l['lernbereich'] in einstellungen.DECKBLATT}
+    daten = {'deck': deck, 'deckcss': deckblatt.schrift_css() + deckblatt.CSS, 'lbs': lbs, 'teile': fertig, 'platz': plaetze, 'block': BLOCK, 'adresse': einstellungen.ADRESSE, 'fuss': bauen.FUSS, 'frei': einstellungen.FREI, **huelle()}
     vorlage = (HIER / 'auswahl.html').read_text(encoding='utf-8')
     beta = einstellungen.beta_hinweis()
     ZIEL.parent.mkdir(parents=True, exist_ok=True)
