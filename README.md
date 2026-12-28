@@ -4,8 +4,8 @@ Arbeitshefte, mit denen Schülerinnen und Schüler der bayerischen Realschule de
 
 | Lernbereich | Stand |
 |---|---|
-| 1 Unternehmensführung | freigegeben (Branch `main`) |
-| 2 Anlagenbereich, 3 Finanzierung, 4 Kapitalanlage, 5 Forderungen | Beta (Branch `beta`) |
+| 1 Unternehmensführung, 2 Anlagenbereich | freigegeben (Branch `main`) |
+| 3 Finanzierung, 4 Kapitalanlage, 5 Forderungen | Beta (Branch `beta`) |
 
 Gebaut wird mit `werkzeuge/bauen.py` (Heft und Lösungen als HTML und PDF) und `werkzeuge/auswahl.py` (Seite zum Zusammenstellen).
 

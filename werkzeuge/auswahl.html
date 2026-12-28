@@ -136,6 +136,7 @@ input[type=number]{width:92px}
 
   // Z-Aufgaben: {k: Kennung „Z1.5.1“ oder „1.5.2z0“, n: gedruckte Nummer, t: Titel, a: 'e' | 'u'}
   const ZALLE = ALLE.flatMap(i => AB[i].z.map(z => z.k));
+  const MERKLB = D.lbs.filter(lb => lb.merkblaetter).map(lb => lb.lernbereich);
   const kompakt = s => s.replace(/[\s\u00a0]/g, '');
 
   /* ---------- Auswahl ---------- */
@@ -146,10 +147,11 @@ input[type=number]{width:92px}
   const SCHALTER = ['erinnert', 'qr', 'platz', 'verzeichnis', 'loesung', 'merkblatt', 'mbdoppelt', 'mbraus'];
   // merkblatt: eigener Ausdruck, mb…: Inhalt, Größe, jede Seite doppelt, Zusammenfassung nicht im Heft
   // teile: gewählte Stücke „9.1-privatkonto/e“ (Erarbeitung), „…/u“ (Übungen), „1/geld/zf“ (Zusammenfassung);
+  // zfheft: Lernbereiche mit „merkblaetter“, deren Zusammenfassungen doch ins Heft sollen
   // z: gewählte Z-Aufgaben oder 'alle' (dann sind später dazugekommene dabei)
   // gj: null = nach Datum; umbruch: {Kasten: 'ein' | 'aus'};
   // merke: Ort aller Merkkästen, merkkasten: {Kasten: Ort} für einzelne
-  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}, z: []});
+  const standard = () => ({v: 1, teile: [...ANFANG], folge: 'empfohlen', reihe: [...ALLE], gj: null, erinnert: true, qr: true, platz: false, merke: 'platz', merkkasten: {}, verzeichnis: false, loesung: false, lineatur: 'linien', merkblatt: false, mbinhalt: 'zf', mbformat: 'a5', mbdoppelt: false, mbraus: false, umbruch: {}, z: [], zfheft: []});
   function pruefe(a) {                                      // fremde oder alte Daten auf das beschränken, was es hier gibt
     const s = standard();
     if (!a || typeof a !== 'object' || a.v !== 1 || !Array.isArray(a.teile)) return null;
@@ -159,6 +161,7 @@ input[type=number]{width:92px}
     s.reihe = [...r, ...ALLE.filter(x => !r.includes(x))];
     if (Number.isInteger(a.gj) && a.gj >= 2020 && a.gj <= 2099) s.gj = a.gj;
     for (const k of SCHALTER) if (typeof a[k] === 'boolean') s[k] = a[k];
+    if (Array.isArray(a.zfheft)) s.zfheft = MERKLB.filter(n => a.zfheft.includes(n));
     if (a.z === 'alle') s.z = 'alle'; else if (Array.isArray(a.z)) s.z = ZALLE.filter(k => a.z.includes(k));
     if (ORTE[a.merke]) s.merke = a.merke;
     for (const [k, w] of Object.entries(a.merkkasten || {})) if (ORTE[w]) s.merkkasten[k] = w;
@@ -238,6 +241,11 @@ input[type=number]{width:92px}
     qrMerk[a] = qrMerk[a] || qrPfad(a);
     return `<span class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zur Lösung ${nr}"><path d="${qrMerk[a]}"/></svg></span><span class="qrlink">${a.replace('https://', '')}</span>`;
   }
+
+  /* ---------- Zusammenfassungen als Merkblätter ---------- */
+  const eigen = b => MERKLB.includes(b.lb) && !A.zfheft.includes(b.lb);      // eigener Ausdruck statt im Heft
+  /** Welche Ausdrucke gibt es außer dem Heft? Merkblätter auch ohne die Einstellung, wenn ein Lernbereich sie so vorsieht. */
+  const gibt = k => k === 'heft' || A[k] || (k === 'merkblatt' && dabei().some(i => eigen(AB[i].bereich) && hat(AB[i].bereich.key + '/zf')));
 
   /* ---------- Z-Aufgaben ---------- */
   /** Nimmt nicht gewählte Z-Teile heraus (Markierungen aus zwischen.py), von den gewählten bleibt nur der Inhalt. */
@@ -361,7 +369,12 @@ input[type=number]{width:92px}
         if (weiter) { kopf = kopf.filter(e => e.matches('.titel')); kopf.forEach(e => { e.querySelector('h1').append(' (weiter)'); e.dataset.kasten += '/' + x.nr; }); }
         kopf[0] && kopf[0].classList.add('pb');
         if (!i) {
-          kopf.splice(1, 0, ...vorspann(ids), ...(A.erinnert && !PRUEFUNG.has(id) ? stueck('erinnert') : []));
+          const vor = vorspann(ids);
+          if (vor.length && D.lbs.find(l => l.lernbereich === b.lb).bereich_im_vorspann) {      // „Für diesen Bereich“ in „So arbeitest du“
+            const k = kopf.findIndex(e => e.matches('.alltag') && e.textContent.trim().startsWith('FÜR DIESEN BEREICH'));
+            if (k > 0) vor[0].querySelector('ul').append(...kopf.splice(k, 1)[0].querySelectorAll('li'));
+          }
+          kopf.splice(1, 0, ...vor, ...(A.erinnert && !PRUEFUNG.has(id) ? stueck('erinnert') : []));
           if (A.verzeichnis) kopf.push(html(`<div class="alltag box keep inhalt" data-kasten="verzeichnis"><div class="allt"><span class="etk">INHALT</span></div><table>${ids.map(j =>
             `<tr><td>${AB[j].nr}</td><td>${text(jahre(AB[j].titel))}<br><span>${text(AB[j].thema || '')}</span></td><td><span class="sref" data-sel='[data-nr="${AB[j].nr}"]'>?</span></td></tr>`).join('')}</table></div>`));
         }
@@ -378,7 +391,7 @@ input[type=number]{width:92px}
       if (ap.length) out.push(html(`<div class="roh" data-ap="${x.nr}"><div class="ap">Jetzt lösbar: <b>${ap.map(a => text(a).replace(/ /g, '&nbsp;')).join(', ')}</b></div></div>`));
       const letzter = !ids.slice(i + 1).some(j => AB[j].bereich === b);
       if (letzter && sammlung[b.key].length) out.push(html(`<h3 class="h3" data-kasten="${b.key}/merke">Merkkästen: ${text(b.titel)}</h3>`), ...sammlung[b.key]);
-      if (letzter && hat(b.key + '/zf') && !(A.merkblatt && A.mbraus)) out.push(...zusammenfassung(b, ids));
+      if (letzter && hat(b.key + '/zf') && !(A.merkblatt && A.mbraus) && !eigen(b)) out.push(...zusammenfassung(b, ids));
     });
     return out;
   }
@@ -388,13 +401,14 @@ input[type=number]{width:92px}
     return z.some(e => !e.matches('.titel')) ? z : [];
   }
 
-  /** Merkblätter: je Bereich die Zusammenfassung und/oder die Merkkästen der gewählten Abschnitte, jeder Bereich auf einer neuen Seite */
+  /** Merkblätter: je Bereich die Zusammenfassung und/oder die Merkkästen der gewählten Abschnitte, jeder Bereich auf einer neuen Seite.
+   *  Ohne die Einstellung „Merkblätter“ nur die Zusammenfassungen, die nicht im Heft stehen, in A4 wie bei bauen.py. */
   function merkblaetter() {
     const ids = dabei().filter(i => !PRUEFUNG.has(i));
     return [...new Set(ids.map(i => AB[i].bereich))].flatMap(b => {
       const out = [];
-      if (A.mbinhalt !== 'mk' && hat(b.key + '/zf')) out.push(...zusammenfassung(b, ids));
-      if (A.mbinhalt !== 'zf') {
+      if ((eigen(b) || (A.merkblatt && A.mbinhalt !== 'mk')) && hat(b.key + '/zf')) out.push(...zusammenfassung(b, ids));
+      if (A.merkblatt && A.mbinhalt !== 'zf') {
         const k = ids.filter(i => AB[i].bereich === b).flatMap(i => ['e', 'u'].filter(t => hat(i + '/' + t)).flatMap(t => stueck(i + '/' + t)).filter(e => e.matches('.ueb')).map(e => {
           const t = e.querySelector('.uebt'); t.innerHTML = `MERKE · ${AB[i].nr} ${t.innerHTML.replace(/^MERKE · /, '')}`; e.classList.remove('pb'); return e;
         }));
@@ -433,7 +447,7 @@ input[type=number]{width:92px}
 @media print{.bogen{margin:0}}
 .ueb .t{width:100%!important}.ueb .t td,.ueb .t th{white-space:normal!important}.ueb .t td:last-child:not(:first-child){width:auto}
 .tabbild,.textbild,.textbild.halb,.faelle.ein{grid-template-columns:1fr}.faelle{gap:5mm}.karten.k3{grid-template-columns:1fr 1fr}.ueb svg,.ueb img{max-width:100%}`;
-  const istA5 = () => ansicht === 'merkblatt' && A.mbformat === 'a5';
+  const istA5 = () => ansicht === 'merkblatt' && A.merkblatt && A.mbformat === 'a5';
 
   function rahmenBauen(fertig) {
     const f = $('blatt');
@@ -597,7 +611,7 @@ input[type=number]{width:92px}
     passe();
   }
   function formular() {
-    $('inhalt').querySelectorAll('input:not([data-z])').forEach(i => { i.checked = hat(i.value); });
+    $('inhalt').querySelectorAll('input:not([data-z], [data-zfheft])').forEach(i => { i.checked = hat(i.value); });
     $('inhalt').querySelectorAll('[data-z]').forEach(i => { i.checked = hatZ(i.value); i.disabled = !hat(i.dataset.z); });
     $('inhalt').querySelectorAll('.zliste').forEach(d => { const l = [...d.querySelectorAll('input')]; d.querySelector('summary').textContent = `Zwischenaufgaben: ${l.filter(i => i.checked).length} von ${l.length}`; });
     const zn = ZALLE.filter(hatZ).length;
@@ -607,8 +621,9 @@ input[type=number]{width:92px}
     $('gj').value = gj(); $('gjauto').disabled = !A.gj;
     SCHALTER.forEach(k => { $(k).checked = A[k]; });
     $('lineaturen').hidden = !A.platz; $('merkblattwahl').hidden = !A.merkblatt; $('mbdoppelt').disabled = A.mbformat !== 'a5';
-    if (ansicht !== 'heft' && !A[ansicht]) ansicht = 'heft';
-    ['loesung', 'merkblatt'].forEach(k => { $('zeig' + k).hidden = !A[k]; });
+    if (!gibt(ansicht)) ansicht = 'heft';
+    document.querySelectorAll('[data-zfheft]').forEach(i => { i.checked = A.zfheft.includes(+i.dataset.zfheft); });
+    ['loesung', 'merkblatt'].forEach(k => { $('zeig' + k).hidden = !gibt(k); });
     Object.keys(NAME).forEach(k => $('zeig' + k).setAttribute('aria-pressed', ansicht === k));
     const eigen = A.folge === 'eigen', l = A.reihe.filter(i => dabei().includes(i));
     $('reihe').hidden = !eigen;
@@ -632,14 +647,17 @@ input[type=number]{width:92px}
     setTimeout(() => { document.title = titel; }, 1000);
   }
 
-  $('inhalt').innerHTML = D.lbs.map(lb => `<h3>Lernbereich ${lb.lernbereich}: ${text(lb.titel)}</h3>` + lb.bereiche.map(b => b.optional ? b.abschnitte.map(x => `<label class="wahl"><input type="checkbox" value="${x.id}/u"><b>${text(b.titel)}</b><span class="leise" style="display:block;margin-left:27px">am Ende des Lernbereichs, ${text(x.thema.replace(/^Prüfung /, ''))}</span></label>`).join('') : `<table><thead><tr><th scope="col">${text(b.titel)}</th><th scope="col">Erarbeitung</th><th scope="col">Übungen</th></tr></thead><tbody>` +
+  $('inhalt').innerHTML = D.lbs.map(lb => `<h3>Lernbereich ${lb.lernbereich}: ${text(lb.titel)}</h3>` +
+    (lb.merkblaetter ? `<label class="wahl"><input type="checkbox" data-zfheft="${lb.lernbereich}">Zusammenfassungen im Heft<span class="leise" style="display:block;margin-left:27px">Sonst druckst du sie extra: oben über der Vorschau auf „Merkblätter“.</span></label>` : '') + lb.bereiche.map(b => b.optional ? b.abschnitte.map(x => `<label class="wahl"><input type="checkbox" value="${x.id}/u"><b>${text(b.titel)}</b><span class="leise" style="display:block;margin-left:27px">am Ende des Lernbereichs, ${text(x.thema.replace(/^Prüfung /, ''))}</span></label>`).join('') : `<table><thead><tr><th scope="col">${text(b.titel)}</th><th scope="col">Erarbeitung</th><th scope="col">Übungen</th></tr></thead><tbody>` +
     b.abschnitte.map(x => `<tr><th scope="row"><b>${x.nr}</b> ${text(x.thema)}</th>` + [['e', 'Erarbeitung'], ['u', 'Übungen']].map(([t, n]) =>
       `<td>${x.teile.includes(t) ? `<label><input type="checkbox" value="${x.id}/${t}" aria-label="${x.nr} ${n}"></label>` : '–'}</td>`).join('') + '</tr>' +
       (x.z.length ? `<tr class="zliste"><td colspan="3"><details><summary></summary>${x.z.map(z => `<label><input type="checkbox" value="${z.k}" data-z="${x.id}/${z.a}"><span><b>${z.n}</b> ${text(jahre(z.t))}</span></label>`).join('')}</details></td></tr>` : '')).join('') +
     (b.zf ? `<tr><th scope="row" colspan="3"><label><input type="checkbox" value="${b.key}/zf">Zusammenfassung</label></th></tr>` : '') + '</tbody></table>').join('')).join('');
   const setzeZ = l => { A.z = l.length && l.length === ZALLE.length ? 'alle' : l; neu(); };
   $('zalle').onchange = () => setzeZ($('zalle').checked ? [...ZALLE] : []);
-  $('inhalt').addEventListener('change', e => { if (e.target.dataset.z) return setzeZ(ZALLE.filter(k => k === e.target.value ? e.target.checked : hatZ(k))); A.teile = TEILE.filter(t => t === e.target.value ? e.target.checked : hat(t)); neu(); });
+  $('inhalt').addEventListener('change', e => {
+    if (e.target.dataset.zfheft) { A.zfheft = MERKLB.filter(n => n === +e.target.dataset.zfheft ? e.target.checked : A.zfheft.includes(n)); return neu(); }
+    if (e.target.dataset.z) return setzeZ(ZALLE.filter(k => k === e.target.value ? e.target.checked : hatZ(k))); A.teile = TEILE.filter(t => t === e.target.value ? e.target.checked : hat(t)); neu(); });
   $('alles').onclick = () => { A.teile = [...TEILE]; neu(); };
   $('nichts').onclick = () => { A.teile = []; neu(); };
   document.querySelectorAll('[name=folge]').forEach(r => { r.onchange = () => { if (r.value === 'eigen') A.reihe = [...folge()]; A.folge = r.value; neu(); }; });

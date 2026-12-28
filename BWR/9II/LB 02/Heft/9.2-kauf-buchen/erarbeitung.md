@@ -1,0 +1,84 @@
+## 2.5 Die Rechnung kommt
+
+> [!DAS IST DER FALL|zusammen]
+> Die computergesteuerte Oberfräse (CNC-Fräse) steht in der Werkstatt. Du sollst die Rechnung buchen:
+>
+> ```beleg rechnung
+> von: kolbinger
+> an: saitgig
+> nr: {{GJ}}-118
+> datum: 10.04.{{GJ}}
+> pos: 1 | computergesteuerte Oberfräse (CNC-Fräse) | 82.000,00
+> rabatt: 5
+> zusatz: Fracht | 800,00
+> zusatz: Montage | 1.300,00
+> ziel: 30
+> ohne: netto
+> ```
+>
+> Jakob fragt dich: „Kommt das alles auf ein Konto, oder buchen wir die Fracht extra?“
+
+> [!AUFGABEN|nr=2.5|zusammen] Was hat die Fräse gekostet?
+> 1. Berechne die Anschaffungskosten (AK) ① der CNC-Fräse aus der Rechnung.
+>
+>    [[karo 8]]
+>    Lösung: 82.000,00 – 4.100,00 + 800,00 + 1.300,00 = 80.000,00 €
+
+> [!AUFGABEN|nr=2.5|zusammen] Ein Konto oder zwei?
+> Maschinen haben das Konto `0700 MA`. Aylin aus der Buchhaltung gibt dir eine Regel mit: „Auf dem Konto einer Anlage müssen die **vollen AK** stehen.“
+> 2. Vergleiche die zwei Wege mit ①. Entscheide nach Aylins Regel, welcher richtig ist. **(Hilfe)**
+>
+>    | | auf `0700 MA` | auf einem Aufwandskonto |
+>    |---|---|---|
+>    | **Weg 1:** Fracht extra als Aufwand | 79.200,00 € | 800,00 € |
+>    | **Weg 2:** alles auf ein Konto | 80.000,00 € | 0,00 € |
+>
+>    [[linien 2]]
+>    Lösung: Weg 2, denn nur dort stehen die vollen AK von 80.000,00 € auf 0700 MA.
+
+> [!NEUES WORT|zusammen] Aktivierung
+> Erfasst man Kosten auf dem Konto einer Anlage, heißt das **Aktivierung**. Die AK stehen dann bei den Aktiva der Bilanz. Welches Konto passt, hängt von der Anlage ab:
+>
+> | Maschinen | Fahrzeuge | Computer, Drucker | Möbel, Regale |
+> |---|---|---|---|
+> | `0700 MA` | `0840 FP` | `0860 BM` | `0870 BGA` |
+
+> [!AUFGABEN|nr=2.5] Buchen wie beim Einkauf
+> **Auf Ziel** heißt: Saitgig bezahlt erst später und hat bis dahin Verbindlichkeiten (`4400 VE`). So buchst du Holz für 100,00 € netto: `6000 AWR` 100,00 und `2600 VORST` 19,00 an `4400 VE` 119,00. Bei einer Anlage steht statt des Aufwandskontos das Konto der Anlage.
+> 3. Im Buchungsprogramm steht schon ein Entwurf: `0700 MA` an `4400 VE` 95.200,00 €. Erkläre den Fehler.
+>
+>    [[linien 2]]
+>    Lösung: Die Umsatzsteuer gehört nicht zu den AK, denn Saitgig bekommt sie als Vorsteuer zurück.
+> 4. Bilde den richtigen Buchungssatz mit ①, der Umsatzsteuer und dem Rechnungsbetrag. **(Hilfe)**
+>
+>    ```buchung luecke
+>    0700 MA | 80.000,00
+>    2600 VORST | 15.200,00
+>    an 4400 VE | 95.200,00
+>    ```
+
+> [!AUFGABEN|nr=2.5|zusammen] Eine Karte für jede Anlage
+> Zu jeder Anlage gehört eine **Anlagenkarte**, oft im Computer. Sie ist der Lebenslauf der Anlage: Was ist es, was hat es gekostet, was ist es noch wert?
+> 5. Die Karte für die CNC-Fräse ist schon angelegt, aber **zwei** Einträge sind falsch. Vergleiche mit der Rechnung und mit Aufgabe 2.5.4. Streiche die Fehler durch und berichtige sie.
+>
+>    | Anlagenkarte | Inventar-Nr. 57 | Berichtigung |
+>    |---|---|---|
+>    | Bezeichnung | CNC-Fräse | |
+>    | Konto | `0870 BGA` | [[0700 MA|42mm]] |
+>    | Lieferer | Maschinenbau Kolbinger | |
+>    | Anschaffungsdatum | 10.04.{{GJ}} | |
+>    | Nutzungsdauer | 5 Jahre, linear, 20 % im Jahr | |
+>    | Anschaffungskosten | 95.200,00 € | [[80.000,00 €|42mm]] |
+
+> [!MERKE|zusammen|braucht=2.5.7] Eine Anlage kaufen und buchen
+> Fracht und Montage sind Teil der AK. Sie kommen auf **dasselbe Konto wie die Anlage**.
+>
+> Beispiel: Ein Drucker kostet netto 1.200,00 €, das Aufstellen 100,00 €. Saitgig kauft auf Ziel.
+>
+> ```buchung
+> 0860 BM | 1.300,00
+> 2600 VORST | 247,00
+> an 4400 VE | 1.547,00
+> ```
+>
+> Zahlt Saitgig sofort, steht im Haben `2800 BK` (Überweisung, Girocard) oder `2880 KA` (bar).

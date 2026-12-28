@@ -14,6 +14,7 @@
   python3 bauen.py --lb 2 --z                       mit allen Z-Aufgaben (zwischen.py), nach Ausgabe/Z/
   python3 bauen.py --lb 2 --z Z2.1.3,2.1.4z1        nur mit diesen
 
+  python3 bauen.py --lb 2 --zf-im-heft              Zusammenfassungen im Heft, auch wenn sie sonst Merkblätter sind
   python3 bauen.py --lb 2 --ohne-erinnert           ohne die Seite „Kurz erinnert“ (Grundwissen aus 7 und 8)
 
 Für alle Lernbereiche gelten vorspann.md und kurz-erinnert.md (einmal je Datei, nach der ersten Überschrift), heft.css und
@@ -26,7 +27,10 @@ zusammenfassung-<name>.md. In den Lösungsdateien trennt die Zeile „# Lösunge
 Aufgabennummern stehen fest in den Quellen und werden hier nur geprüft. Aus **(Hilfe)** in einer Aufgabe wird der
 Knopf „Hilfe“ an ihrer ersten Zeile (qr.py). Was noch fehlt, wird übersprungen.
 
-LB 0N/Heft/bereiche.json beschreibt den Lernbereich in der empfohlenen Reihenfolge:
+LB 0N/Heft/bereiche.json beschreibt den Lernbereich in der empfohlenen Reihenfolge. Freiwillig neben „bereiche“:
+  "merkblaetter": true          Zusammenfassungen kommen nicht ins Heft, sondern in die eigene Datei „LB 0N Merkblätter“
+  "bereich_im_vorspann": true   Der Kasten „Für diesen Bereich“ des ersten Bereichs wird Teil von „So arbeitest du“
+Aufbau:
   {"lernbereich": 2, "titel": "Anlagenbereich", "bereiche": [
     {"name": "kauf",                 wie in bereich-kauf.md
      "titel": "Vor dem Kauf",
@@ -96,6 +100,7 @@ def main():
     a.add_argument('--lehrkraft', action='store_true')
     a.add_argument('--pruefung', action='store_true')
     a.add_argument('--ohne-erinnert', action='store_true')
+    a.add_argument('--zf-im-heft', action='store_true')
     a.add_argument('--ohne-qr', action='store_true')
     a.add_argument('--vorschau', action='store_true')
     a.add_argument('--z', nargs='?', const='alle', default='')
@@ -105,7 +110,8 @@ def main():
     if not (lb / 'bereiche.json').exists():
         sys.exit(f'{lb}/bereiche.json fehlt. Aufbau: siehe oben in dieser Datei.')
     name = f'LB {o.lb:02d}'
-    bereiche = json.loads(lies(lb / 'bereiche.json', o.gj))['bereiche']
+    daten = json.loads(lies(lb / 'bereiche.json', o.gj))
+    bereiche, eigene = daten['bereiche'], bool(daten.get('merkblaetter')) and not o.zf_im_heft
     alle = {x['id']: x for b in bereiche for x in b['abschnitte']}
     for x in alle.values():
         soll, ist = f"## {x['nr']} {x['titel']}", lies(lb / x['id'] / 'erarbeitung.md', o.gj).split('\n')[0]
@@ -121,7 +127,7 @@ def main():
     # Mitgedruckt wird, was gewählt ist und schon Bausteine hat
     wahlfrei = {x['id'] for b in bereiche if b.get('optional') for x in b['abschnitte']}
     dabei = {i for i in alle if (i in nur if nur else o.pruefung or i not in wahlfrei) and any((lb / i / f'{t}.md').exists() for t in {'erarbeitung', 'uebungen'} - ohne)}
-    heft, hilfen, loesungen = [], [], []
+    heft, hilfen, loesungen, merkblaetter = [], [], [], []
     luecke = False
     for bereich in bereiche:
         teile = []
@@ -150,6 +156,9 @@ def main():
                 teile.append(f'<div class="ap">Jetzt lösbar: <b>{", ".join(a.replace(" ", "&nbsp;") for a in sorted(ap))}</b></div>')
         if teile:
             z = '' if 'zusammenfassung' in ohne else lies(lb / f'zusammenfassung-{bereich["name"]}.md', o.gj)
+            if eigene and z:
+                merkblaetter.append(z)
+                z = ''
             heft += [lies(lb / f'bereich-{bereich["name"]}.md', o.gj), *teile, z]
     if not heft:
         sys.exit('Keine Bausteine gefunden.')
@@ -161,6 +170,8 @@ def main():
         titel, _, rest = heft[0].partition('\n')
         vorspann = lies(HIER / 'vorspann.md', o.gj).replace('{{START}}', start).replace('{{BEISPIEL}}', beispiel).replace(
             '{{QR}}', '' if o.ohne_qr else ' Oder scanne den **QR-Code** neben der Aufgabe.')
+        if daten.get('bereich_im_vorspann'):
+            vorspann, rest = bereich_in_vorspann(vorspann, rest)
         erinnert = '' if o.ohne_erinnert else lies(HIER / 'kurz-erinnert.md', o.gj)
         heft[0] = '\n\n'.join(x for x in (titel, vorspann, erinnert, rest.strip()) if x)
     heft, hilfen, loesungen = ['\n\n'.join(x for x in t if x) for t in (heft, hilfen, loesungen)]
@@ -182,6 +193,8 @@ def main():
     vor = f'---\nfach: BwR 9 II · Lernbereich {o.lb}\nkopf: nein\nnummern: nein\nfuss: BwR 9 II, LB {o.lb}, %s · {'' if o.lb in einstellungen.FREI else 'Beta · '}{FUSS}\n---\n\n'
     dateien = {f'{name} Heft': (vor % 'Heft' + heft, 'schueler'),
                f'{name} Hilfen und Lösungen': (vor % 'Hilfen und Lösungen' + ('# Hilfen\n\n' + zusammenhalten(hilfen) + '\n\n' if hilfen else '') + '# Lösungen {neue-seite}\n\n' + zusammenhalten(loesungen), 'loesung')}
+    if merkblaetter:
+        dateien[f'{name} Merkblätter'] = (vor % 'Merkblätter' + zwischen.anwenden('\n\n'.join(merkblaetter) + '\n', z), 'schueler')
     if o.lehrkraft:
         dateien[f'{name} Heft ausgefüllt'] = (vor % 'Heft ausgefüllt' + heft, 'loesung')
     aus = Path(o.o).resolve() if o.o else lb / 'Ausgabe' / ('Z' if o.z else '')
@@ -200,7 +213,18 @@ def main():
                 alt.replace(alt.with_name(alt.name.replace('_Loesung', '', 1)))
     finally:
         shutil.rmtree(tmp)
+    if merkblaetter:
+        seiten = len(re.findall(r'<div class="page[ "]', (aus / f'html/{name} Merkblätter.html').read_text(encoding='utf-8')))
+        if seiten != len(merkblaetter):
+            code = 1
+            print(f'Merkblätter: {seiten} Seiten für {len(merkblaetter)} Zusammenfassungen, jede soll genau eine Seite füllen.')
     sys.exit(code)
+
+
+def bereich_in_vorspann(vorspann, rest):
+    """Hängt die Punkte aus „Für diesen Bereich“ an die Liste in „So arbeitest du“ an."""
+    m = re.search(r'^> \[!FÜR DIESEN BEREICH[^\]]*\].*\n((?:>.*(?:\n|$))+)', rest, flags=re.M)
+    return (f'{vorspann.rstrip()}\n{m[1].rstrip()}', rest[:m.start()] + rest[m.end():]) if m else (vorspann, rest)
 
 
 def zusammenhalten(md):

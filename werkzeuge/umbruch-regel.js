@@ -5,6 +5,9 @@
  * 2. Eine Zwischenüberschrift („Lösung 3.2.4 …“) und ein kurzer Einleitungssatz bleiben beim nächsten Block.
  * 3. Ein kurzer Satz mit Doppelpunkt am Ende bleibt bei der Tabelle oder dem Kasten dahinter.
  * 4. Ein Kasten mit klasse=vor („Kurz erinnert“) bleibt bei der Aufgabe dahinter.
+ * 5. Der Einleitungstext eines Aufgabenkastens und die Überschrift „Übungen“ bleiben bei der ersten Aufgabe. Enthält die
+ *    Einleitung selbst Material (Tabelle, Bild), darf sie wie ein Materialkasten am Seitenende stehen. Zwischen den
+ *    Aufgaben eines Kastens darf umbrochen werden, außer der Kasten trägt „zusammen“.
  * Dazu die Knöpfe „Hilfe“ (.hk, aus qr.py): Bräuchte eine Aufgabe durch den Knopf in der ersten Zeile eine Zeile
  * mehr, rückt er ans Ende des Satzes (.hkp), wieder an den rechten Rand.
  * Schreibfelder (Rückmeldung der Lehrkraft zu LB 02):
@@ -34,9 +37,12 @@
     if (ist(k, '.kap')) while (ist(ende, '.szenario, .alltag')) ende++;     // „Das ist der Fall“
     else if (ist(k, '.vor')) ;                             // Kasten für die nächste Aufgabe
     else if (ist(k, '.h3') && kurz(k + 1)) while (kurz(ende)) ende++;       // Einleitungssatz
+    else if (ist(k, '.h3') && ist(k + 1, '.ak, .aufgaben')) ;   // „Übungen“
+    else if (ist(k, '.ak')) ;                              // Aufgabenkasten ohne „zusammen“
     else if (!(kurz(k) && bloecke[k].textContent.trim().endsWith(':') && !ist(k - 1, '.kap, .h3, .ak'))) return;
     if (ist(ende, '.kap, .h3, .titel')) return;            // dahinter fängt schon etwas Neues an
-    if (ist(ende, '.ak')) ende++;                          // Überschrift eines Aufgabenkastens, dahinter die erste Aufgabe
+    if (ist(ende, '.ak')) ende++;                          // Überschrift eines Aufgabenkastens,
+    if (ist(ende, '.avor') && !bloecke[ende].querySelector('table, svg, img')) ende++;   // sein Einleitungstext, dahinter die erste Aufgabe
     const pb = bloecke.findIndex((b, i) => i > k && i <= ende && b.matches('.pb'));
     const gruppe = bloecke.slice(k, pb < 0 ? ende + 1 : pb);
     if (seite.passt(gruppe)) return;

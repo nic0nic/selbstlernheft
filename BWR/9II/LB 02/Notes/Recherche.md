@@ -92,8 +92,55 @@ Quelle: Skill `bwr-ap-lehrplan-mapping`, Angabe und Lösungsvorschlag gelesen. P
 
 Branchentabelle: für Güter ab 31.12.1984, Wirtschaftszweige u. a. Holzmöbel und „sonst. Holzwaren“. Musikinstrumente sind nicht genannt, die Zuordnung ist eine Annahme. Sie kennt keine CNC-Fräse, die Gleichsetzung mit der Oberfräse ebenso.
 
+### Nachprüfung an den amtlichen Seiten (Simon, 24.12.2026)
+
+Beide Seiten selbst geöffnet und den Wortlaut gelesen. Das Heft stimmt, nichts war zu ändern.
+
+| Stelle im Heft | Amtlicher Text | Quelle |
+|---|---|---|
+| 2.3, AfA-Auszug: Kopierfräsen 6, Oberfräsen 5, Tischfräsen 7 Jahre | 2.3.6 Kopierfräsen 6 (17 v. H.), 2.3.7 Oberfräsen 5 (20 v. H.), 2.3.12 Tischfräsen 7 (14 v. H.) | BMF, AfA-Tabelle „Holzverarbeitende Industrie“, Fassung vom 01.07.1995, Güter nach dem 31.12.1984 |
+| 2.3, Merkkasten: degressiv für Käufe vom 01.07.2025 bis 31.12.2027 | bewegliche Güter, „nach dem 30. Juni 2025 und vor dem 1. Januar 2028 angeschafft oder hergestellt“ | § 7 Abs. 2 Satz 1 EStG |
+| 2.3.5: 30 % vom Restbuchwert | höchstens das Dreifache des linearen Satzes und nicht über 30 %. Bei 5 Jahren: 3 · 20 % = 60 %, also gilt 30 % | § 7 Abs. 2 Satz 2 EStG |
+
+Die Adressen stehen in Abschnitt 5. Der Onlinetext des EStG war beim Lesen auf dem Stand vom 08.12.2026, spätere Änderungen fehlten dort teilweise. Deshalb auch im Bundesgesetzblatt nachgesehen: Das Jahressteuergesetz 2026 (21.12.2026, BGBl. 2026 I Nr. 408, <https://www.recht.bund.de/bgbl/1/2026/408/VO.html>) und das Gesetz vom selben Tag, BGBl. 2026 I Nr. 412 (<https://www.recht.bund.de/bgbl/1/2026/412/VO.html>), ändern § 7 EStG nicht. Damit ist auch die Verkündung geklärt, die in Abschnitt 3 noch als „nicht geprüft“ steht.
+
+### Nachprüfung für 2.5 bis 2.8 (Simon, 24.12.2026)
+
+§§ 6 und 7 EStG auf gesetze-im-internet.de selbst gelesen (Adressen in Abschnitt 5). Das Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408) ändert in § 6 nur Absatz 3 und fügt § 6f ein, die Wertgrenzen bleiben.
+
+| Stelle im Heft | Amtlicher Text |
+|---|---|
+| 2.8: GWG bis 800,00 € | § 6 Abs. 2 Satz 1: abnutzbar, beweglich, selbstständig nutzbar, ohne Vorsteuer „für das einzelne Wirtschaftsgut 800 Euro nicht übersteigen“. Wahlrecht („können“), Abzug in voller Höhe im Jahr der Anschaffung |
+| 2.8: Kleingüter bis 250,00 € | § 6 Abs. 2a Satz 4: „250 Euro nicht übersteigen“, Abzug in voller Höhe. Verzeichnis erst über 250 € (Abs. 2 Satz 4) |
+| 2.8: Monitor ist kein GWG | § 6 Abs. 2 Satz 2 und 3: nicht selbstständig nutzbar, wenn nur zusammen mit anderen, technisch abgestimmten Gütern zu gebrauchen |
+| 2.6: Der Monat des Kaufs zählt ganz | § 7 Abs. 1 Satz 4: Kürzung um ein Zwölftel „für jeden vollen Monat, der dem Monat der Anschaffung […] vorangeht“ |
+
+Das Heft nennt das Wahlrecht nicht: Lehrplan und AP kennen nur die Buchung auf 0890 GWG mit voller Abschreibung.
+
+### Nachprüfung für 2.9 bis 2.12 (Simon, 24.12.2026)
+
+Gesetze auf gesetze-im-internet.de selbst gelesen, dazu das BayernPortal und das Jahressteuergesetz 2026 (BGBl. 2026 I Nr. 408): Es ändert weder GrEStG noch VersStG und in § 4 UStG nur Nr. 8 und Nr. 27.
+
+| Stelle im Heft | Amtlicher Text |
+|---|---|
+| 2.9: Grunderwerbsteuer in Bayern 3,5 % vom Kaufpreis | § 11 Abs. 1 GrEStG: 3,5 vom Hundert. BayernPortal (Stand 25.06.2026): „in Bayern 3,5 %“. Bemessung nach dem Kaufpreis: § 9 Abs. 1 Nr. 1 GrEStG |
+| 2.9: Käufer zahlt die Steuer | § 13 Nr. 1 GrEStG: Schuldner sind beide Vertragsteile. Dass der Käufer zahlt, ist die übliche Vereinbarung im Vertrag |
+| 2.9: Gebäude 3 % im Jahr | § 7 Abs. 4 Satz 1 Nr. 1 EStG: Betriebsvermögen, kein Wohnzweck, Bauantrag nach dem 31.03.1985. Das Heft nennt diese Bedingungen nicht |
+| 2.9: in der Regel keine Umsatzsteuer | § 4 Nr. 9 Buchst. a UStG. „In der Regel“, weil ein Verzicht auf die Befreiung möglich ist |
+| 2.11: Versicherung ohne Umsatzsteuer | § 4 Nr. 10 Buchst. a UStG. Stattdessen Versicherungsteuer, meist 19 % (§ 6 Abs. 1 VersStG), nicht als Vorsteuer abziehbar |
+| 2.12: Absauganlage 6 Jahre | BMF, AfA-Tabelle „Holzverarbeitende Industrie“, Nr. 5.4.1 Absauge- und Entstaubungsanlagen: 6 Jahre, 17 v. H. (allgemeine Tabelle AV 3.10.5: 14 Jahre) |
+
+**Nicht im Heft:** Grundsteuer (7020 GRST) und Kfz-Steuer (7030 KFZST). Der Lehrplan nennt für 9.2 nur Reparaturen, Miete und Versicherungen. Deshalb keine Sätze festgelegt, § 15 GrStG und § 9 KraftStG nur angesehen.
+
+**Annahme:** 30,00 € weniger Einkommensteuer je 100,00 € weniger Gewinn (2.10) ist frei gewählt und im Heft als Annahme gekennzeichnet.
+
+**AP 2023 HT 6.4:** Der Beleg fehlt im Skill, ein Original-PDF war nicht auffindbar. Laut Lösungsvorschlag 6160 FRI 200,00 und 2600 VORST 38,00 an 2880 KA 238,00, also mit dem Stoff aus 2.11 lösbar.
+
 ## 5. Quellen
 
+- GrEStG §§ 9, 11, 13: <https://www.gesetze-im-internet.de/grestg_1983/__11.html>
+- UStG § 4: <https://www.gesetze-im-internet.de/ustg_1980/__4.html>
+- VersStG § 6: <https://www.gesetze-im-internet.de/versstg/__6.html>
 - EStG §§ 6, 7: <https://www.gesetze-im-internet.de/estg/__6.html>, <https://www.gesetze-im-internet.de/estg/__7.html>
 - BMF, AfA-Tabellen (Übersicht): <https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerverwaltungu-Steuerrecht/Betriebspruefung/AfA_Tabellen/afa_tabellen.html>
 - BMF, Holzverarbeitende Industrie: <https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/Betriebspruefung/AfA-Tabellen/AfA-Tabelle_Holzverarbeitende-Industrie.html>
@@ -106,3 +153,20 @@ Branchentabelle: für Güter ab 31.12.1984, Wirtschaftszweige u. a. Holzmöbel u
 
 - AK9 LB 3 (hoch und quer) ganz gelesen. Reihenfolge und Beurteilung im Konzept.
 - Conto 9 II, Kapitel II: Inhaltsverzeichnis und S. 28 f., 42 f., 46–49, 54–57 angesehen. Folge: Anschaffung → Wertminderung → Selbstfinanzierung → Investitionsrechnung → Buchungen → GWG → Laufendes. Auch hier Entscheidung nach Kauf und Abschreibung.
+
+### Nutzungsdauer von Gebäuden: 3 % oder 30 Jahre? (Lukas, 25.12.2026)
+
+Anlass: Rückmeldung der Lehrkraft zu 2.9 („nicht 30 Jahre, also 3,33 %?“).
+
+| Quelle | Was dort steht |
+|---|---|
+| AP 2023 bis 2025, HT und NT (alle sechs Volltexte durchsucht) | **Keine** Aufgabe zur Abschreibung eines Gebäudes, weder Satz noch Nutzungsdauer. Gebäude nur beim Kauf: 2024 HT 8.2.1 (`0500 GR` 295.000,00 und `0530 BVG` 95.000,00 an `4400 VE`) und 8.2.2 (Notar, Grundbuch, Grunderwerbsteuer) |
+| ISB-Handreichung 06/2025, S. 38 | „Der Abschreibungssatz für das Verwaltungsgebäude beträgt 3 %.“ AK 745.200,00, davon 3 % = 22.356,00 |
+| § 7 Abs. 4 Satz 1 Nr. 1 EStG (Wortlaut: Nachprüfung Simon, oben) | 3 % im Jahr für Betriebsgebäude, rechnerisch 33 1/3 Jahre |
+| AK9, LB 3, Blatt „Steuerersparnis“ | Gebäude 1.500.000,00, „durchschnittliche Nutzungsdauer 30 Jahre“, 50.000,00 im Jahr. Einzige Fundstelle für 30 Jahre |
+
+**Entscheidung:** Das Heft bleibt bei 3 % und nennt „gut 33 Jahre“ dazu. Die Lösung 2.9.4 erklärt, dass manche Bücher mit 30 Jahren (3,33 %) rechnen und dass immer die Angabe aus der Aufgabe gilt.
+
+### Wertgrenze bei GWG: mit Nebenkosten (Lukas, 25.12.2026)
+
+Für die Grenzen von 250,00 € und 800,00 € zählen die Anschaffungskosten ohne Vorsteuer je selbstständig nutzbarem Gut (§ 6 Abs. 2 EStG, § 255 Abs. 1 HGB): Preis netto minus Rabatt plus Nebenkosten. Eingearbeitet in 2.8 (Text, 2.8.3 C, 2.8.9 G, Merkkasten) und in die Zusammenfassung.

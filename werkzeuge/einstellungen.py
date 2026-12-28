@@ -6,7 +6,7 @@ from pathlib import Path
 HEFTE = Path(__file__).resolve().parent.parent / 'BWR/9II'
 
 # Von der Lehrkraft freigegebene Lernbereiche: ohne „Beta“ in der Fußzeile, Aufgabennummern ändern sich nicht mehr.
-FREI = [1]
+FREI = [1, 2]
 
 # Steht gedruckt auf Papier: nie ändern. Veröffentlichte Aufgabennummern nicht neu vergeben.
 ADRESSE = 'https://vl.nimals.de/heft/bwr9/'

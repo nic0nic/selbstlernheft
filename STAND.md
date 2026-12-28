@@ -7,7 +7,7 @@
 | LB | Heft (mit „Kurz erinnert“) | Prüfung | Stand |
 |---|---|---|---|
 | 01 Unternehmensführung | 28 S., 62 Aufgaben | 1.8, 56 P | **freigegeben 25.12.2026**, auf `main` |
-| 02 Anlagenbereich | 40 S., 111 Aufgaben | 2.13, 57 P | fertig, geprüft, online vorbereitet |
+| 02 Anlagenbereich | 30 S. + 3 Merkblätter, 96 Aufgaben und 17 Z-Aufgaben | 2.13, 57 P | **freigegeben 28.12.2026**, auf `main` |
 | 03 Finanzierung | 37 S., 96 Aufgaben | 3.12, 60 P | fertig, geprüft, online vorbereitet |
 | 04 Kapitalanlage | 32 S., 76 Aufgaben | 4.8, 60 P | fertig, geprüft, online vorbereitet |
 | 05 Forderungen | 25 S., 60 Aufgaben | 5.7, 60 P | fertig, geprüft, online vorbereitet |
@@ -30,7 +30,9 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 ## Als Nächstes
 **Stand 25.12.2026, 22:30:** 37 Kommentare zu LB 02 eingearbeitet, geprüft (Viktor, Emma) und committet, Regeln auf LB 03 bis 05 übertragen (Lukas, geprüft von Ines). Durchsicht-Seite neu gebaut, Online-Lösungen in vibe-learning committet, nicht gepusht.
 **Z-Aufgaben fertig (Nils):** in allen Werkzeugen, LB 01 1.5 umgestellt und neu nummeriert (1.5.3 bis 1.5.10 rücken eins vor).
-**Wartet auf die Lehrkraft:** `BWR/9II/LB 02/Notes/Kürzungsplan.md` (Clara): 40 → 33 Seiten, mit Zusammenfassungen als Merkblätter 30. Vier Entscheidungen am Ende des Plans. **Vorher nicht kürzen.** Danach umsetzen (Simon, Lukas), Fach- und Schülerprüfung, neu nummerieren.
+LB 01 mit Z-Aufgaben ist auf `main` (4157bcd), Online-Lösungen in vibe-learning committet (e66ad56), beides nicht gepusht.
+**LB 02 gekürzt (25.12.2026, auf `beta`):** 30 statt 40 Seiten, Zusammenfassungen als eigene Merkblätter (3 Seiten), 17 Z-Aufgaben, neu nummeriert. Geprüft von Konrad (fachlich) und Noah (Schülersicht), Kritik eingearbeitet (Paula). Auswahl, Durchsicht-Seite und PDFs liegen im Austausch, Online-Lösungen in vibe-learning committet (2748d10), nicht gepusht.
+LB 02 ist freigegeben, als Nächstes sieht die Lehrkraft LB 03 bis 05 durch. Bekannt: Mit allen Z-Aufgaben zählt die Auswahl 36 Seiten, `bauen.py` 35.
 **Hinweis:** Online-Lösungen aus einem Klon mit `BLATT_JS=/home/claude/vibe-learning-skills/html-arbeitsblatt/scripts/blatt.js` bauen, sonst greift eine ältere Kopie.
 
 0. **Klasse 10: Freigabe der Lehrkraft.** Die Entscheidungen mit Vorschlag stehen in `BWR/10II/Überblick.md`. Danach „Kurz erinnert“ für Klasse 10, `bauen.py`, `auswahl.py` und eine eigene Online-Adresse vorbereiten (die Nummern 1.x gibt es schon in Klasse 9), dann **einen** Bereich bauen und gemeinsam ansehen.
@@ -42,7 +44,7 @@ Obergrenzen Heftseiten ohne „Kurz erinnert“ und Prüfung: LB 01 25, LB 02 39
 - Prüfungen: Die Lösungen stehen auch online. Wer eine Prüfung als echten Leistungsnachweis nutzen will, nimmt die Nummer vorher aus `ONLINE` in `einstellungen.py`.
 - AP 2024 NT 2.3: Ist das Kursdiagramm in der Prüfung abgedruckt und der Kurs 8,00 € am 16. Februar ablesbar? Wenn nicht, entfallen die Verweise auf 2.4 (bei 4.5) und 2.5 (bei 4.6).
 - Pushen: `git -C /home/claude/selbstlernheft push` und `git -C /home/claude/vibe-learning push origin main main:live`.
-- LB 02 bis 05 durchsehen, danach kommt jeder Lernbereich einzeln von `beta` auf `main`.
+- LB 03 bis 05 durchsehen, danach kommt jeder Lernbereich einzeln von `beta` auf `main`.
 - Zwei Empfehlungen aus dem Abgleich sind umgesetzt, bei Bedarf widersprechen: AP 2023 NT 3.2.5 steht in keinem Heft (Lösungsvorschlag schreibt vom Auszahlungsbetrag des Darlehens ab), die Factoring-Gebühr wird in 3.10.5 und 5.5.1 gerechnet.
 - QR-Code von einem Ausdruck mit dem Handy testen.
 - WR-Heft: eigenes Heft oder Zusatzteil (`WR/Inhalte aus BwR.md`)?
@@ -57,6 +59,8 @@ Die Organisation verbraucht am meisten, weil das ganze Gespräch bei jedem Schri
 - **HTML-Auswahl:** `python3 werkzeuge/auswahl.py` baut `werkzeuge/ausgabe/Heft zusammenstellen BwR 9 II.html`, enthalten sind die LB unter `AUSWAHL` in `einstellungen.py` (1 bis 5). Umbrüche von Hand, Merkkästen am Platz, am Abschnitts- oder Bereichsende, auch einzeln am Kasten und am Verweis. PDF speichern hat die Lehrkraft getestet. Nicht getestet: Edge, Safari.
 - **Z-Aufgaben (zuwählbar, Standard aus):** Schreibweise in `werkzeuge/zwischen.py` oben. Im Aufgabenkasten `> Z1. Text` = Z 1.5.1 hinter 1.5.1; Teilaufgabe `<div class="bz"><b>z0)</b> …</div>` reicht mit Schreibfeld bis zur nächsten Teilaufgabe oder bis `[[/z]]`; Punkte in Listen und Tabellen A, B, C: `**z1)** Text\`, `- **z1)** …`, `<p><b>z1)</b> …</p>`, `| z1) | …`. Nicht möglich in ```` ```ankreuzen ```` und ähnlichen Blöcken und bei mehreren Punkten in einer Zeile. Zwei an derselben Stelle: `Z1.`, `Z1.2.` bzw. `z1)`, `z1.2)`. Lösungsdateien: `### Lösung Z 1.5.1 …`, im Text `**z0)**`. `[[ohne Z1.5.1: Text]]` (auch `[[ohne 1.5.2z0: …]]`) steht nur da, wenn die Z-Aufgabe fehlt. Gleiches Zeichen in einer Aufgabe wird zusammen gewählt.
 - **Z-Aufgaben bauen:** `bauen.py --lb 1 --z` (alle, nach `Ausgabe/Z/`), `--z Z1.5.1,1.5.2z0` (einzelne). Geprüft wird immer mit und ohne. Der QR-Code eines Kastens gehört zur ersten normalen Aufgabe. Die Durchsicht-Seite zeigt Lernbereiche mit Z-Aufgaben aus `Ausgabe/Z/`, deshalb vorher mit `--z` bauen. Online: `#Z1.5.1`.
+- **Merkblätter statt Zusammenfassung im Heft:** `"merkblaetter": true` oben in `bereiche.json` (bisher nur LB 02). `bauen.py` schreibt dann `LB 0N Merkblätter` (A4, je Zusammenfassung eine Seite, wird geprüft), `--zf-im-heft` nimmt sie zurück ins Heft. In der HTML-Auswahl Haken „Zusammenfassungen im Heft“ beim Lernbereich. `"bereich_im_vorspann": true`: „Für diesen Bereich“ des ersten Bereichs steht als Punkte in „So arbeitest du“.
+- **Umbruch:** Regeln oben in `werkzeuge/umbruch-regel.js`. Einleitung eines Aufgabenkastens und „Übungen“ bleiben bei der ersten Aufgabe, zwischen Aufgaben eines Kastens ohne `zusammen` darf umbrochen werden.
 - **Schreibfelder:** Folgt nach `[[karo N]]` oder `[[linien N]]` in derselben Aufgabe noch Text, rückt das Feld ans Ende, mit `Lösung:` ginge der Text verloren (`bauen.py` meldet das). Mittlere Felder als `<div class="karo" data-n="3" style="height:15mm;--h:15mm"><div class="at"></div></div>`. In Tabellenzellen mit „€“ daneben wirkt die Breite nur als `|34mm!important`.
 - **Kennzeichnung:** `> [!MERKE|zusammen|braucht=1.4.3, 1.4.4] Titel`, wenn eine Aufgabe den Merkkasten davor braucht. Feld `lehrplan` in `bereiche.json` für die Lehrplan-Reihenfolge.
 - **Online-Lösungen:** Adresse `https://vl.nimals.de/heft/bwr9/#1.5.3-26`, steht auf Papier: nie ändern, veröffentlichte Nummern nicht neu vergeben (in der Beta noch erlaubt). Geprüfte Abschnitte unter `ONLINE` eintragen, committen, dann aus einem sauberen Klon von `beta` `werkzeuge/nach-vibe-learning.sh /home/claude/vibe-learning` laufen lassen und dort nur `pb_public/heft` committen. Andere Dateien dort (z. B. `access_aufgaben`) gehören der Lehrkraft.
