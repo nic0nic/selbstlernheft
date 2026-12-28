@@ -2,7 +2,7 @@
 
 Bruno, 25.12.2026. Geprüft ist `Konzept.md` gegen Stammdaten, Lehrplan, AP-Originale, ISB und die Hefte 9.1 und 9.3. Das Konzept ist nicht verändert.
 
-**Rechenprüfung:** kein Rechenfehler. Der Stand vom 27.12. geht auf (Soll = Haben = 2.321.840,00 €), alle 14 Konten, GUV-Rechnung (1.334.300) und Bilanz (1.035.500, aufbereitet 1.029.600) stimmen mit `../../Saitgig.md` überein. Kennzahlen, Übungen und Varianten sind nachgerechnet.
+**Rechenprüfung:** kein Rechenfehler. Der Stand vom 27.12. geht auf (Soll = Haben = 2.321.840,00 €), alle 14 Konten, GUV-Rechnung (1.334.300) und Bilanz (1.035.500, aufbereitet 1.029.600) stimmen mit `../../../Saitgig.md` überein. Kennzahlen, Übungen und Varianten sind nachgerechnet.
 
 **Zum Geschäftsgang mit 14 Konten:** Rechnerisch allein zu schaffen, aber nicht auf fünf Seiten, nicht in 145 Minuten und nicht in der geplanten Reihenfolge (Punkte 1 und 3).
 
@@ -63,7 +63,7 @@ Bruno, 25.12.2026. Geprüft ist `Konzept.md` gegen Stammdaten, Lehrplan, AP-Orig
 - Vorschlag: Ein Satz: „Nimm den ganzen Posten Forderungen aus der aufbereiteten Bilanz.“ In der Lösung den Irrweg nennen: 154.100 · 100 : 192.600 = 80,01 %.
 
 **13. Die Prüfung hält die eigene Mischung nicht ein (10)**
-- Beleg: `BWR/9II/Notes Gesamt/Konzept Prüfungen.md` sieht 25 bis 35 % Stoff aus 7 und 8 und 10 bis 15 % aus früheren Lernbereichen vor. Geplant sind 9 von 55 P (16 %) und 14 von 55 P (25 %). Aufgabe 1 (15 P) enthält zudem nichts Neues aus LB 02.
+- Beleg: `BWR/Notes/Konzept Prüfungen.md` sieht 25 bis 35 % Stoff aus 7 und 8 und 10 bis 15 % aus früheren Lernbereichen vor. Geplant sind 9 von 55 P (16 %) und 14 von 55 P (25 %). Aufgabe 1 (15 P) enthält zudem nichts Neues aus LB 02.
 - Vorschlag: Entweder für Klasse 10 eine eigene Mischung festlegen und begründen, oder in Aufgabe 1 die zeitanteilige Abschreibung durch eine Rechnung aus Klasse 8 ersetzen.
 
 **Nicht geprüft:** das Diagramm zu 2024 NT 7.2 (fehlt im Textauszug), JoJo und WiKo auf übernommenes Material, die Bilder in AK10; Seiten und Minuten sind Schätzungen ohne Probesatz.

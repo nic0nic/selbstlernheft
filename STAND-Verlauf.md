@@ -6,7 +6,7 @@
 - `CLAUDE.md` und `PROMPT.md` angelegt, Grundsatzfragen geklärt (Antworten sind in `CLAUDE.md` eingearbeitet).
 - BwR-Lehrpläne als Markdown in `BWR/Lehrplan/` (7–10 II, 7–8 IIIa; in 9 und 10 gibt es kein BwR in IIIa). Hinweise zu Pflicht und Auswahl stehen dort in der `README.md`.
 - Lizenzen festgelegt: CC BY-SA 4.0 für Hefte, GPL-3.0-or-later für Code.
-- `BWR/9II/Saitgig.md` mit Stammdaten, Bilanz, Geschäftspartnern und gemeinsamen Vorhaben, von der Lehrkraft freigegeben.
+- `BWR/Saitgig.md` mit Stammdaten, Bilanz, Geschäftspartnern und gemeinsamen Vorhaben, von der Lehrkraft freigegeben.
 - Geschäftsjahr ist eine Variable `{{GJ}}` und wird erst in der HTML-Auswahl eingesetzt.
 
 ## Nächster Schritt
@@ -31,7 +31,7 @@
 - **LB 03:** Factoring aufteilen (LB 03 Liquidität, LB 05 Ausfallrisiko). Die drei umgestellten Zinsformeln (K, p, t) nebeneinander, damit die Parallelen sichtbar werden. In Übungen verschiedene Größen suchen lassen, Schwerpunkt wie in der AP.
 - **LB 04:** Mieterträge mit 19 % Umsatzsteuer wie im Schulbuch, Fall ist ein Stellplatz (AP 2024 NT 7.1.2 nennt nur eine „Nettomiete“, keinen Steuersatz), steuerfreie Vermietung nur als Hinweis im Kasten. Tagesgeld zählt zu den Sichteinlagen. Ergebnis des Aktienfalls (152 € statt 715 €) bleibt.
 - **LB 01:** Stabliniensystem kompakt als drittes System (Organigramm, Merkmal, je ein Vor- und Nachteil, eine Aufgabe, etwa eine Drittelseite), dafür an anderer Stelle kürzen. In der AP 2023–2025 kam es nicht vor, AK9 behandelt es.
-- **LB 03:** Aufnahme eines stillen Gesellschafters = Beteiligungsfinanzierung. Der Konflikt mit AK9 steht in `BWR/9II/Abweichungen.md`.
+- **LB 03:** Aufnahme eines stillen Gesellschafters = Beteiligungsfinanzierung. Der Konflikt mit AK9 steht in `BWR/Abweichungen.md`.
 - **LB 03:** Beide Reihenfolgen (kurzfristige Kredite oder Alternativen zuerst) sind möglich. Die Reihenfolge im Unterricht hatte nur mit einer Ex zu tun. Es bleibt beim Konzept: Kredite zuerst.
 - **Praxisorientierte Maßnahme** (Lehrplan, z. B. Erkundung eines Kreditinstituts): kommt nicht ins Heft, auch kein „Bank-Check“ in LB 04.
 

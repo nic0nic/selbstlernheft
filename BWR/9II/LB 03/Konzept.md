@@ -33,7 +33,7 @@ E = Erarbeitung, Ü = Übungen, Z = Zusammenfassung (gedruckte Seiten). L = Hilf
 - **Kurzfristige Kredite vor den Alternativen**, sonst wäre Bereich D zerrissen (Abschnitt 4).
 - **Zinsrechnung:** für LB 05 (`9.5-zahlungsverzug`) Voraussetzung, für LB 04 nur hilfreich. LB 04 bringt eine eigene Werkzeugkarte mit.
 - **Factoring:** hier nur die Liquidität, das Ausfallrisiko steht in LB 05 (entschieden).
-- **Stiller Gesellschafter:** Beteiligungsfinanzierung (Entscheidung der Lehrkraft, 23.12.2026). Der Konflikt mit AK9 steht in `BWR/9II/Abweichungen.md`.
+- **Stiller Gesellschafter:** Beteiligungsfinanzierung (Entscheidung der Lehrkraft, 23.12.2026). Der Konflikt mit AK9 steht in `BWR/Abweichungen.md`.
 - **Tilgungspläne** sind meist fertig, gerechnet werden nur aussagekräftige Zeilen.
 - **Effektiver Zinssatz** nach der Näherungsformel der AP, von den Schülern selbst entwickelt.
 
@@ -420,7 +420,7 @@ Stammdaten und Fräse bleiben unverändert. Ergänzt oder abweichend:
 - **Goldene Finanzierungsregel (24.12.2026):** Eine Ungleichung reicht: Anlagevermögen ≤ Eigenkapital + langfristiges Fremdkapital. In einem Kasten daneben steht der Hinweis, dass sich daraus die andere ableitet (Umlaufvermögen ≥ kurzfristiges Fremdkapital).
 **Reihenfolge:** Kurzfristige Kredite stehen vor den Alternativen. Beide Reihenfolgen sind möglich, die im Unterricht hatte nur mit einer Ex zu tun.
 
-**Stiller Gesellschafter:** Einlagenfinanzierung = der Inhaber zahlt selbst, Beteiligungsfinanzierung = ein Gesellschafter oder Aktionär kommt dazu. Das passt zu 2023 NT 3.1 C (dort „falsch“). Die vorliegenden AP-Lösungen sind laut Lehrkraft nicht amtlich. AK9 nennt auch den stillen Gesellschafter Einlagenfinanzierung, deshalb der Kasten in 7.3 und der Eintrag in `BWR/9II/Abweichungen.md`.
+**Stiller Gesellschafter:** Einlagenfinanzierung = der Inhaber zahlt selbst, Beteiligungsfinanzierung = ein Gesellschafter oder Aktionär kommt dazu. Das passt zu 2023 NT 3.1 C (dort „falsch“). Die vorliegenden AP-Lösungen sind laut Lehrkraft nicht amtlich. AK9 nennt auch den stillen Gesellschafter Einlagenfinanzierung, deshalb der Kasten in 7.3 und der Eintrag in `BWR/Abweichungen.md`.
 
 **Offene Fragen:** keine.
 

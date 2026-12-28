@@ -402,7 +402,7 @@ Neuer Stoff etwa 33 P, Klasse 7 und 8 etwa 19 P, Klasse 9 etwa 4 P.
 | Zweite Werkstatt: 10.500,00 € Fixkosten im Monat, Kapazität 75 | Übungsfall mit „Angenommen“. Kleine, glatte Zahlen, die niemand mit den 594.000,00 € im Jahr verwechselt. |
 | Miete in der zweiten Werkstatt und für die Nähmaschine | Das eigene Gebäude in Regensburg bleibt mietfrei |
 | Ukulele „Inselhit“, Notenpulte, Gitarrenständer, Kindergitarren, Gurte | nur Übungsfälle, zum Teil in „einem anderen Betrieb“ |
-| 340,00 € = 215,00 + 90,00 + 35,00 € | 35,00 € ist der Rest zu den Stammdaten. Im Jahr sind es für alle Modelle 78.000,00 €, zusammengesetzt wie in `../Saitgig.md` |
+| 340,00 € = 215,00 + 90,00 + 35,00 € | 35,00 € ist der Rest zu den Stammdaten. Im Jahr sind es für alle Modelle 78.000,00 €, zusammengesetzt wie in `../../Saitgig.md` |
 
 Alle Stammdaten sind unverändert übernommen.
 

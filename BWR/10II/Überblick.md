@@ -1,6 +1,6 @@
 # BwR 10 II: Was wichtig ist
 
-Stand 25.12.2026. Je Lernbereich eine Stoffsammlung (`LB 0N/Sammlung.md`) und ein geprüftes Konzept (`LB 0N/Konzept.md`), dazu `Saitgig.md` (Zahlen) und `Abgleich.md`. Noch **kein** Heft, die Freigabe steht aus.
+Stand 25.12.2026. Je Lernbereich eine Stoffsammlung (`LB 0N/Sammlung.md`) und ein geprüftes Konzept (`LB 0N/Konzept.md`), dazu `../Saitgig.md` (Zahlen) und `Abgleich.md`. Noch **kein** Heft, die Freigabe steht aus.
 
 Quellen: Lehrplan (`BWR/Lehrplan/BwR 10II.md`), alle sechs Abschlussprüfungen 2023 bis 2025 (Angaben und Lösungsvorschläge, nicht amtlich), ISB-Handreichung zur Leistungsbewertung 2025, `kontenplan.md`. Dazu das Material der Lehrkraft (AK10 mit Stoffverteilungsplan), WiKo 10 und das JoJo-Arbeitsheft, nur in eigenen Worten ausgewertet. Welches Blatt wozu taugt und welche Fehler darin stecken, steht in jeder Sammlung am Ende.
 
@@ -70,7 +70,7 @@ Beim Nachlesen der Originale aufgefallen, dort noch nicht geändert:
 
 ## Saitgig in der 10. Klasse (Vorschlag)
 
-Die Zahlen passen über LB 01 bis 04 zusammen, verbindlich stehen sie in `Saitgig.md`:
+Die Zahlen passen über LB 01 bis 04 zusammen, verbindlich stehen sie in `../Saitgig.md`:
 
 - 100.000 € Gewinn in der GUV-Rechnung, 34.000 € Betriebsergebnis nach Abzug des Unternehmerlohns (66.000 €).
 - „Riff One“: 640,00 € Preis, 617,50 € Selbstkosten, 340,00 € variable Kosten.

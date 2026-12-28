@@ -1,6 +1,6 @@
 # Kritik am Konzept LB 03 (10 II)
 
-Marlene, 25.12.2026. Nachgerechnet per Skript: BAB, Schlüssel, alle Kalkulationen, Übungsergebnisse, Seiten und Minuten. **Keine Rechenfehler.** Der BAB geht in allen elf Zeilen und fünf Spalten auf (42.000 / 330.000 / 180.000 / 120.000 / 672.000 €), der Quartals-BAB in 6.3 ebenso, beide passen zu `10II/Saitgig.md`. Alle AP-Verweise sind am Original geprüft und an ihrer Stelle inhaltlich lösbar (Einschränkung in Punkt 9).
+Marlene, 25.12.2026. Nachgerechnet per Skript: BAB, Schlüssel, alle Kalkulationen, Übungsergebnisse, Seiten und Minuten. **Keine Rechenfehler.** Der BAB geht in allen elf Zeilen und fünf Spalten auf (42.000 / 330.000 / 180.000 / 120.000 / 672.000 €), der Quartals-BAB in 6.3 ebenso, beide passen zu `BWR/Saitgig.md`. Alle AP-Verweise sind am Original geprüft und an ihrer Stelle inhaltlich lösbar (Einschränkung in Punkt 9).
 
 ## Schwer
 

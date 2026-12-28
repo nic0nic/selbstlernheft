@@ -1,6 +1,6 @@
 # Abgleich der vier Konzepte für BwR 10 II (Johanna)
 
-Stand 25.12.2026. Geprüft sind die vier Konzepte, beide `Saitgig.md`, Überblick, Lehrplan und „Kurz erinnert“. Zahlen, IDs und AP-Verweise liefen per Skript. Die AP-Angaben zu den Aufgaben der 10. Klasse sind im Skill nachgelesen.
+Stand 25.12.2026. Geprüft sind die vier Konzepte, beide `../Saitgig.md`, Überblick, Lehrplan und „Kurz erinnert“. Zahlen, IDs und AP-Verweise liefen per Skript. Die AP-Angaben zu den Aufgaben der 10. Klasse sind im Skill nachgelesen.
 
 **Ergebnis:** Die Konzepte passen zusammen. Es gab vier kleine Widersprüche, alle sind behoben. In den geprüften Zahlen steckt kein Rechenfehler, es gibt keinen Kreis und keine Lücke im Lehrplan. Nicht neu gerechnet sind die Übungen in LB 04 und Einzelaufgaben in LB 02 und 03. Offen sind zwei Entscheidungen und die Fragen an die Lehrkraft (Punkt 10).
 
@@ -95,7 +95,7 @@ Der Einleitungssatz „Die vier Kästen …“ muss dann angepasst werden.
 | LB 03, Kapitel 5 | Maschinenstrom „wie in LB 04“ nicht eingeordnet | in LB 04 variabel, in LB 03 nicht gefragt |
 | LB 04, 7.1 | „Karton“ | „Versand (Fracht, Karton)“, Erklärsatz ergänzt |
 | LB 04, Kapitel 11 | – | Hinweis auf die 78.000 € |
-| `Saitgig.md` | – | Termine und Rechnungen zu Fräse und Rechtsstreit, Aufteilung nach Konten, Vergleichswerte, variable Gemeinkosten |
+| `../Saitgig.md` | – | Termine und Rechnungen zu Fräse und Rechtsstreit, Aufteilung nach Konten, Vergleichswerte, variable Gemeinkosten |
 
 ## 10. Offen
 

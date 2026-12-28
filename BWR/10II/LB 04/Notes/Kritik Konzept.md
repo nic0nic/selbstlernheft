@@ -1,6 +1,6 @@
 # Kritik am Konzept LB 04 (10 II)
 
-Till, 25.12.2026. Nachgerechnet per Skript: alle Beträge, Mengen, Prozentwerte, Diagrammpunkte, Seiten und Minutensummen. **Keine Rechenfehler**, die Stammdaten stimmen mit `10II/Saitgig.md` überein. Alle AP-Verweise sind am Original geprüft und an ihrer Stelle lösbar.
+Till, 25.12.2026. Nachgerechnet per Skript: alle Beträge, Mengen, Prozentwerte, Diagrammpunkte, Seiten und Minutensummen. **Keine Rechenfehler**, die Stammdaten stimmen mit `BWR/Saitgig.md` überein. Alle AP-Verweise sind am Original geprüft und an ihrer Stelle lösbar.
 
 ## Schwer
 

@@ -4,7 +4,7 @@ Stand 25.12.2026. Gesetzliche Werte, die sich ändern, kommen im Lernbereich nic
 
 ## Von der GUV-Rechnung zum BAB
 
-Jahr der Stammdaten (`BWR/10II/Saitgig.md`), in €. Die Aufteilung innerhalb der Gruppen ist hier festgelegt.
+Jahr der Stammdaten (`BWR/Saitgig.md`), in €. Die Aufteilung innerhalb der Gruppen ist hier festgelegt.
 
 | Gruppe | Aufwand | neutral | Korrektur | Einzelkosten | Gemeinkosten im BAB |
 |---|---:|---:|---:|---|---|

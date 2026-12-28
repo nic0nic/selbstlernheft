@@ -492,7 +492,7 @@ Neuer Stoff etwa 55 %. Buchen etwa 30 %, weniger als sonst, weil der Lernbereich
 
 ## 10. Abweichungen und Festlegungen
 
-Die verbindlichen Zahlen aus `10II/Saitgig.md` gelten unverändert. Neu festgelegt oder angenommen:
+Die verbindlichen Zahlen aus `BWR/Saitgig.md` gelten unverändert. Neu festgelegt oder angenommen:
 
 | Punkt | Grund |
 |---|---|

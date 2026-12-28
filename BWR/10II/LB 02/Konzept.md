@@ -1,6 +1,6 @@
 # Konzept LB 02: Unternehmensabschluss und Auswertung
 
-BwR 10 II, ca. 17 Std. (765 Min.). Moritz, 25.12.2026, nur Konzept, nach der ersten Kritik überarbeitet (`Notes/Antwort auf Kritik.md`). Grundlage ist `Sammlung.md`, Bilanzen und Erfolg nach `../Saitgig.md`. Alle Zahlen sind mit einem Skript nachgerechnet.
+BwR 10 II, ca. 17 Std. (765 Min.). Moritz, 25.12.2026, nur Konzept, nach der ersten Kritik überarbeitet (`Notes/Antwort auf Kritik.md`). Grundlage ist `Sammlung.md`, Bilanzen und Erfolg nach `../../Saitgig.md`. Alle Zahlen sind mit einem Skript nachgerechnet.
 
 ## 1. Auf einen Blick
 

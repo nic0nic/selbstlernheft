@@ -1,6 +1,6 @@
 # Konzept: Prüfungen auf AP-Niveau
 
-Jonas, 25.12.2026. Eine Prüfung je Lernbereich, wahlweise am Ende. Grundlage ist der Wunsch der Lehrkraft. Er geht für Prüfungen den Regeln „ohne Punkte“, „nur Stoff des Lernbereichs“ und „keine Wiederholung aus 7/8“ in `CLAUDE.md` vor. Muster: `LB 05/Heft/9.5-pruefung/`.
+Jonas, 25.12.2026. Eine Prüfung je Lernbereich, wahlweise am Ende. Grundlage ist der Wunsch der Lehrkraft. Er geht für Prüfungen den Regeln „ohne Punkte“, „nur Stoff des Lernbereichs“ und „keine Wiederholung aus 7/8“ in `CLAUDE.md` vor. Muster: `BWR/9II/LB 05/Heft/9.5-pruefung/`.
 
 ## 1. So sind die echten Prüfungen (2023–2025, HT und NT)
 
